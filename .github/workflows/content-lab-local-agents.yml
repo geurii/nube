@@ -1,0 +1,57 @@
+name: Content Lab — 20 local playback agents
+
+on:
+  workflow_dispatch:
+    inputs:
+      watch_seconds:
+        description: 'Segundos de reproducción local por agente (1–30)'
+        required: true
+        default: '8'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  local-browser-agent:
+    name: 'Local browser agent ${{ matrix.agent }}'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        agent: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Generate local synthetic clip
+        run: |
+          mkdir -p content-lab/test-harness/media
+          ffmpeg -hide_banner -loglevel error -f lavfi -i 'testsrc2=size=640x360:rate=24:duration=15' -pix_fmt yuv420p -c:v libx264 -movflags +faststart -y content-lab/test-harness/media/test.mp4
+      - name: Install Python and Playwright
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r content-lab/test-harness/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Start local test server
+        run: |
+          cd content-lab/test-harness
+          python -m http.server 8765 --bind 127.0.0.1 > server.log 2>&1 &
+          for i in $(seq 1 30); do curl --fail http://127.0.0.1:8765/ >/dev/null && exit 0; sleep 1; done
+          cat server.log; exit 1
+      - name: Run isolated agent
+        env:
+          AGENT_ID: ${{ matrix.agent }}
+          BASE_URL: http://127.0.0.1:8765
+          WATCH_SECONDS: ${{ inputs.watch_seconds }}
+        run: cd content-lab/test-harness && python worker.py
+      - name: Upload telemetry
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-lab-agent-${{ matrix.agent }}
+          path: content-lab/test-harness/results/
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,0 +1,62 @@
+name: Content Lab — Real Instagram Insights Sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      graph_host:
+        description: "Host del tipo de inicio de sesión de Meta"
+        required: true
+        default: "graph.facebook.com"
+        type: choice
+        options:
+          - graph.facebook.com
+          - graph.instagram.com
+      max_media:
+        description: "Máximo de vídeos propios a consultar (1–500)"
+        required: true
+        default: 100
+        type: number
+
+permissions:
+  contents: read
+
+jobs:
+  real-instagram-insights:
+    name: Read real Instagram Insights
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      META_ACCESS_TOKEN: \${{ secrets.META_ACCESS_TOKEN }}
+      META_IG_USER_ID: \${{ secrets.META_IG_USER_ID }}
+      META_GRAPH_HOST: \${{ inputs.graph_host }}
+      META_GRAPH_VERSION: v27.0
+      MAX_MEDIA: \${{ inputs.max_media }}
+      META_OUTPUT_DIR: output/meta-sync
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install backend
+        working-directory: content-lab/backend
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Validate required secrets without printing them
+        run: |
+          test -n "$META_ACCESS_TOKEN" || { echo "Missing GitHub Actions secret: META_ACCESS_TOKEN"; exit 1; }
+          test -n "$META_IG_USER_ID" || { echo "Missing GitHub Actions secret: META_IG_USER_ID"; exit 1; }
+      - name: Fetch real media metrics and rank
+        working-directory: content-lab/backend
+        run: python -m app.meta_sync
+      - name: Upload real account analytics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-lab-real-instagram-insights
+          path: content-lab/backend/output/meta-sync/
+          if-no-files-found: warn
+          retention-days: 14
