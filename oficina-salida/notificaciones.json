@@ -1,5 +1,32 @@
 [
   {
+    "id": "mx2alqs2thw5",
+    "fecha": "2026-11-29T20:29:30.194Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Mexico - serie de videos\" en GitHub",
+    "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/46249815478"
+  },
+  {
+    "id": "mx2alqlu6gr0",
+    "fecha": "2026-11-29T20:29:29.970Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
+    "texto": "2 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/46269319195"
+  },
+  {
+    "id": "mx2alqlta3gs",
+    "fecha": "2026-11-29T20:29:29.969Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 6 video(s) en YouTube, 6 en Facebook, 6 en Instagram, 6 en TikTok. Pendiente: Falló \"Mexico - evaluar guiones\" en GitHub | Falló \"Mexico - serie de videos\" en GitHub"
+  },
+  {
     "id": "mx1q5bh1h67d",
     "fecha": "2026-11-29T10:56:51.541Z",
     "canal": "lqns",
@@ -666,32 +693,5 @@
     "tipo": "reporte",
     "titulo": "Guion aprobado: Sabías que el cráter de la Isla de Pascua oculta una cámara subterránea nunca explorada?",
     "texto": "Short de \"Sabías que el cráter de la Isla de Pascua oculta una cámara subterránea nunca explorada?\" aprobado en el intento 3. 68 palabras, 5 escenas. Editor: Puntaje: 5/10. El gancho es intrigante pero la historia carece de ritmo y detalles concretos. La revelación llega tarde y no impacta. El cierre es débil y no invita a la acción. Panel: 3 de 8 aprobaro Aprobados: 13. Rechazados: 66. Con error: 14. Próximo ciclo en 9 h."
-  },
-  {
-    "id": "mwuw65ptxv1l",
-    "fecha": "2026-11-24T16:11:05.201Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Aviso (no necesita tu OK): faltan imágenes para \"Sabías que el cráter de la Isla de Pascua oculta una cámara subterránea nunca explorada?\"",
-    "texto": "4 de 5 escenas no tienen una imagen que encaje y usarían un fondo neutro. Sigo adelante solo con el fondo neutro; la mejora (pintor de imágenes) está pendiente."
-  },
-  {
-    "id": "mwuw2hg6qvjt",
-    "fecha": "2026-11-24T16:08:13.782Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Título con pregunta intrigante o afirmación impactante + referencia a un misterio/evento desconocido + elemento de sorpresa o número El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25881 vistas/hora)."
-  },
-  {
-    "id": "mwuvz3fv4ija",
-    "fecha": "2026-11-24T16:05:35.659Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: ¿Qué oculta el misterioso “Círculo de los Cuatro” de piedra en el desierto de Gobi?",
-    "texto": "El Verificador no aprobó \"¿Qué oculta el misterioso “Círculo de los Cuatro” de piedra en el desierto de Gobi?\" tras 4 intentos: El panel de 8 espectadores lo rechazó (3 de 8 aprobaron el guion, 8 pasaron los primeros 3 segundos, 1 lo compartirían. Retención estimada: 87% (mínimo 55%).).  Aprobados: 12. Rechazados: 66. Con error: 14. No se publica. Próximo ciclo en 10 h."
   }
 ]
