@@ -1,0 +1,60 @@
+Voz: es-MX-JorgeNeural · velocidad 17% · tono -6 Hz
+  escena 1/5 (edge)... 8.4 s, 19 palabras
+  escena 2/5 (edge)... 12.7 s, 30 palabras
+  escena 3/5 (edge)... 11.3 s, 26 palabras
+  escena 4/5 (edge)... 13.7 s, 37 palabras
+  escena 5/5 (edge)... 12.4 s, 29 palabras
+
+Audio: public/audio/lqns-escuadron-201.wav (60.8 s)
+Tiempos: guion/palabras.json (141 palabras alineadas)
+Aviso: es un Short y la narración dura 60.8 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.8 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Los mexicanos que combatieron en la Segunda Guerra Mundial" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.4 s  (3685 frames a 60 fps)
+Escenas:
+    0.0s →   8.3s    0%  hook       3 fondos               ¿Sabías que en 1945 unos pilotos mexicanos volar…
+    8.3s →  21.3s   13%  historia   3 fondos               Eran parte del Escuadrón 201, conocido como las …
+   21.3s →  33.1s   35%  historia   4 fondos               Después cruzaron el océano Pacífico y llegaron a…
+   33.1s →  47.6s   54%  revelacion 4 fondos               Desde allí, sus aviones atacaron posiciones japo…
+   47.6s →  61.4s   78%  veredicto  4 fondos               Varios pilotos mexicanos perdieron la vida. Los …
+
+Avisos:
+  ⚠ El hook termina en 7.7 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 54% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-escuadron-201.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-escuadron-201.mp4
+  compresión 1183 kbps → 9.37 MB
+  ✔ out/serie/lqns-escuadron-201-subida.mp4 (9.37 MB)
+
+Lote terminado.
