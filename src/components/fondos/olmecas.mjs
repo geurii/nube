@@ -277,7 +277,9 @@ const sombraSuelo = (g, cx, y, rx) => { for (let k = 3; k >= 1; k--) g.disco(cx,
 
 // ---------------------------------------------------------------- personas
 const PIEL = R('#3a1d12', '#6b3a22', '#9a5a34', '#c07f4c');
-const persona = (g, x, y, s, t, {pose = 'camina', fase = 0, dir = 1, tela = [226, 214, 186], sombra = false, antorcha = false, penacho = false} = {}) => {
+const persona = (g, x, y, s, t, {pose = 'camina', fase = 0, dir = 1, tela = [226, 214, 186], sombra = false, antorcha = false, penacho = false, moderno = false, pantalon = [46, 60, 92], gorra = null} = {}) => {
+  const viste = moderno && !sombra;
+  const osc = (v, k = 0.68) => v.map((n) => Math.round(n * k));
   const c = (k) => (sombra ? [14, 10, 16] : PIEL[k]);
   const ropa = sombra ? [14, 10, 16] : tela;
   const paso = pose === 'quieto' ? 0 : Math.sin(t * (pose === 'tira' ? 4 : 6) + fase);
@@ -288,12 +290,21 @@ const persona = (g, x, y, s, t, {pose = 'camina', fase = 0, dir = 1, tela = [226
     const p = paso * lado;
     const pieX = x + dir * (pose === 'tira' ? s * (0.2 + p * 0.1) + lado * s * 0.07 : p * s * 0.2), pieY = y - Math.max(0, pose === 'camina' ? p : 0) * s * 0.07;
     const rodX = (cadX + pieX) / 2 + dir * s * 0.07, rodY = (cadY + pieY) / 2;
-    g.linea(cadX, cadY, rodX, rodY, c(lado < 0 ? 1 : 2), s * 0.11);
-    g.linea(rodX, rodY, pieX, pieY, c(lado < 0 ? 1 : 2), s * 0.085);
-    g.linea(pieX, pieY, pieX + dir * s * 0.08, pieY, c(0), s * 0.06);
+    const pierna = viste ? (lado < 0 ? osc(pantalon) : pantalon) : c(lado < 0 ? 1 : 2);
+    g.linea(cadX, cadY, rodX, rodY, pierna, s * (viste ? 0.13 : 0.11));
+    g.linea(rodX, rodY, pieX, pieY, pierna, s * (viste ? 0.105 : 0.085));
+    g.linea(pieX, pieY, pieX + dir * s * 0.09, pieY, viste ? [18, 14, 14] : c(0), s * (viste ? 0.075 : 0.06));
   }
-  g.linea(cadX, cadY, homX, homY, c(2), s * 0.2);
-  g.linea(cadX - s * 0.02, cadY - s * 0.03, cadX + s * 0.02, cadY + s * 0.09, ropa, s * 0.19);
+  if (viste) { // camisa de hombro a cintura, con sombra, cinturon y cuello
+    g.linea(cadX, cadY - s * 0.03, homX, homY + s * 0.02, osc(tela), s * 0.25);
+    g.linea(cadX + dir * s * 0.025, cadY - s * 0.04, homX + dir * s * 0.025, homY + s * 0.02, tela, s * 0.18);
+    g.linea(cadX - s * 0.075, cadY, cadX + s * 0.075, cadY, [26, 20, 18], s * 0.04);
+    g.disco(cadX, cadY + s * 0.035, s * 0.1, s * 0.055, pantalon);
+    g.linea(homX - s * 0.035, homY - s * 0.03, homX + s * 0.035, homY - s * 0.03, osc(tela, 0.45), s * 0.025);
+  } else {
+    g.linea(cadX, cadY, homX, homY, c(2), s * 0.2);
+    g.linea(cadX - s * 0.02, cadY - s * 0.03, cadX + s * 0.02, cadY + s * 0.09, ropa, s * 0.19);
+  }
   const cabX = homX - dir * s * 0.03 * inc, cabY = homY - s * 0.15;
   g.bola(cabX, cabY, s * 0.105, s * 0.115, sombra ? R('#0e0a10', '#0e0a10') : PIEL);
   g.disco(cabX - dir * s * 0.02, cabY - s * 0.06, s * 0.11, s * 0.065, sombra ? [14, 10, 16] : [20, 12, 10]);
@@ -307,6 +318,8 @@ const persona = (g, x, y, s, t, {pose = 'camina', fase = 0, dir = 1, tela = [226
   else if (antorcha) { mx = homX + dir * s * 0.2; my = homY - s * 0.08; }
   else { mx = homX - dir * paso * s * 0.17; my = homY + s * 0.3; }
   g.linea(homX, homY + s * 0.02, mx, my, c(3), s * 0.075);
+  if (viste) g.linea(homX, homY + s * 0.02, homX + (mx - homX) * 0.62, homY + s * 0.02 + (my - homY - s * 0.02) * 0.62, tela, s * 0.1);
+  if (gorra && !sombra) { g.disco(cabX, cabY - s * 0.075, s * 0.12, s * 0.065, gorra); g.linea(cabX, cabY - s * 0.055, cabX + dir * s * 0.17, cabY - s * 0.05, osc(gorra, 0.6), s * 0.035); }
   if (pose === 'golpea') g.bola(mx + dir * s * 0.05, my - s * 0.02, s * 0.075, s * 0.065, R('#1c1c22', '#4a4a55', '#8a8a96'));
   if (antorcha) {
     g.linea(mx, my + s * 0.1, mx + dir * s * 0.03, my - s * 0.24, [92, 58, 30], s * 0.05);
