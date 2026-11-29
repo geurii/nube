@@ -1,0 +1,53 @@
+name: Mexico - video dibujado
+# Corre solo cuando cambia mexico/dibujar.txt (un tema por vez). NO publica nada.
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['mexico/dibujar.txt']
+permissions:
+  contents: write
+concurrency:
+  group: mexico-dibujado
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      NODE_OPTIONS: --max-old-space-size=7168
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar FFmpeg, Chrome y la voz
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+          timeout 15m npm install --no-audit --no-fund
+          timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1
+      - name: Crear el video dibujado
+        run: |
+          set -o pipefail
+          tema=$(head -n 1 mexico/dibujar.txt | tr -d '\r ')
+          echo "TEMA=$tema" >> "$GITHUB_ENV"
+          mkdir -p mexico/dibujados/$tema
+          { node mexico/dibujado.mjs $tema && node scripts/lote.mjs lqns-$tema --forzar; } 2>&1 | tee registro.txt
+      - name: Copia, hoja de revision y registro
+        if: always()
+        run: |
+          d=mexico/dibujados/$TEMA
+          mp4=out/serie/lqns-$TEMA-subida.mp4
+          tail -n 60 registro.txt > $d/registro.txt || true
+          if [ -f "$mp4" ]; then
+            cp "$mp4" $d/$TEMA.mp4
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$mp4")
+            ffprobe -v error -show_entries format=duration,size:stream=codec_type,width,height -of json "$mp4" > $d/medidas.json
+            ffmpeg -v error -y -i "$mp4" -vf "fps=32/$dur,scale=270:480,tile=8x4" -frames:v 1 $d/hoja.jpg
+            ffmpeg -hide_banner -i "$mp4" -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" > $d/volumen.txt || true
+          fi
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f $d
+          git commit -m "Mexico dibujado: $TEMA"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
+          exit 1

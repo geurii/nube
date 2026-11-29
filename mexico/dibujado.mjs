@@ -1,0 +1,47 @@
+// Prepara un video 100 % dibujado y animado (sin fotos). Uso: node mexico/dibujado.mjs <slug>
+import fs from 'node:fs';
+
+const slug = process.argv[2];
+const SERIE = {
+  'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
+};
+const tema = SERIE[slug];
+const texto = JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
+if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
+// el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
+const previo = JSON.parse(fs.readFileSync(`mexico/resultados/${slug}/estado.json`, 'utf8'));
+if (!(previo.retencion >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
+const id = 'lqns-' + slug;
+const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
+const guion = {
+  titulo: texto.titulo, formato: 'short', plataforma: 'youtube', canal: 'lqns', voz: 'es-MX-JorgeNeural', velocidad: -2, tono: -6,
+  audio: `audio/${id}.wav`, musica: 'musica/firma-canal.mp3', orientacion: 'vertical', personaje: {visible: false},
+  creado: new Date().toISOString(), estilo: 'gancho', ganchoTexto: texto.ganchoTexto,
+  publicacion: {titulo: texto.titulo, descripcion: texto.descripcion}, estado: 'pendiente_revision_del_usuario',
+  escenas: texto.escenas.map((t, i) => ({tipo: TIPOS[i], texto: t, fondo: tema.planos[i].map((p) => `${tema.nombre}:${p}`)})),
+};
+fs.mkdirSync('guion/serie', {recursive: true});
+fs.writeFileSync(`guion/serie/${id}.json`, JSON.stringify(guion, null, 2));
+
+const cambiar = (ruta, cambios) => {
+  let s = fs.readFileSync(ruta, 'utf8');
+  for (const [a, b] of cambios) {
+    if (!s.includes(a)) throw new Error(`${ruta} cambio: no se encontro (${a})`);
+    s = s.replace(a, b);
+  }
+  fs.writeFileSync(ruta, s);
+};
+// ajustes del motor solo en esta rama: planos repartidos por igual, sin fondo negro al empezar y registro de los dibujos
+cambiar('src/Video.tsx', [
+  ['if (lista.length < n) {', 'if (lista.length < 1) {'],
+  ['return Array.from({length: n}).map((_, k) => {', 'const m = lista.length;\n    return Array.from({length: m}).map((_, k) => {'],
+  ['(total * k) / n)', '(total * k) / m)'],
+  ['(total * (k + 1)) / n)', '(total * (k + 1)) / m)'],
+  ['ultimo: k === n - 1,', 'ultimo: k === m - 1,'],
+]);
+cambiar('src/components/Fondo.tsx', [
+  ['const aparicion = interpolate(', 'const aparicion = indice === 0 ? 1 : interpolate('],
+  ["import {REGISTRO_PINTADO} from './fondos/PixelPintado';", `import {REGISTRO_PINTADO} from './fondos/PixelPintado';\nimport {${tema.registro}} from './fondos/${tema.archivo}';`],
+  ['REGISTRO_PINTADO[nombre] ??', `REGISTRO_PINTADO[nombre] ??\n      ${tema.registro}[nombre] ??`],
+]);
+console.log('guion dibujado listo:', guion.escenas.map((e) => e.fondo.length).join(' '), 'planos animados');
