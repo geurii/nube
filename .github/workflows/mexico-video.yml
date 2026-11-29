@@ -1,0 +1,66 @@
+name: Mexico - video de prueba
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['mexico/video.json', '.github/workflows/mexico-video.yml']
+permissions:
+  contents: write
+  models: read
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      NODE_OPTIONS: --max-old-space-size=7168
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar FFmpeg y Chrome para Remotion
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+          timeout 15m npm install --no-audit --no-fund
+          timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1
+      - name: Buscar fotos libres y preparar las imagenes
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+          LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+          REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node mexico/producir.mjs
+      - name: Voz de Jorge, render y copia ligera
+        run: node scripts/lote.mjs lqns-paricutin-volcan-maizal --forzar
+      - name: Preparar la revision
+        run: bash mexico/revisar.sh
+      - name: Guardar el resultado en la rama de prueba
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f mexico/salida
+          git commit -m "Mexico: resultado del video de prueba"
+          git pull --rebase --autostash origin mexico-prueba
+          git push origin HEAD:mexico-prueba
+      - name: Avisar si fallo
+        if: failure()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p mexico/salida
+          echo "fallo $(date -u)" > mexico/salida/FALLO.txt
+          git add -f mexico/salida
+          git commit -m "Mexico: el video de prueba fallo" || true
+          git pull --rebase --autostash origin mexico-prueba || true
+          git push origin HEAD:mexico-prueba

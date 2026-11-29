@@ -1,0 +1,45 @@
+{
+ "titulo": "El volcán que nació en un campo de maíz",
+ "formato": "short",
+ "plataforma": "youtube",
+ "canal": "lqns",
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": -2,
+ "tono": -6,
+ "audio": "audio/lqns-paricutin-volcan-maizal.wav",
+ "musica": "musica/firma-canal.mp3",
+ "orientacion": "vertical",
+ "personaje": {
+  "visible": false
+ },
+ "creado": "2026-11-29T06:58:32.243Z",
+ "estilo": "gancho",
+ "ganchoTexto": "¿QUÉ SALIÓ\nDEL SUELO?",
+ "publicacion": {
+  "titulo": "El volcán que nació en un campo de maíz",
+  "descripcion": "En 1943, en Michoacán, la tierra se abrió en un sembradío y nació el Paricutín. #Paricutin #Michoacan #Volcanes #HistoriaDeMexico #LoQueNoSabias"
+ },
+ "estado": "prueba",
+ "escenas": [
+  {
+   "tipo": "hook",
+   "texto": "¿Sabías que en 1943 el suelo de un maizal se abrió rugiendo? Quienes estaban allí no imaginaban lo que venía subiendo."
+  },
+  {
+   "tipo": "historia",
+   "texto": "Era el veinte de febrero, en una parcela normal. De la grieta salieron humo, ceniza y piedras ardientes. Donde había surcos, empezó a levantarse un montículo."
+  },
+  {
+   "tipo": "historia",
+   "texto": "Y no se detuvo. En su primer año ya superaba los trescientos metros. La ceniza cubrió los campos y miles de vidas cambiaron para siempre."
+  },
+  {
+   "tipo": "revelacion",
+   "texto": "La lava avanzó hasta tragarse pueblos enteros. En uno, casi todo desapareció bajo la roca negra. Pero las torres de una iglesia quedaron asomadas, y todavía se pueden visitar."
+  },
+  {
+   "tipo": "veredicto",
+   "texto": "El volcán se apagó en 1952. La ciencia pudo seguir la vida completa de un volcán nuevo. ¿Te imaginas verlo nacer en tu terreno? Comparte este video con alguien de México, sígueme."
+  }
+ ]
+}
