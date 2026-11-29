@@ -1,0 +1,9 @@
+{
+ "fase": "fallo_en_preparar",
+ "retencion": 76,
+ "resumen": "6 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 3 lo compartirían. Retención estimada: 76% (mínimo 55%).",
+ "mejora": "Añadir una frase impactante al inicio, tipo: \"Un bebé sobrevivió una semana bajo los escombros del sismo de 1985\" para captar la atención en los primeros 2‑3 segundos.",
+ "juez": "Cerebras / gpt-oss-120b",
+ "publicado": false,
+ "motivo": "Error: BLOQUEADO el 29 nov 2026: el usuario no quiere fotos reales. No se crean mas videos con fotos.\n    at preparar (file:///home/runner/work/nube/nube/mexico/serie.mjs:83:9)\n    at file:///home/runner/work/nube/nube/mexico/serie.mjs:150:39\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)"
+}
