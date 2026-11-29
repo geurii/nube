@@ -1,0 +1,79 @@
+name: Mexico - publicar un video aprobado
+# Publica UN video que el usuario aprobo. Solo corre cuando cambia mexico/publicar.txt.
+# Usa los mismos pasos y registros que la cola de 30 (no repite un video ya publicado).
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['mexico/publicar.txt']
+permissions:
+  contents: write
+concurrency:
+  group: publicar-lote-30
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Traer el video aprobado y su descripcion
+        run: |
+          git fetch --depth 1 origin mexico-prueba
+          tema=$(git show FETCH_HEAD:mexico/publicar.txt | head -n 1 | tr -d '\r ')
+          echo "TEMA=$tema" >> "$GITHUB_ENV"
+          echo "ID=lqns-$tema" >> "$GITHUB_ENV"
+          mkdir -p out/serie guion/serie
+          git show FETCH_HEAD:mexico/dibujados/$tema/$tema.mp4 > out/serie/lqns-$tema-subida.mp4
+          cp out/serie/lqns-$tema-subida.mp4 out/serie/lqns-$tema.mp4
+          git show FETCH_HEAD:mexico/guiones.json > /tmp/guiones.json
+          TEMA=$tema node -e "const fs=require('fs');const t=JSON.parse(fs.readFileSync('/tmp/guiones.json','utf8')).temas.find(x=>x.slug===process.env.TEMA);if(!t)throw new Error('tema desconocido');fs.writeFileSync('guion/serie/lqns-'+t.slug+'.json',JSON.stringify({titulo:t.titulo,formato:'short',canal:'lqns',publicacion:{titulo:t.titulo,descripcion:t.descripcion},escenas:t.escenas.map(texto=>({texto}))},null,1))"
+          test -s out/serie/lqns-$tema.mp4
+      - name: Publicar en YouTube, Facebook, Instagram y TikTok
+        env:
+          CANAL: lqns
+          PUBLICACION_LOTE: '1'
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_VIDEOS_TOKEN: ${{ secrets.FB_VIDEOS_TOKEN }}
+        run: |
+          set +e
+          node agentes/subir.mjs 2>&1 | tee /tmp/registro.txt
+          YT=${PIPESTATUS[0]}
+          node agentes/facebook.mjs 2>&1 | tee -a /tmp/registro.txt
+          echo "resultado: youtube=$YT redes=${PIPESTATUS[0]}" | tee -a /tmp/registro.txt
+          exit 0
+      - name: Guardar los registros de publicacion en main
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A oficina-salida
+          git diff --cached --quiet || git commit -m "Mexico: registrar publicacion de $TEMA"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; sleep 15; done
+      - name: Dejar el informe en la rama de prueba
+        if: always()
+        run: |
+          cp /tmp/registro.txt /tmp/informe.txt 2>/dev/null || echo "sin registro" > /tmp/informe.txt
+          git fetch origin mexico-prueba
+          git checkout -f -B informe FETCH_HEAD
+          mkdir -p mexico/publicados
+          grep -v -i "token\|secret\|api_key" /tmp/informe.txt > mexico/publicados/$TEMA.txt || true
+          git add -f mexico/publicados
+          git commit -m "Mexico publicado: $TEMA" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
+          exit 1
