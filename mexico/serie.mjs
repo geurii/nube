@@ -80,6 +80,7 @@ const cambiarArchivo = (ruta, cambios) => {
 };
 
 async function preparar() {
+  throw new Error('BLOQUEADO el 29 nov 2026: el usuario no quiere fotos reales. No se crean mas videos con fotos.');
   for (const d of ['public/referencias', 'public/pintados', 'guion/serie', 'tmp-mexico']) fs.mkdirSync(d, {recursive: true});
   const creditos = [];
   for (const [clave, archivo] of Object.entries(tema.fotos)) {
