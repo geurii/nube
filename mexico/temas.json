@@ -1,0 +1,447 @@
+{
+ "chicxulub-meteorito-yucatan": {
+  "ambiente": "polvo",
+  "fotos": {
+   "imp": "Chicxulub impact - artist impression.jpg",
+   "sat": "Yucatan peninsula 250m.jpg",
+   "rel": "Chicxulub2.jpg",
+   "mapa": "Chicxulub.jpg",
+   "relieve": "Chicxulubradar.jpg",
+   "cen1": "Cenote water.JPG",
+   "cen2": "Cenote surface.JPG",
+   "cen3": "Cenote Sagrado.jpg"
+  },
+  "escenas": [
+   [
+    "rel l 0.5 0.5 1.1",
+    "rel m 1 0.5",
+    "sat l 0.5 0.4 1.2",
+    "imp l 0.55 0.5 1"
+   ],
+   [
+    "imp m 1 0.5",
+    "imp l 0.8 0.3 1.2",
+    "imp l 0.4 0.8 1.3",
+    "imp l 0.15 0.4 1.1",
+    "sat m 1 0.5"
+   ],
+   [
+    "imp m 0.7 0.7",
+    "sat l 0.5 0.2 1.5",
+    "mapa m 1 0.5",
+    "relieve m 1 0.5",
+    "rel l 0.3 0.4 1.5"
+   ],
+   [
+    "relieve l 0.4 0.5 1.1",
+    "mapa l 0.5 0.8 1.1",
+    "mapa l 0.5 0.15 1.2",
+    "rel m 0.7 0.4",
+    "rel l 0.65 0.6 1.3",
+    "sat l 0.55 0.35 1.7"
+   ],
+   [
+    "cen1 l 0.5 0.5 1",
+    "cen2 l 0.5 0.5 1",
+    "cen3 l 0.4 0.5 1",
+    "cen1 m 1 0.5",
+    "cen2 m 1 0.5",
+    "cen3 m 1 0.5"
+   ]
+  ]
+ },
+ "teotihuacan-mercurio-piramide": {
+  "ambiente": "polvo",
+  "fotos": {
+   "mapa": "Teotihuacan, Mexico (ASTER).jpg",
+   "serp": "FSerpentTeotihuacan.jpg",
+   "maq": "Teotihuacan Temple of Quetzalcoatl in Original Colors, Replica.jpg",
+   "ofr": "Teotihuacan Temple of Quetzalcoatl Sacrificial Burial, Replica.jpg",
+   "pir": "Teotihuacan Citadel, Temple of Quetzalcoatl (16487059862).jpg",
+   "pir2": "Teotihuacan Citadel, Temple of Quetzalcoatl (16301765029).jpg",
+   "rel": "Teotihuacan Temple of Quetzalcoatl (9783404603).jpg",
+   "esc": "Teotihuacan Temple of Quetzalcoatl (9783127492).jpg"
+  },
+  "escenas": [
+   [
+    "serp l 0.35 0.5 1.3",
+    "serp l 0.2 0.45 1",
+    "ofr l 0.5 0.5 1.4",
+    "pir m 1 0.5",
+    "maq l 0.4 0.5 1"
+   ],
+   [
+    "pir2 m 1 0.5",
+    "pir l 0.75 0.6 1.1",
+    "esc l 0.5 0.5 1",
+    "rel m 1 0.5",
+    "mapa m 1 0.5"
+   ],
+   [
+    "ofr m 1 0.5",
+    "ofr l 0.2 0.3 1.2",
+    "ofr l 0.75 0.7 1.4",
+    "maq m 1 0.5",
+    "serp m 1 0.5"
+   ],
+   [
+    "rel l 0.7 0.4 1.1",
+    "maq l 0.7 0.5 1.2",
+    "serp l 0.6 0.5 1.5",
+    "rel l 0.25 0.6 1.3",
+    "esc m 1 0.5"
+   ],
+   [
+    "pir l 0.8 0.55 1.3",
+    "mapa l 0.7 0.4 1.1",
+    "pir2 l 0.7 0.5 1",
+    "serp m 0.65 0.3",
+    "ofr l 0.5 0.5 1"
+   ]
+  ]
+ },
+ "cabezas-olmecas-gigantes": {
+  "ambiente": "polvo",
+  "fotos": {
+   "fr": "Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC - front.jpg",
+   "lado": "Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC - side.jpg",
+   "izq": "Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC - left side.jpg",
+   "tres": "Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC.jpg",
+   "oreja": "Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC - ear spool.jpg",
+   "xal": "CabezaOlmecaMuseoXalapa.jpg"
+  },
+  "escenas": [
+   [
+    "fr l 0.5 0.42 1.7",
+    "fr l 0.5 0.5 1.2",
+    "fr l 0.5 0.5 1",
+    "xal l 0.5 0.5 1"
+   ],
+   [
+    "lado l 0.5 0.5 1",
+    "izq l 0.5 0.5 1",
+    "tres l 0.5 0.5 1",
+    "fr l 0.5 0.2 1.6",
+    "xal m 1 0.5"
+   ],
+   [
+    "oreja l 0.5 0.5 1",
+    "oreja l 0.5 0.3 1.6",
+    "lado l 0.6 0.55 1.7",
+    "izq l 0.4 0.35 1.6",
+    "tres l 0.5 0.7 1.4"
+   ],
+   [
+    "xal l 0.4 0.45 1.4",
+    "tres l 0.5 0.3 1.5",
+    "lado l 0.4 0.25 1.5",
+    "izq l 0.6 0.65 1.4",
+    "fr l 0.4 0.6 1.5",
+    "oreja l 0.5 0.65 1.4"
+   ],
+   [
+    "izq l 0.5 0.4 1.15",
+    "lado l 0.5 0.4 1.15",
+    "tres l 0.5 0.45 1.15",
+    "xal m 0.7 0.5",
+    "fr l 0.5 0.45 1.35"
+   ]
+  ]
+ },
+ "guerra-de-los-pasteles": {
+  "ambiente": "brasas",
+  "fotos": {
+   "puerta": "Expedition de 1838 au Mexique attaque de la Porte de la Mer a Vera Cruz.jpg",
+   "asalto": "Combat de Vera Cruz debarquement et escalade des murs du fort 1838.jpg",
+   "plano": "Plan de l attaque de Vera Cruz 1838.jpg",
+   "barco": "Bombardement de Saint-Jean d'Ulloa en 1838 lors de l expedition contre le Mexique.jpg",
+   "epinal": "Prise de Saint-Jean d Ulloa et de Vera Cruz en 1838 image d Epinal.jpg",
+   "fuego": "Prise de Saint-Jean d Ulloa en 1838 lors de l expedition Baudin.jpg",
+   "fuego2": "Bombardement de St Jean d Ulloa en 1838 devant Veracruz.jpg",
+   "casa": "François d'Orléans - Mexique, 1838, combat de Vera Cruz.jpg"
+  },
+  "escenas": [
+   [
+    "fuego l 0.35 0.55 1.2",
+    "fuego m 1 0.5",
+    "barco l 0.4 0.5 1",
+    "fuego2 l 0.3 0.5 1"
+   ],
+   [
+    "plano m 1 0.5",
+    "casa m 1 0.5",
+    "casa l 0.3 0.5 1",
+    "casa l 0.75 0.5 1.1",
+    "epinal l 0.5 0.5 1"
+   ],
+   [
+    "epinal m 1 0.5",
+    "barco m 1 0.5",
+    "plano l 0.5 0.5 1.1",
+    "epinal l 0.2 0.6 1.2",
+    "barco l 0.8 0.4 1.2"
+   ],
+   [
+    "fuego2 m 1 0.5",
+    "barco l 0.15 0.5 1.3",
+    "puerta m 1 0.5",
+    "asalto m 1 0.5",
+    "fuego l 0.65 0.5 1.1",
+    "puerta l 0.5 0.6 1.2"
+   ],
+   [
+    "asalto l 0.4 0.7 1.2",
+    "fuego2 l 0.75 0.4 1.3",
+    "epinal l 0.75 0.4 1.3",
+    "plano l 0.8 0.6 1.4",
+    "barco m 0.7 0.4"
+   ]
+  ]
+ },
+ "piedra-del-sol-enterrada": {
+  "ambiente": "polvo",
+  "fotos": {
+   "noche": "Aztec calendar stone.jpg",
+   "dibujo": "ASOM D069 Aztec calendar stone.jpg",
+   "dibujo2": "178-Aztec Calendar Stone.jpg",
+   "patio": "Mexico. Aztec calendar stone Mexico. Court of the museum. LCCN2014647494.jpg",
+   "museo": "Aztec Sun Stone or Calendar Stone.jpg",
+   "antigua": "Aztec calendar stone - DPLA - 24d7a6b4179fad24862b88c790929e17.jpg"
+  },
+  "escenas": [
+   [
+    "noche l 0.5 0.5 1.6",
+    "noche l 0.45 0.5 1.15",
+    "noche m 1 0.5",
+    "museo l 0.5 0.45 1.3"
+   ],
+   [
+    "antigua m 1 0.5",
+    "antigua l 0.5 0.5 1",
+    "patio l 0.5 0.12 1.6",
+    "museo m 1 0.5",
+    "noche l 0.3 0.3 1.8"
+   ],
+   [
+    "dibujo m 1 0.5",
+    "noche l 0.7 0.7 1.8",
+    "patio l 0.5 0.5 1.4",
+    "antigua l 0.3 0.6 1.5",
+    "dibujo2 l 0.5 0.5 1.1"
+   ],
+   [
+    "museo l 0.5 0.45 2.2",
+    "dibujo l 0.5 0.5 1.8",
+    "museo l 0.35 0.3 1.7",
+    "dibujo2 m 1 0.5",
+    "noche l 0.55 0.45 2.2",
+    "museo l 0.65 0.65 1.8"
+   ],
+   [
+    "museo l 0.5 0.5 1",
+    "patio l 0.5 0.88 1.6",
+    "patio m 1 0.5",
+    "antigua l 0.65 0.4 1.3",
+    "noche l 0.5 0.55 1"
+   ]
+  ]
+ },
+ "coyolxauhqui-electricistas": {
+  "ambiente": "polvo",
+  "fotos": {
+   "ruina": "Coyolxauhqui.jpg",
+   "blanco": "CoyolxauhquiDisk cropped.JPG",
+   "color": "Coyolxauhqui colores originales.jpg",
+   "rojo": "Escultura de Coyolxauhqui en el Museo del Templo Mayor 01.jpg",
+   "rojo2": "Escultura de Coyolxauhqui en el Museo del Templo Mayor 04.jpg",
+   "sala": "Templo Mayor IMG 0678 (32640476980).jpg"
+  },
+  "escenas": [
+   [
+    "rojo l 0.3 0.6 2",
+    "rojo l 0.65 0.55 1.8",
+    "rojo l 0.5 0.55 1.1",
+    "rojo m 1 0.5"
+   ],
+   [
+    "ruina m 1 0.5",
+    "ruina l 0.3 0.5 1",
+    "ruina l 0.75 0.6 1.2",
+    "rojo2 l 0.5 0.7 1",
+    "rojo l 0.5 0.4 1.5"
+   ],
+   [
+    "rojo2 l 0.5 0.55 1.4",
+    "blanco m 1 0.5",
+    "blanco l 0.5 0.5 1.1",
+    "blanco l 0.3 0.3 1.5",
+    "blanco l 0.7 0.7 1.5"
+   ],
+   [
+    "color m 1 0.5",
+    "color l 0.5 0.5 1.2",
+    "sala l 0.3 0.7 1.3",
+    "blanco l 0.65 0.25 1.8",
+    "color l 0.6 0.35 1.8",
+    "ruina l 0.5 0.3 1.3"
+   ],
+   [
+    "sala m 1 0.5",
+    "sala l 0.5 0.6 1",
+    "ruina l 0.5 0.8 1.3",
+    "rojo m 0.7 0.5",
+    "rojo2 m 1 0.5"
+   ]
+  ]
+ },
+ "escuadron-201": {
+  "ambiente": "polvo",
+  "fotos": {
+   "avion": "P47 Escuadron 201 mexico.jpg",
+   "pilotos": "Aztec Eagles P-47D.jpg",
+   "saludo": "Defense.gov photo essay 090306-F-6684S-502.jpg",
+   "soldados": "Mexican soldiers at ceremony honoring 201st Fighter Squadron 3-6-09.jpg",
+   "mano": "Defense.gov photo essay 090306-F-6684S-134.jpg",
+   "ofrenda": "Defense.gov photo essay 090306-F-6684S-498.jpg"
+  },
+  "escenas": [
+   [
+    "avion l 0.35 0.5 1.15",
+    "avion m 1 0.5",
+    "pilotos l 0.5 0.5 1",
+    "avion l 0.75 0.45 1.4"
+   ],
+   [
+    "pilotos m 1 0.5",
+    "pilotos l 0.25 0.6 1.3",
+    "pilotos l 0.65 0.7 1.4",
+    "saludo m 1 0.5",
+    "avion m 0.75 0.2"
+   ],
+   [
+    "avion l 0.1 0.5 1.1",
+    "pilotos l 0.8 0.3 1.2",
+    "avion l 0.55 0.6 1.7",
+    "pilotos m 0.7 0.6",
+    "pilotos l 0.4 0.2 1.5"
+   ],
+   [
+    "avion m 0.65 0.8",
+    "avion l 0.9 0.4 1.2",
+    "avion l 0.25 0.35 1.6",
+    "pilotos l 0.15 0.45 1.5",
+    "avion l 0.65 0.3 1.3",
+    "avion l 0.45 0.75 1.4"
+   ],
+   [
+    "ofrenda m 1 0.5",
+    "saludo l 0.35 0.5 1",
+    "saludo l 0.75 0.5 1.1",
+    "mano l 0.45 0.5 1",
+    "soldados l 0.45 0.4 1",
+    "avion m 0.85 0.5"
+   ]
+  ]
+ },
+ "bebes-del-milagro-1985": {
+  "ambiente": "polvo",
+  "fotos": {
+   "sct": "1985 Mexico Earthquake - Ministry of Telecommunications and Transportation building.jpg",
+   "pino": "1985 Mexico Earthquake - Pina Suarez Apartment Complex.jpg",
+   "derr": "1985 Mexico Earthquake - Building collapsed.jpg",
+   "hosp": "1985 Mexico Earthquake - Collapsed General Hospital.jpg",
+   "sct2": "1985 Mexico Earthquake - Ministry of Telecommunications and Transportation building2.jpg",
+   "pino3": "1985 Mexico Earthquake - Pina Suarez Apartment Complex (3).jpg",
+   "ocho": "1985 Mexico Earthquake - Eight-story building collapsed.jpg",
+   "hotel": "1985 Mexico Earthquake - Hotel Continental.jpg"
+  },
+  "escenas": [
+   [
+    "pino l 0.35 0.5 1.2",
+    "pino m 1 0.5",
+    "hosp l 0.4 0.5 1",
+    "derr l 0.55 0.5 1"
+   ],
+   [
+    "sct m 1 0.5",
+    "sct2 m 1 0.5",
+    "hotel l 0.45 0.4 1",
+    "ocho l 0.5 0.5 1",
+    "hosp m 1 0.5"
+   ],
+   [
+    "hosp l 0.75 0.7 1.5",
+    "pino3 m 1 0.5",
+    "pino3 l 0.7 0.6 1",
+    "derr m 1 0.5",
+    "sct l 0.5 0.7 1.4"
+   ],
+   [
+    "hosp l 0.2 0.6 1.4",
+    "pino l 0.7 0.7 1.5",
+    "derr l 0.25 0.6 1.4",
+    "pino3 l 0.9 0.4 1.3",
+    "sct2 l 0.5 0.6 1.3",
+    "ocho m 1 0.5"
+   ],
+   [
+    "sct l 0.3 0.4 1",
+    "hotel m 1 0.5",
+    "sct2 l 0.75 0.4 1.2",
+    "derr l 0.8 0.4 1.2",
+    "pino l 0.5 0.3 1.3"
+   ]
+  ]
+ },
+ "mariposas-monarca-1975": {
+  "ambiente": "polvo",
+  "fotos": {
+   "racimo": "Monarchs overwintering Angangueo site in Mexico.jpg",
+   "vuelo": "Monarch butterflies clustering on trees in Mexico (46770719905).jpg",
+   "arbusto": "Monarch butterflies clustering on trees in Mexico (33809229238).jpg",
+   "arbol": "Monarch butterflies clustering on trees in Mexico (40720474523).jpg",
+   "cielo": "Monarch butterflies in flight in Mexico (46770711925).jpg",
+   "cielo2": "Monarch butterflies in flight in Mexico (46770710125).jpg",
+   "valle": "Scenic views near the monarch butterfly's overwintering grounds in Mexico (46770707455).jpg",
+   "bosque": "Wintering monarchs roosting in clusters in Mexico (33801924098).jpg"
+  },
+  "escenas": [
+   [
+    "racimo l 0.55 0.4 1.5",
+    "racimo l 0.65 0.5 1",
+    "cielo2 l 0.3 0.4 1.2",
+    "vuelo l 0.5 0.5 1"
+   ],
+   [
+    "cielo l 0.5 0.5 1",
+    "cielo2 m 1 0.5",
+    "vuelo l 0.5 0.2 1.5",
+    "cielo l 0.4 0.7 1.6",
+    "valle l 0.5 0.5 1"
+   ],
+   [
+    "valle m 0.8 0.5",
+    "bosque m 1 0.5",
+    "bosque l 0.4 0.5 1",
+    "arbol l 0.5 0.5 1",
+    "racimo l 0.8 0.2 1.4",
+    "racimo m 1 0.5"
+   ],
+   [
+    "arbusto l 0.5 0.5 1",
+    "arbusto l 0.4 0.35 1.7",
+    "bosque l 0.75 0.3 1.4",
+    "arbol l 0.4 0.75 1.5",
+    "cielo2 l 0.7 0.5 1.5",
+    "racimo l 0.35 0.7 1.6"
+   ],
+   [
+    "vuelo l 0.5 0.75 1.3",
+    "valle l 0.5 0.8 1.4",
+    "bosque l 0.15 0.6 1.2",
+    "arbusto l 0.65 0.7 1.4",
+    "racimo l 0.5 0.4 1.15"
+   ]
+  ]
+ }
+}
