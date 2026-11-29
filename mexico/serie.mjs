@@ -7,7 +7,7 @@ const [paso, slug] = process.argv.slice(2);
 const TEMAS = JSON.parse(fs.readFileSync('mexico/temas.json', 'utf8'));
 const tema = TEMAS[slug];
 const texto = JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
-if (!tema || !texto) throw new Error('tema desconocido: ' + slug);
+if ((!tema && paso !== 'panel') || !texto) throw new Error('tema desconocido: ' + slug);
 const id = 'lqns-' + slug;
 const dir = `mexico/resultados/${slug}`;
 fs.mkdirSync(dir, {recursive: true});
