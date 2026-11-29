@@ -5,10 +5,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 const file='agentes/lote-30-publicacion.json';
 const RENDER_APROBADO=46042972544;
-const MINUTOS=120;
+const MINUTOS=360;
 const INTERVALO=MINUTOS*60*1000;
 // Una ejecución puede llegar antes de la hora: espera dentro de la propia ejecución.
-const MARGEN=INTERVALO+5*60*1000;
+const MARGEN=65*60*1000;
 const state=()=>JSON.parse(fs.readFileSync(file,'utf8'));
 const save=x=>fs.writeFileSync(file,JSON.stringify(x,null,2)+'\n');
 const out=(k,v)=>{if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,k+'='+String(v??'').replace(/[\r\n]/g,' ')+'\n');};

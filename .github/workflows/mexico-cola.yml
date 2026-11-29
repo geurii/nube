@@ -1,0 +1,107 @@
+name: Mexico - publicar cada 6 horas
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['agentes/mexico-cola.json']
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: publicar-lote-30
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Comprobar la cola y el reloj de 6 horas
+        id: cola
+        run: node scripts/mexico-cola.mjs --prepare
+      - name: Guardar si se reanudaron los anteriores
+        if: steps.cola.outputs.cambio == 'true'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add agentes/mexico-cola.json agentes/lote-30-publicacion.json
+          git commit -m "Mexico: reanudar los videos anteriores"
+          git pull --rebase -X theirs origin main && git push
+      - name: Esperar la hora exacta
+        if: steps.cola.outputs.enabled == 'true'
+        run: |
+          node scripts/mexico-cola.mjs --wait
+          git checkout -- agentes
+          git pull --rebase origin main
+      - name: Preparar ffprobe
+        if: steps.cola.outputs.enabled == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Traer el video y su descripcion
+        if: steps.cola.outputs.enabled == 'true'
+        env:
+          TEMA: ${{ steps.cola.outputs.tema }}
+        run: |
+          git fetch --depth 1 origin mexico-prueba
+          mkdir -p out/serie guion/serie
+          git show FETCH_HEAD:mexico/dibujados/$TEMA/$TEMA.mp4 > out/serie/lqns-$TEMA-subida.mp4
+          cp out/serie/lqns-$TEMA-subida.mp4 out/serie/lqns-$TEMA.mp4
+          git show FETCH_HEAD:mexico/guiones.json > /tmp/guiones.json
+          node -e "const fs=require('fs');const t=JSON.parse(fs.readFileSync('/tmp/guiones.json','utf8')).temas.find(x=>x.slug===process.env.TEMA);if(!t)throw new Error('tema desconocido');fs.writeFileSync('guion/serie/lqns-'+t.slug+'.json',JSON.stringify({titulo:t.titulo,formato:'short',canal:'lqns',publicacion:{titulo:t.titulo,descripcion:t.descripcion},escenas:t.escenas.map(texto=>({texto}))},null,1))"
+          test -s out/serie/lqns-$TEMA.mp4
+      - name: Reservar para no subirlo dos veces
+        id: reserva
+        if: steps.cola.outputs.enabled == 'true'
+        env:
+          TEMA: ${{ steps.cola.outputs.tema }}
+        run: |
+          node scripts/mexico-cola.mjs --reserve
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add agentes/mexico-cola.json
+          git commit -m "Mexico: reservar $TEMA"
+          git pull --rebase --autostash -X theirs origin main
+          git push
+      - name: Publicar en YouTube, Facebook, Instagram y TikTok
+        if: steps.reserva.outcome == 'success'
+        continue-on-error: true
+        env:
+          ID: ${{ steps.cola.outputs.id }}
+          CANAL: lqns
+          PUBLICACION_LOTE: '1'
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_VIDEOS_TOKEN: ${{ secrets.FB_VIDEOS_TOKEN }}
+        run: |
+          set +e
+          node agentes/subir.mjs
+          echo "youtube=$?"
+          node agentes/facebook.mjs
+          echo "redes=$?"
+          exit 0
+      - name: Anotar el resultado
+        if: always() && steps.reserva.outcome == 'success'
+        env:
+          TEMA: ${{ steps.cola.outputs.tema }}
+        run: node scripts/mexico-cola.mjs --finalize
+      - name: Guardar registros y estado
+        if: always() && steps.reserva.outcome == 'success'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A agentes/mexico-cola.json agentes/lote-30-publicacion.json oficina-salida
+          git diff --cached --quiet || git commit -m "Mexico: guardar publicacion"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push && exit 0; sleep 15; done
+          exit 1

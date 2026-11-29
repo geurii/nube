@@ -1,0 +1,69 @@
+{
+  "fase": "activa",
+  "intervaloHoras": 6,
+  "nextAt": "2026-11-29T16:58:00.000Z",
+  "nota": "Para publicar otro video: ponerlo en \"aprobado\" (su MP4 debe estar en mexico/dibujados/ de la rama mexico-prueba). Al estar los 15 publicados se reanuda el lote de 30 cada 6 horas.",
+  "videos": [
+    {
+      "slug": "cabezas-olmecas-gigantes",
+      "estado": "publicado"
+    },
+    {
+      "slug": "chicxulub-meteorito-yucatan",
+      "estado": "aprobado"
+    },
+    {
+      "slug": "escuadron-201",
+      "estado": "aprobado"
+    },
+    {
+      "slug": "bebes-del-milagro-1985",
+      "estado": "aprobado"
+    },
+    {
+      "slug": "paricutin-volcan-maizal",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "naica-cueva-cristales",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "teotihuacan-mercurio-piramide",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "robo-museo-antropologia-1985",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "guerra-de-los-pasteles",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "piedra-del-sol-enterrada",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "coyolxauhqui-electricistas",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "tumba-escondida-palenque",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "cueva-inundada-tulum",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "cdmx-se-hunde",
+      "estado": "por_dibujar"
+    },
+    {
+      "slug": "mariposas-monarca-1975",
+      "estado": "por_dibujar"
+    }
+  ],
+  "anterioresReanudados": false
+}
