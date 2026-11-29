@@ -5,9 +5,9 @@
   "total": 30,
   "completedCount": 30,
   "intervalMinutes": 120,
-  "nextIndex": 19,
-  "nextAt": "2026-11-29T06:16:43.182Z",
-  "lastPublishedAt": "2026-11-29T04:20:31.646Z",
+  "nextIndex": 20,
+  "nextAt": "2026-11-29T08:17:16.479Z",
+  "lastPublishedAt": "2026-11-29T06:21:16.245Z",
   "runId": 46042972544,
   "artifact": "lote-30-videos",
   "items": [
@@ -471,16 +471,25 @@
       "id": "lqns-expedicion-franklin-erebus-terror",
       "slug": "expedicion-franklin-erebus-terror",
       "titulo": "Los barcos atrapados en el hielo que desaparecieron en el Ártico",
-      "estado": "publicando",
+      "estado": "publicado_en_todas",
       "aprobado": true,
       "duracionSegundos": null,
       "publicadoEn": {
-        "youtube": false,
-        "facebook": false,
-        "instagram": false,
-        "tiktok": false
+        "youtube": true,
+        "facebook": true,
+        "instagram": true,
+        "tiktok": true
       },
-      "reservadoEn": "2026-11-29T06:17:16.479Z"
+      "reservadoEn": "2026-11-29T06:17:16.479Z",
+      "publicacionDetalle": {
+        "youtube": "confirmado",
+        "facebook": "confirmado",
+        "instagram": "confirmado",
+        "tiktok": "confirmado"
+      },
+      "ultimoIntento": "2026-11-29T06:21:16.245Z",
+      "publicado": true,
+      "publicadoEnHora": "2026-11-29T06:21:16.245Z"
     },
     {
       "id": "lqns-evento-carrington-1859",

@@ -1,6 +1,16 @@
 {
-  "total": 32,
+  "total": 33,
   "posts": [
+    {
+      "id": "lqns-expedicion-franklin-erebus-terror",
+      "titulo": "Los barcos atrapados en el hielo que desaparecieron en el Ártico",
+      "fecha": "2026-11-29T06:21:15.962Z",
+      "accion": "createPost",
+      "programado": "ahora",
+      "alojamiento": "temporal-72h",
+      "video_url": "https://half-keep-09.beacon.host/lqns-expedicion-franklin-erebus-terror.mp4",
+      "respuesta": "{\"id\":\"6b0bc3ec64285fb3376a78bd\",\"canal\":\"loquenosabias.do\",\"programado\":\"ahora\",\"status\":\"sent\",\"externalLink\":\"https://tiktok.com/@loquenosabias.do/video/7713474174274112807\"}"
+    },
     {
       "id": "lqns-l8-dirigible-fantasma-1942",
       "titulo": "El dirigible que aterrizó vacío y sin su tripulación",
