@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-11-29T07:53:30.383Z",
+  "fecha": "2026-11-29T20:49:53.123Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2249,
-  "ganadasDesdeElUltimoCiclo": 1037,
+  "total": 2217,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "PklOHJAIU1M",
+      "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
+      "publicado": "2026-11-29T10:57:31+00:00",
+      "vistas": 4
+    },
     {
       "id": "wCGZSekUt1k",
       "titulo": "Los barcos atrapados en el hielo que desaparecieron en el Ártico",
       "publicado": "2026-11-29T06:17:55+00:00",
-      "vistas": 0
+      "vistas": 1
     },
     {
       "id": "AxOSCuRr2pM",
@@ -20,25 +26,25 @@
       "id": "98CdiHfSh6E",
       "titulo": "La emisión de radio que hizo creer que llegaban marcianos",
       "publicado": "2026-11-29T02:16:42+00:00",
-      "vistas": 96
+      "vistas": 122
     },
     {
       "id": "8010BTiBCO8",
       "titulo": "El piloto que informó de un objeto y desapareció sobre el mar",
       "publicado": "2026-11-29T00:16:10+00:00",
-      "vistas": 1130
+      "vistas": 1243
     },
     {
       "id": "KHNPVeGd4is",
       "titulo": "El periódico que inventó criaturas viviendo en la Luna",
       "publicado": "2026-11-28T22:16:15+00:00",
-      "vistas": 1
+      "vistas": 2
     },
     {
       "id": "FQTl-iEU-Xw",
       "titulo": "Cuando los radares de Washington detectaron objetos desconocidos",
       "publicado": "2026-11-28T20:15:09+00:00",
-      "vistas": 1
+      "vistas": 2
     },
     {
       "id": "lJYK9u0YPLM",
@@ -74,32 +80,22 @@
       "id": "JFOWgtHGdg4",
       "titulo": "El objeto romano de doce caras que nadie sabe para qué servía",
       "publicado": "2026-11-28T08:13:14+00:00",
-      "vistas": 394
+      "vistas": 395
     },
     {
       "id": "QyFzLFjqVYs",
       "titulo": "Las esferas de piedra perfectamente redondas de Costa Rica",
       "publicado": "2026-11-28T06:12:16+00:00",
-      "vistas": 409
+      "vistas": 415
     },
     {
       "id": "bJYP0J-zL44",
       "titulo": "El submarino nuclear que se perdió en el Atlántico",
       "publicado": "2026-11-28T04:11:53+00:00",
       "vistas": 4
-    },
-    {
-      "id": "NLjq2V1Vp2o",
-      "titulo": "El vuelo que cayó al lago Michigan y no dejó sobrevivientes",
-      "publicado": "2026-11-28T02:11:23+00:00",
-      "vistas": 185
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T16:12:34.951Z",
-      "total": 2223
-    },
     {
       "fecha": "2026-11-24T16:19:07.652Z",
       "total": 2223
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-11-29T07:53:30.383Z",
       "total": 2249
+    },
+    {
+      "fecha": "2026-11-29T20:49:53.123Z",
+      "total": 2217
     }
   ]
 }
