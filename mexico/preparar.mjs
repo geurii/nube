@@ -15,17 +15,28 @@ const FOTOS = {
 };
 const UA = {'User-Agent': 'LQNS-video/1.0'};
 const creditos = [];
+const esperar = (ms) => new Promise((ok) => setTimeout(ok, ms));
+// la pagina de fotos limita las peticiones: si responde 429 se espera lo que pida y se reintenta con calma
+const pedir = async (url, que) => {
+  for (let intento = 1; ; intento++) {
+    const r = await fetch(url, {headers: UA});
+    if (r.ok) return r;
+    const pide = Number(r.headers.get('retry-after')) || 0;
+    console.log(`${que}: respuesta ${r.status}, intento ${intento}, retry-after ${pide}`);
+    if (intento >= 7 || (r.status !== 429 && r.status < 500) || pide > 600) throw new Error('no se pudo bajar ' + que + ': ' + r.status + ' (retry-after ' + pide + ')');
+    await esperar(Math.max(pide, 30 * intento) * 1000);
+  }
+};
 for (const [clave, archivo] of Object.entries(FOTOS)) {
-  const q = new URLSearchParams({action: 'query', format: 'json', titles: 'File:' + archivo, prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '1280'});
-  const j = await (await fetch('https://commons.wikimedia.org/w/api.php?' + q, {headers: UA})).json();
+  const q = new URLSearchParams({action: 'query', format: 'json', titles: 'File:' + archivo, prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '960'});
+  const j = await (await pedir('https://commons.wikimedia.org/w/api.php?' + q, 'datos de ' + archivo)).json();
   const i = Object.values(j.query.pages)[0]?.imageinfo?.[0];
   const licencia = i?.extmetadata?.LicenseShortName?.value ?? '';
   if (!/^(public domain|cc0)/i.test(licencia)) throw new Error('foto sin licencia libre: ' + archivo + ' (' + licencia + ')');
-  const r = await fetch(i.thumburl || i.url, {headers: UA});
-  if (!r.ok) throw new Error('no se pudo bajar ' + archivo + ': ' + r.status);
+  const r = await pedir(i.thumburl || i.url, archivo);
   fs.writeFileSync(`tmp-mexico/${clave}.jpg`, Buffer.from(await r.arrayBuffer()));
   creditos.push({archivo, licencia, pagina: i.descriptionurl});
-  await new Promise((ok) => setTimeout(ok, 1500));
+  await new Promise((ok) => setTimeout(ok, 12000));
 }
 
 // 2) encuadres verticales 540x960

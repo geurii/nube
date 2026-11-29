@@ -1,4 +1,5 @@
 name: Mexico - video de prueba
+# intento 4: descarga de fotos con reintentos
 on:
   push:
     branches: [mexico-prueba]
