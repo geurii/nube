@@ -1,0 +1,75 @@
+{
+ "aprobado": true,
+ "resumen": "6 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 3 lo compartirían. Retención estimada: 77% (mínimo 55%).",
+ "mejora": "Empieza con una frase más impactante: \"¡Un volcán surgió de la nada en medio de un campo de maíz!\" para enganchar a los que deciden en los primeros segundos.",
+ "votos": [
+  {
+   "quien": "Crítico: adolescente",
+   "pasa3": false,
+   "sigueHasta": 2,
+   "leGusto": false,
+   "compartiria": false,
+   "comentario": "El gancho es medio lento, si no me atrapa en los primeros 2 segundos ya paso."
+  },
+  {
+   "quien": "Crítica: universitaria",
+   "pasa3": true,
+   "sigueHasta": 58,
+   "leGusto": true,
+   "compartiria": true,
+   "comentario": "Me encanta el dato del volcán que nació en un maizal, lo compartiría con mis amigas curiosas."
+  },
+  {
+   "quien": "Crítico: padre trabajador",
+   "pasa3": true,
+   "sigueHasta": 45,
+   "leGusto": true,
+   "compartiria": false,
+   "comentario": "El inicio me atrapó, pero la parte de la iglesia me parece detalle innecesario para mi tiempo."
+  },
+  {
+   "quien": "Crítico: escéptico",
+   "pasa3": true,
+   "sigueHasta": 30,
+   "leGusto": false,
+   "compartiria": false,
+   "comentario": "Suena a clickbait, el “¿Te imaginas verlo nacer en tu terreno?” es exagerado."
+  },
+  {
+   "quien": "Crítica: fan del misterio",
+   "pasa3": true,
+   "sigueHasta": 58,
+   "leGusto": true,
+   "compartiria": true,
+   "comentario": "El relato del pueblo engullido y la iglesia sobreviviente es intrigante, lo recomendaría."
+  },
+  {
+   "quien": "Crítica: ama de casa",
+   "pasa3": true,
+   "sigueHasta": 50,
+   "leGusto": true,
+   "compartiria": false,
+   "comentario": "Narración clara y ritmo cómodo, aunque el último llamado a seguirme me parece forzado."
+  },
+  {
+   "quien": "Crítico: joven dominicano",
+   "pasa3": true,
+   "sigueHasta": 58,
+   "leGusto": true,
+   "compartiria": true,
+   "comentario": "Me gustó el toque de drama y la frase “se abrió rugiendo”, suena fresco y con chispa."
+  },
+  {
+   "quien": "Crítico: abuelo",
+   "pasa3": true,
+   "sigueHasta": 58,
+   "leGusto": true,
+   "compartiria": false,
+   "comentario": "Historia bien contada y fácil de seguir, aunque prefiero menos hashtags al final."
+  }
+ ],
+ "gustos": 6,
+ "pasan": 7,
+ "retencion": 77,
+ "juez": "Cerebras / gpt-oss-120b"
+}
