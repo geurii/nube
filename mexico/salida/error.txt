@@ -1,0 +1,41 @@
+Error: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4. No se sustituirán por fotos.
+    at crearVisuales (file:///home/runner/work/nube/nube/agentes/visuales.mjs:24:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/nube/nube/mexico/producir.mjs:12:11
+--- ultimas notas
+Cerebras/gpt-oss-120b: 429
+Gemini/gemini-2.5-flash: 404
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 15 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/baidu/ernie-5.5-flash-preview:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 15 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Faltan cuatro cuadros distintos para las escenas 0; se aborta esta tanda, no se usarán fondos de relleno.
+Groq/openai/gpt-oss-120b: 429
+SambaNova/gpt-oss-120b: 402
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 15 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429
+Pollinations/openai-fast: 402
+Pollinations: bloqueado 6 horas por HTTP 402.
+Faltan cuatro cuadros distintos para las escenas 1; se aborta esta tanda, no se usarán fondos de relleno.
+Cerebras/gpt-oss-120b: 429
+Groq/openai/gpt-oss-120b: 429
+OVHcloud/Meta-Llama-3_3-70B-Instruct: The operation was aborted due to timeout
+OVHcloud: bloqueado 15 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Pintor A, intento 3/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 4/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 5/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Faltan cuatro cuadros distintos para las escenas 2; se aborta esta tanda, no se usarán fondos de relleno.
+Pintor A, intento 1/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 2/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 3/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 4/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 5/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Faltan cuatro cuadros distintos para las escenas 3; se aborta esta tanda, no se usarán fondos de relleno.
+Pintor A, intento 1/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 2/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 3/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 4/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Pintor A, intento 5/5: ningun proveedor respondio: Pollinations/openai-fast: 402 | Pollinations: bloqueado 6 horas por HTTP 402. | Cerebras/gpt
+Faltan cuatro cuadros distintos para las escenas 4; se aborta esta tanda, no se usarán fondos de relleno.
