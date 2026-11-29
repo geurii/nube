@@ -1,5 +1,5 @@
 name: Mexico - video dibujado
-# Corre solo cuando cambia mexico/dibujar.txt (un tema por vez). NO publica nada.
+# Corre solo cuando cambia mexico/dibujar.txt (un tema por linea, en paralelo). NO publica nada.
 on:
   push:
     branches: [mexico-prueba]
@@ -9,13 +9,29 @@ permissions:
 concurrency:
   group: mexico-dibujado
 jobs:
-  video:
+  lista:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
-    env:
-      NODE_OPTIONS: --max-old-space-size=7168
+    outputs:
+      temas: ${{ steps.l.outputs.temas }}
     steps:
       - uses: actions/checkout@v4
+      - id: l
+        run: echo "temas=$(grep -o '[a-z0-9-]*' mexico/dibujar.txt | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  video:
+    needs: lista
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        tema: ${{ fromJson(needs.lista.outputs.temas) }}
+    env:
+      NODE_OPTIONS: --max-old-space-size=7168
+      TEMA: ${{ matrix.tema }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -28,14 +44,13 @@ jobs:
       - name: Crear el video dibujado
         run: |
           set -o pipefail
-          tema=$(head -n 1 mexico/dibujar.txt | tr -d '\r ')
-          echo "TEMA=$tema" >> "$GITHUB_ENV"
-          mkdir -p mexico/dibujados/$tema
-          { node mexico/dibujado.mjs $tema && node scripts/lote.mjs lqns-$tema --forzar; } 2>&1 | tee registro.txt
+          mkdir -p mexico/dibujados/$TEMA
+          { node mexico/dibujado.mjs $TEMA && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
       - name: Copia, hoja de revision y registro
         if: always()
         run: |
           d=mexico/dibujados/$TEMA
+          mkdir -p $d
           mp4=out/serie/lqns-$TEMA-subida.mp4
           tail -n 60 registro.txt > $d/registro.txt || true
           if [ -f "$mp4" ]; then
@@ -49,5 +64,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -f $d
           git commit -m "Mexico dibujado: $TEMA"
-          for i in 1 2 3 4 5; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
           exit 1

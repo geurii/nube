@@ -661,3 +661,4 @@ export const dibujar = (datos, plano, t) => {
     if (q > 0.55 && B[(y >> 1) & 3][(x >> 1) & 3] / 16 < (q - 0.55) * 1.6) g.rect(x, y, 2, 2, [0, 0, 8], 0.4);
   }
 };
+export {hs, cl, mix, R, ruido, lienzo, cielo, nubes, monte, suelo, agua, selva, palmera, hoja, luciernagas, niebla, persona, polvo, B, NOCHE, ATARDECER, DIA, TIERRA, SELVA_LEJOS, SELVA_CERCA, SIERRA, VERDES};

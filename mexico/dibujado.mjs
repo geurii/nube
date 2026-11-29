@@ -3,6 +3,9 @@ import fs from 'node:fs';
 
 const slug = process.argv[2];
 const SERIE = {
+  'chicxulub-meteorito-yucatan': {nombre: 'meteoro', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2, 3], [4, 5, 6, 7], [17, 8, 9], [10, 11, 12, 13], [14, 15, 16, 18]]},
+  'escuadron-201': {nombre: 'escuadron', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]]},
+  'bebes-del-milagro-1985': {nombre: 'sismo', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5, 6], [7, 8, 9, 10], [11, 12, 13, 14], [15, 16, 17]]},
   'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
 };
 const tema = SERIE[slug];
