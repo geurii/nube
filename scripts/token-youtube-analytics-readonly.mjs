@@ -4,7 +4,6 @@ import path from 'node:path';
 import http from 'node:http';
 import {randomBytes} from 'node:crypto';
 import {spawn} from 'node:child_process';
-import {fileURLToPath} from 'node:url';
 
 const credentialPath = process.argv[2];
 if (!credentialPath || !fs.existsSync(credentialPath)) {
