@@ -25,11 +25,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Consultar YouTube Analytics con OAuth de solo lectura
+      - name: Consultar YouTube Analytics con token separado de solo lectura
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_LQNS || secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN_LQNS }}
           AUDIT_DAYS: ${{ inputs.days || '90' }}
           OUT_FILE: auditoria-salida/youtube-analytics.json
         run: node scripts/auditar-canal-youtube.mjs
