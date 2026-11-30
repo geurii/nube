@@ -1,7 +1,7 @@
 {
   "fase": "activa",
   "intervaloHoras": 6,
-  "nextAt": "2026-11-30T03:51:11.443Z",
+  "nextAt": "2026-11-30T09:51:51.614Z",
   "nota": "Para publicar otro video: ponerlo en \"aprobado\" (su MP4 debe estar en mexico/dibujados/ de la rama mexico-prueba). Al estar los 15 publicados se reanuda el lote de 30 cada 6 horas.",
   "videos": [
     {
@@ -21,8 +21,14 @@
     },
     {
       "slug": "escuadron-201",
-      "estado": "publicando",
-      "reservadoEn": "2026-11-30T03:51:51.614Z"
+      "estado": "publicado",
+      "reservadoEn": "2026-11-30T03:51:51.614Z",
+      "redes": {
+        "youtube": true,
+        "facebook": true,
+        "instagram": true,
+        "tiktok": true
+      }
     },
     {
       "slug": "bebes-del-milagro-1985",
