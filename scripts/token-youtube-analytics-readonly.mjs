@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
+import {randomBytes} from 'node:crypto';
 import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 
@@ -15,7 +16,7 @@ if (!client?.client_id || !client?.client_secret) {
   throw new Error('Se necesita el JSON OAuth de tipo Aplicación de escritorio.');
 }
 
-const state = Array.from(crypto.getRandomValues(new Uint8Array(24)), (n) => n.toString(16).padStart(2, '0')).join('');
+const state = randomBytes(24).toString('hex');
 const server = http.createServer();
 await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const redirect = 'http://127.0.0.1:' + server.address().port;
