@@ -1,0 +1,42 @@
+name: Auditoría del canal YouTube (solo lectura)
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Días de historial de Analytics (7–180)
+        required: false
+        default: '90'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auditoria-canal-youtube
+  cancel-in-progress: false
+
+jobs:
+  auditar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Consultar YouTube Analytics con OAuth de solo lectura
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_LQNS || secrets.YT_REFRESH_TOKEN }}
+          AUDIT_DAYS: ${{ inputs.days || '90' }}
+          OUT_FILE: auditoria-salida/youtube-analytics.json
+        run: node scripts/auditar-canal-youtube.mjs
+      - name: Entregar informe de Analytics
+        uses: actions/upload-artifact@v4
+        with:
+          name: auditoria-youtube-${{ inputs.days || '90' }}-dias
+          path: auditoria-salida/youtube-analytics.json
+          if-no-files-found: error
+          retention-days: 7
