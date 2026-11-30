@@ -37,7 +37,7 @@ const authUrl = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchP
 function openBrowser(url) {
   const platform = process.platform;
   const command = platform === 'win32' ? 'cmd' : platform === 'darwin' ? 'open' : 'xdg-open';
-  const args = platform === 'win32' ? ['/c', 'start', '', url] : [url];
+  const args = platform === 'win32' ? ['/c', 'start', '', url.replace(/&/g, '^&')] : [url];
   const child = spawn(command, args, {stdio: 'ignore', detached: true});
   child.on('error', () => console.log('Abre manualmente esta URL:\n' + url));
   child.unref();
