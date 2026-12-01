@@ -1,20 +1,26 @@
 {
-  "fecha": "2026-11-30T08:55:31.835Z",
+  "fecha": "2026-12-01T03:02:23.758Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1855,
+  "total": 1474,
   "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "3ehxlEOus_M",
+      "titulo": "Los recién nacidos que resistieron bajo los escombros",
+      "publicado": "2026-11-30T15:49:51+00:00",
+      "vistas": 0
+    },
     {
       "id": "JhzE4dBsTBU",
       "titulo": "Los mexicanos que combatieron en la Segunda Guerra Mundial",
       "publicado": "2026-11-30T03:52:26+00:00",
-      "vistas": 1
+      "vistas": 5
     },
     {
       "id": "mH-8ADLvawI",
       "titulo": "El golpe en Yucatán que cambió la historia de la Tierra",
       "publicado": "2026-11-29T21:52:12+00:00",
-      "vistas": 5
+      "vistas": 8
     },
     {
       "id": "PklOHJAIU1M",
@@ -44,19 +50,19 @@
       "id": "8010BTiBCO8",
       "titulo": "El piloto que informó de un objeto y desapareció sobre el mar",
       "publicado": "2026-11-29T00:16:10+00:00",
-      "vistas": 1274
+      "vistas": 1284
     },
     {
       "id": "KHNPVeGd4is",
       "titulo": "El periódico que inventó criaturas viviendo en la Luna",
       "publicado": "2026-11-28T22:16:15+00:00",
-      "vistas": 4
+      "vistas": 3
     },
     {
       "id": "FQTl-iEU-Xw",
       "titulo": "Cuando los radares de Washington detectaron objetos desconocidos",
       "publicado": "2026-11-28T20:15:09+00:00",
-      "vistas": 4
+      "vistas": 3
     },
     {
       "id": "lJYK9u0YPLM",
@@ -68,7 +74,7 @@
       "id": "2wptFjobRSs",
       "titulo": "La tormenta que borró barrios enteros de Galveston",
       "publicado": "2026-11-28T16:14:43+00:00",
-      "vistas": 4
+      "vistas": 3
     },
     {
       "id": "PxNqrqnkU7w",
@@ -87,19 +93,9 @@
       "titulo": "La explosión que arrasó un puerto canadiense en segundos",
       "publicado": "2026-11-28T10:13:30+00:00",
       "vistas": 6
-    },
-    {
-      "id": "JFOWgtHGdg4",
-      "titulo": "El objeto romano de doce caras que nadie sabe para qué servía",
-      "publicado": "2026-11-28T08:13:14+00:00",
-      "vistas": 395
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T16:27:17.152Z",
-      "total": 2223
-    },
     {
       "fecha": "2026-11-24T16:34:41.975Z",
       "total": 2223
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-11-30T08:55:31.835Z",
       "total": 1855
+    },
+    {
+      "fecha": "2026-12-01T03:02:23.758Z",
+      "total": 1474
     }
   ]
 }
