@@ -16,7 +16,9 @@ Sistema local de reacciones para TikTok LIVE: los regalos asignados activan víd
 
 ## Instalación
 
-1. Extrae la carpeta `la-calabaza-live` en una ubicación de tu laptop.
+**Instalación con un solo archivo:** descarga `OBTENER_Y_ABRIR.bat` desde https://github.com/geurii/nube/blob/lab-la-calabaza-live-v02/la-calabaza-live/OBTENER_Y_ABRIR.bat y ejecútalo. Descarga el resto del proyecto en el Escritorio y abre el instalador.
+
+También puedes extraer la carpeta `la-calabaza-live` en una ubicación de tu laptop.
 2. Haz doble clic en `INICIAR.bat`.
 3. El lanzador crea un entorno privado, instala los paquetes y abre el panel en `http://127.0.0.1:8765`.
 4. Carga los tres vídeos desde Mixkit (enlaces de `FUENTES_Y_LICENCIAS.md`) usando los botones del panel.
