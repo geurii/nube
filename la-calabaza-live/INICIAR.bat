@@ -10,29 +10,33 @@ echo ==========================================
 echo Preparando el sistema. No introduzcas claves ni contrasenas.
 echo.
 
-where py >nul 2>&1
+set "PY=py -3.11"
+%PY% --version >nul 2>&1
 if errorlevel 1 (
-  echo No encuentro el lanzador de Python.
-  where winget >nul 2>&1
-  if not errorlevel 1 (
-    echo Intentando instalar Python 3.11 para tu usuario...
-    winget install --id Python.Python.3.11 -e --scope user --silent --accept-package-agreements --accept-source-agreements
+  set "PY=python"
+  python -c "import sys; raise SystemExit(0 if (3,10) <= sys.version_info < (3,14) else 1)" >nul 2>&1
+  if errorlevel 1 (
+    where winget >nul 2>&1
+    if not errorlevel 1 (
+      echo Intentando instalar Python 3.11 para tu usuario...
+      winget install --id Python.Python.3.11 -e --scope user --silent --accept-package-agreements --accept-source-agreements
+    )
+    set "PY=py -3.11"
+    %PY% --version >nul 2>&1
+    if errorlevel 1 (
+      echo.
+      echo Necesitas Python 3.10, 3.11, 3.12 o 3.13.
+      start "" "https://www.python.org/downloads/windows/"
+      echo Instala Python 3.11 marcando "Add Python to PATH" y vuelve a abrir INICIAR.bat.
+      pause
+      exit /b 1
+    )
   )
 )
 
-py -3 -c "import sys; raise SystemExit(0 if sys.version_info >= (3,10) else 1)" >nul 2>&1
-if errorlevel 1 (
-  echo.
-  echo Necesitas Python 3.10 o superior. Abriendo la pagina oficial.
-  start "" "https://www.python.org/downloads/windows/"
-  echo Instala Python marcando "Add Python to PATH" y vuelve a abrir INICIAR.bat.
-  pause
-  exit /b 1
-)
-
 if not exist ".venv\Scripts\python.exe" (
-  echo Creando entorno ligero...
-  py -3 -m venv .venv
+  echo Creando entorno privado...
+  %PY% -m venv .venv
   if errorlevel 1 goto error
 )
 
