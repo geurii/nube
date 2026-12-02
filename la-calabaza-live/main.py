@@ -129,6 +129,9 @@ def _listener_worker(username: str) -> None:
         loop.run_until_complete(run_client())
         update_status(state="disconnected", message="La conexión terminó.", room_id=None)
         emit("system", message="La conexión con TikTok terminó.")
+    except asyncio.CancelledError:
+        update_status(state="disconnected", message="Conexión cerrada.", error="", room_id=None)
+        emit("system", message="Conexión cerrada.")
     except Exception as exc:
         message = f"{type(exc).__name__}: {exc}"
         log.exception("TikTok listener failed")
