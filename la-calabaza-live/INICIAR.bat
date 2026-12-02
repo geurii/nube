@@ -44,7 +44,7 @@ if not exist ".venv\dependencias_ok.txt" (
   echo Instalando dependencias por primera vez...
   ".venv\Scripts\python.exe" -m pip install --disable-pip-version-check --no-warn-script-location -r requirements.txt
   if errorlevel 1 goto error
-  echo OK>" .venv\dependencias_ok.txt"
+  echo OK> ".venv\dependencias_ok.txt"
 ) else (
   echo Dependencias listas.
 )
