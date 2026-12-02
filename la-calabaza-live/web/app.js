@@ -225,6 +225,9 @@ $("fullscreenBtn").addEventListener("click", async () => {
 document.addEventListener("fullscreenchange", () => {
   if (!document.fullscreenElement) document.body.classList.remove("live-mode");
 });
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") document.body.classList.remove("live-mode");
+});
 $("soundBtn").addEventListener("click", () => {
   soundOn = !soundOn;
   dancer.muted = !soundOn;
