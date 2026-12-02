@@ -31,3 +31,7 @@ body.live-mode{overflow:hidden;background:#000}body.live-mode .topbar,body.live-
 .stage:fullscreen{width:100vw;height:100vh;max-width:none;aspect-ratio:auto;border:0;border-radius:0}.stage:fullscreen #dancer{object-fit:contain}
 @media(max-width:850px){.app{grid-template-columns:1fr}.right{display:grid;grid-template-columns:1fr 1fr}.right .control-card:last-of-type,.note-card{grid-column:1/-1}}
 @media(max-width:560px){.topbar{padding:0 14px}.app{padding:0 10px;margin:12px auto}.right{display:flex}.connect-row{grid-template-columns:1fr 1fr}.connect-row input{grid-column:1/-1}.test-grid{grid-template-columns:1fr}.stage{width:min(100%,380px)}}
+
+.clip-links{display:flex;flex-direction:column;gap:8px}
+.clip-links a{display:block;background:#120d19;border:1px solid #3c2b4d;border-radius:9px;padding:10px;color:#e6c9ff;font-size:11px;line-height:1.4;text-decoration:none}
+.clip-links a:hover{border-color:#b17aea;background:#2b1d39}
