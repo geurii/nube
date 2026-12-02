@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100b18">
+  <title>La Calabaza LIVE</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="pumpkin">🎃</span><div><b>LA CALABAZA</b><small>LIVE REACTIONS · 0.2</small></div></div>
+    <span id="connectionBadge" class="badge">SIN CONECTAR</span>
+  </header>
+
+  <main class="app">
+    <section class="left">
+      <div class="control-card">
+        <h1>Panel de control</h1>
+        <p class="muted">Conecta el usuario que está transmitiendo en TikTok. No pongas contraseña ni cookies.</p>
+        <div class="connect-row">
+          <input id="username" type="text" maxlength="25" placeholder="@tu_usuario" autocomplete="off">
+          <button id="connectBtn" class="primary">Conectar</button>
+          <button id="disconnectBtn" class="secondary" disabled>Salir</button>
+        </div>
+        <div id="statusText" class="status-text">Panel local preparado. El LIVE debe estar iniciado en tu teléfono.</div>
+      </div>
+
+      <div class="stage-wrap">
+        <div class="stage" id="stage">
+          <video id="dancer" playsinline preload="metadata"></video>
+          <div class="stage-idle" id="idle">
+            <div class="orbit">🎃</div>
+            <h2>LA CALABAZA LIVE</h2>
+            <p>Envía una rosa y despierta el baile</p>
+            <span>ESPERANDO REGALOS</span>
+          </div>
+          <div class="stage-top"><span>● LIVE SHOW</span><span id="giftCounter">0 REGALOS</span></div>
+          <div class="stage-bottom" id="stageBottom">
+            <b id="dancerName">EL ESCENARIO ESTÁ LISTO</b>
+            <span id="dancerCaption">Cada regalo activa una coreografía</span>
+          </div>
+          <div class="flash" id="flash"></div>
+        </div>
+      </div>
+      <div class="stage-actions">
+        <button id="fullscreenBtn" class="secondary">⛶ Modo pantalla / encuadre</button>
+        <button id="soundBtn" class="secondary">🔇 Activar sonido</button>
+        <button id="stopBtn" class="danger">Detener baile</button>
+      </div>
+
+      <div class="control-card tests">
+        <h2>Probar sin TikTok</h2>
+        <p class="muted">Estos botones solo simulan regalos. No gastan monedas ni envían regalos.</p>
+        <div class="test-grid">
+          <button data-demo="1">🌹 ROSA → Coreografía 1</button>
+          <button data-demo="2">🍩 DONA → Coreografía 2</button>
+          <button data-demo="3">🌌 GALAXIA → Coreografía 3</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="control-card">
+        <h2>Vídeos de bailarines reales</h2>
+        <p class="muted">Carga un clip vertical por regalo. Se guardará en la carpeta local <code>media</code>.</p>
+        <div class="upload-slot">
+          <div><b>🌹 Coreografía 1</b><small id="clip1">Todavía no cargada</small></div>
+          <label class="upload-btn">Elegir vídeo<input id="file1" type="file" accept="video/mp4,video/webm,video/quicktime"></label>
+        </div>
+        <div class="upload-slot">
+          <div><b>🍩 Coreografía 2</b><small id="clip2">Todavía no cargada</small></div>
+          <label class="upload-btn">Elegir vídeo<input id="file2" type="file" accept="video/mp4,video/webm,video/quicktime"></label>
+        </div>
+        <div class="upload-slot">
+          <div><b>🌌 Coreografía 3</b><small id="clip3">Todavía no cargada</small></div>
+          <label class="upload-btn">Elegir vídeo<input id="file3" type="file" accept="video/mp4,video/webm,video/quicktime"></label>
+        </div>
+        <p class="tiny">Preferir clips verticales 9:16. Descarga solo materiales con permiso de uso y conserva su licencia.</p>
+      </div>
+
+      <div class="control-card">
+        <h2>Mapa de regalos</h2>
+        <p class="muted">Puedes agregar nombres de regalos separados por coma.</p>
+        <label class="map-label">COREO 1 · ROSA<input id="map1" value="rose, rosa"></label>
+        <label class="map-label">COREO 2 · DONA<input id="map2" value="donut, doughnut, dona, doughnut"></label>
+        <label class="map-label">COREO 3 · GALAXIA<input id="map3" value="galaxy, galaxia"></label>
+        <button id="saveMapBtn" class="secondary wide">Guardar mapa</button>
+      </div>
+
+      <div class="control-card">
+        <h2>Actividad del LIVE</h2>
+        <div class="stats"><div><b id="likesCount">0</b><small>Likes</small></div><div><b id="giftsCount">0</b><small>Regalos</small></div><div><b id="eventsCount">0</b><small>Eventos</small></div></div>
+        <div id="feed" class="feed"><div class="feed-empty">Aquí aparecerán los eventos cuando conectes TikTok.</div></div>
+      </div>
+
+      <div class="note-card">
+        <b>Importante para tu laptop</b>
+        <p>La laptop escucha los regalos y reproduce el baile. El teléfono inicia el LIVE y su cámara apunta a la pantalla. Es un montaje de prueba de bajo coste, no una transmisión profesional.</p>
+      </div>
+    </aside>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
