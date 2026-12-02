@@ -86,7 +86,9 @@ def _listener_worker(username: str) -> None:
             gift = getattr(event, "gift", None)
             if gift is None:
                 return
-            if getattr(gift, "streakable", False) and getattr(event, "streaking", False):
+            # TikTokLive 7.x: only process streakable gifts once, at the end.
+            # Non-streakable gifts are processed immediately.
+            if getattr(gift, "type", None) == 1 and getattr(event, "streaking", False):
                 return
             try:
                 quantity = max(1, int(getattr(event, "repeat_count", 1) or 1))
