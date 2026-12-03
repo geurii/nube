@@ -1,5 +1,14 @@
 [
   {
+    "id": "mx7kytuabw3t",
+    "fecha": "2026-12-03T13:18:27.730Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "Guion rechazado: Flight 19",
+    "texto": "El Verificador no aprobó \"Flight 19\" tras 2 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 2, 3. No se sustituirán por fotos.. No se permite s Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 116 rechazados y 181 errores. No se publica. Próximo ciclo en 12 h."
+  },
+  {
     "id": "mx7ju3a5zyf2",
     "fecha": "2026-12-03T12:46:47.069Z",
     "canal": "lqns",
@@ -684,13 +693,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: 🌋 ¿Qué secreto ancestral esconde el cráter de la Isla de Pascua?",
     "texto": "Se renderizó \"🌋 ¿Qué secreto ancestral esconde el cráter de la Isla de Pascua?\" para Lo Que No Sabías (14 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwuwhi8xtd78",
-    "fecha": "2026-11-24T16:19:54.657Z",
-    "canal": "lqns",
-    "tipo": "alerta",
-    "titulo": "No se pudo publicar en las redes",
-    "texto": "\"🌋 ¿Qué secreto ancestral esconde el cráter de la Isla de Pascua?\": el repositorio público \"geurii/oficina-videos-legal\" no aceptó el video: no pude subir el video al repositorio público (401): { \"message\": \"Bad credentials\", \"documentation_url\": \"https://docs.github.com/rest\", \"s; y el "
   }
 ]

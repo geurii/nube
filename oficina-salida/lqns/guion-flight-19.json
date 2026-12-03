@@ -1,0 +1,71 @@
+{
+  "idioma": "en",
+  "titulo": "🚨 5 Avenger Perdidos: El Misterio que la Marina Ocultó",
+  "formato": "short",
+  "plataforma": "youtube",
+  "canal": "lqns",
+  "voz": "en-US-ChristopherNeural",
+  "vozGemini": "Sadaltager",
+  "audio": "audio/lqns-flight-19.wav",
+  "musica": "musica/firma-canal.mp3",
+  "personaje": {
+    "visible": false
+  },
+  "creado": "2026-12-03T13:18:27.683Z",
+  "estilo": "gancho",
+  "ganchoTexto": "¿¿Los compases de los pilotos realmente dejaron de funcionar…?",
+  "publicacion": {
+    "titulo": "🚨 5 Avenger Perdidos: El Misterio que la Marina Ocultó",
+    "descripcion": "5 Avenger desaparecieron el 5 de diciembre 1945. La Marina clasificó la causa como \"desconocida\" para proteger la reputación del líder. ¿Qué realmente ocurrió sobre el Triángulo?\n\nSend this video to a friend who would do the same, follow me.\n\n#cinco #especificos #del #tema #sinviral",
+    "titulosAlternativos": [
+      "🚨 5 Avenger Perdidos: El Misterio que la Marina Ocultó",
+      "5 Avenger, 56 nm de Desaparición: ¿Qué Ocultó la Marina?",
+      "5 Avenger, 73 nm de Misterio: La Verdad No Revelada",
+      "5 Avenger, 346° de Pérdida: ¿Qué Se Esconde en el Triángulo?",
+      "5 Avenger, 241° de Desconocido: El Secreto Naval"
+    ],
+    "comentarioFijado": "¿Crees que la Marina ocultó algo?",
+    "miniatura": {
+      "texto": "SECRETO MARINO",
+      "idea": "Imagen de un mapa con una señal roja sobre el Triángulo del Bermudas y una silueta de avión desapareciendo"
+    }
+  },
+  "estado": "rechazado-necesita-revision",
+  "editor": {
+    "puntaje": 6,
+    "critica": "El gancho es intrigante pero demasiado genérico; la historia está sobrecargada de datos y pierde ritmo; la revelación llega demasiado pronto y no genera suficiente sorpresa. Panel: [Garantía de publicación activa] 6 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 3 lo compartirían. Retención estimada: 76% (mínimo 55%)."
+  },
+  "retencionEstimada": 76,
+  "escenas": [
+    {
+      "tipo": "hook",
+      "texto": "¿Los compases de los pilotos realmente dejaron de funcionar en el Triángulo?",
+      "fondo": [
+        "pixelmisterio"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "El 5 de diciembre 1945, cinco Avenger despegan de NAS Fort Lauderdale a las 14:10 en la misión “Navigation problem No. 1”. El líder, con 2500 horas de vuelo, y cuatro novatos, con 300 horas cada uno, vuelan 56 nm al este, practican bombardeo sobre Chicken Rocks, giran a 346° y recorren 73 nm sobre Grand Bahama. Tras otro giro a 241°, anuncian estar perdidos y dicen: “Debemos habernos extraviado después del último giro”.",
+      "fondo": [
+        "pixelavion",
+        "pixeldocs",
+        "pixelmisterio"
+      ]
+    },
+    {
+      "tipo": "revelacion",
+      "texto": "Lo que no sabías: la Marina clasificó la causa como “desconocida” para proteger la reputación del líder.",
+      "fondo": [
+        "pixeldocs"
+      ]
+    },
+    {
+      "tipo": "veredicto",
+      "texto": "¿Qué crees que realmente ocurrió sobre el Triángulo? Share this video with a friend who would do the same, follow me.",
+      "fondo": [
+        "pixelmisterio"
+      ]
+    }
+  ]
+}
