@@ -592,7 +592,7 @@ const NORMAS = `NORMAS DE LA JEFA (no se negocian):
 5. Sin nombres de personas reales: di "el capitán", "un científico", "los investigadores". Sí puedes nombrar lugares, barcos, libros u objetos.
 6. Las dudas se dicen como dudas ("según las fuentes", "no se sabe"). Si las fuentes difieren, conserva la discrepancia, la fecha, la escala y la unidad de cada dato; nunca mezcles cifras ni elijas un extremo como si fuera una cifra única.
 7. The reveal ("${ETIQUETA_REVELACION}") must ideally land entre el 65 % y el 72 % del total de palabras. El rango aceptado es 55 %–80 %, pero NO apuntes a sus bordes: deja margen de seguridad.
-8. PROHIBICIÓN ABSOLUTA: nunca escribas en la narración «recuerda que es ficción», «esto es ficción», «es un relato ficticio», «esto no es real» ni ninguna advertencia meta equivalente. No hables del proceso de creación. Cierra con una pregunta relacionada directamente con el tema y una invitación natural a seguir el canal. No pidas compartir con un amigo ni uses frases genéricas fuera de contexto. Termina con una pregunta concreta y natural relacionada con el tema. La última frase debe ser exactamente: "${CTA}".
+8. PROHIBICIÓN ABSOLUTA: nunca escribas en la narración «recuerda que es ficción», «esto es ficción», «es un relato ficticio», «esto no es real» ni ninguna advertencia meta equivalente. No hables del proceso de creación. Cierra con una pregunta breve y concreta, directamente relacionada con el tema, seguida de la llamada a la acción exacta indicada al final. La última frase debe ser exactamente: "${CTA}".
 8b. ALL narration is spoken aloud. Write every word in ${EN_INGLES ? 'natural American English' : 'clear natural Spanish'}, with no unintended language mixing, awkward transliterations, or unexplained acronyms. Los números van con dígitos; los intervalos se expresan completos ("entre 7.8 y 8.3") y se conserva su unidad o escala.
 9. Escribe las cifras y los años con DÍGITOS, exactamente como aparecen en DATOS EXACTOS (por ejemplo 1609 o 1420 MHz). Conserva completos los intervalos y las unidades/escala. NUNCA conviertas un número a palabras ni cambies un valor: un número mal copiado es un dato falso.
 11. GANCHO AUDITIVO (primeros 3 segundos, lo que se OYE): una pregunta imposible o una cifra dicha en voz alta, con frase corta y una pausa dramática justo antes de la respuesta. Nada de saludos ni introducciones.
@@ -891,8 +891,9 @@ try {
   }
   const palabras = escenas.reduce((s, e) => s + palabrasDe(e), 0);
   informe.push(`Palabras: ${palabras} · Escenas: ${escenas.length}`);
-  hashtags = completarHashtags(hashtags, TEMA); // regla fija: SIEMPRE 5 hashtags específicos, aunque la Mesa de publicación haya fallado
+  hashtags = completarHashtags(hashtags, TEMA, IDIOMA_CONTENIDO); // regla fija: SIEMPRE 5 hashtags específicos, aunque la Mesa de publicación haya fallado
   const guion = {
+    idioma: IDIOMA_CONTENIDO,
     titulo,
     formato: FORMATO,
     ...(FORMATO === 'largo' ? {orientacion: 'horizontal'} : {}),
@@ -912,7 +913,7 @@ try {
     editor: {puntaje, critica},
     retencionEstimada: retencionPanel,
     // el texto que se LEE en voz alta y se ve en los subtítulos sale limpio: sin rangos con guion, horas con dos puntos, comas de miles ni unidades abreviadas
-    escenas: escenas.map((e, i) => ({...e, texto: limpiarParaVoz(e.texto), fondo: fondos[i]})),
+    escenas: escenas.map((e, i) => ({...e, texto: limpiarParaVoz(e.texto, IDIOMA_CONTENIDO), fondo: fondos[i]})),
   };
   if (CTX.mesa) guion.publicacion = {...guion.publicacion, titulosAlternativos: CTX.mesa.titulos, comentarioFijado: CTX.mesa.comentarioFijado, miniatura: CTX.mesa.miniatura};
   fs.writeFileSync(path.join(SALIDA, `guion-${slug}.json`), JSON.stringify(guion, null, 2));
