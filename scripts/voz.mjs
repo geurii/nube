@@ -66,8 +66,8 @@ const guion = JSON.parse(fs.readFileSync(rutaGuion, 'utf8'));
 // El guion puede traer "voz", "tono" y "velocidad"; lo que se pase por consola manda.
 const ES_NINOS = guion.composicion === 'ninos';
 if (guion.voz && !args.includes('--voz')) VOZ = guion.voz;
-// REGLA DEL DUEÑO (22 nov 2026): voz única de los videos del canal = es-MX-JorgeNeural (la de los primeros videos, muestras A y B). Se ignora la voz que traiga el guion. NUNCA Gemini (muestra C).
-if (!args.includes('--voz') && guion.composicion !== 'ninos') VOZ = 'es-MX-JorgeNeural';
+// Respeta la voz explícita del guion/canal. Solo usa una voz de respaldo si el guion no declara ninguna.
+if (!args.includes('--voz') && !guion.voz && guion.composicion !== 'ninos') VOZ = 'en-US-BrianNeural';
 if (guion.tono !== undefined && !args.includes('--tono')) TONO = Number(guion.tono);
 if (guion.velocidad !== undefined && !args.includes('--velocidad')) VELOCIDAD = Number(guion.velocidad);
 if (ES_NINOS) {
