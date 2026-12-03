@@ -159,7 +159,7 @@ jobs:
       - name: Esperar a que se libere la cuota principal sin gastar solicitudes
         if: steps.pres.outputs.ok != 'no' && steps.humo.outcome == 'success'
         run: |
-          wait=$(node --input-type=module -e 'import fs from "node:fs"; let x={}; try{x=JSON.parse(fs.readFileSync("oficina-salida/lqns/cooldowns-ia.json","utf8"));}catch{}; const ms=Number(x.Groq||0)-Date.now()+2000; console.log(Math.max(0,Math.ceil(ms/1000)));')
+          wait=$(node --input-type=module -e 'import fs from "node:fs"; let x={}; try{x=JSON.parse(fs.readFileSync("oficina-salida/lqns/cooldowns-ia.json","utf8"));}catch{}; const nombres=["Groq","Cerebras","Gemini","OpenRouter","NVIDIA NIM","Cohere"]; const ahora=Date.now(); const futuros=nombres.map(n=>Number(x[n]||0)).filter(t=>t>ahora && t-ahora<15*60*1000); const ms=futuros.length?Math.max(...futuros)-ahora+2000:0; console.log(Math.max(0,Math.ceil(ms/1000)));')
           if [ "$wait" -gt 900 ]; then
             echo "La cuota de Groq sigue bloqueada más de 15 minutos; este ciclo no gastará solicitudes antes de tiempo."
             exit 1
