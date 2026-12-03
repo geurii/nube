@@ -1,9 +1,15 @@
 {
-  "fecha": "2026-12-03T13:17:14.349Z",
+  "fecha": "2026-12-03T20:20:57.713Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1488,
-  "ganadasDesdeElUltimoCiclo": 1,
+  "total": 1491,
+  "ganadasDesdeElUltimoCiclo": 3,
   "videos": [
+    {
+      "id": "3kh__YJF5RY",
+      "titulo": "El refugio de las monarcas que la ciencia buscaba",
+      "publicado": "2026-12-03T17:03:57+00:00",
+      "vistas": 4
+    },
     {
       "id": "3ehxlEOus_M",
       "titulo": "Los recién nacidos que resistieron bajo los escombros",
@@ -26,7 +32,7 @@
       "id": "PklOHJAIU1M",
       "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
       "publicado": "2026-11-29T10:57:31+00:00",
-      "vistas": 7
+      "vistas": 10
     },
     {
       "id": "wCGZSekUt1k",
@@ -38,7 +44,7 @@
       "id": "AxOSCuRr2pM",
       "titulo": "El dirigible que aterrizó vacío y sin su tripulación",
       "publicado": "2026-11-29T04:17:07+00:00",
-      "vistas": 9
+      "vistas": 10
     },
     {
       "id": "98CdiHfSh6E",
@@ -86,20 +92,10 @@
       "id": "A_dXcXuugbs",
       "titulo": "El dirigible gigante que cayó envuelto en llamas",
       "publicado": "2026-11-28T12:13:50+00:00",
-      "vistas": 5
-    },
-    {
-      "id": "QxiDLAwNzDY",
-      "titulo": "La explosión que arrasó un puerto canadiense en segundos",
-      "publicado": "2026-11-28T10:13:30+00:00",
       "vistas": 6
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T17:17:00.762Z",
-      "total": 1150
-    },
     {
       "fecha": "2026-11-24T17:25:08.405Z",
       "total": 1149
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-03T13:17:14.348Z",
       "total": 1488
+    },
+    {
+      "fecha": "2026-12-03T20:20:57.713Z",
+      "total": 1491
     }
   ]
 }
