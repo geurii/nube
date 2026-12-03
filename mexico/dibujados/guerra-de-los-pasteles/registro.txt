@@ -1,0 +1,60 @@
+Voz: es-MX-JorgeNeural · velocidad 16% · tono -6 Hz
+  escena 1/5 (edge)... 7.4 s, 15 palabras
+  escena 2/5 (edge)... 12.1 s, 30 palabras
+  escena 3/5 (edge)... 12.4 s, 29 palabras
+  escena 4/5 (edge)... 13.1 s, 32 palabras
+  escena 5/5 (edge)... 13.4 s, 36 palabras
+
+Audio: public/audio/lqns-guerra-de-los-pasteles.wav (60.7 s)
+Tiempos: guion/palabras.json (142 palabras alineadas)
+Aviso: es un Short y la narración dura 60.7 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.7 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "La guerra que México recuerda por unos pasteles" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.3 s  (3678 frames a 60 fps)
+Escenas:
+    0.0s →   7.2s    0%  hook       2 fondos               ¿Sabías que en 1838 una pastelería destrozada te…
+    7.2s →  19.7s   12%  historia   2 fondos               Todo empezó con disturbios. Un pastelero francés…
+   19.7s →  32.6s   32%  historia   3 fondos               Francia juntó las quejas y puso una cifra brutal…
+   32.6s →  46.5s   53%  revelacion 3 fondos               La respuesta llegó por mar. Barcos de guerra fra…
+   46.5s →  61.3s   76%  veredicto  2 fondos               En 1839 hubo acuerdo, y México se comprometió a …
+
+Avisos:
+  ⚠ El hook termina en 6.6 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 53% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-guerra-de-los-pasteles.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-guerra-de-los-pasteles.mp4
+  compresión 1186 kbps → 9.11 MB
+  ✔ out/serie/lqns-guerra-de-los-pasteles-subida.mp4 (9.11 MB)
+
+Lote terminado.
