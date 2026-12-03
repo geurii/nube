@@ -54,7 +54,8 @@ jobs:
           git show FETCH_HEAD:mexico/dibujados/$TEMA/$TEMA.mp4 > out/serie/lqns-$TEMA-subida.mp4
           cp out/serie/lqns-$TEMA-subida.mp4 out/serie/lqns-$TEMA.mp4
           git show FETCH_HEAD:mexico/guiones.json > /tmp/guiones.json
-          node -e "const fs=require('fs');const t=JSON.parse(fs.readFileSync('/tmp/guiones.json','utf8')).temas.find(x=>x.slug===process.env.TEMA);if(!t)throw new Error('tema desconocido');fs.writeFileSync('guion/serie/lqns-'+t.slug+'.json',JSON.stringify({titulo:t.titulo,formato:'short',canal:'lqns',publicacion:{titulo:t.titulo,descripcion:t.descripcion},escenas:t.escenas.map(texto=>({texto}))},null,1))"
+          git show FETCH_HEAD:mexico/ingles.json > /tmp/ingles.json || echo '{"temas":[]}' > /tmp/ingles.json
+          node -e "const fs=require('fs');const en=JSON.parse(fs.readFileSync('/tmp/ingles.json','utf8')).temas.find(x=>x.slug===process.env.TEMA);const t=en||JSON.parse(fs.readFileSync('/tmp/guiones.json','utf8')).temas.find(x=>x.slug===process.env.TEMA);if(!t)throw new Error('tema desconocido');fs.writeFileSync('guion/serie/lqns-'+t.slug+'.json',JSON.stringify({titulo:t.titulo,formato:'short',canal:'lqns',idioma:en?'en':'es',publicacion:{titulo:t.titulo,descripcion:t.descripcion},escenas:t.escenas.map(texto=>({texto}))},null,1))"
           test -s out/serie/lqns-$TEMA.mp4
       - name: Reservar para no subirlo dos veces
         id: reserva

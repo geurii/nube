@@ -100,7 +100,7 @@ try {
       'X-Upload-Content-Type': 'video/mp4',
     },
     body: JSON.stringify({
-      snippet: {title: guion.publicacion.titulo.slice(0, 100), description: sinEnlaces(guion.publicacion.descripcion).slice(0, 4900), categoryId: '27', defaultLanguage: 'es'},
+      snippet: {title: guion.publicacion.titulo.slice(0, 100), description: sinEnlaces(guion.publicacion.descripcion).slice(0, 4900), categoryId: '27', defaultLanguage: guion.idioma || 'es'},
       status: MODO === 'ahora' ? {privacyStatus: 'public', selfDeclaredMadeForKids: false} : {privacyStatus: 'private', publishAt: programado.toISOString(), selfDeclaredMadeForKids: false},
     }),
   });

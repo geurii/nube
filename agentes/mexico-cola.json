@@ -1,9 +1,14 @@
 {
   "fase": "activa",
   "intervaloHoras": 6,
-  "nextAt": "2026-12-03T23:02:57.341Z",
+  "nextAt": "2026-12-03T20:49:10.174Z",
   "nota": "Para publicar otro video: ponerlo en \"aprobado\" (su MP4 debe estar en mexico/dibujados/ de la rama mexico-prueba). Al estar los 15 publicados se reanuda el lote de 30 cada 6 horas.",
   "videos": [
+    {
+      "slug": "guerra-de-los-pasteles-en",
+      "estado": "aprobado",
+      "nota": "Primer video en ingles de LQNS; el usuario pidio subirlo ya a todas las redes (3 dic 2026)"
+    },
     {
       "slug": "cabezas-olmecas-gigantes",
       "estado": "publicado"
