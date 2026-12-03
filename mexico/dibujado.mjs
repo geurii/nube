@@ -1,7 +1,10 @@
 // Prepara un video 100 % dibujado y animado (sin fotos). Uso: node mexico/dibujado.mjs <slug>
 import fs from 'node:fs';
 
-const slug = process.argv[2];
+const pedido = process.argv[2];
+// prueba en ingles: mismo dibujo y mismos hechos que el tema base, texto de mexico/ingles.json, voz Brian
+const EN = pedido.endsWith('-en') ? JSON.parse(fs.readFileSync('mexico/ingles.json', 'utf8')).temas.find((t) => t.slug === pedido) : null;
+const slug = EN ? EN.base : pedido;
 const SERIE = {
   'paricutin-volcan-maizal': {nombre: 'mxparicutin', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[3,4],[2,5,6],[7,8,9],[10,11]]},
   'naica-cueva-cristales': {nombre: 'mxnaica', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3],[4,5],[6,7],[8,9,10,11]]},
@@ -20,16 +23,16 @@ const SERIE = {
   'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
 };
 const tema = SERIE[slug];
-const texto = JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
+const texto = EN ?? JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
 if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
 // el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
 const previo = JSON.parse(fs.readFileSync(slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
 const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
 if (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
-const id = 'lqns-' + slug;
+const id = 'lqns-' + pedido;
 const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
 const guion = {
-  titulo: texto.titulo, formato: 'short', plataforma: 'youtube', canal: 'lqns', voz: 'es-MX-JorgeNeural', velocidad: -2, tono: -6,
+  titulo: texto.titulo, formato: 'short', plataforma: 'youtube', canal: 'lqns', voz: EN ? 'en-US-BrianNeural' : 'es-MX-JorgeNeural', velocidad: EN ? 0 : -2, tono: -6,
   audio: `audio/${id}.wav`, musica: 'musica/firma-canal.mp3', orientacion: 'vertical', personaje: {visible: false},
   creado: new Date().toISOString(), estilo: 'gancho', ganchoTexto: texto.ganchoTexto,
   publicacion: {titulo: texto.titulo, descripcion: texto.descripcion}, estado: 'pendiente_revision_del_usuario',
@@ -47,6 +50,8 @@ const cambiar = (ruta, cambios) => {
   fs.writeFileSync(ruta, s);
 };
 // ajustes del motor solo en esta rama: planos repartidos por igual, sin fondo negro al empezar y registro de los dibujos
+// en ingles la voz del guion manda (la regla de Jorge es solo para el espanol)
+if (EN) cambiar('scripts/voz.mjs', [["if (!args.includes('--voz') && guion.composicion !== 'ninos') VOZ = 'es-MX-JorgeNeural';", "if (!args.includes('--voz') && guion.composicion !== 'ninos') VOZ = guion.voz || 'es-MX-JorgeNeural';"]]);
 cambiar('src/Video.tsx', [
   ['if (lista.length < n) {', 'if (lista.length < 1) {'],
   ['return Array.from({length: n}).map((_, k) => {', 'const m = lista.length;\n    return Array.from({length: m}).map((_, k) => {'],
