@@ -350,3 +350,4 @@ export const dibujar3 = (datos, tema, plano, t) => {
   (TEMAS3[tema].planos[plano] ?? TEMAS3[tema].planos[0])(g, t);
   for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) { const q = Math.hypot((x / W - 0.5) * 1.15, (y / H - 0.5) * 0.9); if (q > 0.6 && B[(y >> 1) & 3][(x >> 1) & 3] / 16 < (q - 0.6) * 1.4) g.rect(x, y, 2, 2, [0, 0, 8], 0.3); }
 };
+export {estrellas, noche, humo, llamas, chispas, anillo, planeta, edificio, escombros, gente, ondas, bandera, cieloAire, pantalla, ROCA, FUEGO, HUMO, METAL, MAR, CONCRETO};
