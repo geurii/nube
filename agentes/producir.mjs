@@ -129,7 +129,7 @@ console.log(`Produciendo ${id}: "${g.titulo}" (${g.formato}) del canal ${nombreD
 fs.mkdirSync(path.join('guion', 'serie'), {recursive: true});
 if (!['short', 'largo'].includes(g.formato)) throw new Error(`Formato inválido para ${id}: ${g.formato}`);
 const orientacion = g.formato === 'short' ? 'vertical' : 'horizontal';
-const guionVoz = {...g, escenas: (g.escenas ?? []).map((e) => ({...e, texto: limpiarParaVoz(e.texto)}))};
+const guionVoz = {...g, escenas: (g.escenas ?? []).map((e) => ({...e, texto: limpiarParaVoz(e.texto, g.idioma ?? 'es')}))};
 fs.writeFileSync(path.join('guion', 'serie', `${id}.json`), JSON.stringify({...guionVoz, orientacion, personaje: {visible: false}, audio: `audio/${id}.wav`}, null, 2));
 
 // lote.mjs: voz (msedge-tts) + render + versión liviana. La voz sale de guion.voz (cada canal tiene la suya).
