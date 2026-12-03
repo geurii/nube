@@ -1,0 +1,60 @@
+Voz: en-US-BrianNeural · velocidad -12% · tono -6 Hz
+  escena 1/5 (edge)... 9.5 s, 25 palabras
+  escena 2/5 (edge)... 10.6 s, 27 palabras
+  escena 3/5 (edge)... 9.6 s, 25 palabras
+  escena 4/5 (edge)... 13.6 s, 37 palabras
+  escena 5/5 (edge)... 14.2 s, 45 palabras
+
+Audio: public/audio/lqns-teotihuacan-mercurio-piramide-en.wav (59.8 s)
+Tiempos: guion/palabras.json (159 palabras alineadas)
+  voz: 59.8 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Archaeologists found liquid mercury under a pyramid" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.4 s  (3622 frames a 60 fps)
+Escenas:
+    0.0s →   9.5s    0%  hook       2 fondos               Did you know that after 1,800 years sealed shut,…
+    9.5s →  20.5s   16%  historia   2 fondos               The tunnel runs beneath the Temple of the Feathe…
+   20.5s →  30.6s   34%  historia   3 fondos               Along the way they found thousands of objects, p…
+   30.6s →  45.0s   51%  revelacion 2 fondos               One possible explanation is that it represented …
+   45.0s →  60.4s   75%  veredicto  3 fondos               There was also talk of a hidden royal tomb. By t…
+
+Avisos:
+  ⚠ El hook termina en 9.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 51% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 15.4 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-teotihuacan-mercurio-piramide-en.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-teotihuacan-mercurio-piramide-en.mp4
+  compresión 1206 kbps → 9.12 MB
+  ✔ out/serie/lqns-teotihuacan-mercurio-piramide-en-subida.mp4 (9.12 MB)
+
+Lote terminado.
