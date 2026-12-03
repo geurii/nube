@@ -1,0 +1,60 @@
+Voz: es-MX-JorgeNeural · velocidad 5% · tono -6 Hz
+  escena 1/5 (edge)... 8.7 s, 18 palabras
+  escena 2/5 (edge)... 14.1 s, 30 palabras
+  escena 3/5 (edge)... 11.5 s, 25 palabras
+  escena 4/5 (edge)... 12.5 s, 29 palabras
+  escena 5/5 (edge)... 11.5 s, 29 palabras
+
+Audio: public/audio/lqns-coyolxauhqui-electricistas.wav (60.7 s)
+Tiempos: guion/palabras.json (131 palabras alineadas)
+Aviso: es un Short y la narración dura 60.7 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.7 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Excavaban cables y apareció una diosa de piedra" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.3 s  (3676 frames a 60 fps)
+Escenas:
+    0.0s →   8.5s    0%  hook       2 fondos               ¿Sabías que en 1978 unos obreros hallaron un cue…
+    8.5s →  23.0s   14%  historia   2 fondos               Eran trabajadores de la compañía de luz. Excavab…
+   23.0s →  35.0s   38%  historia   2 fondos               Quitaron la tierra poco a poco. Aparecieron braz…
+   35.0s →  48.3s   57%  revelacion 3 fondos               Era Coyolxauhqui, diosa mexica relacionada con l…
+   48.3s →  61.3s   79%  veredicto  3 fondos               Ese golpe de pala impulsó el Proyecto Templo May…
+
+Avisos:
+  ⚠ El hook termina en 7.9 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 57% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-coyolxauhqui-electricistas.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-coyolxauhqui-electricistas.mp4
+  compresión 1186 kbps → 9.13 MB
+  ✔ out/serie/lqns-coyolxauhqui-electricistas-subida.mp4 (9.13 MB)
+
+Lote terminado.
