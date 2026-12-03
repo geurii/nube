@@ -1,0 +1,60 @@
+Voz: en-US-BrianNeural · velocidad -17% · tono -6 Hz
+  escena 1/5 (edge)... 9.4 s, 26 palabras
+  escena 2/5 (edge)... 11.4 s, 30 palabras
+  escena 3/5 (edge)... 10.0 s, 26 palabras
+  escena 4/5 (edge)... 12.2 s, 32 palabras
+  escena 5/5 (edge)... 14.6 s, 39 palabras
+
+Audio: public/audio/lqns-paricutin-volcan-maizal-en.wav (59.9 s)
+Tiempos: guion/palabras.json (153 palabras alineadas)
+  voz: 59.9 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "The volcano that was born in a cornfield" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.5 s  (3632 frames a 60 fps)
+Escenas:
+    0.0s →   9.4s    0%  hook       2 fondos               Did you know that in 1943, the ground of a cornf…
+    9.4s →  21.1s   15%  historia   2 fondos               It was February twentieth, on an ordinary plot o…
+   21.1s →  31.7s   35%  historia   3 fondos               And it did not stop. In its first year it stood …
+   31.7s →  44.7s   52%  revelacion 3 fondos               Lava crept forward until it swallowed whole town…
+   44.7s →  60.5s   74%  veredicto  2 fondos               The volcano went quiet in 1952. Science got to f…
+
+Avisos:
+  ⚠ El hook termina en 8.9 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 52% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 15.9 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-paricutin-volcan-maizal-en.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-paricutin-volcan-maizal-en.mp4
+  compresión 1202 kbps → 8.86 MB
+  ✔ out/serie/lqns-paricutin-volcan-maizal-en-subida.mp4 (8.86 MB)
+
+Lote terminado.
