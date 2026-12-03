@@ -16,6 +16,7 @@ const SERIE = {
   'mariposas-monarca-1975': {nombre: 'mxmonarca', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cueva-inundada-tulum': {nombre: 'mxtulum', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cdmx-se-hunde': {nombre: 'mxhunde', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
+  'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13]]},
   'piedra-del-sol-enterrada': {nombre: 'mxpiedrasol', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13,14]]},
   'chicxulub-meteorito-yucatan': {nombre: 'meteoro', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2, 3], [4, 5, 6, 7], [17, 8, 9], [10, 11, 12, 13], [14, 15, 16, 18]]},
   'escuadron-201': {nombre: 'escuadron', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]]},
@@ -26,7 +27,8 @@ const tema = SERIE[slug];
 const texto = EN ?? JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
 if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
 // el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
-const previo = JSON.parse(fs.readFileSync(slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
+const propio = `mexico/resultados/${pedido}/estado.json`; // un guion en ingles con su propia evaluacion manda sobre la del tema base
+const previo = JSON.parse(fs.readFileSync(fs.existsSync(propio) ? propio : slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
 const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
 if (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
 const id = 'lqns-' + pedido;
