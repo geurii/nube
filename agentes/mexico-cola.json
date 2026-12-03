@@ -1,7 +1,7 @@
 {
   "fase": "activa",
   "intervaloHoras": 6,
-  "nextAt": "2026-11-30T21:49:02.284Z",
+  "nextAt": "2026-12-03T23:02:57.341Z",
   "nota": "Para publicar otro video: ponerlo en \"aprobado\" (su MP4 debe estar en mexico/dibujados/ de la rama mexico-prueba). Al estar los 15 publicados se reanuda el lote de 30 cada 6 horas.",
   "videos": [
     {
@@ -83,8 +83,14 @@
     },
     {
       "slug": "mariposas-monarca-1975",
-      "estado": "publicando",
-      "reservadoEn": "2026-12-03T17:02:57.341Z"
+      "estado": "publicado",
+      "reservadoEn": "2026-12-03T17:02:57.341Z",
+      "redes": {
+        "youtube": true,
+        "facebook": true,
+        "instagram": true,
+        "tiktok": true
+      }
     }
   ],
   "anterioresReanudados": false
