@@ -5,15 +5,14 @@
       "id": "lqns",
       "nombre": "Lo Que No Sabías",
       "nicho": "misterios sin resolver, fenómenos raros, objetos históricos enigmáticos y casos curiosos con mucha documentación",
-      "tono": "Tono de misterio, no de miedo.",
-      "idioma": "es",
+      "tono": "Investigative mystery, not horror. Natural American English, warm and clear.",
+      "idioma": "en",
       "idiomasFuente": [
-        "es",
         "en"
       ],
-      "voz": "es-MX-JorgeNeural",
-      "cta": "Comparte este video con un amigo que haría lo mismo, sígueme.",
-      "ctaEscrito": "Mándaselo a un amigo que haría lo mismo, sígueme.",
+      "voz": "en-US-BrianNeural",
+      "cta": "Share this video with a friend who would do the same, follow me.",
+      "ctaEscrito": "Send this video to a friend who would do the same, follow me.",
       "musica": "musica/firma-canal.mp3",
       "enlaceCanal": "https://youtube.com/@lo.que.no.sabias_do",
       "activo": true,
@@ -72,7 +71,9 @@
       "instagram": {
         "cuenta": "17841461180305578",
         "usuario": "loquenosabias.do"
-      }
+      },
+      "idiomaContenido": "en",
+      "velocidad": -2
     }
   ]
 }
