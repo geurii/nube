@@ -1,0 +1,60 @@
+Voz: es-MX-JorgeNeural · velocidad 4% · tono -6 Hz
+  escena 1/5 (edge)... 8.0 s, 18 palabras
+  escena 2/5 (edge)... 11.6 s, 26 palabras
+  escena 3/5 (edge)... 11.6 s, 28 palabras
+  escena 4/5 (edge)... 13.8 s, 30 palabras
+  escena 5/5 (edge)... 13.5 s, 31 palabras
+
+Audio: public/audio/lqns-naica-cueva-cristales.wav (60.8 s)
+Tiempos: guion/palabras.json (133 palabras alineadas)
+Aviso: es un Short y la narración dura 60.8 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.8 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "La cueva de cristales gigantes bajo Chihuahua" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.4 s  (3686 frames a 60 fps)
+Escenas:
+    0.0s →   7.8s    0%  hook       2 fondos               ¿Sabías que bajo México una cámara a más de 45 g…
+    7.8s →  19.7s   13%  historia   2 fondos               En el año 2000, unos mineros que abrían un túnel…
+   19.7s →  31.9s   32%  historia   2 fondos               El problema es que aquel lugar podía matarte. El…
+   31.9s →  46.5s   52%  revelacion 2 fondos               El secreto estaba en el agua. Durante muchísimo …
+   46.5s →  61.4s   76%  veredicto  4 fondos               La cueva estaba seca porque la mina bombeaba el …
+
+Avisos:
+  ⚠ El hook termina en 7.2 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 52% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-naica-cueva-cristales.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-naica-cueva-cristales.mp4
+  compresión 1183 kbps → 9.30 MB
+  ✔ out/serie/lqns-naica-cueva-cristales-subida.mp4 (9.30 MB)
+
+Lote terminado.
