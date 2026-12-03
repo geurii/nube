@@ -51,6 +51,13 @@ const cambiar = (ruta, cambios) => {
 };
 // ajustes del motor solo en esta rama: planos repartidos por igual, sin fondo negro al empezar y registro de los dibujos
 // en ingles la voz del guion manda (la regla de Jorge es solo para el espanol)
+// en ingles los letreros dibujados tambien van en ingles (orden del usuario: nada en espanol)
+if (EN) for (const f of ['src/components/fondos/lote11a.mjs', 'src/components/fondos/lote11b.mjs']) {
+  let s = fs.readFileSync(f, 'utf8');
+  for (const [a, b] of [["'+1200 AÑOS'", "'+1200 YEARS'"], ["'1800 AÑOS'", "'1800 YEARS'"], ["'+300 METROS'", "'+300 METERS'"], ["'+3 METROS'", "'+3 METERS'"], ["'+12 METROS'", "'+12 METERS'"], ["'3.5 METROS'", "'3.5 METERS'"], ["'+45 GRADOS'", "'+45°C'"], ["'YESO'", "'GYPSUM'"], ["'MERCURIO'", "'MERCURY'"], ["'MEXICAS'", "'THE MEXICA'"], ["'BLOQUEO'", "'BLOCKADE'"], ["'600 000 PESOS'", "'600,000 PESOS'"], ["'+100 PIEZAS'", "'+100 PIECES'"], ["'JUNIO 1989'", "'JUNE 1989'"], ["'25 DIC 1985'", "'DEC 25 1985'"], ["'ENERO 1975'", "'JANUARY 1975'"], ["'ENERO 2018'", "'JANUARY 2018'"], ["'+2 CM AL MES'", "'+2 CM A MONTH'"], ["'20 FEB 1943'", "'FEB 20 1943'"], ["'21 FEB 1978'", "'FEB 21 1978'"]]) s = s.split(a).join(b);
+  if (/AÑOS|METROS|GRADOS|MERCURIO|BLOQUEO|PIEZAS|ENERO|JUNIO/.test(s.replace(/\/\/.*$/gm, ''))) throw new Error('quedan letreros en espanol en ' + f);
+  fs.writeFileSync(f, s);
+}
 if (EN) cambiar('scripts/voz.mjs', [["if (!args.includes('--voz') && guion.composicion !== 'ninos') VOZ = 'es-MX-JorgeNeural';", "if (!args.includes('--voz') && guion.composicion !== 'ninos') VOZ = guion.voz || 'es-MX-JorgeNeural';"]]);
 cambiar('src/Video.tsx', [
   ['if (lista.length < n) {', 'if (lista.length < 1) {'],
