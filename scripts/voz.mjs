@@ -27,7 +27,7 @@ const opcion = (nombre, porDefecto) => {
   return i >= 0 && args[i + 1] !== undefined ? args[i + 1] : porDefecto;
 };
 
-let VOZ = opcion('voz', 'en-US-ChristopherNeural');
+let VOZ = opcion('voz', 'en-US-BrianNeural');
 let VELOCIDAD = Number(opcion('velocidad', '-2')); // % (en Shorts largos de 60 s no bajar de 0)
 let TONO = Number(opcion('tono', '-6')); // Hz
 let PAUSA = 0.35; // segundos entre escenas
