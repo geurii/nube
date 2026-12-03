@@ -425,7 +425,7 @@ const elegirTema = async (modelo) => {
       }
       const traducido = await pedirJson(modelo, [
         {role: 'system', content: 'Eres editor de adaptación de tendencias internacionales. Devuelve solo JSON válido.'},
-        {role: 'user', content: 'Identify the real event behind this title and express it as a natural factual topic in ${EN_INGLES ? 'American English' : 'Spanish'}. Do not invent or copy the hook. Título: "' + viral.titulo + '". Devuelve {"tema":"..."}.'},
+        {role: 'user', content: `Identify the real event behind this title and express it as a natural factual topic in ${EN_INGLES ? 'American English' : 'Spanish'}. Do not invent or copy the hook. Title: "${viral.titulo}". Return {"tema":"..."}.`},
       ], 220);
       const temaViral = String(traducido.tema ?? '').trim();
       if (!temaViral || yaHecho(temaViral)) continue;
