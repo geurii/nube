@@ -9,7 +9,7 @@ const PROVEEDORES = [
   {nombre: 'OpenRouter', base: 'https://openrouter.ai/api/v1', clave: 'OPENROUTER_API_KEY', prefiere: [/(llama-3\.3-70b|gpt-oss-120b|qwen3.*235b|deepseek).*:free$/i, /:free$/i], soloGratis: true},
   {nombre: 'Mistral', base: 'https://api.mistral.ai/v1', clave: 'MISTRAL_API_KEY', prefiere: [/mistral-large/i, /mistral-medium/i, /mistral-small/i], descarta: /embed|ocr|moderation|codestral-embed/i},
   // MÁS PROVEEDORES GRATIS (verificados con la red el 22 nov 2026: la lista de modelos responde; los marcados sinLlave también contestan un chat sin ninguna llave)
-  {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', prefiere: [/gpt-oss-120b/i, /llama-3.3-70b/i, /gpt-oss/i, /llama/i], descarta: /whisper|tts|guard|orpheus|playai|prompt/i},
+  {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', prefiere: [/gpt-oss-20b/i, /llama-3.1-8b/i, /llama-3.3-70b/i, /gpt-oss-120b/i, /gpt-oss/i, /llama/i], descarta: /whisper|tts|guard|orpheus|playai|prompt/i},
   {nombre: 'SambaNova', base: 'https://api.sambanova.ai/v1', clave: 'SAMBANOVA_API_KEY', prefiere: [/llama.*70b/i, /gpt-oss/i, /deepseek/i, /llama/i], descarta: /embed|whisper|e5/i},
   {nombre: 'NVIDIA NIM', base: 'https://integrate.api.nvidia.com/v1', clave: 'NVIDIA_API_KEY', prefiere: [/llama-3.3-70b/i, /gpt-oss/i, /llama.*70b/i, /mistral.*large/i], descarta: /embed|rerank|guard|vision|vl|tts|asr|retriev|clip|parse|safety|reward|nv-|riva/i},
   {nombre: 'Cohere', base: 'https://api.cohere.ai/compatibility/v1', clave: 'COHERE_API_KEY', prefiere: [/command-a/i, /command-r-plus/i, /command-r/i], descarta: /embed|rerank|vision/i},
@@ -134,7 +134,7 @@ export const proveedoresConLlave = () => PROVEEDORES.filter((p) => p.nombre !== 
 
 /** Modelos de Groq que esta cuenta SÍ tiene, en orden de preferencia. Nunca devuelve una lista vacía. */
 export const modelosDisponibles = async (key, base = 'https://api.groq.com/openai/v1') => {
-  const preferidos = ['openai/gpt-oss-20b', 'llama-3.3-70b-versatile', 'qwen/qwen3-32b', 'meta-llama/llama-4-scout-17b-16e-instruct', 'openai/gpt-oss-120b'];
+  const preferidos = ['openai/gpt-oss-20b', 'llama-3.1-8b-instant', 'llama-3.3-70b-versatile', 'qwen/qwen3-32b', 'meta-llama/llama-4-scout-17b-16e-instruct', 'openai/gpt-oss-120b'];
   try {
     const r = await fetch(`${base}/models`, {headers: {Authorization: `Bearer ${key}`}, signal: AbortSignal.timeout(20000)});
     if (r.ok) {
