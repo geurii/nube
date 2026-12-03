@@ -3,6 +3,17 @@ import fs from 'node:fs';
 
 const slug = process.argv[2];
 const SERIE = {
+  'paricutin-volcan-maizal': {nombre: 'mxparicutin', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[3,4],[2,5,6],[7,8,9],[10,11]]},
+  'naica-cueva-cristales': {nombre: 'mxnaica', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3],[4,5],[6,7],[8,9,10,11]]},
+  'teotihuacan-mercurio-piramide': {nombre: 'mxteotihuacan', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3],[4,5,6],[7,8],[9,10,11]]},
+  'robo-museo-antropologia-1985': {nombre: 'mxmuseo', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3],[4,5,6],[7,8,9],[10,11,12]]},
+  'guerra-de-los-pasteles': {nombre: 'mxpasteles', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[1,2],[3,4],[5,6,7],[8,9,0],[10,11]]},
+  'coyolxauhqui-electricistas': {nombre: 'mxcoyolxauhqui', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3],[4,5],[6,7,8],[9,10,11]]},
+  'tumba-escondida-palenque': {nombre: 'mxpalenque', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,2],[1,3],[4,5,6],[7,8,9],[10,11,12]]},
+  'mariposas-monarca-1975': {nombre: 'mxmonarca', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
+  'cueva-inundada-tulum': {nombre: 'mxtulum', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
+  'cdmx-se-hunde': {nombre: 'mxhunde', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
+  'piedra-del-sol-enterrada': {nombre: 'mxpiedrasol', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13,14]]},
   'chicxulub-meteorito-yucatan': {nombre: 'meteoro', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2, 3], [4, 5, 6, 7], [17, 8, 9], [10, 11, 12, 13], [14, 15, 16, 18]]},
   'escuadron-201': {nombre: 'escuadron', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]]},
   'bebes-del-milagro-1985': {nombre: 'sismo', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5, 6], [7, 8, 9, 10], [11, 12, 13, 14], [15, 16, 17]]},
@@ -12,8 +23,9 @@ const tema = SERIE[slug];
 const texto = JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
 if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
 // el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
-const previo = JSON.parse(fs.readFileSync(`mexico/resultados/${slug}/estado.json`, 'utf8'));
-if (!(previo.retencion >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
+const previo = JSON.parse(fs.readFileSync(slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
+const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
+if (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
 const id = 'lqns-' + slug;
 const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
 const guion = {

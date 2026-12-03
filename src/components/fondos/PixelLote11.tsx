@@ -23,6 +23,9 @@ const dibujar = (datos: Uint8ClampedArray, tema: Tema, plano: number, t: number)
   }
 };
 
+const PASOS = 20;
+let guardado: {clave: string; imagen: ImageData} | null = null;
+
 const Plano: React.FC<PropsEscena & {nombre: string}> = ({parametro, nombre}) => {
   const {fps} = useVideoConfig();
   const frame = useCurrentFrame();
@@ -37,10 +40,14 @@ const Plano: React.FC<PropsEscena & {nombre: string}> = ({parametro, nombre}) =>
     const ctx = ref.current?.getContext('2d');
     if (!ctx) return;
     const plano = Number(parametro ?? 0);
-    const t = frame / fps;
-    const imagen = ctx.createImageData(W, H);
-    dibujar(imagen.data, TEMAS[nombre], plano, t);
-    ctx.putImageData(imagen, 0, 0);
+    const t = Math.floor((frame * PASOS) / fps) / PASOS;
+    const clave = `${nombre}:${plano}:${t}`;
+    if (guardado?.clave !== clave) {
+      const imagen = ctx.createImageData(W, H);
+      dibujar(imagen.data, TEMAS[nombre], plano, t);
+      guardado = {clave, imagen};
+    }
+    ctx.putImageData(guardado.imagen, 0, 0);
     ctx.textBaseline = 'middle';
     ctx.textAlign = 'center';
     ctx.lineJoin = 'miter';
