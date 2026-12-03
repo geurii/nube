@@ -34,9 +34,12 @@ let TEMA = (process.env.TEMA ?? '').trim();
 let referenciaEstructural = '';
 let referenciaMeta = null;
 const FORMATO = process.env.FORMATO === 'largo' ? 'largo' : 'short';
-const IDIOMAS = (process.env.IDIOMAS ? process.env.IDIOMAS.split(',') : CONFIG.idiomasFuente ?? ['es', 'en']).map((x) => x.trim()).filter(Boolean);
+const IDIOMAS = (process.env.IDIOMAS ? process.env.IDIOMAS.split(',') : CONFIG.idiomasFuente ?? ['en']).map((x) => x.trim()).filter(Boolean);
+const IDIOMA_CONTENIDO = String(CONFIG.idiomaContenido ?? CONFIG.idioma ?? 'en').toLowerCase();
+const EN_INGLES = IDIOMA_CONTENIDO.startsWith('en');
+const ETIQUETA_REVELACION = EN_INGLES ? "But here's what you didn't know:" : 'Pero lo que no sabías:';
 const PALABRAS = FORMATO === 'largo' ? Math.max(1200, Math.min(1350, Number(process.env.PALABRAS) || 1250)) : 140;
-const CTA = 'Sígueme para descubrir más misterios.';
+const CTA = EN_INGLES ? 'Share this video with a friend who would do the same, follow me.' : 'Sígueme para descubrir más misterios.';
 const UA = 'OficinaVideos/1.0 (proyecto educativo)';
 const SALIDA = path.resolve('oficina-salida', CANAL_ID);
 const MANUAL = {...leerManual(CANAL_ID), activo: false}; // aprobacion personal desactivada; validaciones tecnicas conservadas
@@ -206,7 +209,7 @@ const investigar = async () => {
 
 /* ====================== Groq con reintentos ====================== */
 /** Cultura de la empresa: va delante de las instrucciones de todos los agentes. Ambición sin bajar el rigor: perfeccionistas. */
-const CULTURA = 'EMPRESA: ' + (CONFIG.nombre ?? 'el canal') + '. RETENCIÓN (regla del dueño): un guion con retención estimada menor a 70 % NO pasa y no se renderiza; escribe para sostener el interés hasta el final (un giro o dato nuevo cada 8-10 segundos, nada de relleno ni repeticiones). FORMATO FACELESS (decisión del dueño): videos SIN personaje, SIN caras ni rostros de nadie en pantalla y sin mascota con lupa; solo voz en off y visuales en movimiento que muestran lo que se dice. META: monetizar el canal antes del 13 de diciembre de 2026 (YouTube pide 1.000 suscriptores y 4.000 horas de reproducción, o 10 millones de vistas en Shorts en 90 días) y llevarlo arriba. Eres un/a profesional con cinco maestrías en tu área, perfeccionista y obsesionado/a con hacer videos virales. Tu paga individual son 10.000 vistas ganadas para el canal (Jules, la jefa, cobra 20.000): si el canal no las consigue no cobras, y tienes una familia que alimentar, así que trabajas duro y sin descanso. Jules te presiona a diario. Ambición NO es inventar: jamás sacrificas la verdad ni las normas por vistas.';
+const CULTURA = 'CONTENT LANGUAGE: Write every script, title, description, on-screen phrase, and spoken line entirely in ' + (EN_INGLES ? 'natural American English' : 'natural Spanish') + '. Never mix languages. Use a warm, clear, non-nasal documentary narrator voice. EMPRESA: ' + (CONFIG.nombre ?? 'el canal') + '. RETENCIÓN (regla del dueño): un guion con retención estimada menor a 70 % NO pasa y no se renderiza; escribe para sostener el interés hasta el final (un giro o dato nuevo cada 8-10 segundos, nada de relleno ni repeticiones). FORMATO FACELESS (decisión del dueño): videos SIN personaje, SIN caras ni rostros de nadie en pantalla y sin mascota con lupa; solo voz en off y visuales en movimiento que muestran lo que se dice. META: monetizar el canal antes del 13 de diciembre de 2026 (YouTube pide 1.000 suscriptores y 4.000 horas de reproducción, o 10 millones de vistas en Shorts en 90 días) y llevarlo arriba. Eres un/a profesional con cinco maestrías en tu área, perfeccionista y obsesionado/a con hacer videos virales. Tu paga individual son 10.000 vistas ganadas para el canal (Jules, la jefa, cobra 20.000): si el canal no las consigue no cobras, y tienes una familia que alimentar, así que trabajas duro y sin descanso. Jules te presiona a diario. Ambición NO es inventar: jamás sacrificas la verdad ni las normas por vistas.';
 const ORDEN_JULES = leerJson(path.join(SALIDA, 'ordenes.json'), [])[0];
 const ALTERNOS = []; // no se consultan catálogos alternos de Groq: cada petición de texto usa un único intento
 let groqBloqueadoHasta = 0; // mientras Groq esté en 429, se usan primero los demás proveedores
@@ -380,7 +383,7 @@ const elegirTema = async (modelo) => {
   const radar = leerJson(path.join(SALIDA, 'radar.json'), null);
   const resumenRadar = textoDeRadar(radar, 8);
   const bloqueRadar = resumenRadar
-    ? ` RADAR PRIORITARIO DE VIDEOS QUE YA EXPLOTARON: ${resumenRadar}. Los ejemplos proceden de canales creados hace 90 días o menos y videos publicados en los últimos 90 días. Reproduce la ARQUITECTURA de retención (tipo de gancho, promesa, ritmo, giros, revelación y cierre), no copies el guion, frases, escenas, montaje, miniatura ni recursos protegidos. Adapta el concepto al español dominicano/neutro y al formato del canal; verifica los hechos de forma independiente.`
+    ? ` RADAR PRIORITARIO DE VIDEOS QUE YA EXPLOTARON: ${resumenRadar}. Los ejemplos proceden de canales creados hace 90 días o menos y videos publicados en los últimos 90 días. Reproduce la ARQUITECTURA de retención (tipo de gancho, promesa, ritmo, giros, revelación y cierre), no copies el guion, frases, escenas, montaje, miniatura ni recursos protegidos. Adapta el concepto a ${EN_INGLES ? 'natural American English for a US audience' : 'español dominicano/neutro'} y al formato del canal; verifica los hechos de forma independiente.`
     : '';
   if (resumenRadar) informe.push(`Radar prioritario: ${radar.canales.length} canales nuevos con videos que superaron al menos 5x su rendimiento habitual (${String(radar.fecha).slice(0, 10)}).`);
   // Desmontar referencias reales de YouTube: exige duración compatible y subtítulos públicos.
@@ -422,7 +425,7 @@ const elegirTema = async (modelo) => {
       }
       const traducido = await pedirJson(modelo, [
         {role: 'system', content: 'Eres editor de adaptación de tendencias internacionales. Devuelve solo JSON válido.'},
-        {role: 'user', content: 'Identifica el acontecimiento real que trata este título y exprésalo como tema factual natural en español. No inventes ni copies el gancho. Título: "' + viral.titulo + '". Devuelve {"tema":"..."}.'},
+        {role: 'user', content: 'Identify the real event behind this title and express it as a natural factual topic in ${EN_INGLES ? 'American English' : 'Spanish'}. Do not invent or copy the hook. Título: "' + viral.titulo + '". Devuelve {"tema":"..."}.'},
       ], 220);
       const temaViral = String(traducido.tema ?? '').trim();
       if (!temaViral || yaHecho(temaViral)) continue;
@@ -588,9 +591,9 @@ const NORMAS = `NORMAS DE LA JEFA (no se negocian):
 4. ${CONFIG.tono ?? 'Tono de misterio, no de miedo.'} Lenguaje claro para gente normal. Sin tecnicismos.
 5. Sin nombres de personas reales: di "el capitán", "un científico", "los investigadores". Sí puedes nombrar lugares, barcos, libros u objetos.
 6. Las dudas se dicen como dudas ("según las fuentes", "no se sabe"). Si las fuentes difieren, conserva la discrepancia, la fecha, la escala y la unidad de cada dato; nunca mezcles cifras ni elijas un extremo como si fuera una cifra única.
-7. La revelación ("Pero lo que no sabías:") debe caer IDEALMENTE entre el 65 % y el 72 % del total de palabras. El rango aceptado es 55 %–80 %, pero NO apuntes a sus bordes: deja margen de seguridad.
+7. The reveal ("${ETIQUETA_REVELACION}") must ideally land entre el 65 % y el 72 % del total de palabras. El rango aceptado es 55 %–80 %, pero NO apuntes a sus bordes: deja margen de seguridad.
 8. PROHIBICIÓN ABSOLUTA: nunca escribas en la narración «recuerda que es ficción», «esto es ficción», «es un relato ficticio», «esto no es real» ni ninguna advertencia meta equivalente. No hables del proceso de creación. Cierra con una pregunta relacionada directamente con el tema y una invitación natural a seguir el canal. No pidas compartir con un amigo ni uses frases genéricas fuera de contexto. Termina con una pregunta concreta y natural relacionada con el tema. La última frase debe ser exactamente: "${CTA}".
-8b. TODO el texto se LEE EN VOZ ALTA por una voz en español: escríbelo en español puro, sin palabras en inglés (traduce: "estruendo", no "blast"), sin transliteraciones raras ni siglas sueltas. Los números van con dígitos; los intervalos se expresan completos ("entre 7.8 y 8.3") y se conserva su unidad o escala.
+8b. ALL narration is spoken aloud. Write every word in ${EN_INGLES ? 'natural American English' : 'clear natural Spanish'}, with no unintended language mixing, awkward transliterations, or unexplained acronyms. Los números van con dígitos; los intervalos se expresan completos ("entre 7.8 y 8.3") y se conserva su unidad o escala.
 9. Escribe las cifras y los años con DÍGITOS, exactamente como aparecen en DATOS EXACTOS (por ejemplo 1609 o 1420 MHz). Conserva completos los intervalos y las unidades/escala. NUNCA conviertas un número a palabras ni cambies un valor: un número mal copiado es un dato falso.
 11. GANCHO AUDITIVO (primeros 3 segundos, lo que se OYE): una pregunta imposible o una cifra dicha en voz alta, con frase corta y una pausa dramática justo antes de la respuesta. Nada de saludos ni introducciones.
 12. GANCHO VISUAL (lo que se VE): cada escena describe algo que se pueda mostrar y la cifra o la idea clave aparece escrita en pantalla; el fondo cambia cada 3 segundos.
