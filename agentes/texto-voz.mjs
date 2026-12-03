@@ -72,9 +72,22 @@ const numeroEnLetras = (literal) => {
   return decimal ? base + ' coma ' + [...decimal].map((d) => UNIDADES_ES[Number(d)]).join(' ') : base;
 };
 
-export const limpiarParaVoz = (entrada) => {
+export const limpiarParaVoz = (entrada, idioma = 'es') => {
   try {
     let t = String(entrada ?? '');
+    if (String(idioma).toLowerCase().startsWith('en')) {
+      // Preserve numeric digits for English TTS; never pass English narration through Spanish number names/units.
+      t = t.replace(/\\b\\d{1,3}(?:\\s+\\d{3})+\\b/g, (m) => m.replace(/\\s/g, ''));
+      for (let i = 0; i < 3; i++) t = t.replace(/(\\d{1,3}),(\\d{3})(?!\\d)/g, '$1$2');
+      t = t.replace(/(\\d+(?:[.,]\\d+)?)\\s*[-–—]\\s*(\\d+(?:[.,]\\d+)?)/g, 'between $1 and $2');
+      t = t.replace(/(\\d)\\s*km\\/h\\b/gi, '$1 kilometers per hour')
+        .replace(/(\\d)\\s*mph\\b/gi, '$1 miles per hour')
+        .replace(/(\\d)\\s*km\\b/gi, '$1 kilometers')
+        .replace(/(\\d)\\s*%/g, '$1 percent')
+        .replace(/\\s&\\s/g, ' and ')
+        .replace(/[≈~]\\s*/g, 'about ');
+      return t.replace(/\\s{2,}/g, ' ').trim();
+    }
     // Une miles escritos con separadores de espacio: 1 470 000 -> 1470000.
     t = t.replace(/\b\d{1,3}(?:\s+\d{3})+\b/g, (m) => m.replace(/\s/g, ''));
     // Miles con coma: 5,000 -> 5000; millones abreviados: 2.3M -> 2,3 millones.
