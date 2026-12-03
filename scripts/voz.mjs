@@ -27,8 +27,8 @@ const opcion = (nombre, porDefecto) => {
   return i >= 0 && args[i + 1] !== undefined ? args[i + 1] : porDefecto;
 };
 
-let VOZ = opcion('voz', 'es-MX-JorgeNeural');
-let VELOCIDAD = Number(opcion('velocidad', '0')); // % (en Shorts largos de 60 s no bajar de 0)
+let VOZ = opcion('voz', 'en-US-ChristopherNeural');
+let VELOCIDAD = Number(opcion('velocidad', '-2')); // % (en Shorts largos de 60 s no bajar de 0)
 let TONO = Number(opcion('tono', '-6')); // Hz
 let PAUSA = 0.35; // segundos entre escenas
 let PAUSA_DRAMATICA = 0.8; // antes de revelación y veredicto
@@ -132,7 +132,7 @@ const sintetizar = async (texto, destino, intento = 1) => {
   } catch (e) {
     if (intento >= 3) throw e;
     console.warn(`  reintentando (${intento}/3): ${e.message}`);
-    await new Promise((r) => setTimeout(r, 1500 * intento));
+    await new Promise((r) => setTimeout(r, 4000 * (2 ** (intento - 1))));
     return sintetizar(texto, destino, intento + 1);
   }
 };
@@ -193,7 +193,7 @@ const alinearPalabras = async (texto, wav, dur) => {
       form.append('model', 'whisper-large-v3-turbo');
       form.append('response_format', 'verbose_json');
       form.append('timestamp_granularities[]', 'word');
-      form.append('language', 'es');
+      form.append('language', String(guion.idioma ?? 'en').toLowerCase().startsWith('en') ? 'en' : 'es');
       const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {method: 'POST', headers: {Authorization: 'Bearer ' + GROQ_KEY}, body: form, signal: AbortSignal.timeout(90000)});
       if (r.ok) {
         const w = (await r.json()).words ?? [];
@@ -231,6 +231,7 @@ const hacerEscenas = async (motor) => {
     const dur = duracionDe(r.mp3);
     lista.push({...r, dur, escena: i, tipo: e.tipo, texto: e.texto});
     console.log(`${dur.toFixed(1)} s, ${r.palabras.length} palabras`);
+    if (i + 1 < guion.escenas.length && motor === 'edge') await dormir(900); // espaciar solicitudes al TTS gratuito
   }
   return lista;
 };
@@ -275,13 +276,11 @@ const cadena = ES_NINOS
     'loudnorm=I=-14:TP=-1.5:LRA=7,' +
     'aresample=48000'
   : (ffmpegSistemaOk
-    ? 'highpass=f=60,' +
-      'equalizer=f=105:t=q:w=1.1:g=3.5,' +
-      'equalizer=f=250:t=q:w=1.0:g=1.2,' +
-      'equalizer=f=3200:t=q:w=1.2:g=-1.5,' +
-      'equalizer=f=9000:t=q:w=1.0:g=1.5,' +
-      'acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,' +
-      'aecho=in_gain=0.85:out_gain=0.9:delays=45:decays=0.08,'
+    ? 'highpass=f=65,' +
+      'equalizer=f=120:t=q:w=1.0:g=1.5,' +
+      'equalizer=f=250:t=q:w=1.0:g=0.5,' +
+      'equalizer=f=3200:t=q:w=1.2:g=-2.0,' +
+      'acompressor=threshold=-20dB:ratio=2.5:attack=10:release=140:makeup=2,'
     : '') +
   'loudnorm=I=-15:TP=-1.5:LRA=7,' +
   'aresample=48000';
