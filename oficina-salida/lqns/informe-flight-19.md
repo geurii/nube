@@ -2,27 +2,23 @@
 
 Modelo usado en Groq: openai/gpt-oss-120b
 
-Internet para todos los agentes: 1 fuente consultada y 0 videos virales de YouTube sobre el tema.
+Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTube sobre el tema.
 ## Investigación (1 fuente(s) web)
 - Fuente 1: web — [Flight 19](https://en.wikipedia.org/wiki/Flight_19)
 
 ## Intento 1: RECHAZADO
-Editor (5/10): Hook es débil, ritmo irregular y la revelación llega demasiado tarde.
-- "The mystery of Flight 19 remains unsolved, fueling endless speculation about the Bermuda Triangle. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
-- "Charles Taylor" → El guion nombra a personas reales. Usa su papel ("el líder", "un científico", "el capitán"), aunque el material traiga el nombre.
+Editor (7/10): El gancho es fuerte pero el guion necesita más ritmo; la revelación llega justo al límite de retención; el cierre es demasiado largo.
+- "Do navigation errors erase an entire squadron? Comment your theory, subscribe for mysteries, and share this video with a friend who would do same, follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
+- "The squadron flew east for 56 nautical miles to Chicken Rocks, then turned south‑west for another 67 nm, planning a final leg of 120 nm back home." → La descripción de la ruta es inexacta: después de volar 56 nm al este, la nave continuó en el mismo rumbo por otros 67 nm antes de girar a 346° (noroeste), y luego giró a 241° (suroeste) para el tramo final de 120 nm. No se giró al suroeste inmediatamente después de los 67 nm.
+- "At 15:00 a pilot dropped his last bomb, and minutes later Lt. Cox heard a frantic transmission: “We must have got lost after that last turn.”" → La cita “We must have got lost after that last turn” fue dicha por el piloto Powers, no por el Teniente Cox. Además, la transmisión ocurrió aproximadamente 40 minutos después, no “minutes later”.
+- "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## Intento 2: RECHAZADO
-Editor (5/10): La historia es demasiado densa y supera el límite de palabras por escena; falta ritmo constante y la revelación llega muy tarde.
-- "Tras lanzar su último bombardeo a las 15:00, perdieron la brújula y la orientación." → El material menciona que la brújula del líder dejó de funcionar y que los pilotos se perdieron, pero no indica que la pérdida de la brújula ocurrió específicamente después del bombardeo de las 15:00. La relación causa‑efecto no está respaldada por la fuente.
+Editor (5/10): El hook es intrigante pero el cuerpo carece de ritmo y datos clave. La revelación llega demasiado pronto y el cierre no sigue la frase exacta requerida. Necesitas más contenido previo para mantener la tensión hasta el giro.
+- "The pilots reported failing compasses and strange cloud formations, then vanished without a trace." → El material menciona fallas de brújula pero no menciona formaciones de nubes extrañas.
+- "Radio logs show frantic calls as fuel ran low and visibility vanished." → El material incluye conversaciones de radio, pero no indica que el combustible se agotara ni que la visibilidad desapareciera.
+- "Rescue aircraft searched for hours but found only debris still." → El material señala que un avión PBM explotó mientras buscaba a Flight 19, pero no menciona que se encontrara solo escombros.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
-## Intento 3: RECHAZADO
-Editor (5/10): The hook promises a mystery, but the script rushes through a dense list of headings and distances without explaining why they matter. The final sentence overstates the compass report, and the required contextual question is missing. The script is far too short to place a reveal at 65–72% without inv
-- "" → No hay escena de revelación.
-- "Flight 19 was a squadron of five Grumman TBF Avengers that lifted off from NAS Fort Lauderdale at 14:10. The leader, Lt. Taylor, had about 2,500 flight hours, while each trainee logged roughly 300 hours. After flying east for 56 nmi they bombed near Chicken Rocks, then turned to heading 346° for another 67 nmi, passing Grand Bahama. A scheduled turn to 241° was missed, and the pilots reported losing their compass." → The sequence of legs and distances is incorrect: after the initial 56 nmi eastward leg they flew another 67 nmi before turning onto heading 346°, not after turning. The 346° leg was 73 nmi, not 67 nmi, and the script incorrectly states the turn to 241° was missed, which is not stated in the source.
-- "Taylor" → El guion nombra a personas reales. Usa su papel ("el líder", "un científico", "el capitán"), aunque el material traiga el nombre.
-- "(verificador)" → El Verificador no confirmó una aprobación explícita.
-
-(El Editor no pudo revisar este intento: Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.)
 ## ERROR
 Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.
