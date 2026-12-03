@@ -1,14 +1,3 @@
-  voz: 51.0 s fuera de rango -> regrabo a velocidad -15%
-Voz: en-US-BrianNeural · velocidad -15% · tono -6 Hz
-  escena 1/5 (edge)... 8.4 s, 24 palabras
-  escena 2/5 (edge)... 11.1 s, 28 palabras
-  escena 3/5 (edge)... 12.5 s, 29 palabras
-  escena 4/5 (edge)... 13.0 s, 31 palabras
-  escena 5/5 (edge)... 12.3 s, 40 palabras
-
-Audio: public/audio/lqns-naica-cueva-cristales-en.wav (59.7 s)
-Tiempos: guion/palabras.json (152 palabras alineadas)
-  voz: 59.7 s fuera de rango -> regrabo a velocidad -16%
 Voz: en-US-BrianNeural · velocidad -16% · tono -6 Hz
   escena 1/5 (edge)... 8.5 s, 24 palabras
   escena 2/5 (edge)... 11.2 s, 28 palabras
@@ -58,3 +47,14 @@ Renderizando → out/serie/lqns-naica-cueva-cristales-en.mp4  (RAM 15 GB, hilos:
   40%
   50%
   60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-naica-cueva-cristales-en.mp4
+  compresión 1193 kbps → 9.32 MB
+  ✔ out/serie/lqns-naica-cueva-cristales-en-subida.mp4 (9.32 MB)
+
+Lote terminado.
