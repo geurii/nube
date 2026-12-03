@@ -328,28 +328,28 @@ const pedirJson = async (modelo, mensajes, maxTokens) => {
   throw new Error('El modelo no devolvió un JSON válido tras 3 intentos.');
 };
 const elegirModelo = async () => {
-  if (!KEY && proveedoresConLlave().length) return 'openai/gpt-oss-120b';
-  if (proveedorEnCooldown('Groq')) return 'openai/gpt-oss-120b';
+  if (!KEY && proveedoresConLlave().length) return 'openai/gpt-oss-20b';
+  if (proveedorEnCooldown('Groq')) return 'openai/gpt-oss-20b';
   try {
     const r = await fetch('https://api.groq.com/openai/v1/models', {headers: {Authorization: `Bearer ${KEY}`}, signal: AbortSignal.timeout(12000)});
     if (r.status === 429) {
       bloquearProveedor('Groq', 900);
-      if (proveedoresConLlave().length) return 'openai/gpt-oss-120b';
+      if (proveedoresConLlave().length) return 'openai/gpt-oss-20b';
       throw Object.assign(new Error('Groq agotó la cuota al consultar modelos.'), {cuotaAgotada: true});
     }
-    if (r.status === 401) { if (proveedoresConLlave().length) { console.warn('Groq 401: se continúa con proveedores alternativos.'); return 'openai/gpt-oss-120b'; } throw Object.assign(new Error('La clave de Groq no es válida (401). Crea otra y guárdala como GROQ_API_KEY.'), {fatal: true}); }
+    if (r.status === 401) { if (proveedoresConLlave().length) { console.warn('Groq 401: se continúa con proveedores alternativos.'); return 'openai/gpt-oss-20b'; } throw Object.assign(new Error('La clave de Groq no es válida (401). Crea otra y guárdala como GROQ_API_KEY.'), {fatal: true}); }
     if (!r.ok) {
-      if (proveedoresConLlave().length) return 'openai/gpt-oss-120b';
+      if (proveedoresConLlave().length) return 'openai/gpt-oss-20b';
       throw new Error(`Groq no pudo listar modelos (HTTP ${r.status}).`);
     }
     const ids = (await r.json()).data.map((m) => m.id);
-    const preferidos = ['openai/gpt-oss-120b', 'llama-3.3-70b-versatile', 'openai/gpt-oss-20b', 'llama-3.1-8b-instant'];
+    const preferidos = ['openai/gpt-oss-20b', 'llama-3.1-8b-instant', 'llama-3.3-70b-versatile', 'openai/gpt-oss-120b'];
     const modelo = preferidos.find((p) => ids.includes(p)) ?? ids.find((x) => !/whisper|guard|tts|orpheus|playai/i.test(x));
     if (!modelo) throw Object.assign(new Error('No hay un modelo de texto disponible en Groq: ' + ids.join(', ')), {fatal: true});
     return modelo;
   } catch (e) {
     if (e.fatal || e.cuotaAgotada) throw e;
-    if (proveedoresConLlave().length) return 'openai/gpt-oss-120b';
+    if (proveedoresConLlave().length) return 'openai/gpt-oss-20b';
     throw e;
   }
 };
