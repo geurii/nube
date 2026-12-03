@@ -1,5 +1,14 @@
 [
   {
+    "id": "mx7ju3a5zyf2",
+    "fecha": "2026-12-03T12:46:47.069Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 115 rechazados y 180 errores. Próximo ciclo en 13 h."
+  },
+  {
     "id": "mx77ybiti8ub",
     "fecha": "2026-12-03T07:14:08.981Z",
     "canal": "lqns",
@@ -683,12 +692,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en las redes",
     "texto": "\"🌋 ¿Qué secreto ancestral esconde el cráter de la Isla de Pascua?\": el repositorio público \"geurii/oficina-videos-legal\" no aceptó el video: no pude subir el video al repositorio público (401): { \"message\": \"Bad credentials\", \"documentation_url\": \"https://docs.github.com/rest\", \"s; y el "
-  },
-  {
-    "fecha": "2026-11-24T16:19:34.148Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Revision aprobada: 🌋 ¿Qué secreto ancestral esconde el cráter de la Isla de Pascua?",
-    "texto": "Sin defectos graves detectados."
   }
 ]
