@@ -2,7 +2,7 @@
   "fase": "activa",
   "intervaloHoras": 6,
   "nextAt": "2026-12-04T02:50:51.922Z",
-  "nota": "Para publicar otro video: ponerlo en \"aprobado\" (su MP4 debe estar en mexico/dibujados/ de la rama mexico-prueba). Al estar los 15 publicados se reanuda el lote de 30 cada 6 horas.",
+  "nota": "Solo se publican videos en INGLES (orden del usuario, 3 dic 2026). Un video sale si esta \"aprobado\" y su MP4 esta en mexico/dibujados/ de la rama mexico-prueba.",
   "videos": [
     {
       "slug": "guerra-de-los-pasteles-en",
@@ -55,43 +55,53 @@
     },
     {
       "slug": "paricutin-volcan-maizal",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "naica-cueva-cristales",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "teotihuacan-mercurio-piramide",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "robo-museo-antropologia-1985",
-      "estado": "por_dibujar"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "guerra-de-los-pasteles",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "piedra-del-sol-enterrada",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "coyolxauhqui-electricistas",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "tumba-escondida-palenque",
-      "estado": "aprobado"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "cueva-inundada-tulum",
-      "estado": "por_dibujar"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "cdmx-se-hunde",
-      "estado": "por_dibujar"
+      "estado": "espanol_no_publicar",
+      "nota": "Orden del usuario (3 dic 2026): nada en espanol por un tiempo."
     },
     {
       "slug": "mariposas-monarca-1975",
@@ -103,6 +113,36 @@
         "instagram": true,
         "tiktok": true
       }
+    },
+    {
+      "slug": "naica-cueva-cristales-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
+    },
+    {
+      "slug": "teotihuacan-mercurio-piramide-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
+    },
+    {
+      "slug": "piedra-del-sol-enterrada-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
+    },
+    {
+      "slug": "coyolxauhqui-electricistas-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
+    },
+    {
+      "slug": "tumba-escondida-palenque-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
+    },
+    {
+      "slug": "paricutin-volcan-maizal-en",
+      "estado": "en_render_revisar",
+      "nota": "Version en ingles. Pasa a aprobado cuando el usuario vea el MP4."
     }
   ],
   "anterioresReanudados": false
