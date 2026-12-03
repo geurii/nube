@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-02T03:25:50.030Z",
+  "fecha": "2026-12-03T08:07:47.001Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1486,
-  "ganadasDesdeElUltimoCiclo": 12,
+  "total": 1487,
+  "ganadasDesdeElUltimoCiclo": 1,
   "videos": [
     {
       "id": "3ehxlEOus_M",
@@ -38,7 +38,7 @@
       "id": "AxOSCuRr2pM",
       "titulo": "El dirigible que aterrizó vacío y sin su tripulación",
       "publicado": "2026-11-29T04:17:07+00:00",
-      "vistas": 8
+      "vistas": 9
     },
     {
       "id": "98CdiHfSh6E",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T16:48:20.249Z",
-      "total": 1149
-    },
     {
       "fecha": "2026-11-24T17:06:35.279Z",
       "total": 1149
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-02T03:25:50.029Z",
       "total": 1486
+    },
+    {
+      "fecha": "2026-12-03T08:07:47.001Z",
+      "total": 1487
     }
   ]
 }
