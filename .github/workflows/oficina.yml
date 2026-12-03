@@ -156,6 +156,20 @@ jobs:
           git add oficina-salida || true
           git diff --cached --quiet || git commit -m "Progreso: Buscando tema y escribiendo el guion"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs origin main && git push && break; sleep 4; done
+      - name: Esperar a que se libere la cuota principal sin gastar solicitudes
+        if: steps.pres.outputs.ok != 'no' && steps.humo.outcome == 'success'
+        run: |
+          wait=$(node --input-type=module -e 'import fs from "node:fs"; let x={}; try{x=JSON.parse(fs.readFileSync("oficina-salida/lqns/cooldowns-ia.json","utf8"));}catch{}; const ms=Number(x.Groq||0)-Date.now()+2000; console.log(Math.max(0,Math.ceil(ms/1000)));')
+          if [ "$wait" -gt 900 ]; then
+            echo "La cuota de Groq sigue bloqueada más de 15 minutos; este ciclo no gastará solicitudes antes de tiempo."
+            exit 1
+          fi
+          if [ "$wait" -gt 0 ]; then
+            echo "Esperando $wait segundos hasta que expire el cooldown de Groq."
+            sleep "$wait"
+          else
+            echo "Groq no está en cooldown; se puede iniciar el trabajo."
+          fi
       - name: Ciclo de todos los canales activos (el Cazador primero; si uno falla, los demás siguen)
         if: steps.pres.outputs.ok != 'no' && steps.humo.outcome == 'success'
         env:
