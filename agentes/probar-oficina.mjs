@@ -11,6 +11,14 @@ process.chdir(tmp);
 const {parsearTranscripcion, mensajesDeDesglose} = await import(pathToFileURL(path.join(aqui, 'analizar-videos.mjs')).href + '?prueba-oficina');
 fs.mkdirSync('agentes');
 const base = JSON.parse(fs.readFileSync(path.join(aqui, 'canales-propios.json'), 'utf8')).canales[0];
+// Esta prueba es una simulación histórica en español: aísla el test del idioma de producción configurado en cada canal real.
+base.idioma = 'es';
+base.idiomaContenido = 'es';
+base.idiomasFuente = ['en'];
+base.voz = 'es-MX-JorgeNeural';
+base.cta = 'Sígueme para descubrir más misterios.';
+base.ctaEscrito = 'Mándaselo a un amigo que haría lo mismo, sígueme.';
+base.tono = 'Tono de misterio, no de miedo.';
 fs.writeFileSync(path.join('agentes', 'canales-propios.json'), JSON.stringify({canales: [
   base,
   {id: 'demo', nombre: 'Canal Demo', nicho: 'ciencia curiosa', tono: 'Tono alegre.', idioma: 'es', idiomasFuente: ['en'], voz: 'es-MX-JorgeNeural', cta: 'Suscríbete y cuéntale a un amigo.', ctaEscrito: 'Cuéntale a un amigo.', musica: null, activo: true, vigilar: []},
@@ -109,6 +117,11 @@ if (cuesReferencia.length !== 2 || cuesReferencia[0].tiempo !== '00:00' || cuesR
 const encargoReferencia = mensajesDeDesglose({titulo: 'Referencia', segundos: 540, transcripcion: '[00:00] Gancho.\\n[00:18] Contexto.'}, 'largo');
 if (!encargoReferencia[1].content.includes('TRANSCRIPCIÓN CON TIEMPOS') || !encargoReferencia[1].content.includes('formula_abstracta') || !encargoReferencia[0].content.includes('Nunca copies frases')) throw new Error('La autopsia de referencia debe analizar tiempos y extraer solo la estructura, sin copiar contenido.');
 const CTA_DEMO = CTA_LQNS;
+const {limpiarParaVoz} = await import(pathToFileURL(path.join(aqui, 'texto-voz.mjs')).href + '?voz-ingles');
+const muestraIngles = limpiarParaVoz('Flight 19 covered 5,000 feet in 2-3 minutes.', 'en');
+if (muestraIngles !== 'Flight 19 covered 5000 feet in between 2 and 3 minutes.') {
+  throw new Error('La limpieza de voz en inglés no debe convertir números a palabras españolas: ' + muestraIngles);
+}
 const hacer = (cta) => [
   {tipo: 'hook', texto: 'El oceano registro un sonido imposible en 1997.'},
   {tipo: 'historia', texto: 'Lo registraron micrófonos submarinos que la agencia de los océanos de Estados Unidos tenía repartidos por el mar para escuchar el fondo del agua, y duró un buen rato.'},
