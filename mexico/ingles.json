@@ -1,12 +1,15 @@
 {
-  "nota": "Prueba en ingles de LQNS (3 dic 2026). Mismos hechos verificados que la version en espanol aprobada (70 %). NO se publica.",
+  "nota": "LQNS en ingles (3 dic 2026). Mismos hechos verificados que las versiones en espanol aprobadas (>=70 %).",
   "temas": [
     {
       "slug": "guerra-de-los-pasteles-en",
       "base": "guerra-de-los-pasteles",
       "titulo": "The war Mexico remembers because of pastries",
       "descripcion": "In 1838 France blockaded Veracruz. One of its claims came from a pastry cook. #PastryWar #Veracruz #MexicanHistory #1838 #DidYouKnow",
-      "fuentes": ["https://www.inehrm.gob.mx/work/models/inehrm/Resource/4875/Guerra_de_Pasteles1.pdf", "https://en.wikipedia.org/wiki/Pastry_War"],
+      "fuentes": [
+        "https://www.inehrm.gob.mx/work/models/inehrm/Resource/4875/Guerra_de_Pasteles1.pdf",
+        "https://en.wikipedia.org/wiki/Pastry_War"
+      ],
       "escenas": [
         "Did you know that in 1838, one wrecked pastry shop ended with cannons firing at Mexico? This is not a joke.",
         "It all started with riots. A French pastry cook said his shop had been destroyed. He demanded to be paid. But he was not the only Frenchman with a complaint. And something worse was coming.",
@@ -15,6 +18,113 @@
         "In 1839 they reached a deal, and Mexico agreed to pay. That is why they call it the Pastry War. So that pastry cook: scammer or genius? Share this video with a friend who would do the same, follow me."
       ],
       "ganchoTexto": "A WAR OVER\nPASTRIES?"
+    },
+    {
+      "slug": "naica-cueva-cristales-en",
+      "base": "naica-cueva-cristales",
+      "titulo": "The cave under Mexico that can kill you in minutes",
+      "descripcion": "Beneath a mine in Naica, Chihuahua, a chamber holds gypsum crystals the size of a bus. #Naica #CaveOfCrystals #Geology #Mexico #DidYouKnow",
+      "fuentes": [
+        "https://www.smithsonianmag.com/science-nature/crystal-moonbeams-61506257/",
+        "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals"
+      ],
+      "escenas": [
+        "Did you know there is a chamber under Mexico hotter than 45 degrees Celsius that can kill you? And it is full of white giants.",
+        "In the year 2000, miners digging a tunnel broke into an impossible chamber. Huge white columns crossed the whole space. They looked like ice, but they were gypsum.",
+        "The problem is, the place could kill you. The air passed 45 degrees Celsius, with almost total humidity. Without special suits, a person could last only a very short time.",
+        "The secret was the water. For a very long time the cave sat flooded with hot, mineral-rich water that barely changed. So the crystals grew incredibly slowly, until they became giants.",
+        "The cave was dry only because the mine pumped the water out. When the pumping stopped, it flooded again. Would you have gone in to see them? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "DON'T GO\nDOWN THERE"
+    },
+    {
+      "slug": "teotihuacan-mercurio-piramide-en",
+      "base": "teotihuacan-mercurio-piramide",
+      "titulo": "Archaeologists found liquid mercury under a pyramid",
+      "descripcion": "At the end of a sealed tunnel in Teotihuacan, archaeologists reported liquid mercury. Its purpose is still debated. #Teotihuacan #Archaeology #Pyramids #AncientMexico #DidYouKnow",
+      "fuentes": [
+        "https://archaeology.org/news/2015/04/27/150427-mexico-teotihuacan-mercury/",
+        "https://hyperallergic.com/archaeologist-finds-liquid-mercury-at-ancient-mesoamerican-site"
+      ],
+      "escenas": [
+        "Did you know that after 1,800 years sealed shut, a poison was shining under a pyramid? The people who opened the way did not expect it.",
+        "The tunnel runs beneath the Temple of the Feathered Serpent, and it had been sealed for about eighteen hundred years. Archaeologists advanced slowly, clearing dirt and stone.",
+        "Along the way they found thousands of objects, placed on purpose. And at the far end, something unexpected: a silvery metal that moves like water.",
+        "One possible explanation is that it represented a river or a lake in the underworld. In firelight, its shine would have looked magical. But that is an interpretation. Nobody left a note saying what it was for.",
+        "There was also talk of a hidden royal tomb. By the end of the reported work, it had not appeared. The mercury mystery is still open. What do you think it meant? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "SOMETHING SHINES\nBELOW"
+    },
+    {
+      "slug": "piedra-del-sol-enterrada-en",
+      "base": "piedra-del-sol-enterrada",
+      "titulo": "The 24-ton stone face buried under Mexico City",
+      "descripcion": "In 1790, construction work in central Mexico City uncovered a giant stone disk. #SunStone #Aztec #MexicoCity #Archaeology #DidYouKnow",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Aztec_sun_stone",
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/obsidian_mirror/aztec_calendar_stone.html"
+      ],
+      "escenas": [
+        "Did you know that in 1790, a 24-ton face turned up under a city square? It had been staring up from below for centuries.",
+        "Workers were only doing repairs. Then the ground revealed something impossible: a giant disk covered in figures. At its center, a face. And it had its tongue out.",
+        "Who left it there? The Mexica carved it. When their capital fell, their world was destroyed and buried. Another city was built right on top. And people walked over it without knowing.",
+        "Everyone calls it the Aztec Calendar, because it carries day signs. But here is the twist: it was not a calendar for checking the date. Specialists are still studying exactly how it was used.",
+        "Today it sits in the National Museum of Anthropology. What else is still buried under those streets? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "WHO IS STARING\nUP FROM BELOW?"
+    },
+    {
+      "slug": "coyolxauhqui-electricistas-en",
+      "base": "coyolxauhqui-electricistas",
+      "titulo": "They were digging for cables and found a stone goddess",
+      "descripcion": "In 1978, workers from the power company uncovered the Coyolxauhqui monolith, and it changed archaeology in the city center. #Coyolxauhqui #TemploMayor #MexicoCity #Mexica #DidYouKnow",
+      "fuentes": [
+        "https://inah.gob.mx/images/boletines/2024/84/Boletin%2084.pdf"
+      ],
+      "escenas": [
+        "Did you know that in 1978, workers found a dismembered body under the street? It was not bleeding. It was made of stone.",
+        "They were power company workers. They were digging on February twenty-first, looking for nothing in particular. Suddenly, something very hard blocked the way. It was huge. And it had carvings.",
+        "They cleared the dirt away slowly. Arms appeared, then legs, then a head, all separated. It was a disk more than three meters wide. Who was she?",
+        "She was Coyolxauhqui, a Mexica goddess linked to the Moon. The sculpture lay at the foot of the great temple of their capital. It had stayed hidden for centuries, right beneath the modern city.",
+        "That shovel strike launched the Templo Mayor Project, which uncovered the ancient capital. What might be under your street? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "A BODY\nAPPEARED"
+    },
+    {
+      "slug": "tumba-escondida-palenque-en",
+      "base": "tumba-escondida-palenque",
+      "titulo": "The royal tomb hidden inside a Maya pyramid",
+      "descripcion": "In Palenque, a slab in a temple floor led to a staircase packed with rubble and a royal tomb. #Palenque #Maya #Chiapas #Archaeology #DidYouKnow",
+      "fuentes": [
+        "https://inah.gob.mx/images/boletines/2023/372/Boletin%20372.pdf",
+        "https://www.24horas.cl/internacional/noticias-bbc/pakal-como-fue-el-fascinante-hallazgo-de-la-tumba-del-rey-de-los-mayas"
+      ],
+      "escenas": [
+        "Did you know that a single stone slab hid a sealed tomb for over twelve hundred years? Someone had to lift it.",
+        "It was in Palenque, Chiapas, at the top of a pyramid. An archaeologist noticed something odd: one floor slab had plugged holes. He lifted it. And beneath it, a staircase led down into the dark.",
+        "But there was a test of patience: the staircase was packed with stones and rubble. Someone had wanted to close the way. Clearing it took years of work, with no idea what waited at the bottom.",
+        "In 1952, they finally got in. There lay a huge sarcophagus with a carved lid. Inside rested a powerful Maya ruler, covered in jade ornaments.",
+        "He had been there for more than twelve hundred years, right under everyone's feet. Would you have dared to go down first? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "DON'T LIFT\nTHAT SLAB"
+    },
+    {
+      "slug": "paricutin-volcan-maizal-en",
+      "base": "paricutin-volcan-maizal",
+      "titulo": "The volcano that was born in a cornfield",
+      "descripcion": "In 1943, in Michoacan, the ground opened in a farm field and Paricutin was born. #Paricutin #Michoacan #Volcano #Mexico #DidYouKnow",
+      "fuentes": [
+        "https://www.britannica.com/place/Paricutin",
+        "https://naturalhistory.si.edu/node/9458"
+      ],
+      "escenas": [
+        "Did you know that in 1943, the ground of a cornfield split open with a roar? The people standing there had no idea what was coming up.",
+        "It was February twentieth, on an ordinary plot of land. From the crack came smoke, ash, and burning rock. Where there had been crop rows, a mound began to rise.",
+        "And it did not stop. In its first year it stood over three hundred meters tall. Ash buried the fields, and thousands of lives changed forever.",
+        "Lava crept forward until it swallowed whole towns. In one of them, almost everything vanished under black rock. But the church towers were left sticking out, and you can still visit them.",
+        "The volcano went quiet in 1952. Science got to follow the full life of a new volcano. Can you imagine watching one be born on your land? Share this video with a friend who would do the same, follow me."
+      ],
+      "ganchoTexto": "WHAT CAME OUT\nOF THE GROUND?"
     }
   ]
 }
