@@ -1,0 +1,60 @@
+  escena 1/5 (edge)... 8.9 s, 18 palabras
+  escena 2/5 (edge)... 10.8 s, 28 palabras
+  escena 3/5 (edge)... 9.7 s, 26 palabras
+  escena 4/5 (edge)... 12.8 s, 33 palabras
+  escena 5/5 (edge)... 16.0 s, 33 palabras
+
+Audio: public/audio/lqns-teotihuacan-mercurio-piramide.wav (60.5 s)
+Tiempos: guion/palabras.json (138 palabras alineadas)
+Aviso: es un Short y la narración dura 60.5 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.5 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Encontraron mercurio líquido bajo una pirámide" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.1 s  (3665 frames a 60 fps)
+Escenas:
+    0.0s →   8.7s    0%  hook       2 fondos               ¿Sabías que tras 1800 años sellado, un veneno br…
+    8.7s →  19.9s   14%  historia   2 fondos               El túnel corre bajo la Pirámide de la Serpiente …
+   19.9s →  30.1s   33%  historia   3 fondos               En el camino encontraron miles de objetos coloca…
+   30.1s →  43.7s   49%  revelacion 2 fondos               Una explicación posible es que representara un r…
+   43.7s →  61.1s   72%  veredicto  3 fondos               También se habló de una tumba real escondida. Al…
+
+Avisos:
+  ⚠ El hook termina en 8.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 49% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 17.4 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-teotihuacan-mercurio-piramide.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-teotihuacan-mercurio-piramide.mp4
+  compresión 1190 kbps → 9.03 MB
+  ✔ out/serie/lqns-teotihuacan-mercurio-piramide-subida.mp4 (9.03 MB)
+
+Lote terminado.
