@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-04T08:07:07.439Z",
+  "fecha": "2026-12-04T19:32:48.634Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1492,
-  "ganadasDesdeElUltimoCiclo": 10,
+  "total": 1496,
+  "ganadasDesdeElUltimoCiclo": 4,
   "videos": [
     {
       "id": "BLM908n26yE",
       "titulo": "The royal tomb hidden inside a Maya pyramid",
       "publicado": "2026-12-04T00:11:39+00:00",
-      "vistas": 10
+      "vistas": 13
     },
     {
       "id": "ooCGDTpFdE0",
@@ -74,7 +74,7 @@
       "id": "KHNPVeGd4is",
       "titulo": "El periódico que inventó criaturas viviendo en la Luna",
       "publicado": "2026-11-28T22:16:15+00:00",
-      "vistas": 3
+      "vistas": 4
     },
     {
       "id": "FQTl-iEU-Xw",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T18:04:50.839Z",
-      "total": 1148
-    },
     {
       "fecha": "2026-11-24T19:51:19.819Z",
       "total": 1158
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-04T08:07:07.439Z",
       "total": 1492
+    },
+    {
+      "fecha": "2026-12-04T19:32:48.633Z",
+      "total": 1496
     }
   ]
 }

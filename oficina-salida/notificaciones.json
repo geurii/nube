@@ -1,5 +1,14 @@
 [
   {
+    "id": "mx9dwip2voyo",
+    "fecha": "2026-12-04T19:36:15.014Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 186 errores. Próximo ciclo en 6 h."
+  },
+  {
     "id": "mx8ou94jzw4e",
     "fecha": "2026-12-04T07:54:38.899Z",
     "canal": "lqns",
@@ -684,14 +693,5 @@
     "tipo": "reporte",
     "titulo": "Fórmula del momento",
     "texto": "Lo que hoy funciona para Lo Que No Sabías: Título que plantea una pregunta intrigante o una afirmación impactante + elemento misterioso/extraño + pista de contenido (ej. \"¿Por qué…?\", \"El misterio de…\", \"Lo que nunca te contaron sobre…\") El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25678 vistas/hora)."
-  },
-  {
-    "id": "mwuya0qrbpgw",
-    "fecha": "2026-11-24T17:10:04.611Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: The Green Children of Woolpit",
-    "texto": "El Verificador no aprobó \"The Green Children of Woolpit\" tras 3 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4. No se sustituirán por fotos.. No se  Aprobados: 13. Rechazados: 73. Con error: 18. No se publica. Próximo ciclo en 8 h."
   }
 ]
