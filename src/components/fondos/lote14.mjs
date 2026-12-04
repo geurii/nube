@@ -113,7 +113,7 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   // pliegues y contorno de la sudadera
   for (const k of [-1, 1]) { g.linea(cx + k * s * 0.62, cy + s * 0.9, cx + k * s * 0.82, cy + s * 2.2, ropa[0], 3, 0.7); g.linea(cx + k * s * 1.38, cy + s * 1.05, cx + k * s * 1.5, cy + s * 2.2, ropa[0], 4); }
   }
-  if (mujer) { poli(g, [[cx - s * 1.05, cy + s * 0.98], [cx - s * 0.7, cy + s * 0.68], [cx + s * 0.7, cy + s * 0.68], [cx + s * 1.05, cy + s * 0.98], [cx, cy + s * 1.12]], (px, py) => g.tono(PIEL_T, cl(0.62 - (px - cx) / s * 0.15 - (py - cy - s * 0.7) / s * 0.4), px, py)); for (const k of [-1, 1]) g.linea(cx + k * s * 0.12, cy + s * 0.8, cx + k * s * 0.55, cy + s * 0.76, PIEL_T[2], 2, 0.8); for (let a = 0.5; a < Math.PI - 0.5; a += 0.05) g.set(Math.round(cx + Math.cos(a) * s * 0.3), Math.round(cy + s * 0.62 + Math.sin(a) * s * 0.36), ORO[4]); g.disco(cx, cy + s * 0.98, 4, 4, ORO[4]); } else
+  if (mujer) { const hb = sinBrazos ? 0.8 : 1.05; poli(g, [[cx - s * hb, cy + s * 0.98], [cx - s * 0.7, cy + s * 0.68], [cx + s * 0.7, cy + s * 0.68], [cx + s * hb, cy + s * 0.98], [cx, cy + s * 1.12]], (px, py) => g.tono(PIEL_T, cl(0.62 - (px - cx) / s * 0.15 - (py - cy - s * 0.7) / s * 0.4), px, py)); for (const k of [-1, 1]) g.linea(cx + k * s * 0.12, cy + s * 0.8, cx + k * s * 0.55, cy + s * 0.76, PIEL_T[2], 2, 0.8); for (let a = 0.5; a < Math.PI - 0.5; a += 0.05) g.set(Math.round(cx + Math.cos(a) * s * 0.3), Math.round(cy + s * 0.62 + Math.sin(a) * s * 0.36), ORO[4]); g.disco(cx, cy + s * 0.98, 4, 4, ORO[4]); } else
   if (traje) { poli(g, [[cx - s * 0.3, cy + s * 0.62], [cx + s * 0.3, cy + s * 0.62], [cx, cy + s * 1.5]], [230, 230, 226]); poli(g, [[cx - s * 0.06, cy + s * 0.7], [cx + s * 0.06, cy + s * 0.7], [cx + s * 0.08, cy + s * 1.4], [cx, cy + s * 1.5], [cx - s * 0.08, cy + s * 1.4]], [120, 20, 30]); } else
   if (!uniforme) { // capucha detras del cuello y cordones
     poli(g, [[cx - s * 0.72, cy + s * 0.78], [cx - s * 0.5, cy + s * 0.5], [cx + s * 0.5, cy + s * 0.5], [cx + s * 0.72, cy + s * 0.78], [cx + s * 0.3, cy + s * 0.95], [cx - s * 0.3, cy + s * 0.95]], (px, py) => g.tono(ropa, 0.35 + (py - cy - s * 0.5) / s * 0.3, px, py));
@@ -281,7 +281,7 @@ const chat = (g, t, x, y, w, c, k) => { const v = cl((t - k) / 0.3); if (v <= 0)
 // cuerpo entero de ella para tarima: busto + falda de cuero + piernas + botas altas, contraluz
 const cuerpoEntero = (g, t, cx0, cy0, s, look, luz = [255, 50, 60]) => {
   const P = look.piel ?? PIEL_T;
-  const beat = t * 2 * Math.PI * 1.1, sway = Math.sin(beat) * s * 0.14, bob = Math.abs(Math.sin(beat)) * s * 0.08;
+  const beat = t * 2 * Math.PI * 1.1, sway = Math.sin(beat) * s * 0.06, bob = Math.abs(Math.sin(beat)) * s * 0.06;
   const cx = cx0 + sway, cy = cy0 + bob;
   g.luz(cx, cy + s * 1.6, s * 3.2, luz, 0.28);
   g.bola(cx0, cy0 + s * 4.78, s * 0.85, s * 0.1, R('#000000', '#08040a', '#10080e'));
@@ -291,9 +291,9 @@ const cuerpoEntero = (g, t, cx0, cy0, s, look, luz = [255, 50, 60]) => {
   const charol = (d) => { const l = 0.2 + Math.max(0, 1 - Math.abs(d - 0.45) / 0.18) * 0.7; return [Math.round(14 + l * 90), Math.round(12 + l * 80), Math.round(16 + l * 90)]; };
   // piernas: cadera -> rodilla -> tobillo; el tobillo queda fijo en el piso y la rodilla dobla al ritmo
   for (const k of [-1, 1]) {
-    const hx = cx + k * s * 0.24, hy = cy + s * 2.62, ax = cx0 + k * s * 0.3, ay = cy0 + s * 4.5;
+    const hx = cx + k * s * 0.24, hy = cy + s * 2.62, ax = cx0 + sway * 0.5 + k * s * 0.26, ay = cy0 + s * 4.5;
     const dobla = Math.max(0, Math.sin(beat + (k > 0 ? Math.PI : 0))) * s * 0.22;
-    const kx = (hx + ax) / 2 - k * dobla * 0.4 + dobla * 0.3, ky = (hy + ay) / 2 + dobla * 0.2;
+    const kx = (hx + ax) / 2 + k * dobla * 0.15, ky = (hy + ay) / 2 + dobla * 0.25;
     tramo(hx, hy, kx, ky, s * 0.46, s * 0.3, piel); g.disco(kx, ky, s * 0.15, s * 0.15, P[3]);
     tramo(kx, ky, ax, ay, s * 0.3, s * 0.2, piel);
     // bota: cubre la espinilla desde abajo de la rodilla hasta el tobillo, sigue el mismo angulo
@@ -305,6 +305,7 @@ const cuerpoEntero = (g, t, cx0, cy0, s, look, luz = [255, 50, 60]) => {
   // falda de cuero con brillo
   for (let y = Math.floor(cy + s * 2.2); y < cy + s * 2.75; y++) { const w = s * (0.7 + (y - cy - s * 2.2) / s * 0.12); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const u = (x - cx) / w, br = Math.exp(-((u + 0.35) ** 2) / 0.02) * 0.5 + Math.exp(-((u - 0.2) ** 2) / 0.05) * 0.15; g.set(x, y, [Math.round(16 + br * 160), Math.round(14 + br * 140), Math.round(18 + br * 150)]); } }
   g.rect(cx - s * 0.72, cy + s * 2.2, s * 1.44, s * 0.06, [50, 40, 44]); g.rect(cx - s * 0.08, cy + s * 2.19, s * 0.16, s * 0.08, ORO[4]);
+  for (const k of [-1, 1]) g.bola(cx + k * s * 0.78, cy + s * 0.9, s * 0.17, s * 0.15, P, -k * 0.5, -0.6);
   // brazos: derecho en la cadera, izquierdo sube y baja el microfono al ritmo
   tramo(cx + s * 0.78, cy + s * 0.86, cx + s * 1.24, cy + s * 1.7, s * 0.3, s * 0.24, piel); g.disco(cx + s * 1.24, cy + s * 1.7, s * 0.12, s * 0.12, P[3]);
   tramo(cx + s * 1.24, cy + s * 1.7, cx + s * 0.76, cy + s * 2.18, s * 0.24, s * 0.18, piel); g.bola(cx + s * 0.72, cy + s * 2.2, s * 0.12, s * 0.1, P, -0.4, -0.4);
