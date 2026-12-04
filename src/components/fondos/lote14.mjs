@@ -98,13 +98,13 @@ const ANUEL = {pelo: 'rizoCorto', gafas: true, barba: 'llena', tatuajes: true, p
 const NAAY = {piel: PIEL_O, pelo: 'locs', gorro: true, barba: 'chiva', liso: true, plata: true, uniforme: R('#8a8a86', '#b0b0aa', '#d0d0ca', '#e6e6e0', '#f6f6f2')};
 const HUAN = {piel: PIEL_C, pelo: 'rizos', barba: 'chiva', tatuajes: true, liso: true, plata: true, colgante: true, peloColor: R('#140c06', '#2a1a0e', '#46301a', '#6a4a28'), uniforme: R('#8a8478', '#b0aa9c', '#cec8ba', '#e2ddd0', '#f0ece2')};
 const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
-const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO} = {}) => {
+const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO, sinBrazos = false} = {}) => {
   const PIEL_T = piel, PELO = peloColor;
   const rx = s * 0.5, ry = s * 0.64;
   const ropa = uniforme ?? HOODIE;
   // hombros y torso
   if (mujer) { // silueta femenina con proporciones reales: brazos, hombros finos, busto natural y cintura
-    for (const k of [-1, 1]) poli(g, [[cx + k * s * 0.62, cy + s * 0.7], [cx + k * s * 0.98, cy + s * 0.86], [cx + k * s * 1.02, cy + s * 1.6], [cx + k * s * 0.96, cy + s * 2.3], [cx + k * s * 0.76, cy + s * 2.3], [cx + k * s * 0.78, cy + s * 1.2]], (px, py) => g.tono(PIEL_T, cl(0.55 - k * 0.15 - Math.abs(px - cx - k * s * 0.88) / s * 0.8), px, py));
+    if (!sinBrazos) for (const k of [-1, 1]) poli(g, [[cx + k * s * 0.62, cy + s * 0.7], [cx + k * s * 0.98, cy + s * 0.86], [cx + k * s * 1.02, cy + s * 1.6], [cx + k * s * 0.96, cy + s * 2.3], [cx + k * s * 0.76, cy + s * 2.3], [cx + k * s * 0.78, cy + s * 1.2]], (px, py) => g.tono(PIEL_T, cl(0.55 - k * 0.15 - Math.abs(px - cx - k * s * 0.88) / s * 0.8), px, py));
     const contorno = (y) => { const v = (y - cy) / s; return v < 0.95 ? 0.7 : v < 1.45 ? 0.74 + Math.sin((v - 0.95) / 0.5 * Math.PI) * 0.04 : v < 1.95 ? 0.74 - (v - 1.45) * 0.3 : 0.59 + (v - 1.95) * 0.35; };
     for (let y = Math.floor(cy + s * 0.9); y < cy + s * 2.3; y++) { const w = contorno(y) * s; for (let x = Math.floor(cx - w); x <= cx + w; x++) { const u = (x - cx) / w, v = (y - cy) / s; let l = 0.55 - u * 0.25 + (ruido(x / 9, y / 9) - 0.5) * 0.08; for (const k of [-1, 1]) { const d = ((u - k * 0.42) ** 2) / 0.09 + ((v - 1.22) ** 2) / 0.07; if (d < 1) l += (1 - d) * 0.18 - (v > 1.3 ? (v - 1.3) * 1.4 * (1 - d) : 0); } g.set(x, y, g.tono(ropa, cl(l), x, y)); } }
     for (let y = Math.floor(cy + s * 1.85); y < cy + s * 2.3; y++) { const w = contorno(y) * s; g.set(cx - w, y, ropa[0]); g.set(cx + w, y, ropa[0]); }
@@ -283,15 +283,21 @@ const cuerpoEntero = (g, t, cx, cy, s, look, luz = [255, 50, 60]) => {
   const vaiven = Math.sin(t * 2.2) * s * 0.04;
   g.luz(cx, cy + s * 1.6, s * 3.2, luz, 0.28);
   // piernas (detras de la falda), con luz lateral
-  for (const k of [-1, 1]) { const x0 = cx + k * s * 0.24 + (k > 0 ? vaiven : 0); poli(g, [[x0 - s * 0.24, cy + s * 2.6], [x0 + s * 0.24, cy + s * 2.6], [x0 + s * 0.16, cy + s * 3.6], [x0 + s * 0.13, cy + s * 4.4], [x0 - s * 0.13, cy + s * 4.4], [x0 - s * 0.18, cy + s * 3.6]], (px, py) => g.tono(look.piel ?? PIEL_T, cl(0.6 - (px - x0) / s * 1.2), px, py));
+  for (const k of [-1, 1]) { const x0 = cx + k * s * 0.24 + (k > 0 ? vaiven : 0), dobla = k < 0 ? s * 0.22 : 0; poli(g, [[x0 - s * 0.24, cy + s * 2.6], [x0 + s * 0.24, cy + s * 2.6], [x0 + s * 0.16 + dobla, cy + s * 3.6], [x0 + s * 0.13, cy + s * 4.4], [x0 - s * 0.13, cy + s * 4.4], [x0 - s * 0.18 + dobla, cy + s * 3.6]], (px, py) => g.tono(look.piel ?? PIEL_T, cl(0.6 - (px - x0) / s * 1.2), px, py));
     // bota alta de charol con brillo y tacon
     poli(g, [[x0 - s * 0.19, cy + s * 3.45], [x0 + s * 0.19, cy + s * 3.45], [x0 + s * 0.15, cy + s * 4.5], [x0 + s * 0.3, cy + s * 4.62], [x0 + s * 0.3, cy + s * 4.72], [x0 - s * 0.17, cy + s * 4.72], [x0 - s * 0.16, cy + s * 4.5]], (px, py) => { const l = 0.25 + Math.max(0, 1 - Math.abs(px - x0 + s * 0.06) / (s * 0.05)) * 0.6; return [Math.round(14 + l * 90), Math.round(12 + l * 80), Math.round(16 + l * 90)]; }); g.rect(x0 - s * 0.16, cy + s * 4.6, s * 0.06, s * 0.14, [10, 10, 12]); }
   g.bola(cx, cy + s * 4.72, s * 0.8, s * 0.1, R('#000000', '#08040a', '#10080e'));
-  busto(g, t, cx, cy, s, look);
-  for (const k of [-1, 1]) { poli(g, [[cx + k * s * 0.8, cy + s * 2.25], [cx + k * s * 0.97, cy + s * 2.25], [cx + k * s * 0.95, cy + s * 2.62], [cx + k * s * 0.84, cy + s * 2.62]], (px, py) => g.tono(look.piel ?? PIEL_T, 0.5, px, py)); g.bola(cx + k * s * 0.9, cy + s * 2.7, s * 0.09, s * 0.12, look.piel ?? PIEL_T, -k * 0.5, -0.4); }
+  busto(g, t, cx, cy, s, {...look, sinBrazos: true});
   // falda de cuero con brillo
   for (let y = Math.floor(cy + s * 2.2); y < cy + s * 2.75; y++) { const w = s * (0.7 + (y - cy - s * 2.2) / s * 0.12); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const u = (x - cx) / w, br = Math.exp(-((u + 0.35) ** 2) / 0.02) * 0.5 + Math.exp(-((u - 0.2) ** 2) / 0.05) * 0.15; g.set(x, y, [Math.round(16 + br * 160), Math.round(14 + br * 140), Math.round(18 + br * 150)]); } }
   g.rect(cx - s * 0.72, cy + s * 2.2, s * 1.44, s * 0.06, [50, 40, 44]); g.rect(cx - s * 0.08, cy + s * 2.19, s * 0.16, s * 0.08, ORO[4]);
+  // pose de tarima: mano derecha en la cadera, la izquierda sube el microfono a la boca
+  const P = look.piel ?? PIEL_T, brazo = (pts, w) => { for (let i = 1; i < pts.length; i++) { g.linea(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1], P[0], w + 4); } for (let i = 1; i < pts.length; i++) { g.linea(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1], P[3], w); g.linea(pts[i - 1][0] - w * 0.25, pts[i - 1][1], pts[i][0] - w * 0.25, pts[i][1], P[4], w * 0.3, 0.6); } };
+  brazo([[cx + s * 0.8, cy + s * 0.86], [cx + s * 1.22, cy + s * 1.7], [cx + s * 0.74, cy + s * 2.18]], s * 0.19); g.bola(cx + s * 0.72, cy + s * 2.2, s * 0.11, s * 0.09, P, -0.4, -0.4);
+  const sube = Math.sin(t * 1.5) * s * 0.03, mx = cx - s * 0.42, my = cy + s * 0.5 + sube;
+  brazo([[cx - s * 0.8, cy + s * 0.86], [cx - s * 1.12, cy + s * 1.62], [mx - s * 0.02, my + s * 0.42]], s * 0.18);
+  g.rect(mx - s * 0.05, my + s * 0.12, s * 0.1, s * 0.42, [18, 18, 22]); g.disco(mx, my, s * 0.13, s * 0.15, [150, 150, 160]); for (let k = -2; k <= 2; k++) g.linea(mx - s * 0.12, my + k * s * 0.05, mx + s * 0.12, my + k * s * 0.05, [90, 90, 100], 1); g.disco(mx - s * 0.04, my - s * 0.05, s * 0.03, s * 0.03, [230, 230, 240]);
+  g.bola(mx, my + s * 0.42, s * 0.1, s * 0.11, P, 0.4, -0.4); for (let k = 0; k < 3; k++) g.rect(mx - s * 0.08, my + s * (0.36 + k * 0.05), s * 0.16, 2, P[1]);
   // brillo de contraluz en el pelo
   for (let k = 0; k < 14; k++) { const a = hs(k, 71) * 6.28, x = cx + Math.cos(a) * s * 0.7, y = cy - s * 0.3 + Math.sin(a) * s * 0.7; if (Math.sin(t * 4 + k) > 0.6) { g.linea(x - 5, y, x + 5, y, [255, 230, 220], 2); g.linea(x, y - 5, x, y + 5, [255, 230, 220], 2); } }
 };
@@ -299,7 +305,7 @@ const cuerpoEntero = (g, t, cx, cy, s, look, luz = [255, 50, 60]) => {
 // 0 gancho: los dos frente a frente, luz roja, corazon con signo de pregunta
 RS[0] = (g, t) => { escenario(g, t, [255, 40, 40]); const late = 1 + Math.max(0, Math.sin(t * 5)) * 0.08; corazon(g, 270, 230, 64 * late, [220, 30, 40], 0.8); g.luz(270, 230, 160, [255, 60, 60], 0.4); for (const [x, y, w, h] of [[252, 196, 38, 10], [280, 196, 10, 30], [262, 218, 28, 10], [262, 218, 10, 18], [262, 244, 10, 10]]) g.rect(x, y, w, h, [255, 255, 255]); busto(g, t, 150, 480, 150, {...ANUEL, mira: 0.8}); busto(g, t, 395, 490, 140, {...ROJA, mira: -0.8}); };
 // 1 ella sola en tarima con el microfono, pelo rojo
-RS[1] = (g, t) => { escenario(g, t, [255, 70, 90]); g.rect(0, 860, W, 100, [24, 14, 30]); for (let x = 0; x < W; x += 40) g.rect(x, 860, 38, 4, [80, 40, 90]); for (let i = 0; i < 30; i++) { const x = hs(i, 81) * W, y = 870 + hs(i, 82) * 80; g.disco(x, y, 3, 3, [255, 255, 255], 0.3 + 0.5 * (Math.sin(t * 5 + i) > 0)); } cuerpoEntero(g, t, 270, 250, 100, {...ROJA, mira: Math.sin(t * 0.8) * 0.4}); microfono(g, t, 420, 560, 110); };
+RS[1] = (g, t) => { escenario(g, t, [255, 70, 90]); g.rect(0, 860, W, 100, [24, 14, 30]); for (let x = 0; x < W; x += 40) g.rect(x, 860, 38, 4, [80, 40, 90]); for (let i = 0; i < 30; i++) { const x = hs(i, 81) * W, y = 870 + hs(i, 82) * 80; g.disco(x, y, 3, 3, [255, 255, 255], 0.3 + 0.5 * (Math.sin(t * 5 + i) > 0)); } cuerpoEntero(g, t, 280, 250, 100, {...ROJA, mira: -0.5 + Math.sin(t * 0.8) * 0.2}); };
 // 2 el estreno: pantalla gigante con los dos y barra de reproduccion
 RS[2] = (g, t) => { g.degradado(0, H, R('#040304', '#0c080a', '#160c10', '#0c080a')); g.rect(40, 250, 460, 470, [20, 18, 22]); g.rect(54, 264, 432, 442, [40, 8, 12]); g.luz(270, 480, 260, [255, 40, 40], 0.3); busto(g, t, 180, 500, 110, {...ANUEL, mira: 0.7}); busto(g, t, 365, 505, 105, {...ROJA, mira: -0.7}); g.rect(54, 680, 432, 26, [10, 10, 12]); g.rect(70, 690, 400 * cl(t / 4), 6, [230, 30, 40]); poli(g, [[250, 440], [250, 520], [310, 480]], [255, 255, 255]); for (let k = 0; k < 6; k++) g.rect(40 + k * 80, 740, 60, 8, [255, 220, 120], 0.3 + 0.7 * (Math.sin(t * 4 + k) > 0)); };
 // 3 la historia en el telefono: barras de progreso, etiqueta y el que habla
