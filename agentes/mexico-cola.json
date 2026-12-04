@@ -1,7 +1,7 @@
 {
   "fase": "activa",
   "intervaloHoras": 6,
-  "nextAt": "2026-12-04T00:08:55.457Z",
+  "nextAt": "2026-12-04T06:10:33.941Z",
   "nota": "Solo se publican videos en INGLES (orden del usuario, 3 dic 2026). Un video sale si esta \"aprobado\" y su MP4 esta en mexico/dibujados/ de la rama mexico-prueba.",
   "videos": [
     {
@@ -136,9 +136,15 @@
     },
     {
       "slug": "tumba-escondida-palenque-en",
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Orden del usuario (4 dic 2026): publicar ya en YouTube. MP4 revisado: 60.4 s, 1080x1920, audio -17.7 dB.",
-      "reservadoEn": "2026-12-04T00:10:33.941Z"
+      "reservadoEn": "2026-12-04T00:10:33.941Z",
+      "redes": {
+        "youtube": true,
+        "facebook": true,
+        "instagram": true,
+        "tiktok": true
+      }
     },
     {
       "slug": "paricutin-volcan-maizal-en",
