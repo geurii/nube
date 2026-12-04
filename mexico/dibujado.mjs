@@ -36,7 +36,8 @@ if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
 const propio = `mexico/resultados/${pedido}/estado.json`; // un guion en ingles con su propia evaluacion manda sobre la del tema base
 const previo = JSON.parse(fs.readFileSync(fs.existsSync(propio) ? propio : slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
 const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
-if (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70)) throw new Error('el guion no tiene 70 % de retencion estimada');
+const excepcion = fs.existsSync('mexico/excepciones.json') && JSON.parse(fs.readFileSync('mexico/excepciones.json', 'utf8'))[pedido]; // el usuario aprobo por escrito renderizar este guion por debajo de 70 %
+if (!excepcion && (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70))) throw new Error('el guion no tiene 70 % de retencion estimada');
 const id = 'lqns-' + pedido;
 const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
 const guion = {
