@@ -18,8 +18,8 @@ const SERIE = {
   'cdmx-se-hunde': {nombre: 'mxhunde', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'caso-avion-1971': {nombre: 'cfcaso1971', registro: 'REGISTRO_LOTE13', archivo: 'PixelLote13', planos: [[0,8],[1,2,3],[4,5,6],[7,8,9,10],[11,9]]},
   'anuel-carcel-disco': {nombre: 'ufanuel2016', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,9],[1,2,3],[4,0,5],[6,7,5,6],[8,9,10]]},
-  'anuel-delarose-rumor': {nombre: 'ufrose2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[3,0],[1,4],[2,0],[5,6],[7,1]]},
-  'lilnaay-huan62-criptox': {nombre: 'ufcriptox2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,4],[1,2,0],[3,4,5,7],[6,8,9],[9,10]]},
+  'anuel-delarose-rumor': {nombre: 'ufrose2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [['ufrose2026:0','ufrose2026:0@1','ufrose2026:3','ufrose2026:3@2','ufrose2026:0@4','ufrose2026:0@5','ufrose2026:2'],['ufrose2026:1','ufrose2026:1@1','ufrose2026:1@3','ufrose2026:4','ufrose2026:4@1','ufrose2026:1@2','ufrose2026:1'],['ufrose2026:2','ufrose2026:2@1','ufrose2026:2@3','ufrose2026:0@1','ufrose2026:1@1'],['ufrose2026:5','ufrose2026:5@3','ufrose2026:6','ufrose2026:6@4','ufrose2026:6@5','ufrose2026:5@2','ufrose2026:4@1'],['ufrose2026:7','ufrose2026:7@1','ufrose2026:1','ufrose2026:1@1']]},
+  'lilnaay-huan62-criptox': {nombre: 'ufcriptox2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [['ufcriptox2026:0','ufcriptox2026:0@4','ufcriptox2026:0@5','ufcriptox2026:4','ufcriptox2026:4@2','ufcriptox2026:3'],['ufcriptox2026:1','ufcriptox2026:1@3','ufcriptox2026:2','ufcriptox2026:2@1'],['ufcriptox2026:3','ufcriptox2026:3@3','ufcriptox2026:5','ufcriptox2026:5@2','ufcriptox2026:7','ufcriptox2026:7@1','ufcriptox2026:4@1'],['ufcriptox2026:6','ufcriptox2026:6@3','ufcriptox2026:8','ufcriptox2026:8@4','ufcriptox2026:8@5','ufcriptox2026:9@1','ufcriptox2026:6@2'],['ufcriptox2026:9@3','ufcriptox2026:9','ufcriptox2026:10']]},
   'anuel-karol-link': {nombre: 'uflink2018', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,7],[1,0],[2,3],[4,5],[6,7]]},
   'tekashi-testigo-2020': {nombre: 'uftestigo2018', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,5],[1,0],[2,3],[5,4,6],[7,8]]},
   'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[6,5,7],[0,1],[2,3,4],[8,9,10,11],[12,13]]},
@@ -45,7 +45,7 @@ const guion = {
   audio: `audio/${id}.wav`, musica: texto.serie === 'urban-files' ? null : 'musica/firma-canal.mp3', // Urban Files: solo voz (la musica se pone en la app) orientacion: 'vertical', personaje: {visible: false},
   creado: new Date().toISOString(), estilo: 'gancho', ganchoTexto: texto.ganchoTexto,
   publicacion: {titulo: texto.titulo, descripcion: texto.descripcion}, estado: 'pendiente_revision_del_usuario',
-  escenas: texto.escenas.map((t, i) => ({tipo: TIPOS[i], texto: t, fondo: tema.planos[i].map((p) => (typeof p === 'string' ? p : `${tema.nombre}:${p}`)), ...(texto.en ? {en: texto.en[i]} : {})})), // en: subtitulos traducidos (voz en espanol)
+  escenas: texto.escenas.map((t, i) => ({tipo: TIPOS[i], texto: t, fondo: tema.planos[i].map((p) => (typeof p === 'string' ? p : `${tema.nombre}:${p}`)), ...(texto.en ? {en: texto.en[i]} : {}), ...(texto.serie === 'urban-files' ? {grande: true} : {})})), // en: subtitulos traducidos (voz en espanol)
 };
 fs.mkdirSync('guion/serie', {recursive: true});
 fs.writeFileSync(`guion/serie/${id}.json`, JSON.stringify(guion, null, 2));

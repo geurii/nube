@@ -35,6 +35,33 @@ export const Subtitulos: React.FC<Props> = ({escena}) => {
     let k = -1;
     for (let i = 0; i < en.length; i++) if (t >= inicios[i] && t < (i + 1 < en.length ? inicios[i + 1] : escena.fin)) k = i;
     if (k < 0) return null;
+    // Urban Files: palabra gigante en el centro, de 1 a 3 palabras que cambian al ritmo de la voz
+    if ((escena as {grande?: boolean}).grande) {
+      const fichas: {w: string; m: boolean}[] = [];
+      String(en[k][1]).split(/(\*[^*]+\*)/).filter(Boolean).forEach((x) => { const m = x.startsWith('*'); (m ? x.slice(1, -1) : x).split(/\s+/).filter(Boolean).forEach((w) => fichas.push({w, m})); });
+      const grupos: {w: string; m: boolean}[][] = [];
+      for (const f of fichas) { const g = grupos[grupos.length - 1]; if (!g || g.length >= 3 || (g.length >= 2 && (f.m || g.some((x) => x.m))) || /[.,:?!]$/.test(g[g.length - 1].w)) grupos.push([f]); else g.push(f); }
+      const ini = inicios[k], fin = k + 1 < en.length ? inicios[k + 1] : escena.fin;
+      const j = Math.min(grupos.length - 1, Math.floor(((t - ini) / Math.max(0.1, fin - ini)) * grupos.length));
+      const t0 = ini + ((fin - ini) * j) / grupos.length;
+      const golpe = interpolate(t - t0, [0, 0.08, 0.16], [0.6, 1.12, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+      const est: React.CSSProperties = {position: 'absolute', left: 40, right: 40, top: '72%', transform: `translateY(-50%) scale(${golpe}) rotate(${(j % 2 ? 1 : -1) * 2}deg)`, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 104, lineHeight: 1.02, letterSpacing: 1};
+      const capaG = (borde: boolean) => (
+        <div style={est}>
+          {grupos[j].map((f, i) => (
+            <span key={i} style={{color: borde ? '#000' : f.m ? AMARILLO : BLANCO, WebkitTextStroke: borde ? '14px #000' : undefined, textShadow: borde ? '0 12px 28px rgba(0,0,0,0.8)' : undefined}}>
+              {f.w.toUpperCase()}{i < grupos[j].length - 1 ? ' ' : ''}
+            </span>
+          ))}
+        </div>
+      );
+      return (
+        <AbsoluteFill style={{pointerEvents: 'none'}}>
+          {capaG(true)}
+          {capaG(false)}
+        </AbsoluteFill>
+      );
+    }
     const pop = interpolate(t - inicios[k], [0, 0.12], [0.9, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
     const trozos = String(en[k][1]).split(/(\*[^*]+\*)/).filter(Boolean);
     const estilo: React.CSSProperties = {
