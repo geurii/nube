@@ -279,25 +279,40 @@ const RS = [];
 const ROJA = {mujer: true, cadena: false, flequillo: true, peloMujer: R('#2a0406', '#5a0a0e', '#8e1418', '#c42626', '#e85a4a'), uniforme: R('#08080a', '#141418', '#202028', '#30303a', '#44444e')};
 const chat = (g, t, x, y, w, c, k) => { const v = cl((t - k) / 0.3); if (v <= 0) return; g.rect(x, y, w * v, 34, c, 0.9); g.rect(x + 14, y + 12, (w - 40) * v, 8, [255, 255, 255], 0.8); g.disco(x - 18, y + 17, 12, 12, [200, 200, 210]); };
 // cuerpo entero de ella para tarima: busto + falda de cuero + piernas + botas altas, contraluz
-const cuerpoEntero = (g, t, cx, cy, s, look, luz = [255, 50, 60]) => {
-  const vaiven = Math.sin(t * 2.2) * s * 0.04;
+const cuerpoEntero = (g, t, cx0, cy0, s, look, luz = [255, 50, 60]) => {
+  const P = look.piel ?? PIEL_T;
+  const beat = t * 2 * Math.PI * 1.1, sway = Math.sin(beat) * s * 0.14, bob = Math.abs(Math.sin(beat)) * s * 0.08;
+  const cx = cx0 + sway, cy = cy0 + bob;
   g.luz(cx, cy + s * 1.6, s * 3.2, luz, 0.28);
-  // piernas (detras de la falda), con luz lateral
-  for (const k of [-1, 1]) { const x0 = cx + k * s * 0.24 + (k > 0 ? vaiven : 0), dobla = k < 0 ? s * 0.22 : 0; poli(g, [[x0 - s * 0.24, cy + s * 2.6], [x0 + s * 0.24, cy + s * 2.6], [x0 + s * 0.16 + dobla, cy + s * 3.6], [x0 + s * 0.13, cy + s * 4.4], [x0 - s * 0.13, cy + s * 4.4], [x0 - s * 0.18 + dobla, cy + s * 3.6]], (px, py) => g.tono(look.piel ?? PIEL_T, cl(0.6 - (px - x0) / s * 1.2), px, py));
-    // bota alta de charol con brillo y tacon
-    poli(g, [[x0 - s * 0.19, cy + s * 3.45], [x0 + s * 0.19, cy + s * 3.45], [x0 + s * 0.15, cy + s * 4.5], [x0 + s * 0.3, cy + s * 4.62], [x0 + s * 0.3, cy + s * 4.72], [x0 - s * 0.17, cy + s * 4.72], [x0 - s * 0.16, cy + s * 4.5]], (px, py) => { const l = 0.25 + Math.max(0, 1 - Math.abs(px - x0 + s * 0.06) / (s * 0.05)) * 0.6; return [Math.round(14 + l * 90), Math.round(12 + l * 80), Math.round(16 + l * 90)]; }); g.rect(x0 - s * 0.16, cy + s * 4.6, s * 0.06, s * 0.14, [10, 10, 12]); }
-  g.bola(cx, cy + s * 4.72, s * 0.8, s * 0.1, R('#000000', '#08040a', '#10080e'));
+  g.bola(cx0, cy0 + s * 4.78, s * 0.85, s * 0.1, R('#000000', '#08040a', '#10080e'));
+  // segmento grueso sombreado entre dos puntos (anchos w0 -> w1)
+  const tramo = (x0, y0, x1, y1, w0, w1, color) => { const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L; poli(g, [[x0 + nx * w0 / 2, y0 + ny * w0 / 2], [x1 + nx * w1 / 2, y1 + ny * w1 / 2], [x1 - nx * w1 / 2, y1 - ny * w1 / 2], [x0 - nx * w0 / 2, y0 - ny * w0 / 2]], (px, py) => { const d = ((px - x0) * nx + (py - y0) * ny) / (Math.max(w0, w1) / 2); return color(d); }); };
+  const piel = (d) => P[Math.max(0, Math.min(5, Math.round(3.4 + d * 1.3)))];
+  const charol = (d) => { const l = 0.2 + Math.max(0, 1 - Math.abs(d - 0.45) / 0.18) * 0.7; return [Math.round(14 + l * 90), Math.round(12 + l * 80), Math.round(16 + l * 90)]; };
+  // piernas: cadera -> rodilla -> tobillo; el tobillo queda fijo en el piso y la rodilla dobla al ritmo
+  for (const k of [-1, 1]) {
+    const hx = cx + k * s * 0.24, hy = cy + s * 2.62, ax = cx0 + k * s * 0.3, ay = cy0 + s * 4.5;
+    const dobla = Math.max(0, Math.sin(beat + (k > 0 ? Math.PI : 0))) * s * 0.22;
+    const kx = (hx + ax) / 2 - k * dobla * 0.4 + dobla * 0.3, ky = (hy + ay) / 2 + dobla * 0.2;
+    tramo(hx, hy, kx, ky, s * 0.46, s * 0.3, piel); g.disco(kx, ky, s * 0.15, s * 0.15, P[3]);
+    tramo(kx, ky, ax, ay, s * 0.3, s * 0.2, piel);
+    // bota: cubre la espinilla desde abajo de la rodilla hasta el tobillo, sigue el mismo angulo
+    const bx = kx + (ax - kx) * 0.22, by = ky + (ay - ky) * 0.22;
+    tramo(bx, by, ax, ay, s * 0.34, s * 0.25, charol); g.rect(bx - s * 0.17, by - 3, s * 0.34, 6, [40, 36, 44]);
+    poli(g, [[ax - s * 0.14, ay - s * 0.06], [ax + k * s * 0.32, ay + s * 0.14], [ax + k * s * 0.32, ay + s * 0.24], [ax - s * 0.14, ay + s * 0.24]], charol); g.rect(ax - k * s * 0.12 - s * 0.03, ay + s * 0.1, s * 0.06, s * 0.16, [10, 10, 12]);
+  }
   busto(g, t, cx, cy, s, {...look, sinBrazos: true});
   // falda de cuero con brillo
   for (let y = Math.floor(cy + s * 2.2); y < cy + s * 2.75; y++) { const w = s * (0.7 + (y - cy - s * 2.2) / s * 0.12); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const u = (x - cx) / w, br = Math.exp(-((u + 0.35) ** 2) / 0.02) * 0.5 + Math.exp(-((u - 0.2) ** 2) / 0.05) * 0.15; g.set(x, y, [Math.round(16 + br * 160), Math.round(14 + br * 140), Math.round(18 + br * 150)]); } }
   g.rect(cx - s * 0.72, cy + s * 2.2, s * 1.44, s * 0.06, [50, 40, 44]); g.rect(cx - s * 0.08, cy + s * 2.19, s * 0.16, s * 0.08, ORO[4]);
-  // pose de tarima: mano derecha en la cadera, la izquierda sube el microfono a la boca
-  const P = look.piel ?? PIEL_T, brazo = (pts, w) => { for (let i = 1; i < pts.length; i++) { g.linea(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1], P[0], w + 4); } for (let i = 1; i < pts.length; i++) { g.linea(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1], P[3], w); g.linea(pts[i - 1][0] - w * 0.25, pts[i - 1][1], pts[i][0] - w * 0.25, pts[i][1], P[4], w * 0.3, 0.6); } };
-  brazo([[cx + s * 0.8, cy + s * 0.86], [cx + s * 1.22, cy + s * 1.7], [cx + s * 0.74, cy + s * 2.18]], s * 0.19); g.bola(cx + s * 0.72, cy + s * 2.2, s * 0.11, s * 0.09, P, -0.4, -0.4);
-  const sube = Math.sin(t * 1.5) * s * 0.03, mx = cx - s * 0.42, my = cy + s * 0.5 + sube;
-  brazo([[cx - s * 0.8, cy + s * 0.86], [cx - s * 1.12, cy + s * 1.62], [mx - s * 0.02, my + s * 0.42]], s * 0.18);
+  // brazos: derecho en la cadera, izquierdo sube y baja el microfono al ritmo
+  tramo(cx + s * 0.78, cy + s * 0.86, cx + s * 1.24, cy + s * 1.7, s * 0.3, s * 0.24, piel); g.disco(cx + s * 1.24, cy + s * 1.7, s * 0.12, s * 0.12, P[3]);
+  tramo(cx + s * 1.24, cy + s * 1.7, cx + s * 0.76, cy + s * 2.18, s * 0.24, s * 0.18, piel); g.bola(cx + s * 0.72, cy + s * 2.2, s * 0.12, s * 0.1, P, -0.4, -0.4);
+  const sube = Math.sin(beat * 0.5) * s * 0.1, mx = cx - s * 0.42, my = cy + s * 0.5 + sube, ex = cx - s * 1.14, ey = cy + s * 1.6 + sube * 0.5;
+  tramo(cx - s * 0.78, cy + s * 0.86, ex, ey, s * 0.3, s * 0.24, piel); g.disco(ex, ey, s * 0.12, s * 0.12, P[3]);
+  tramo(ex, ey, mx, my + s * 0.42, s * 0.24, s * 0.18, piel);
   g.rect(mx - s * 0.05, my + s * 0.12, s * 0.1, s * 0.42, [18, 18, 22]); g.disco(mx, my, s * 0.13, s * 0.15, [150, 150, 160]); for (let k = -2; k <= 2; k++) g.linea(mx - s * 0.12, my + k * s * 0.05, mx + s * 0.12, my + k * s * 0.05, [90, 90, 100], 1); g.disco(mx - s * 0.04, my - s * 0.05, s * 0.03, s * 0.03, [230, 230, 240]);
-  g.bola(mx, my + s * 0.42, s * 0.1, s * 0.11, P, 0.4, -0.4); for (let k = 0; k < 3; k++) g.rect(mx - s * 0.08, my + s * (0.36 + k * 0.05), s * 0.16, 2, P[1]);
+  g.bola(mx, my + s * 0.42, s * 0.11, s * 0.12, P, 0.4, -0.4); for (let k = 0; k < 3; k++) g.rect(mx - s * 0.08, my + s * (0.36 + k * 0.05), s * 0.16, 2, P[1]);
   // brillo de contraluz en el pelo
   for (let k = 0; k < 14; k++) { const a = hs(k, 71) * 6.28, x = cx + Math.cos(a) * s * 0.7, y = cy - s * 0.3 + Math.sin(a) * s * 0.7; if (Math.sin(t * 4 + k) > 0.6) { g.linea(x - 5, y, x + 5, y, [255, 230, 220], 2); g.linea(x, y - 5, x, y + 5, [255, 230, 220], 2); } }
 };
