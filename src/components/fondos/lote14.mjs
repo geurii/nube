@@ -278,10 +278,28 @@ L[7] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect
 const RS = [];
 const ROJA = {mujer: true, cadena: false, flequillo: true, peloMujer: R('#2a0406', '#5a0a0e', '#8e1418', '#c42626', '#e85a4a'), uniforme: R('#08080a', '#141418', '#202028', '#30303a', '#44444e')};
 const chat = (g, t, x, y, w, c, k) => { const v = cl((t - k) / 0.3); if (v <= 0) return; g.rect(x, y, w * v, 34, c, 0.9); g.rect(x + 14, y + 12, (w - 40) * v, 8, [255, 255, 255], 0.8); g.disco(x - 18, y + 17, 12, 12, [200, 200, 210]); };
+// cuerpo entero de ella para tarima: busto + falda de cuero + piernas + botas altas, contraluz
+const cuerpoEntero = (g, t, cx, cy, s, look, luz = [255, 50, 60]) => {
+  const vaiven = Math.sin(t * 2.2) * s * 0.04;
+  g.luz(cx, cy + s * 1.6, s * 3.2, luz, 0.28);
+  // piernas (detras de la falda), con luz lateral
+  for (const k of [-1, 1]) { const x0 = cx + k * s * 0.24 + (k > 0 ? vaiven : 0); poli(g, [[x0 - s * 0.24, cy + s * 2.6], [x0 + s * 0.24, cy + s * 2.6], [x0 + s * 0.16, cy + s * 3.6], [x0 + s * 0.13, cy + s * 4.4], [x0 - s * 0.13, cy + s * 4.4], [x0 - s * 0.18, cy + s * 3.6]], (px, py) => g.tono(look.piel ?? PIEL_T, cl(0.6 - (px - x0) / s * 1.2), px, py));
+    // bota alta de charol con brillo y tacon
+    poli(g, [[x0 - s * 0.19, cy + s * 3.45], [x0 + s * 0.19, cy + s * 3.45], [x0 + s * 0.15, cy + s * 4.5], [x0 + s * 0.3, cy + s * 4.62], [x0 + s * 0.3, cy + s * 4.72], [x0 - s * 0.17, cy + s * 4.72], [x0 - s * 0.16, cy + s * 4.5]], (px, py) => { const l = 0.25 + Math.max(0, 1 - Math.abs(px - x0 + s * 0.06) / (s * 0.05)) * 0.6; return [Math.round(14 + l * 90), Math.round(12 + l * 80), Math.round(16 + l * 90)]; }); g.rect(x0 - s * 0.16, cy + s * 4.6, s * 0.06, s * 0.14, [10, 10, 12]); }
+  g.bola(cx, cy + s * 4.72, s * 0.8, s * 0.1, R('#000000', '#08040a', '#10080e'));
+  busto(g, t, cx, cy, s, look);
+  for (const k of [-1, 1]) { poli(g, [[cx + k * s * 0.8, cy + s * 2.25], [cx + k * s * 0.97, cy + s * 2.25], [cx + k * s * 0.95, cy + s * 2.62], [cx + k * s * 0.84, cy + s * 2.62]], (px, py) => g.tono(look.piel ?? PIEL_T, 0.5, px, py)); g.bola(cx + k * s * 0.9, cy + s * 2.7, s * 0.09, s * 0.12, look.piel ?? PIEL_T, -k * 0.5, -0.4); }
+  // falda de cuero con brillo
+  for (let y = Math.floor(cy + s * 2.2); y < cy + s * 2.75; y++) { const w = s * (0.7 + (y - cy - s * 2.2) / s * 0.12); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const u = (x - cx) / w, br = Math.exp(-((u + 0.35) ** 2) / 0.02) * 0.5 + Math.exp(-((u - 0.2) ** 2) / 0.05) * 0.15; g.set(x, y, [Math.round(16 + br * 160), Math.round(14 + br * 140), Math.round(18 + br * 150)]); } }
+  g.rect(cx - s * 0.72, cy + s * 2.2, s * 1.44, s * 0.06, [50, 40, 44]); g.rect(cx - s * 0.08, cy + s * 2.19, s * 0.16, s * 0.08, ORO[4]);
+  // brillo de contraluz en el pelo
+  for (let k = 0; k < 14; k++) { const a = hs(k, 71) * 6.28, x = cx + Math.cos(a) * s * 0.7, y = cy - s * 0.3 + Math.sin(a) * s * 0.7; if (Math.sin(t * 4 + k) > 0.6) { g.linea(x - 5, y, x + 5, y, [255, 230, 220], 2); g.linea(x, y - 5, x, y + 5, [255, 230, 220], 2); } }
+};
+
 // 0 gancho: los dos frente a frente, luz roja, corazon con signo de pregunta
 RS[0] = (g, t) => { escenario(g, t, [255, 40, 40]); const late = 1 + Math.max(0, Math.sin(t * 5)) * 0.08; corazon(g, 270, 230, 64 * late, [220, 30, 40], 0.8); g.luz(270, 230, 160, [255, 60, 60], 0.4); for (const [x, y, w, h] of [[252, 196, 38, 10], [280, 196, 10, 30], [262, 218, 28, 10], [262, 218, 10, 18], [262, 244, 10, 10]]) g.rect(x, y, w, h, [255, 255, 255]); busto(g, t, 150, 480, 150, {...ANUEL, mira: 0.8}); busto(g, t, 395, 490, 140, {...ROJA, mira: -0.8}); };
 // 1 ella sola en tarima con el microfono, pelo rojo
-RS[1] = (g, t) => { escenario(g, t, [255, 70, 90]); g.luz(270, 420, 260, [255, 120, 120], 0.35); busto(g, t, 270, 450, 175, {...ROJA, mira: Math.sin(t * 0.8) * 0.4}); microfono(g, t, 270, 700, 150); };
+RS[1] = (g, t) => { escenario(g, t, [255, 70, 90]); g.rect(0, 860, W, 100, [24, 14, 30]); for (let x = 0; x < W; x += 40) g.rect(x, 860, 38, 4, [80, 40, 90]); for (let i = 0; i < 30; i++) { const x = hs(i, 81) * W, y = 870 + hs(i, 82) * 80; g.disco(x, y, 3, 3, [255, 255, 255], 0.3 + 0.5 * (Math.sin(t * 5 + i) > 0)); } cuerpoEntero(g, t, 270, 250, 100, {...ROJA, mira: Math.sin(t * 0.8) * 0.4}); microfono(g, t, 420, 560, 110); };
 // 2 el estreno: pantalla gigante con los dos y barra de reproduccion
 RS[2] = (g, t) => { g.degradado(0, H, R('#040304', '#0c080a', '#160c10', '#0c080a')); g.rect(40, 250, 460, 470, [20, 18, 22]); g.rect(54, 264, 432, 442, [40, 8, 12]); g.luz(270, 480, 260, [255, 40, 40], 0.3); busto(g, t, 180, 500, 110, {...ANUEL, mira: 0.7}); busto(g, t, 365, 505, 105, {...ROJA, mira: -0.7}); g.rect(54, 680, 432, 26, [10, 10, 12]); g.rect(70, 690, 400 * cl(t / 4), 6, [230, 30, 40]); poli(g, [[250, 440], [250, 520], [310, 480]], [255, 255, 255]); for (let k = 0; k < 6; k++) g.rect(40 + k * 80, 740, 60, 8, [255, 220, 120], 0.3 + 0.7 * (Math.sin(t * 4 + k) > 0)); };
 // 3 la historia en el telefono: barras de progreso, etiqueta y el que habla
