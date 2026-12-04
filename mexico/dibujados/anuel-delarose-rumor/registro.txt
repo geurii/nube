@@ -1,0 +1,60 @@
+  escena 1/5 (edge)... 14.5 s, 37 palabras
+  escena 2/5 (edge)... 13.6 s, 28 palabras
+  escena 3/5 (edge)... 8.5 s, 20 palabras
+  escena 4/5 (edge)... 12.0 s, 25 palabras
+  escena 5/5 (edge)... 9.3 s, 15 palabras
+
+Audio: public/audio/lqns-anuel-delarose-rumor.wav (60.2 s)
+Tiempos: guion/palabras.json (125 palabras alineadas)
+Aviso: es un Short y la narración dura 60.2 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.2 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Anuel and De La Rose: chemistry or something more?" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.8 s  (3649 frames a 60 fps)
+Escenas:
+    0.0s →  14.2s    0%  hook       2 fondos               ¿Sabías que Anuel y De La Rose se llevan nueve a…
+   14.2s →  28.2s   23%  historia   2 fondos               Ella es la del pelo rojo, de Puerto Rico: veinti…
+   28.2s →  37.2s   46%  historia   2 fondos               El video se llama Sexo Nama, parte de Real Hasta…
+   37.2s →  50.0s   61%  revelacion 2 fondos               Después de Karol G y de Yailin, los fans ya esco…
+   50.0s →  60.8s   82%  veredicto  2 fondos               Tú, ¿qué crees? Comenta. Comparte este video con…
+
+Avisos:
+  ⚠ No encontré la música public/musica/youtube.mp3. El video se renderiza SIN música. Pon una pista libre de derechos en public/musica/youtube.mp3.
+  ⚠ El hook termina en 13.5 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 61% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-anuel-delarose-rumor.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-anuel-delarose-rumor.mp4
+  compresión 1196 kbps → 9.19 MB
+  ✔ out/serie/lqns-anuel-delarose-rumor-subida.mp4 (9.19 MB)
+
+Lote terminado.
