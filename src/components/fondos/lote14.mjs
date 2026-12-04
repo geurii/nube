@@ -85,7 +85,7 @@ const ficha = (g, t, k) => {
 
 
 // ---------------------------------------------------------------- personaje detallado (trapero generico, no es retrato de nadie)
-const PIEL_T = R('#2a160c', '#4e2a16', '#7a4426', '#a5643a', '#c88a58', '#e0ac7c');
+const PIEL_T = R('#3a2216', '#6a4430', '#9a6a4c', '#c4906a', '#e0b08a', '#f4d0ac'); // piel clara
 const PELO = R('#050405', '#0e0b0c', '#1c1618', '#2e2628');
 const HOODIE = R('#060608', '#101014', '#1c1c22', '#2a2a32', '#3a3a44');
 const TATU = [34, 40, 60];
