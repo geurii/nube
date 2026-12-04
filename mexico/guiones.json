@@ -1,292 +1,418 @@
 {
-  "serie": "mexico15",
-  "creado": "2026-11-29",
-  "voz": "es-MX-JorgeNeural",
-  "tono": -6,
-  "faceless": true,
-  "temas": [
-    {
-      "slug": "paricutin-volcan-maizal",
-      "titulo": "El volcán que nació en un campo de maíz",
-      "descripcion": "En 1943, en Michoacán, la tierra se abrió en un sembradío y nació el Paricutín. #Paricutin #Michoacan #Volcanes #HistoriaDeMexico #LoQueNoSabias",
-      "fuentes": [
-        "https://www.britannica.com/place/Paricutin",
-        "https://naturalhistory.si.edu/node/9458"
-      ],
-      "escenas": [
-        "¿Sabías que en 1943 el suelo de un maizal se abrió rugiendo? Quienes estaban allí no imaginaban lo que venía subiendo.",
-        "Era el veinte de febrero, en una parcela normal. De la grieta salieron humo, ceniza y piedras ardientes. Donde había surcos, empezó a levantarse un montículo.",
-        "Y no se detuvo. En su primer año ya superaba los trescientos metros. La ceniza cubrió los campos y miles de vidas cambiaron para siempre.",
-        "La lava avanzó hasta tragarse pueblos enteros. En uno, casi todo desapareció bajo la roca negra. Pero las torres de una iglesia quedaron asomadas, y todavía se pueden visitar.",
-        "El volcán se apagó en 1952. La ciencia pudo seguir la vida completa de un volcán nuevo. ¿Te imaginas verlo nacer en tu terreno? Comparte este video con alguien de México, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿QUÉ SALIÓ\nDEL SUELO?",
-      "ganchoVisual": "Un maizal en calma. Una grieta roja lo parte en dos, la imagen tiembla y sale humo hacia la cámara."
-    },
-    {
-      "slug": "naica-cueva-cristales",
-      "titulo": "La cueva de cristales gigantes bajo Chihuahua",
-      "descripcion": "Bajo una mina de Naica hay una cueva con cristales de yeso del tamaño de un autobús. #Naica #Chihuahua #CuevaDeLosCristales #Geologia #LoQueNoSabias",
-      "fuentes": [
-        "https://www.smithsonianmag.com/science-nature/crystal-moonbeams-61506257/",
-        "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals"
-      ],
-      "escenas": [
-        "¿Sabías que bajo México una cámara a más de 45 grados puede matarte? Y está llena de gigantes blancos.",
-        "En el año 2000, unos mineros que abrían un túnel entraron en una cámara imposible. Enormes columnas blancas la cruzaban. Parecían hielo, pero eran de yeso.",
-        "El problema es que aquel lugar podía matarte. El aire pasaba de los cuarenta y cinco grados, con humedad casi total. Sin trajes especiales, se aguantaba muy poco.",
-        "El secreto estaba en el agua. Durante muchísimo tiempo, la cueva estuvo inundada con agua caliente, llena de minerales y muy estable. Así los cristales crecieron lentísimo, hasta volverse gigantes.",
-        "La cueva estaba seca porque la mina bombeaba el agua. Cuando el bombeo paró, volvió a inundarse. ¿Habrías entrado a verlos? Comparte este video con alguien que ame los misterios, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "NO ENTRES\nAHÍ ABAJO",
-      "ganchoVisual": "Oscuridad total. Una linterna se enciende y descubre un cristal enorme sobre una silueta diminuta. El borde de la imagen se pone rojo."
-    },
-    {
-      "slug": "chicxulub-meteorito-yucatan",
-      "titulo": "El golpe en Yucatán que cambió la historia de la Tierra",
-      "descripcion": "Hace unos 66 millones de años un asteroide cayó donde hoy está Yucatán. Su cráter está oculto. #Chicxulub #Yucatan #Dinosaurios #Cenotes #LoQueNoSabias",
-      "fuentes": [
-        "https://www.nature.com/articles/376415a0"
-      ],
-      "escenas": [
-        "¿Sabías que bajo Yucatán hay una cicatriz de 180 kilómetros? Quedó del día en que todo cambió.",
-        "Hace unos sesenta y seis millones de años, una roca espacial de cerca de diez kilómetros chocó allí. El golpe lanzó polvo al cielo y alteró el clima del planeta.",
-        "La ciencia relaciona aquel impacto con la extinción de los dinosaurios que no eran aves. Pero faltaba una pista enorme: nadie sabía dónde estaba la cicatriz.",
-        "Una clave apareció buscando petróleo. En 1978, especialistas que trabajaban para Pemex revisaron mediciones tomadas desde el aire y notaron una estructura circular. Luego otros estudios confirmaron un cráter de impacto.",
-        "En la superficie, muchos cenotes dibujan un arco alrededor de esa zona. Son una huella de aquel desastre. ¿Ya habías nadado en un cenote? Comparte este video con alguien que ame los dinosaurios, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿QUÉ CAYÓ\nEN YUCATÁN?",
-      "ganchoVisual": "Una bola de fuego llena el cielo y va directo hacia el mapa de Yucatán. Destello blanco y aparece un círculo rojo gigante."
-    },
-    {
-      "slug": "teotihuacan-mercurio-piramide",
-      "titulo": "Encontraron mercurio líquido bajo una pirámide",
-      "descripcion": "En Teotihuacán, al final de un túnel sellado, arqueólogos reportaron mercurio líquido. Su función sigue en debate. #Teotihuacan #Arqueologia #Piramides #MexicoAntiguo #LoQueNoSabias",
-      "fuentes": [
-        "https://archaeology.org/news/2015/04/27/150427-mexico-teotihuacan-mercury/",
-        "https://hyperallergic.com/archaeologist-finds-liquid-mercury-at-ancient-mesoamerican-site"
-      ],
-      "escenas": [
-        "¿Sabías que tras 1800 años sellado, un veneno brillaba bajo una pirámide? Quienes abrieron el camino no esperaban encontrarlo.",
-        "El túnel corre bajo la Pirámide de la Serpiente Emplumada y llevaba cerca de mil ochocientos años sellado. Los arqueólogos avanzaron poco a poco, sacando tierra y piedras.",
-        "En el camino encontraron miles de objetos colocados a propósito. Y al fondo apareció algo inesperado: un metal plateado que se mueve como si fuera agua.",
-        "Una explicación posible es que representara un río o un lago del inframundo. A la luz del fuego, su brillo habría parecido mágico. Pero es una interpretación: nadie dejó escrito para qué servía.",
-        "También se habló de una tumba real escondida. Al terminar los trabajos reportados, no había aparecido. El misterio del mercurio sigue abierto. ¿Qué crees que significaba? Comparte este video con alguien curioso, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "ALGO BRILLA\nABAJO",
-      "ganchoVisual": "Túnel negro. Una antorcha avanza y, al fondo, un charco plateado se mueve y refleja la luz."
-    },
-    {
-      "slug": "cabezas-olmecas-gigantes",
-      "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
-      "descripcion": "Los olmecas tallaron cabezas colosales de basalto y las llevaron lejos de las montañas. #Olmecas #CabezasColosales #Veracruz #Arqueologia #LoQueNoSabias",
-      "fuentes": [
-        "https://www.worldhistory.org/article/672/olmec-colossal-stone-heads/",
-        "https://www.discovermagazine.com/the-3-400-year-old-olmec-colossal-heads-origins-44082"
-      ],
-      "escenas": [
-        "¿Sabías que en la selva aparecieron rostros de piedra de más de 6 toneladas? Nadie sabe exactamente cómo llegaron.",
-        "Se conocen alrededor de diecisiete cabezas colosales. Cada rostro es diferente y lleva un tocado parecido a un casco. Muchos especialistas creen que representan a gobernantes.",
-        "Son de basalto, una roca volcánica muy dura, sobre todo de la sierra de Los Tuxtlas. Según los estudios, algunas viajaron más de cien kilómetros hasta su destino.",
-        "Y no tenían bueyes ni caballos para tirar de la carga. Una idea es que usaron balsas por los ríos y, en tierra, la fuerza de muchísimas personas, quizá con troncos.",
-        "Todavía no se sabe exactamente cómo lo lograron. Pero demuestran una organización impresionante. ¿Cómo habrías movido tú una de esas cabezas? Comparte este video con alguien de Veracruz, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿QUIÉN LAS\nMOVIÓ?",
-      "ganchoVisual": "Selva con niebla. Entre las hojas aparecen dos ojos de piedra; la cámara se aleja y se descubre la cabeza gigante junto a una persona."
-    },
-    {
-      "slug": "robo-museo-antropologia-1985",
-      "titulo": "El robo de Navidad al museo más famoso de México",
-      "descripcion": "En la Navidad de 1985 desaparecieron más de cien piezas del Museo Nacional de Antropología. #MuseoDeAntropologia #CDMX #RoboDelSiglo #HistoriaDeMexico #LoQueNoSabias",
-      "fuentes": [
-        "https://www.nmas.com.mx/cultura/robo-museo-nacional-de-antropologia-1985-historia-ladrones-navidad-piezas-arqueologicas/",
-        "https://www.lanacion.com.ar/lifestyle/el-robo-del-siglo-en-mexico-como-dos-estudiantes-hurtaron-124-piezas-del-museo-nacional-de-nid25092024/"
-      ],
-      "escenas": [
-        "¿Sabías que en la Navidad de 1985 vaciaron vitrinas con más de 100 tesoros? Fue en el Museo Nacional de Antropología. Y nadie dio la alarma a tiempo.",
-        "Pasó en la madrugada del veinticinco de diciembre. Mientras el país celebraba, alguien abría vitrina tras vitrina. Piezas mayas, mexicas y de Oaxaca. Una tras otra.",
-        "Al amanecer, solo quedaban huecos. México quedó en shock. ¿Una banda internacional? ¿Un millonario que pagó por encargo? Nadie lo sabía. Las piezas se habían esfumado.",
-        "Pasó un año. Luego otro. Y otro. Hasta que en junio de 1989 llegó el anuncio que parecía imposible: las autoridades habían recuperado las piezas. Los tesoros no estaban perdidos.",
-        "Hoy muchas de esas piezas son la memoria de todo un país. ¿Ya conocías este robo? Comparte este video con alguien que ame los museos, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "ABRIERON LAS\nVITRINAS DE NOCHE",
-      "ganchoVisual": "Sala a oscuras con vitrinas. El haz de una linterna recorre una, luego otra: están vacías. Golpe seco y fecha 25 de diciembre."
-    },
-    {
-      "slug": "guerra-de-los-pasteles",
-      "titulo": "La guerra que México recuerda por unos pasteles",
-      "descripcion": "En 1838 Francia bloqueó Veracruz. Entre sus reclamos estaba el de un pastelero. #GuerraDeLosPasteles #Veracruz #HistoriaDeMexico #SigloXIX #LoQueNoSabias",
-      "fuentes": [
-        "https://www.inehrm.gob.mx/work/models/inehrm/Resource/4875/Guerra_de_Pasteles1.pdf",
-        "https://en.wikipedia.org/wiki/Pastry_War"
-      ],
-      "escenas": [
-        "¿Sabías que en 1838 una pastelería destrozada terminó en cañonazos contra México? No es broma.",
-        "Todo empezó con disturbios. Un pastelero francés dijo que le destrozaron su negocio. Exigió que le pagaran. Pero no era el único francés con una queja. Y venía algo peor.",
-        "Francia juntó las quejas y puso una cifra brutal: seiscientos mil pesos. También quería ventajas para su comercio. Dio un plazo. El plazo se acabó. México dijo que no.",
-        "La respuesta llegó por mar. Barcos de guerra franceses bloquearon el puerto de Veracruz, por donde entraban mercancías y dinero. Después tronaron los cañones. Lo que empezó con pasteles terminó en combates.",
-        "En 1839 hubo acuerdo, y México se comprometió a pagar. Por eso se llama la Guerra de los Pasteles. ¿Te lo contaron así en la escuela? Comparte este video con alguien que ame la historia, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿UNA GUERRA\nPOR PASTELES?",
-      "ganchoVisual": "Un cañón apunta a la cámara y dispara. Entre el humo cae un pastel sobre una mesa."
-    },
-    {
-      "slug": "piedra-del-sol-enterrada",
-      "titulo": "La Piedra del Sol estuvo siglos bajo tierra",
-      "descripcion": "En 1790, unas obras en el centro de la Ciudad de México sacaron a la luz un gigante de piedra. #PiedraDelSol #Mexicas #CDMX #Arqueologia #LoQueNoSabias",
-      "fuentes": [
-        "https://en.wikipedia.org/wiki/Aztec_sun_stone",
-        "https://www.getty.edu/research/exhibitions_events/exhibitions/obsidian_mirror/aztec_calendar_stone.html"
-      ],
-      "escenas": [
-        "¿Sabías que en 1790 un rostro de 24 toneladas apareció bajo una plaza? Llevaba siglos mirando desde abajo.",
-        "Unos obreros solo hacían reparaciones. De pronto, la tierra mostró algo imposible: un disco gigante lleno de figuras. En el centro había una cara. Y tenía la lengua afuera.",
-        "¿Quién la dejó ahí? La tallaron los mexicas. Cuando cayó su capital, su mundo fue destruido y enterrado. Encima levantaron otra ciudad. Y la gente caminó sobre ella sin saberlo.",
-        "Todos la llaman Calendario Azteca, porque tiene los signos de los días. Pero aquí viene el giro: no era un calendario para consultar. Los especialistas todavía estudian cómo se usaba exactamente.",
-        "Hoy está en el Museo Nacional de Antropología. ¿Qué más seguirá enterrado bajo esas calles? Comparte este video con alguien de México, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿QUIÉN MIRA\nDESDE ABAJO?",
-      "ganchoVisual": "Un pico golpea el suelo. La tierra se desprende y aparece el rostro central de la piedra, iluminado desde abajo."
-    },
-    {
-      "slug": "coyolxauhqui-electricistas",
-      "titulo": "Excavaban cables y apareció una diosa de piedra",
-      "descripcion": "En 1978, trabajadores de la compañía de luz hallaron el monolito de Coyolxauhqui y cambió la arqueología del centro. #Coyolxauhqui #TemploMayor #CDMX #Mexicas #LoQueNoSabias",
-      "fuentes": [
-        "https://inah.gob.mx/images/boletines/2024/84/Boletin%2084.pdf"
-      ],
-      "escenas": [
-        "¿Sabías que en 1978 unos obreros hallaron un cuerpo despedazado bajo la calle? No sangraba: era de piedra.",
-        "Eran trabajadores de la compañía de luz. Excavaban el veintiuno de febrero, sin buscar nada. De pronto, algo muy duro les cerró el paso. Era enorme. Y tenía figuras talladas.",
-        "Quitaron la tierra poco a poco. Aparecieron brazos, piernas y una cabeza, todo separado. Era un disco de más de tres metros. ¿Quién era ella?",
-        "Era Coyolxauhqui, diosa mexica relacionada con la Luna. La escultura estaba al pie del gran templo de su capital. Había pasado siglos escondida, justo debajo de la ciudad moderna.",
-        "Ese golpe de pala impulsó el Proyecto Templo Mayor, que sacó a la luz la antigua capital. ¿Qué habrá bajo tu calle? Comparte este video con alguien curioso, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "APARECIÓ UN\nCUERPO",
-      "ganchoVisual": "Noche, calle abierta y una lámpara de obrero. La luz muestra primero una mano tallada, luego un pie. Después se revela que todo es piedra."
-    },
-    {
-      "slug": "tumba-escondida-palenque",
-      "titulo": "La tumba escondida dentro de una pirámide maya",
-      "descripcion": "En Palenque, una losa en el piso llevaba a una escalera rellena de escombros y a una tumba real. #Palenque #Chiapas #Mayas #Arqueologia #LoQueNoSabias",
-      "fuentes": [
-        "https://inah.gob.mx/images/boletines/2023/372/Boletin%20372.pdf",
-        "https://www.24horas.cl/internacional/noticias-bbc/pakal-como-fue-el-fascinante-hallazgo-de-la-tumba-del-rey-de-los-mayas"
-      ],
-      "escenas": [
-        "¿Sabías que en 1952 una losa escondía una tumba sellada? Alguien tuvo que levantarla.",
-        "Estaba en Palenque, Chiapas, arriba de una pirámide. Un arqueólogo vio algo raro: una losa del piso tenía agujeros tapados. La levantó. Y debajo apareció una escalera que bajaba a la oscuridad.",
-        "Pero había una trampa de paciencia: la escalera estaba rellena de piedras y escombros. Alguien quiso cerrar el paso. Sacarlo todo tomó años de trabajo, sin saber qué esperaba al fondo.",
-        "En 1952 por fin entraron. Allí había un enorme sarcófago con una lápida tallada. Dentro descansaba un poderoso gobernante maya, cubierto con adornos de jade. Nadie lo había tocado.",
-        "Llevaba más de mil doscientos años allí, bajo los pies de todos. ¿Te habrías atrevido a bajar primero? Comparte este video con alguien que ame a los mayas, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "NO LEVANTES\nESA LOSA",
-      "ganchoVisual": "Primer plano de una losa con agujeros. Se levanta sola unos centímetros, sale polvo y debajo se ven escalones que se pierden en negro."
-    },
-    {
-      "slug": "cueva-inundada-tulum",
-      "titulo": "El laberinto inundado bajo la selva de Tulum",
-      "descripcion": "En 2018, buzos comprobaron que dos cuevas inundadas cerca de Tulum eran una sola, de 347 kilómetros. #Tulum #Cenotes #SacActun #Exploracion #LoQueNoSabias",
-      "fuentes": [
-        "https://www.nationalgeographic.com/science/article/largest-underwater-cave-system-in-the-world-discovered-in-mexico-spd",
-        "https://www.livescience.com/61464-longest-underwater-cave.html"
-      ],
-      "escenas": [
-        "¿Sabías que bajo la selva de Tulum hay 347 kilómetros de cuevas inundadas? Totalmente a oscuras. Y hay gente que entra.",
-        "La entrada parece un paraíso: un cenote de agua tranquila. Pero debajo se abren pasillos de roca, negros como la noche. Ahí llevas tu propio aire y tu propia luz. Y si algo falla...",
-        "...no puedes subir a respirar. Arriba solo hay roca. Por eso los buzos siguen una cuerda delgada. Esa cuerda es el único camino de regreso. Aun así, unos exploradores no dejaron de buscar.",
-        "En enero de 2018 lo lograron. Dos sistemas de cuevas que parecían separados estaban conectados. Juntos sumaban 347 kilómetros. En ese momento, era la cueva inundada más larga conocida.",
-        "Y allá abajo hay restos antiguos que todavía se estudian. ¿Te atreverías a bucear ahí? Comparte este video con alguien que ame los cenotes, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "AQUÍ NO PUEDES\nSUBIR A RESPIRAR",
-      "ganchoVisual": "Un buzo baja por un cenote azul. La luz de arriba se apaga, queda solo su linterna y la cuerda guía se pierde en un túnel negro."
-    },
-    {
-      "slug": "escuadron-201",
-      "titulo": "Los mexicanos que combatieron en la Segunda Guerra Mundial",
-      "descripcion": "En 1945, el Escuadrón 201 de México voló misiones de combate en el Pacífico. #Escuadron201 #AguilasAztecas #SegundaGuerraMundial #HistoriaDeMexico #LoQueNoSabias",
-      "fuentes": [
-        "https://www.nationalww2museum.org/war/articles/aztec-eagles-mexican-air-force",
-        "https://www.af.mil/News/Article-Display/Article/117449/museum-remembers-aztec-eagles"
-      ],
-      "escenas": [
-        "¿Sabías que en 1945 unos pilotos mexicanos volaron hacia el fuego enemigo? Muy lejos de casa, no todos regresaron.",
-        "Eran parte del Escuadrón 201, conocido como las Águilas Aztecas. Lo formaban cerca de trescientas personas, entre pilotos y personal de tierra. Antes de combatir, se entrenaron en Estados Unidos.",
-        "Después cruzaron el océano Pacífico y llegaron a Filipinas. Detrás de cada vuelo había mecánicos, armeros, médicos y radioperadores. Un error pequeño podía costar la vida.",
-        "Desde allí, sus aviones atacaron posiciones japonesas y apoyaron a tropas en tierra. También volaron misiones largas hacia la isla de Formosa, hoy Taiwán, sobre enormes distancias de mar, donde quedarse sin combustible era un peligro real.",
-        "Varios pilotos mexicanos perdieron la vida. Los demás regresaron y fueron recibidos como héroes. ¿Conocías esta parte de la historia? Comparte este video con alguien orgulloso de México, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "NO TODOS\nREGRESARON",
-      "ganchoVisual": "Cabina vista desde atrás: un avión de 1945 entra en una nube oscura, destellos a su alrededor, y aparece la bandera de México pintada."
-    },
-    {
-      "slug": "cdmx-se-hunde",
-      "titulo": "La Ciudad de México se está hundiendo",
-      "descripcion": "Mediciones desde satélite muestran zonas de la Ciudad de México que bajan cada mes. #CDMX #Hundimiento #Acuifero #Ciencia #LoQueNoSabias",
-      "fuentes": [
-        "https://www.opb.org/article/2026/05/01/mexico-city-is-sinking-so-quickly-it-can-be-seen-from-space/",
-        "https://www.sciencealert.com/nasa-satellite-reveals-just-how-fast-mexico-city-is-sinking"
-      ],
-      "escenas": [
-        "¿Sabías que partes de la Ciudad de México se hunden 2 centímetros al mes? Tal vez estás parado en una.",
-        "No es un rumor: se midió desde el espacio. En 2026 se difundieron datos de un satélite en el que participa la NASA. Entre las zonas que bajan salieron el aeropuerto y el Ángel.",
-        "¿Por qué pasa? Debajo había lagos. La ciudad creció sobre un suelo blando, lleno de agua. Imagina una esponja gigante. Ahora sácale el agua.",
-        "Eso está pasando. Durante décadas se ha bombeado agua para millones de personas, y la arcilla se compacta. En algunas zonas, en menos de un siglo, el suelo bajó más de doce metros.",
-        "La ciudad no desaparecerá de golpe, pero se dañan calles, edificios y tuberías. ¿Has visto un edificio inclinado allí? Comparte este video con alguien que viva en la capital, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "LA CIUDAD SE\nESTÁ HUNDIENDO",
-      "ganchoVisual": "Una calle se agrieta bajo los pies y una regla marca cómo baja el suelo. Silueta de la ciudad inclinándose."
-    },
-    {
-      "slug": "bebes-del-milagro-1985",
-      "titulo": "Los recién nacidos que resistieron bajo los escombros",
-      "descripcion": "Tras el sismo de 1985, rescatistas sacaron con vida a recién nacidos de hospitales derrumbados. #Sismo1985 #CDMX #Rescatistas #HistoriaDeMexico #LoQueNoSabias",
-      "fuentes": [
-        "https://www.jornada.com.mx/2003/09/19/046n1cap.php?printver=1",
-        "https://www.nmas.com.mx/ciudad-de-mexico/sara-bebe-milagro-de-1985-se-reune-con-rescatista-que-la-salvo-en-hospital-juarez/"
-      ],
-      "escenas": [
-        "¿Sabías que en 1985, días después del derrumbe, alguien todavía lloraba bajo los escombros?",
-        "El diecinueve de septiembre por la mañana, un terremoto sacudió con enorme fuerza la Ciudad de México. Entre los edificios caídos había partes de hospitales muy importantes.",
-        "Familias, trabajadores y voluntarios movieron escombros, a veces con las manos. Pedían silencio para escuchar cualquier señal. Cada hora hacía más pequeña la esperanza.",
-        "Entonces ocurrió algo que conmovió al país. En los días siguientes, encontraron recién nacidos con vida bajo las ruinas. Algunos resistieron cerca de una semana. Los llamaron los niños del milagro.",
-        "Los relatos no coinciden en cuántos fueron, pero sus rescates son un símbolo de resistencia y ayuda. ¿Conocías esta historia? Comparte este video con alguien que siempre ayuda a los demás, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "ALGUIEN LLORA\nABAJO",
-      "ganchoVisual": "Polvo y escombros, todo en silencio. Una mano pide callar. Aparece una onda de sonido débil y un rayo de luz entre las piedras. Sin imágenes de heridos."
-    },
-    {
-      "slug": "mariposas-monarca-1975",
-      "titulo": "El refugio de las monarcas que la ciencia buscaba",
-      "descripcion": "En 1975 los investigadores localizaron los refugios de invierno de la mariposa monarca en las montañas de México. #MariposaMonarca #Michoacan #Naturaleza #Migracion #LoQueNoSabias",
-      "fuentes": [
-        "https://journeynorth.org/jnorth/tm/monarch/DiscoveryTale.html",
-        "https://images.peabody.yale.edu/lepsoc/jls/1970s/1976/1976-30(3)153-Urquhart.pdf"
-      ],
-      "escenas": [
-        "¿Sabías que antes de 1975 millones de viajeras desaparecían para la ciencia? Cada invierno, simplemente se esfumaban.",
-        "Eran mariposas monarca. Salían de Estados Unidos y Canadá rumbo al sur. Para atraparlas en el mapa, voluntarios les pegaron etiquetas diminutas en las alas. Pasaron años. El escondite no aparecía.",
-        "Hasta enero de 1975. Dos colaboradores subieron a un bosque de Michoacán. Los árboles parecían cubiertos de hojas naranjas. Pero no eran hojas. ¡Eran mariposas apretadas, por todas partes!",
-        "Pero hay un giro: la gente de la región ya las conocía. Lo que la ciencia no sabía era que venían del norte. Algunas cruzan más de cuatro mil kilómetros hacia un bosque que nunca han visto.",
-        "En 1976 el mundo conoció el secreto. Hoy esos bosques necesitan protección. ¿Ya las has visto en persona? Comparte este video con alguien que merezca verlas, sígueme."
-      ],
-      "estilo": "gancho",
-      "ganchoTexto": "¿A DÓNDE\nDESAPARECÍAN?",
-      "ganchoVisual": "Un bosque oscuro con troncos cubiertos de algo que parece hojas secas. De golpe, todo abre las alas y vuela hacia la cámara."
-    }
-  ]
+ "serie": "mexico15",
+ "creado": "2026-11-29",
+ "voz": "es-MX-JorgeNeural",
+ "tono": -6,
+ "faceless": true,
+ "temas": [
+  {
+   "slug": "paricutin-volcan-maizal",
+   "titulo": "El volcán que nació en un campo de maíz",
+   "descripcion": "En 1943, en Michoacán, la tierra se abrió en un sembradío y nació el Paricutín. #Paricutin #Michoacan #Volcanes #HistoriaDeMexico #LoQueNoSabias",
+   "fuentes": [
+    "https://www.britannica.com/place/Paricutin",
+    "https://naturalhistory.si.edu/node/9458"
+   ],
+   "escenas": [
+    "¿Sabías que en 1943 el suelo de un maizal se abrió rugiendo? Quienes estaban allí no imaginaban lo que venía subiendo.",
+    "Era el veinte de febrero, en una parcela normal. De la grieta salieron humo, ceniza y piedras ardientes. Donde había surcos, empezó a levantarse un montículo.",
+    "Y no se detuvo. En su primer año ya superaba los trescientos metros. La ceniza cubrió los campos y miles de vidas cambiaron para siempre.",
+    "La lava avanzó hasta tragarse pueblos enteros. En uno, casi todo desapareció bajo la roca negra. Pero las torres de una iglesia quedaron asomadas, y todavía se pueden visitar.",
+    "El volcán se apagó en 1952. La ciencia pudo seguir la vida completa de un volcán nuevo. ¿Te imaginas verlo nacer en tu terreno? Comparte este video con alguien de México, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿QUÉ SALIÓ\nDEL SUELO?",
+   "ganchoVisual": "Un maizal en calma. Una grieta roja lo parte en dos, la imagen tiembla y sale humo hacia la cámara."
+  },
+  {
+   "slug": "naica-cueva-cristales",
+   "titulo": "La cueva de cristales gigantes bajo Chihuahua",
+   "descripcion": "Bajo una mina de Naica hay una cueva con cristales de yeso del tamaño de un autobús. #Naica #Chihuahua #CuevaDeLosCristales #Geologia #LoQueNoSabias",
+   "fuentes": [
+    "https://www.smithsonianmag.com/science-nature/crystal-moonbeams-61506257/",
+    "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals"
+   ],
+   "escenas": [
+    "¿Sabías que bajo México una cámara a más de 45 grados puede matarte? Y está llena de gigantes blancos.",
+    "En el año 2000, unos mineros que abrían un túnel entraron en una cámara imposible. Enormes columnas blancas la cruzaban. Parecían hielo, pero eran de yeso.",
+    "El problema es que aquel lugar podía matarte. El aire pasaba de los cuarenta y cinco grados, con humedad casi total. Sin trajes especiales, se aguantaba muy poco.",
+    "El secreto estaba en el agua. Durante muchísimo tiempo, la cueva estuvo inundada con agua caliente, llena de minerales y muy estable. Así los cristales crecieron lentísimo, hasta volverse gigantes.",
+    "La cueva estaba seca porque la mina bombeaba el agua. Cuando el bombeo paró, volvió a inundarse. ¿Habrías entrado a verlos? Comparte este video con alguien que ame los misterios, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "NO ENTRES\nAHÍ ABAJO",
+   "ganchoVisual": "Oscuridad total. Una linterna se enciende y descubre un cristal enorme sobre una silueta diminuta. El borde de la imagen se pone rojo."
+  },
+  {
+   "slug": "chicxulub-meteorito-yucatan",
+   "titulo": "El golpe en Yucatán que cambió la historia de la Tierra",
+   "descripcion": "Hace unos 66 millones de años un asteroide cayó donde hoy está Yucatán. Su cráter está oculto. #Chicxulub #Yucatan #Dinosaurios #Cenotes #LoQueNoSabias",
+   "fuentes": [
+    "https://www.nature.com/articles/376415a0"
+   ],
+   "escenas": [
+    "¿Sabías que bajo Yucatán hay una cicatriz de 180 kilómetros? Quedó del día en que todo cambió.",
+    "Hace unos sesenta y seis millones de años, una roca espacial de cerca de diez kilómetros chocó allí. El golpe lanzó polvo al cielo y alteró el clima del planeta.",
+    "La ciencia relaciona aquel impacto con la extinción de los dinosaurios que no eran aves. Pero faltaba una pista enorme: nadie sabía dónde estaba la cicatriz.",
+    "Una clave apareció buscando petróleo. En 1978, especialistas que trabajaban para Pemex revisaron mediciones tomadas desde el aire y notaron una estructura circular. Luego otros estudios confirmaron un cráter de impacto.",
+    "En la superficie, muchos cenotes dibujan un arco alrededor de esa zona. Son una huella de aquel desastre. ¿Ya habías nadado en un cenote? Comparte este video con alguien que ame los dinosaurios, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿QUÉ CAYÓ\nEN YUCATÁN?",
+   "ganchoVisual": "Una bola de fuego llena el cielo y va directo hacia el mapa de Yucatán. Destello blanco y aparece un círculo rojo gigante."
+  },
+  {
+   "slug": "teotihuacan-mercurio-piramide",
+   "titulo": "Encontraron mercurio líquido bajo una pirámide",
+   "descripcion": "En Teotihuacán, al final de un túnel sellado, arqueólogos reportaron mercurio líquido. Su función sigue en debate. #Teotihuacan #Arqueologia #Piramides #MexicoAntiguo #LoQueNoSabias",
+   "fuentes": [
+    "https://archaeology.org/news/2015/04/27/150427-mexico-teotihuacan-mercury/",
+    "https://hyperallergic.com/archaeologist-finds-liquid-mercury-at-ancient-mesoamerican-site"
+   ],
+   "escenas": [
+    "¿Sabías que tras 1800 años sellado, un veneno brillaba bajo una pirámide? Quienes abrieron el camino no esperaban encontrarlo.",
+    "El túnel corre bajo la Pirámide de la Serpiente Emplumada y llevaba cerca de mil ochocientos años sellado. Los arqueólogos avanzaron poco a poco, sacando tierra y piedras.",
+    "En el camino encontraron miles de objetos colocados a propósito. Y al fondo apareció algo inesperado: un metal plateado que se mueve como si fuera agua.",
+    "Una explicación posible es que representara un río o un lago del inframundo. A la luz del fuego, su brillo habría parecido mágico. Pero es una interpretación: nadie dejó escrito para qué servía.",
+    "También se habló de una tumba real escondida. Al terminar los trabajos reportados, no había aparecido. El misterio del mercurio sigue abierto. ¿Qué crees que significaba? Comparte este video con alguien curioso, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "ALGO BRILLA\nABAJO",
+   "ganchoVisual": "Túnel negro. Una antorcha avanza y, al fondo, un charco plateado se mueve y refleja la luz."
+  },
+  {
+   "slug": "cabezas-olmecas-gigantes",
+   "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
+   "descripcion": "Los olmecas tallaron cabezas colosales de basalto y las llevaron lejos de las montañas. #Olmecas #CabezasColosales #Veracruz #Arqueologia #LoQueNoSabias",
+   "fuentes": [
+    "https://www.worldhistory.org/article/672/olmec-colossal-stone-heads/",
+    "https://www.discovermagazine.com/the-3-400-year-old-olmec-colossal-heads-origins-44082"
+   ],
+   "escenas": [
+    "¿Sabías que en la selva aparecieron rostros de piedra de más de 6 toneladas? Nadie sabe exactamente cómo llegaron.",
+    "Se conocen alrededor de diecisiete cabezas colosales. Cada rostro es diferente y lleva un tocado parecido a un casco. Muchos especialistas creen que representan a gobernantes.",
+    "Son de basalto, una roca volcánica muy dura, sobre todo de la sierra de Los Tuxtlas. Según los estudios, algunas viajaron más de cien kilómetros hasta su destino.",
+    "Y no tenían bueyes ni caballos para tirar de la carga. Una idea es que usaron balsas por los ríos y, en tierra, la fuerza de muchísimas personas, quizá con troncos.",
+    "Todavía no se sabe exactamente cómo lo lograron. Pero demuestran una organización impresionante. ¿Cómo habrías movido tú una de esas cabezas? Comparte este video con alguien de Veracruz, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿QUIÉN LAS\nMOVIÓ?",
+   "ganchoVisual": "Selva con niebla. Entre las hojas aparecen dos ojos de piedra; la cámara se aleja y se descubre la cabeza gigante junto a una persona."
+  },
+  {
+   "slug": "robo-museo-antropologia-1985",
+   "titulo": "El robo de Navidad al museo más famoso de México",
+   "descripcion": "En la Navidad de 1985 desaparecieron más de cien piezas del Museo Nacional de Antropología. #MuseoDeAntropologia #CDMX #RoboDelSiglo #HistoriaDeMexico #LoQueNoSabias",
+   "fuentes": [
+    "https://www.nmas.com.mx/cultura/robo-museo-nacional-de-antropologia-1985-historia-ladrones-navidad-piezas-arqueologicas/",
+    "https://www.lanacion.com.ar/lifestyle/el-robo-del-siglo-en-mexico-como-dos-estudiantes-hurtaron-124-piezas-del-museo-nacional-de-nid25092024/"
+   ],
+   "escenas": [
+    "¿Sabías que en la Navidad de 1985 vaciaron vitrinas con más de 100 tesoros? Fue en el Museo Nacional de Antropología. Y nadie dio la alarma a tiempo.",
+    "Pasó en la madrugada del veinticinco de diciembre. Mientras el país celebraba, alguien abría vitrina tras vitrina. Piezas mayas, mexicas y de Oaxaca. Una tras otra.",
+    "Al amanecer, solo quedaban huecos. México quedó en shock. ¿Una banda internacional? ¿Un millonario que pagó por encargo? Nadie lo sabía. Las piezas se habían esfumado.",
+    "Pasó un año. Luego otro. Y otro. Hasta que en junio de 1989 llegó el anuncio que parecía imposible: las autoridades habían recuperado las piezas. Los tesoros no estaban perdidos.",
+    "Hoy muchas de esas piezas son la memoria de todo un país. ¿Ya conocías este robo? Comparte este video con alguien que ame los museos, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "ABRIERON LAS\nVITRINAS DE NOCHE",
+   "ganchoVisual": "Sala a oscuras con vitrinas. El haz de una linterna recorre una, luego otra: están vacías. Golpe seco y fecha 25 de diciembre."
+  },
+  {
+   "slug": "guerra-de-los-pasteles",
+   "titulo": "La guerra que México recuerda por unos pasteles",
+   "descripcion": "En 1838 Francia bloqueó Veracruz. Entre sus reclamos estaba el de un pastelero. #GuerraDeLosPasteles #Veracruz #HistoriaDeMexico #SigloXIX #LoQueNoSabias",
+   "fuentes": [
+    "https://www.inehrm.gob.mx/work/models/inehrm/Resource/4875/Guerra_de_Pasteles1.pdf",
+    "https://en.wikipedia.org/wiki/Pastry_War"
+   ],
+   "escenas": [
+    "¿Sabías que en 1838 una pastelería destrozada terminó en cañonazos contra México? No es broma.",
+    "Todo empezó con disturbios. Un pastelero francés dijo que le destrozaron su negocio. Exigió que le pagaran. Pero no era el único francés con una queja. Y venía algo peor.",
+    "Francia juntó las quejas y puso una cifra brutal: seiscientos mil pesos. También quería ventajas para su comercio. Dio un plazo. El plazo se acabó. México dijo que no.",
+    "La respuesta llegó por mar. Barcos de guerra franceses bloquearon el puerto de Veracruz, por donde entraban mercancías y dinero. Después tronaron los cañones. Lo que empezó con pasteles terminó en combates.",
+    "En 1839 hubo acuerdo, y México se comprometió a pagar. Por eso se llama la Guerra de los Pasteles. ¿Te lo contaron así en la escuela? Comparte este video con alguien que ame la historia, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿UNA GUERRA\nPOR PASTELES?",
+   "ganchoVisual": "Un cañón apunta a la cámara y dispara. Entre el humo cae un pastel sobre una mesa."
+  },
+  {
+   "slug": "piedra-del-sol-enterrada",
+   "titulo": "La Piedra del Sol estuvo siglos bajo tierra",
+   "descripcion": "En 1790, unas obras en el centro de la Ciudad de México sacaron a la luz un gigante de piedra. #PiedraDelSol #Mexicas #CDMX #Arqueologia #LoQueNoSabias",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aztec_sun_stone",
+    "https://www.getty.edu/research/exhibitions_events/exhibitions/obsidian_mirror/aztec_calendar_stone.html"
+   ],
+   "escenas": [
+    "¿Sabías que en 1790 un rostro de 24 toneladas apareció bajo una plaza? Llevaba siglos mirando desde abajo.",
+    "Unos obreros solo hacían reparaciones. De pronto, la tierra mostró algo imposible: un disco gigante lleno de figuras. En el centro había una cara. Y tenía la lengua afuera.",
+    "¿Quién la dejó ahí? La tallaron los mexicas. Cuando cayó su capital, su mundo fue destruido y enterrado. Encima levantaron otra ciudad. Y la gente caminó sobre ella sin saberlo.",
+    "Todos la llaman Calendario Azteca, porque tiene los signos de los días. Pero aquí viene el giro: no era un calendario para consultar. Los especialistas todavía estudian cómo se usaba exactamente.",
+    "Hoy está en el Museo Nacional de Antropología. ¿Qué más seguirá enterrado bajo esas calles? Comparte este video con alguien de México, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿QUIÉN MIRA\nDESDE ABAJO?",
+   "ganchoVisual": "Un pico golpea el suelo. La tierra se desprende y aparece el rostro central de la piedra, iluminado desde abajo."
+  },
+  {
+   "slug": "coyolxauhqui-electricistas",
+   "titulo": "Excavaban cables y apareció una diosa de piedra",
+   "descripcion": "En 1978, trabajadores de la compañía de luz hallaron el monolito de Coyolxauhqui y cambió la arqueología del centro. #Coyolxauhqui #TemploMayor #CDMX #Mexicas #LoQueNoSabias",
+   "fuentes": [
+    "https://inah.gob.mx/images/boletines/2024/84/Boletin%2084.pdf"
+   ],
+   "escenas": [
+    "¿Sabías que en 1978 unos obreros hallaron un cuerpo despedazado bajo la calle? No sangraba: era de piedra.",
+    "Eran trabajadores de la compañía de luz. Excavaban el veintiuno de febrero, sin buscar nada. De pronto, algo muy duro les cerró el paso. Era enorme. Y tenía figuras talladas.",
+    "Quitaron la tierra poco a poco. Aparecieron brazos, piernas y una cabeza, todo separado. Era un disco de más de tres metros. ¿Quién era ella?",
+    "Era Coyolxauhqui, diosa mexica relacionada con la Luna. La escultura estaba al pie del gran templo de su capital. Había pasado siglos escondida, justo debajo de la ciudad moderna.",
+    "Ese golpe de pala impulsó el Proyecto Templo Mayor, que sacó a la luz la antigua capital. ¿Qué habrá bajo tu calle? Comparte este video con alguien curioso, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "APARECIÓ UN\nCUERPO",
+   "ganchoVisual": "Noche, calle abierta y una lámpara de obrero. La luz muestra primero una mano tallada, luego un pie. Después se revela que todo es piedra."
+  },
+  {
+   "slug": "tumba-escondida-palenque",
+   "titulo": "La tumba escondida dentro de una pirámide maya",
+   "descripcion": "En Palenque, una losa en el piso llevaba a una escalera rellena de escombros y a una tumba real. #Palenque #Chiapas #Mayas #Arqueologia #LoQueNoSabias",
+   "fuentes": [
+    "https://inah.gob.mx/images/boletines/2023/372/Boletin%20372.pdf",
+    "https://www.24horas.cl/internacional/noticias-bbc/pakal-como-fue-el-fascinante-hallazgo-de-la-tumba-del-rey-de-los-mayas"
+   ],
+   "escenas": [
+    "¿Sabías que en 1952 una losa escondía una tumba sellada? Alguien tuvo que levantarla.",
+    "Estaba en Palenque, Chiapas, arriba de una pirámide. Un arqueólogo vio algo raro: una losa del piso tenía agujeros tapados. La levantó. Y debajo apareció una escalera que bajaba a la oscuridad.",
+    "Pero había una trampa de paciencia: la escalera estaba rellena de piedras y escombros. Alguien quiso cerrar el paso. Sacarlo todo tomó años de trabajo, sin saber qué esperaba al fondo.",
+    "En 1952 por fin entraron. Allí había un enorme sarcófago con una lápida tallada. Dentro descansaba un poderoso gobernante maya, cubierto con adornos de jade. Nadie lo había tocado.",
+    "Llevaba más de mil doscientos años allí, bajo los pies de todos. ¿Te habrías atrevido a bajar primero? Comparte este video con alguien que ame a los mayas, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "NO LEVANTES\nESA LOSA",
+   "ganchoVisual": "Primer plano de una losa con agujeros. Se levanta sola unos centímetros, sale polvo y debajo se ven escalones que se pierden en negro."
+  },
+  {
+   "slug": "cueva-inundada-tulum",
+   "titulo": "El laberinto inundado bajo la selva de Tulum",
+   "descripcion": "En 2018, buzos comprobaron que dos cuevas inundadas cerca de Tulum eran una sola, de 347 kilómetros. #Tulum #Cenotes #SacActun #Exploracion #LoQueNoSabias",
+   "fuentes": [
+    "https://www.nationalgeographic.com/science/article/largest-underwater-cave-system-in-the-world-discovered-in-mexico-spd",
+    "https://www.livescience.com/61464-longest-underwater-cave.html"
+   ],
+   "escenas": [
+    "¿Sabías que bajo la selva de Tulum hay 347 kilómetros de cuevas inundadas? Totalmente a oscuras. Y hay gente que entra.",
+    "La entrada parece un paraíso: un cenote de agua tranquila. Pero debajo se abren pasillos de roca, negros como la noche. Ahí llevas tu propio aire y tu propia luz. Y si algo falla...",
+    "...no puedes subir a respirar. Arriba solo hay roca. Por eso los buzos siguen una cuerda delgada. Esa cuerda es el único camino de regreso. Aun así, unos exploradores no dejaron de buscar.",
+    "En enero de 2018 lo lograron. Dos sistemas de cuevas que parecían separados estaban conectados. Juntos sumaban 347 kilómetros. En ese momento, era la cueva inundada más larga conocida.",
+    "Y allá abajo hay restos antiguos que todavía se estudian. ¿Te atreverías a bucear ahí? Comparte este video con alguien que ame los cenotes, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "AQUÍ NO PUEDES\nSUBIR A RESPIRAR",
+   "ganchoVisual": "Un buzo baja por un cenote azul. La luz de arriba se apaga, queda solo su linterna y la cuerda guía se pierde en un túnel negro."
+  },
+  {
+   "slug": "escuadron-201",
+   "titulo": "Los mexicanos que combatieron en la Segunda Guerra Mundial",
+   "descripcion": "En 1945, el Escuadrón 201 de México voló misiones de combate en el Pacífico. #Escuadron201 #AguilasAztecas #SegundaGuerraMundial #HistoriaDeMexico #LoQueNoSabias",
+   "fuentes": [
+    "https://www.nationalww2museum.org/war/articles/aztec-eagles-mexican-air-force",
+    "https://www.af.mil/News/Article-Display/Article/117449/museum-remembers-aztec-eagles"
+   ],
+   "escenas": [
+    "¿Sabías que en 1945 unos pilotos mexicanos volaron hacia el fuego enemigo? Muy lejos de casa, no todos regresaron.",
+    "Eran parte del Escuadrón 201, conocido como las Águilas Aztecas. Lo formaban cerca de trescientas personas, entre pilotos y personal de tierra. Antes de combatir, se entrenaron en Estados Unidos.",
+    "Después cruzaron el océano Pacífico y llegaron a Filipinas. Detrás de cada vuelo había mecánicos, armeros, médicos y radioperadores. Un error pequeño podía costar la vida.",
+    "Desde allí, sus aviones atacaron posiciones japonesas y apoyaron a tropas en tierra. También volaron misiones largas hacia la isla de Formosa, hoy Taiwán, sobre enormes distancias de mar, donde quedarse sin combustible era un peligro real.",
+    "Varios pilotos mexicanos perdieron la vida. Los demás regresaron y fueron recibidos como héroes. ¿Conocías esta parte de la historia? Comparte este video con alguien orgulloso de México, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "NO TODOS\nREGRESARON",
+   "ganchoVisual": "Cabina vista desde atrás: un avión de 1945 entra en una nube oscura, destellos a su alrededor, y aparece la bandera de México pintada."
+  },
+  {
+   "slug": "cdmx-se-hunde",
+   "titulo": "La Ciudad de México se está hundiendo",
+   "descripcion": "Mediciones desde satélite muestran zonas de la Ciudad de México que bajan cada mes. #CDMX #Hundimiento #Acuifero #Ciencia #LoQueNoSabias",
+   "fuentes": [
+    "https://www.opb.org/article/2026/05/01/mexico-city-is-sinking-so-quickly-it-can-be-seen-from-space/",
+    "https://www.sciencealert.com/nasa-satellite-reveals-just-how-fast-mexico-city-is-sinking"
+   ],
+   "escenas": [
+    "¿Sabías que partes de la Ciudad de México se hunden 2 centímetros al mes? Tal vez estás parado en una.",
+    "No es un rumor: se midió desde el espacio. En 2026 se difundieron datos de un satélite en el que participa la NASA. Entre las zonas que bajan salieron el aeropuerto y el Ángel.",
+    "¿Por qué pasa? Debajo había lagos. La ciudad creció sobre un suelo blando, lleno de agua. Imagina una esponja gigante. Ahora sácale el agua.",
+    "Eso está pasando. Durante décadas se ha bombeado agua para millones de personas, y la arcilla se compacta. En algunas zonas, en menos de un siglo, el suelo bajó más de doce metros.",
+    "La ciudad no desaparecerá de golpe, pero se dañan calles, edificios y tuberías. ¿Has visto un edificio inclinado allí? Comparte este video con alguien que viva en la capital, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "LA CIUDAD SE\nESTÁ HUNDIENDO",
+   "ganchoVisual": "Una calle se agrieta bajo los pies y una regla marca cómo baja el suelo. Silueta de la ciudad inclinándose."
+  },
+  {
+   "slug": "bebes-del-milagro-1985",
+   "titulo": "Los recién nacidos que resistieron bajo los escombros",
+   "descripcion": "Tras el sismo de 1985, rescatistas sacaron con vida a recién nacidos de hospitales derrumbados. #Sismo1985 #CDMX #Rescatistas #HistoriaDeMexico #LoQueNoSabias",
+   "fuentes": [
+    "https://www.jornada.com.mx/2003/09/19/046n1cap.php?printver=1",
+    "https://www.nmas.com.mx/ciudad-de-mexico/sara-bebe-milagro-de-1985-se-reune-con-rescatista-que-la-salvo-en-hospital-juarez/"
+   ],
+   "escenas": [
+    "¿Sabías que en 1985, días después del derrumbe, alguien todavía lloraba bajo los escombros?",
+    "El diecinueve de septiembre por la mañana, un terremoto sacudió con enorme fuerza la Ciudad de México. Entre los edificios caídos había partes de hospitales muy importantes.",
+    "Familias, trabajadores y voluntarios movieron escombros, a veces con las manos. Pedían silencio para escuchar cualquier señal. Cada hora hacía más pequeña la esperanza.",
+    "Entonces ocurrió algo que conmovió al país. En los días siguientes, encontraron recién nacidos con vida bajo las ruinas. Algunos resistieron cerca de una semana. Los llamaron los niños del milagro.",
+    "Los relatos no coinciden en cuántos fueron, pero sus rescates son un símbolo de resistencia y ayuda. ¿Conocías esta historia? Comparte este video con alguien que siempre ayuda a los demás, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "ALGUIEN LLORA\nABAJO",
+   "ganchoVisual": "Polvo y escombros, todo en silencio. Una mano pide callar. Aparece una onda de sonido débil y un rayo de luz entre las piedras. Sin imágenes de heridos."
+  },
+  {
+   "slug": "mariposas-monarca-1975",
+   "titulo": "El refugio de las monarcas que la ciencia buscaba",
+   "descripcion": "En 1975 los investigadores localizaron los refugios de invierno de la mariposa monarca en las montañas de México. #MariposaMonarca #Michoacan #Naturaleza #Migracion #LoQueNoSabias",
+   "fuentes": [
+    "https://journeynorth.org/jnorth/tm/monarch/DiscoveryTale.html",
+    "https://images.peabody.yale.edu/lepsoc/jls/1970s/1976/1976-30(3)153-Urquhart.pdf"
+   ],
+   "escenas": [
+    "¿Sabías que antes de 1975 millones de viajeras desaparecían para la ciencia? Cada invierno, simplemente se esfumaban.",
+    "Eran mariposas monarca. Salían de Estados Unidos y Canadá rumbo al sur. Para atraparlas en el mapa, voluntarios les pegaron etiquetas diminutas en las alas. Pasaron años. El escondite no aparecía.",
+    "Hasta enero de 1975. Dos colaboradores subieron a un bosque de Michoacán. Los árboles parecían cubiertos de hojas naranjas. Pero no eran hojas. ¡Eran mariposas apretadas, por todas partes!",
+    "Pero hay un giro: la gente de la región ya las conocía. Lo que la ciencia no sabía era que venían del norte. Algunas cruzan más de cuatro mil kilómetros hacia un bosque que nunca han visto.",
+    "En 1976 el mundo conoció el secreto. Hoy esos bosques necesitan protección. ¿Ya las has visto en persona? Comparte este video con alguien que merezca verlas, sígueme."
+   ],
+   "estilo": "gancho",
+   "ganchoTexto": "¿A DÓNDE\nDESAPARECÍAN?",
+   "ganchoVisual": "Un bosque oscuro con troncos cubiertos de algo que parece hojas secas. De golpe, todo abre las alas y vuela hacia la cámara."
+  },
+  {
+   "slug": "caso-avion-1971",
+   "serie": "case-file",
+   "titulo": "He hijacked a plane and vanished into thin air",
+   "descripcion": "1971: a passenger hijacked a jet, took the money and four parachutes, and jumped into the night. He was never found. #CaseFile #UnsolvedMystery #TrueCrime #Hijacking #ColdCase",
+   "fuentes": [
+    "https://www.fbi.gov/history/famous-cases/db-cooper-hijacking",
+    "https://en.wikipedia.org/wiki/D._B._Cooper"
+   ],
+   "escenas": [
+    "¿Sabías que un hombre secuestró un avión y desapareció en el aire?",
+    "Fue en mil novecientos setenta y uno. Compró su boleto en efectivo y pidió un trago. Luego le pasó una nota a la azafata: en su maletín había una bomba. Ella miró dentro y vio cables.",
+    "Exigió doscientos mil dólares y cuatro paracaídas. Al aterrizar se los entregaron y dejó bajar a los pasajeros. Después ordenó despegar otra vez, de noche y bajo la lluvia.",
+    "En pleno vuelo abrió la escalera trasera y saltó con el dinero. Nunca lo encontraron. Nueve años después, un niño halló billetes podridos junto a un río. Los números coincidían.",
+    "El caso sigue sin resolver. ¿Murió en el salto o se salió con la suya? Comparte este video con un amigo que haría lo mismo, sígueme."
+   ],
+   "en": [
+    [
+     [
+      "¿Sabías que un hombre",
+      "Did you know a man"
+     ],
+     [
+      "secuestró un avión",
+      "hijacked a *plane*"
+     ],
+     [
+      "y desapareció en el aire?",
+      "and vanished into *thin air*?"
+     ]
+    ],
+    [
+     [
+      "Fue en mil novecientos setenta y uno.",
+      "It was *1971*."
+     ],
+     [
+      "Compró su boleto en efectivo",
+      "He paid for his ticket in *cash*."
+     ],
+     [
+      "y pidió un trago.",
+      "He ordered a drink."
+     ],
+     [
+      "Luego le pasó una nota a la azafata:",
+      "Then he handed the flight attendant a *note*:"
+     ],
+     [
+      "en su maletín había una bomba.",
+      "there was a *bomb* in his briefcase."
+     ],
+     [
+      "Ella miró dentro y vio cables.",
+      "She looked inside and saw *wires*."
+     ]
+    ],
+    [
+     [
+      "Exigió doscientos mil dólares",
+      "He demanded *$200,000*"
+     ],
+     [
+      "y cuatro paracaídas.",
+      "and *four parachutes*."
+     ],
+     [
+      "Al aterrizar se los entregaron",
+      "When they landed, he got them"
+     ],
+     [
+      "y dejó bajar a los pasajeros.",
+      "and let the passengers go."
+     ],
+     [
+      "Después ordenó despegar otra vez,",
+      "Then he ordered the plane back up,"
+     ],
+     [
+      "de noche y bajo la lluvia.",
+      "at *night*, in the *rain*."
+     ]
+    ],
+    [
+     [
+      "En pleno vuelo abrió la escalera trasera",
+      "Mid-flight, he opened the *rear stairs*"
+     ],
+     [
+      "y saltó con el dinero.",
+      "and *jumped* with the money."
+     ],
+     [
+      "Nunca lo encontraron.",
+      "He was *never found*."
+     ],
+     [
+      "Nueve años después, un niño halló billetes podridos",
+      "Nine years later, a kid found *rotting cash*"
+     ],
+     [
+      "junto a un río. Los números coincidían.",
+      "by a river. The serial numbers *matched*."
+     ]
+    ],
+    [
+     [
+      "El caso sigue sin resolver.",
+      "The case is still *unsolved*."
+     ],
+     [
+      "¿Murió en el salto",
+      "Did he die in the jump,"
+     ],
+     [
+      "o se salió con la suya?",
+      "or did he *get away* with it?"
+     ],
+     [
+      "Comparte este video con un amigo que haría lo mismo, sígueme.",
+      "Share this with a friend who'd do the same. *Follow* for more."
+     ]
+    ]
+   ],
+   "ganchoTexto": "CASE FILE\nHE VANISHED"
+  }
+ ]
 }

@@ -16,6 +16,7 @@ const SERIE = {
   'mariposas-monarca-1975': {nombre: 'mxmonarca', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cueva-inundada-tulum': {nombre: 'mxtulum', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cdmx-se-hunde': {nombre: 'mxhunde', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
+  'caso-avion-1971': {nombre: 'cfcaso1971', registro: 'REGISTRO_LOTE13', archivo: 'PixelLote13', planos: [[0,8],[1,2,3],[4,5,6],[7,8,9,10],[11,9]]},
   'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[6,5,7],[0,1],[2,3,4],[8,9,10,11],[12,13]]},
   'piedra-del-sol-enterrada': {nombre: 'mxpiedrasol', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13,14]]},
   'chicxulub-meteorito-yucatan': {nombre: 'meteoro', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2, 3], [4, 5, 6, 7], [17, 8, 9], [10, 11, 12, 13], [14, 15, 16, 18]]},
@@ -38,7 +39,7 @@ const guion = {
   audio: `audio/${id}.wav`, musica: 'musica/firma-canal.mp3', orientacion: 'vertical', personaje: {visible: false},
   creado: new Date().toISOString(), estilo: 'gancho', ganchoTexto: texto.ganchoTexto,
   publicacion: {titulo: texto.titulo, descripcion: texto.descripcion}, estado: 'pendiente_revision_del_usuario',
-  escenas: texto.escenas.map((t, i) => ({tipo: TIPOS[i], texto: t, fondo: tema.planos[i].map((p) => `${tema.nombre}:${p}`)})),
+  escenas: texto.escenas.map((t, i) => ({tipo: TIPOS[i], texto: t, fondo: tema.planos[i].map((p) => `${tema.nombre}:${p}`), ...(texto.en ? {en: texto.en[i]} : {})})), // en: subtitulos traducidos (voz en espanol)
 };
 fs.mkdirSync('guion/serie', {recursive: true});
 fs.writeFileSync(`guion/serie/${id}.json`, JSON.stringify(guion, null, 2));

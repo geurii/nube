@@ -24,6 +24,45 @@ export const Subtitulos: React.FC<Props> = ({escena}) => {
   const horizontal = width > height;
   const t = escena.inicio + frame / fps; // segundo absoluto del video
 
+  // Subtítulos traducidos (voz en español, texto en inglés): escena.en = [[fragmento en español, traducción], ...].
+  // Cada traducción aparece mientras la voz dice su fragmento; *palabra* sale en amarillo.
+  const en = (escena as {en?: [string, string][]}).en;
+  if (Array.isArray(en) && en.length && escena.palabras.length) {
+    const cuenta = en.map(([es]) => Math.max(1, String(es).split(/\s+/).filter(Boolean).length));
+    const total = cuenta.reduce((a, b) => a + b, 0), n = escena.palabras.length;
+    let acumulado = 0;
+    const inicios = cuenta.map((c) => { const i = Math.min(n - 1, Math.round((acumulado / total) * n)); acumulado += c; return escena.palabras[i].inicio - 0.08; });
+    let k = -1;
+    for (let i = 0; i < en.length; i++) if (t >= inicios[i] && t < (i + 1 < en.length ? inicios[i + 1] : escena.fin)) k = i;
+    if (k < 0) return null;
+    const pop = interpolate(t - inicios[k], [0, 0.12], [0.9, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    const trozos = String(en[k][1]).split(/(\*[^*]+\*)/).filter(Boolean);
+    const estilo: React.CSSProperties = {
+      position: 'absolute', left: horizontal ? 200 : 60, right: horizontal ? 200 : 60, top: horizontal ? '84%' : '73%',
+      transform: `translateY(-50%) scale(${pop})`, textAlign: 'center', fontFamily, fontWeight: 900,
+      fontSize: horizontal ? 54 : TAMANO, lineHeight: 1.12, letterSpacing: 1,
+    };
+    const capa = (borde: boolean) => (
+      <div style={estilo}>
+        {trozos.map((x, i) => {
+          const marcada = x.startsWith('*');
+          return (
+            <span key={i} style={{color: borde ? '#000' : marcada ? AMARILLO : BLANCO, WebkitTextStroke: borde ? `${BORDE}px #000` : undefined,
+              textShadow: borde ? '0 10px 24px rgba(0,0,0,0.75), 0 0 6px rgba(0,0,0,0.9)' : undefined}}>
+              {(marcada ? x.slice(1, -1) : x).toUpperCase()}
+            </span>
+          );
+        })}
+      </div>
+    );
+    return (
+      <AbsoluteFill style={{pointerEvents: 'none'}}>
+        {capa(true)}
+        {capa(false)}
+      </AbsoluteFill>
+    );
+  }
+
   // En horizontal caben más palabras por línea
   const grupos = horizontal ? agruparPalabras(escena.palabras, 6, 34) : agruparPalabras(escena.palabras);
   if (grupos.length === 0) return null;
