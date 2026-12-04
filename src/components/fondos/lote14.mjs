@@ -79,8 +79,8 @@ const ficha = (g, t, k) => {
   g.rect(80, 230, 190, 260, PARED[3]); for (let j = 0; j < 7; j++) g.rect(80, 250 + j * 36, 190, 2, [40, 40, 44]);
   busto(g, 0, 175, 340, 84, {}); g.rect(50, 490, 250, 50, PAPEL[2]); g.rect(270, 230, 30, 260, PAPEL[2]); g.rect(50, 230, 30, 260, PAPEL[2]);
   for (let j = 0; j < 9; j++) g.rect(300, 250 + j * 26, 160 - (j % 3) * 30, 6, [90, 80, 60]);
-  for (let j = 0; j < 5; j++) g.rect(80, 530 + j * 26, 380 - (j % 2) * 80, 6, [90, 80, 60]);
-  if (k > 0) sello(g, 100, 640, 440, 740, cl(k), [30, 160, 70]);
+  for (let j = 0; j < 3; j++) g.rect(80, 680 + j * 26, 380 - (j % 2) * 80, 6, [90, 80, 60]);
+  if (k > 0) sello(g, 100, 525, 440, 640, cl(k), [30, 160, 70]);
 };
 
 
@@ -164,7 +164,7 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
 
 const D = [];
 // 0 gancho: pared de estaturas, silueta con placa, flash de fichaje
-D[0] = (g, t) => { paredFicha(g, t); const z = 1 + t * 0.03; busto(g, t, 270, 430, 210 * z, {mira: Math.sin(t * 0.8) * 0.3}); g.rect(270 - 190 * z, 430 + 300 * z, 380 * z, 120 * z, [10, 10, 12]); g.rect(270 - 180 * z, 430 + 308 * z, 360 * z, 104 * z, [232, 232, 226]); flash(g, t, 1.4); };
+D[0] = (g, t) => { paredFicha(g, t); const z = 1 + t * 0.03; busto(g, t, 270, 400, 200 * z, {mira: Math.sin(t * 0.8) * 0.3}); g.rect(270 - 170, 585, 340, 100, [10, 10, 12]); g.rect(270 - 162, 593, 324, 84, [232, 232, 226]); flash(g, t, 1.4); };
 // 1 la discoteca en San Juan, de noche: neon y palmeras
 D[1] = (g, t) => { ciudadNoche(g, t); g.rect(120, 380, 300, 240, [20, 10, 24]); g.rect(150, 420, 240, 70, [10, 4, 12]); const n = 0.6 + 0.4 * Math.abs(Math.sin(t * 3)); g.luz(270, 455, 200, [255, 40, 160], 0.45 * n); g.rect(150, 420, 240, 4, [255, 80, 200], n); g.rect(150, 486, 240, 4, [80, 220, 255], n); g.rect(240, 520, 60, 100, [255, 180, 80], 0.5); palmera(g, 70, 640, 300, t, 0.4); palmera(g, 470, 650, 280, t, 2.1); carro(g, mix(250, 420, cl(t / 3)), 760, 120); };
 // 2 la policia detiene el carro: luces rojas y azules
@@ -188,13 +188,13 @@ D[10] = (g, t) => { ficha(g, t, cl((t - 0.5) / 0.4)); };
 
 export const TEMAS14 = {
   anuel2016: {planos: D, textos: {
-    0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 680, size: 30, desde: 0.2, color: '#111111'}],
+    0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 636, size: 30, desde: 0.2, color: '#111111'}],
     1: [{s: 'SAN JUAN, PR', y: 170, size: 34, desde: 0.3, color: '#ff7ad8'}],
     3: [{s: '3 GUNS', y: 160, size: 44, desde: 0.3, color: '#ffffff'}, {s: '152 ROUNDS', y: 230, size: 34, desde: 1.4, color: '#ff4040'}],
     4: [{s: 'ASKED: 18 MO', y: 150, size: 30, desde: 0.2, color: '#ffffff'}, {s: 'GOT: 30 MO', y: 220, size: 40, desde: 1.2, color: '#ff4040'}],
     6: [{s: '#FREEANUEL', y: 150, size: 40, desde: 0.2, color: '#ffffff'}],
     8: [{s: 'JULY 17 2018', y: 160, size: 38, desde: 0.4, color: '#ffffff'}],
-    9: [{s: 'SAME DAY', y: 150, size: 44, desde: 0.2, color: '#ffd84a'}, {s: 'NEW ALBUM', y: 700, size: 40, desde: 0.6, color: '#ffffff'}],
-    10: [{s: 'RELEASED', y: 690, size: 42, desde: 0.7, color: '#1e9a48'}],
+    9: [{s: 'SAME DAY', y: 150, size: 44, desde: 0.2, color: '#ffd84a'}, {s: 'NEW ALBUM', y: 240, size: 34, desde: 0.6, color: '#ffffff'}],
+    10: [{s: 'RELEASED', y: 583, size: 42, desde: 0.7, color: '#1e9a48'}],
   }},
 };
