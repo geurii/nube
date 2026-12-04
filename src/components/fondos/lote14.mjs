@@ -91,13 +91,15 @@ const HOODIE = R('#060608', '#101014', '#1c1c22', '#2a2a32', '#3a3a44');
 const TATU = [34, 40, 60];
 // busto de frente: cabeza con volumen, ojos, cejas, barba tramada, pelo en degradado, orejas, cuello, sudadera y cadena de oro
 // s = ancho de la cabeza; (cx, cy) = centro de la cabeza; mira: -1..1 (ojos a los lados); parpadeo por tiempo
-const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true} = {}) => {
+const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
+const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false} = {}) => {
   const rx = s * 0.5, ry = s * 0.64;
   const ropa = uniforme ?? HOODIE;
   // hombros y torso
   poli(g, [[cx - s * 1.5, cy + s * 2.2], [cx - s * 1.38, cy + s * 1.05], [cx - s * 0.9, cy + s * 0.72], [cx - s * 0.26, cy + s * 0.62], [cx + s * 0.26, cy + s * 0.62], [cx + s * 0.9, cy + s * 0.72], [cx + s * 1.38, cy + s * 1.05], [cx + s * 1.5, cy + s * 2.2]], (px, py) => g.tono(ropa, cl(0.62 - (px - cx) / s * 0.22 - (py - cy - s * 0.7) / s * 0.18 + (ruido(px / 7, py / 7) - 0.5) * 0.12), px, py));
   // pliegues y contorno de la sudadera
   for (const k of [-1, 1]) { g.linea(cx + k * s * 0.62, cy + s * 0.9, cx + k * s * 0.82, cy + s * 2.2, ropa[0], 3, 0.7); g.linea(cx + k * s * 1.38, cy + s * 1.05, cx + k * s * 1.5, cy + s * 2.2, ropa[0], 4); }
+  if (traje) { poli(g, [[cx - s * 0.3, cy + s * 0.62], [cx + s * 0.3, cy + s * 0.62], [cx, cy + s * 1.5]], [230, 230, 226]); poli(g, [[cx - s * 0.06, cy + s * 0.7], [cx + s * 0.06, cy + s * 0.7], [cx + s * 0.08, cy + s * 1.4], [cx, cy + s * 1.5], [cx - s * 0.08, cy + s * 1.4]], [120, 20, 30]); } else
   if (!uniforme) { // capucha detras del cuello y cordones
     poli(g, [[cx - s * 0.72, cy + s * 0.78], [cx - s * 0.5, cy + s * 0.5], [cx + s * 0.5, cy + s * 0.5], [cx + s * 0.72, cy + s * 0.78], [cx + s * 0.3, cy + s * 0.95], [cx - s * 0.3, cy + s * 0.95]], (px, py) => g.tono(ropa, 0.35 + (py - cy - s * 0.5) / s * 0.3, px, py));
     for (const k of [-1, 1]) { g.linea(cx + k * s * 0.18, cy + s * 0.92, cx + k * s * 0.2, cy + s * 1.55, [210, 210, 214], 3); g.rect(cx + k * s * 0.2 - 3, cy + s * 1.55, 6, 10, [170, 170, 176]); }
@@ -128,6 +130,7 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     if (u * u + v * v > 1) continue;
     const borde = v > 0.86 && Math.abs(u) < 0.62;
     if (borde && hs(x, y) > 0.5) continue; // linea del pelo irregular
+    if (arcoiris) { const c = ARCOIRIS[Math.min(5, Math.max(0, Math.floor((u + 1) / 2 * 6)))]; const k = 0.6 + (ruido(x / 3, y / 3) - 0.5) * 0.5 - (v + 1) * 0.1; g.set(x, y, c.map((n) => Math.round(n * k))); } else
     g.set(x, y, g.tono(PELO, cl(0.5 - u * 0.4 + (ruido(x / 3, y / 3) - 0.5) * 0.6), x, y));
   }
   for (const k of [-1, 1]) for (let y = cy - ry * 0.45; y < cy + ry * 0.1; y++) for (let x = cx + k * rx * 0.86; Math.abs(x - cx) < rx * 1.0; x += k) if (hs(x, y) > 0.55) g.set(x, y, PELO[1], 0.8); // patillas en degradado
@@ -174,7 +177,8 @@ D[3] = (g, t) => { g.degradado(0, H, R('#05060a', '#0c0e14', '#161a22')); g.luz(
 // 4 la corte: estrado de madera y el mazo que cae
 D[4] = (g, t) => { g.degradado(0, H, R('#120a06', '#24140a', '#3a2010', '#24140a')); g.rect(0, 0, W, 300, [30, 20, 14]); for (let x = 20; x < W; x += 80) g.rect(x, 0, 30, 300, [46, 30, 18]); g.luz(270, 160, 200, [255, 220, 160], 0.3); persona(g, 210, 640, 330, 0, {pose: 'quieto', sombra: true}); g.rect(40, 520, 460, 440, MADERA[2]); for (let y = 540; y < H; y += 60) g.rect(40, y, 460, 4, MADERA[0]); g.rect(30, 500, 480, 24, MADERA[3]); const a = Math.max(0, Math.sin(t * 2.4)) ** 4; const gy = 430 - (1 - a) * 0 + a * -60; g.rect(330, 480, 120, 22, MADERA[1]); g.linea(380, gy, 300, gy - 70, MADERA[3], 12); g.rect(360, gy - 24, 70, 48, MADERA[4]); g.rect(360, gy - 24, 70, 6, MADERA[2]); if (a < 0.05 && Math.sin(t * 2.4) > -0.2) g.luz(400, 490, 120, [255, 240, 200], 0.4); };
 // 5 la celda: barrotes, silueta sentada y luz de luna
-D[5] = (g, t) => { g.degradado(0, H, R('#05070c', '#0e1420', '#182234', '#0e1420')); g.rect(330, 160, 120, 90, [80, 110, 160]); for (let x = 340; x < 450; x += 24) g.rect(x, 160, 6, 90, [20, 24, 30]); for (let i = 0; i < 300; i++) { const q = hs(i, 3); g.linea(390, 250, mix(200, 480, q), 900, [140, 170, 220], 1, 0.03); } g.rect(60, 700, 300, 50, CONCRETO ? CONCRETO[2] : [80, 80, 80]); busto(g, t, 240, 470, 170, {uniforme: R('#3a3220', '#5a4c30', '#7a6a44', '#9a8a5c', '#b8a878'), cadena: false, mira: 0.6}); for (let x = 0; x < W; x += 54) { g.rect(x + 10, 0, 12, H, METAL[1]); g.rect(x + 12, 0, 3, H, METAL[3]); } g.rect(0, 120, W, 14, METAL[1]); g.rect(0, 840, W, 14, METAL[1]); };
+const celda = (g, t, extra = {}) => { g.degradado(0, H, R('#05070c', '#0e1420', '#182234', '#0e1420')); g.rect(330, 160, 120, 90, [80, 110, 160]); for (let x = 340; x < 450; x += 24) g.rect(x, 160, 6, 90, [20, 24, 30]); for (let i = 0; i < 300; i++) { const q = hs(i, 3); g.linea(390, 250, mix(200, 480, q), 900, [140, 170, 220], 1, 0.03); } g.rect(60, 700, 300, 50, CONCRETO ? CONCRETO[2] : [80, 80, 80]); busto(g, t, 240, 470, 170, {uniforme: R('#3a3220', '#5a4c30', '#7a6a44', '#9a8a5c', '#b8a878'), cadena: false, mira: 0.6, ...extra}); for (let x = 0; x < W; x += 54) { g.rect(x + 10, 0, 12, H, METAL[1]); g.rect(x + 12, 0, 3, H, METAL[3]); } g.rect(0, 120, W, 14, METAL[1]); g.rect(0, 840, W, 14, METAL[1]); };
+D[5] = (g, t) => celda(g, t);
 // 6 los fans afuera de la carcel con carteles
 D[6] = (g, t) => { g.degradado(0, 500, R('#2a3a6a', '#5a6a9a', '#a08aa0', '#e0a080')); g.rect(0, 300, W, 220, [80, 76, 70]); for (let x = 0; x < W; x += 30) g.rect(x, 290, 4, 30, [40, 40, 44]); for (let x = 0; x < W; x += 8) g.disco(x, 290, 6, 6, [90, 90, 96], 0.7); g.degradado(500, H, R('#2a2622', '#3a342e', '#4a423a')); for (let i = 0; i < 16; i++) { const x = (i * 71 + 30) % W, y = 560 + (i % 4) * 110; gente(g, x, y + 150, 210 + (i % 4) * 30, t * 0.6 + i, {pose: 'quieto', fase: i}); if (i % 2 === 0) { const sy = y - 40 + Math.sin(t * 4 + i) * 10; g.linea(x, sy + 30, x, y, MADERA[2], 4); g.rect(x - 52, sy - 26, 104, 64, [240, 236, 220]); g.rect(x - 40, sy - 10, 80, 8, [200, 30, 30]); g.rect(x - 40, sy + 8, 58, 8, [20, 20, 20]); } } };
 // 7 desde adentro sigue sacando musica: microfono, ondas y luz roja de grabacion
@@ -186,6 +190,30 @@ D[9] = (g, t) => { g.degradado(0, H, R('#020206', '#0a0614', '#140a24', '#0a0614
 // 10 la ficha del caso: sello verde de LIBERADO
 D[10] = (g, t) => { ficha(g, t, cl((t - 0.5) / 0.4)); };
 
+
+// ---------------------------------------------------------------- caso 2: el rapero que testifico (2018-2020)
+const T = [];
+const ROPA_TRAJE = R('#06070c', '#10121c', '#1a1e2c', '#262c3e', '#343c52');
+const KHAKI = R('#3a3220', '#5a4c30', '#7a6a44', '#9a8a5c', '#b8a878');
+// 0 ficha con pelo de colores
+T[0] = (g, t) => { paredFicha(g, t); const z = 1 + t * 0.03; busto(g, t, 270, 400, 200 * z, {arcoiris: true, mira: Math.sin(t * 0.8) * 0.3}); g.rect(100, 585, 340, 100, [10, 10, 12]); g.rect(108, 593, 324, 84, [232, 232, 226]); flash(g, t, 1.4); };
+// 1 Nueva York de noche con patrullas
+T[1] = (g, t) => { ciudadNoche(g, t); patrulla(g, t, 140, 790, 120); patrulla(g, t, 400, 820, 110); sirena(g, t, 140, 660, 1); sirena(g, t, 400, 690, 0.8); };
+// 2 la corte federal y el mazo
+T[2] = D[4];
+// 3 en el estrado: traje, microfono y luz fria
+T[3] = (g, t) => { g.degradado(0, H, R('#0a0c12', '#141a26', '#1e2636', '#141a26')); g.luz(270, 300, 320, [200, 220, 255], 0.25); busto(g, t, 270, 380, 180, {arcoiris: true, uniforme: ROPA_TRAJE, traje: true, cadena: false, mira: 0.7 * Math.sin(t * 0.6)}); g.rect(0, 640, W, 320, MADERA[2]); for (let y = 660; y < H; y += 50) g.rect(0, y, W, 4, MADERA[0]); g.rect(0, 630, W, 20, MADERA[3]); g.linea(330, 640, 300, 560, METAL[1], 6); g.bola(296, 548, 16, 22, METAL); };
+// 4 la celda
+T[4] = (g, t) => celda(g, t, {arcoiris: true});
+// 5 el reloj de arena: los anos que no pago
+T[5] = (g, t) => { g.degradado(0, H, R('#08060a', '#140c10', '#20141a', '#140c10')); g.luz(270, 480, 300, [255, 200, 120], 0.2); const v = cl(t / 3); for (const [y0, y1, dir] of [[300, 480, -1], [480, 660, 1]]) for (let y = y0; y < y1; y++) { const q = dir < 0 ? (y - y0) / (y1 - y0) : 1 - (y - y0) / (y1 - y0); const w = 20 + q * 120; g.rect(270 - w, y, 2 * w, 1, [180, 200, 220], 0.25); const lleno = dir < 0 ? y > y0 + (y1 - y0) * v : y > y1 - (y1 - y0) * v * 0.9; if (lleno) g.rect(270 - w + 4, y, 2 * w - 8, 1, ORO[3]); } g.rect(150, 290, 240, 14, MADERA[3]); g.rect(150, 656, 240, 14, MADERA[3]); g.linea(270, 480, 270, 660, ORO[4], 2); };
+// 6 abril de 2020: el virus y el inhalador
+T[6] = (g, t) => { g.degradado(0, H, R('#04100c', '#082018', '#0e3024', '#082018')); for (let i = 0; i < 14; i++) { const x = (hs(i, 1) * W + Math.sin(t + i) * 20), y = (hs(i, 2) * 700 + 100 + Math.cos(t * 0.7 + i) * 20), r = 16 + hs(i, 3) * 26; g.bola(x, y, r, r, R('#0a3a20', '#1a6a3a', '#3aa05a', '#7ad08a')); for (let a = 0; a < 6.28; a += 0.7) g.disco(x + Math.cos(a + t) * r * 1.3, y + Math.sin(a + t) * r * 1.3, 4, 4, [200, 60, 60]); } g.rect(210, 520, 120, 200, [60, 130, 200]); g.rect(210, 520, 120, 20, [40, 90, 150]); g.rect(240, 460, 60, 70, [220, 220, 226]); g.luz(270, 600, 200, [120, 200, 255], 0.2); };
+// 7 en casa con grillete GPS: luz verde parpadeando
+T[7] = (g, t) => { g.degradado(0, H, R('#140e0a', '#2a1e16', '#3e2c20', '#2a1e16')); g.rect(0, 640, W, 320, [60, 40, 30]); for (let x = 0; x < W; x += 60) g.rect(x, 640, 2, 320, [40, 26, 20]); g.rect(330, 160, 160, 220, [90, 140, 190]); g.rect(406, 160, 6, 220, [50, 40, 34]); g.rect(330, 266, 160, 6, [50, 40, 34]); g.rect(140, 200, 330 - 140, 460, [0, 0, 0], 0); for (const k of [0, 1]) { const x = 190 + k * 130; g.linea(x, 300, x + 10, 760, [40, 50, 80], 60); g.rect(x - 30, 760, 90, 40, [240, 240, 240]); } g.rect(160, 600, 80, 56, [24, 24, 28]); g.rect(160, 620, 80, 14, [10, 10, 12]); const on = Math.sin(t * 5) > 0; g.disco(222, 615, 6, 6, on ? [60, 255, 120] : [20, 60, 30]); if (on) g.luz(222, 615, 40, [60, 255, 120], 0.6); };
+// 8 la ficha con sello
+T[8] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect(50, 180, 440, 600, PAPEL[2]); g.rect(50, 150, 200, 40, PAPEL[1]); g.rect(80, 230, 190, 260, PARED[3]); for (let j = 0; j < 7; j++) g.rect(80, 250 + j * 36, 190, 2, [40, 40, 44]); busto(g, 0, 175, 340, 84, {arcoiris: true}); g.rect(50, 490, 250, 50, PAPEL[2]); g.rect(270, 230, 30, 260, PAPEL[2]); g.rect(50, 230, 30, 260, PAPEL[2]); for (let j = 0; j < 9; j++) g.rect(300, 250 + j * 26, 160 - (j % 3) * 30, 6, [90, 80, 60]); for (let j = 0; j < 3; j++) g.rect(80, 680 + j * 26, 380 - (j % 2) * 80, 6, [90, 80, 60]); const k = cl((t - 0.5) / 0.4); if (k > 0) sello(g, 100, 525, 440, 640, k, [200, 40, 40]); };
+
 export const TEMAS14 = {
   anuel2016: {planos: D, textos: {
     0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 636, size: 30, desde: 0.2, color: '#111111'}],
@@ -196,5 +224,15 @@ export const TEMAS14 = {
     8: [{s: 'JULY 17 2018', y: 160, size: 38, desde: 0.4, color: '#ffffff'}],
     9: [{s: 'SAME DAY', y: 150, size: 44, desde: 0.2, color: '#ffd84a'}, {s: 'NEW ALBUM', y: 240, size: 34, desde: 0.6, color: '#ffffff'}],
     10: [{s: 'RELEASED', y: 583, size: 42, desde: 0.7, color: '#1e9a48'}],
+  }},
+  testigo2018: {planos: T, textos: {
+    0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'NOV 2018', y: 636, size: 32, desde: 0.2, color: '#111111'}],
+    1: [{s: 'NEW YORK', y: 170, size: 40, desde: 0.3, color: '#ffffff'}],
+    2: [{s: 'MIN: 47 YEARS', y: 150, size: 36, desde: 0.3, color: '#ff4040'}],
+    3: [{s: 'THE WITNESS', y: 150, size: 40, desde: 0.3, color: '#ffffff'}],
+    5: [{s: '24 MONTHS', y: 170, size: 42, desde: 0.3, color: '#ffd84a'}, {s: '13 ALREADY SERVED', y: 230, size: 26, desde: 1.2, color: '#ffffff'}],
+    6: [{s: 'APRIL 2020', y: 160, size: 42, desde: 0.3, color: '#ffffff'}],
+    7: [{s: 'GPS', y: 150, size: 48, desde: 0.3, color: '#5aff8a'}],
+    8: [{s: 'EARLY RELEASE', y: 583, size: 32, desde: 0.7, color: '#c82020'}],
   }},
 };
