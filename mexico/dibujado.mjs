@@ -16,7 +16,7 @@ const SERIE = {
   'mariposas-monarca-1975': {nombre: 'mxmonarca', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cueva-inundada-tulum': {nombre: 'mxtulum', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
   'cdmx-se-hunde': {nombre: 'mxhunde', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10],[11,12,13]]},
-  'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13]]},
+  'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[6,5,7],[0,1],[2,3,4],[8,9,10,11],[12,13]]},
   'piedra-del-sol-enterrada': {nombre: 'mxpiedrasol', registro: 'REGISTRO_LOTE11', archivo: 'PixelLote11', planos: [[0,1],[2,3,4],[5,6,7],[8,9,10,11],[12,13,14]]},
   'chicxulub-meteorito-yucatan': {nombre: 'meteoro', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2, 3], [4, 5, 6, 7], [17, 8, 9], [10, 11, 12, 13], [14, 15, 16, 18]]},
   'escuadron-201': {nombre: 'escuadron', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]]},
