@@ -1,0 +1,60 @@
+  escena 1/5 (edge)... 11.5 s, 35 palabras
+  escena 2/5 (edge)... 7.2 s, 18 palabras
+  escena 3/5 (edge)... 13.6 s, 40 palabras
+  escena 4/5 (edge)... 14.6 s, 46 palabras
+  escena 5/5 (edge)... 11.6 s, 30 palabras
+
+Audio: public/audio/lqns-lilnaay-huan62-criptox.wav (60.9 s)
+Tiempos: guion/palabras.json (169 palabras alineadas)
+Aviso: es un Short y la narración dura 60.9 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.9 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Can a song be evidence? The Lil Naay and Huan62 case" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.5 s  (3691 frames a 60 fps)
+Escenas:
+    0.0s →  11.3s    0%  hook       2 fondos               Setenta y dos millones de pesos, treinta allanam…
+   11.3s →  18.8s   18%  historia   3 fondos               Pasó en República Dominicana: dieciséis imputado…
+   18.8s →  33.0s   31%  historia   4 fondos               Según la acusación, la red se llamaba Glizzy Zaz…
+   33.0s →  48.5s   54%  revelacion 3 fondos               Según el expediente, por sus cuentas pasaron eso…
+   48.5s →  61.5s   79%  veredicto  2 fondos               Ningún juez los ha condenado. ¿Quién tiene más c…
+
+Avisos:
+  ⚠ No encontré la música public/musica/youtube.mp3. El video se renderiza SIN música. Pon una pista libre de derechos en public/musica/youtube.mp3.
+  ⚠ El hook termina en 10.7 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 54% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-lilnaay-huan62-criptox.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-lilnaay-huan62-criptox.mp4
+  compresión 1181 kbps → 9.04 MB
+  ✔ out/serie/lqns-lilnaay-huan62-criptox-subida.mp4 (9.04 MB)
+
+Lote terminado.
