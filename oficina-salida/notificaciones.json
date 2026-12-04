@@ -1,5 +1,14 @@
 [
   {
+    "id": "mx8ou94jzw4e",
+    "fecha": "2026-12-04T07:54:38.899Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "4 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47246703919"
+  },
+  {
     "id": "mx8bz890oa9x",
     "fecha": "2026-12-04T01:54:36.036Z",
     "canal": "lqns",
@@ -684,14 +693,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: The Green Children of Woolpit",
     "texto": "El Verificador no aprobó \"The Green Children of Woolpit\" tras 3 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4. No se sustituirán por fotos.. No se  Aprobados: 13. Rechazados: 73. Con error: 18. No se publica. Próximo ciclo en 8 h."
-  },
-  {
-    "id": "mwuy5lebmt13",
-    "fecha": "2026-11-24T17:06:38.099Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Título que plantea una pregunta intrigante o una afirmación impactante + elemento de misterio o dato sorprendente + referencia a un caso/objeto específico El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25718 vistas/hora)."
   }
 ]
