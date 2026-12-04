@@ -1,14 +1,26 @@
 {
-  "fecha": "2026-12-03T20:20:57.713Z",
+  "fecha": "2026-12-04T01:50:02.490Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1491,
-  "ganadasDesdeElUltimoCiclo": 3,
+  "total": 1482,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "BLM908n26yE",
+      "titulo": "The royal tomb hidden inside a Maya pyramid",
+      "publicado": "2026-12-04T00:11:39+00:00",
+      "vistas": 4
+    },
+    {
+      "id": "ooCGDTpFdE0",
+      "titulo": "The war Mexico remembers because of pastries",
+      "publicado": "2026-12-03T20:51:31+00:00",
+      "vistas": 0
+    },
     {
       "id": "3kh__YJF5RY",
       "titulo": "El refugio de las monarcas que la ciencia buscaba",
       "publicado": "2026-12-03T17:03:57+00:00",
-      "vistas": 4
+      "vistas": 6
     },
     {
       "id": "3ehxlEOus_M",
@@ -81,25 +93,9 @@
       "titulo": "La tormenta que borró barrios enteros de Galveston",
       "publicado": "2026-11-28T16:14:43+00:00",
       "vistas": 3
-    },
-    {
-      "id": "PxNqrqnkU7w",
-      "titulo": "La erupción que se escuchó a miles de kilómetros",
-      "publicado": "2026-11-28T14:13:46+00:00",
-      "vistas": 9
-    },
-    {
-      "id": "A_dXcXuugbs",
-      "titulo": "El dirigible gigante que cayó envuelto en llamas",
-      "publicado": "2026-11-28T12:13:50+00:00",
-      "vistas": 6
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T17:25:08.405Z",
-      "total": 1149
-    },
     {
       "fecha": "2026-11-24T17:44:26.358Z",
       "total": 1150
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-03T20:20:57.713Z",
       "total": 1491
+    },
+    {
+      "fecha": "2026-12-04T01:50:02.490Z",
+      "total": 1482
     }
   ]
 }

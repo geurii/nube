@@ -1,5 +1,14 @@
 [
   {
+    "id": "mx8bz890oa9x",
+    "fecha": "2026-12-04T01:54:36.036Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 185 errores. Próximo ciclo en 23 h."
+  },
+  {
     "id": "mx889j8ks7gx",
     "fecha": "2026-12-04T00:10:38.372Z",
     "canal": "lqns",
@@ -684,14 +693,5 @@
     "tipo": "reporte",
     "titulo": "Fórmula del momento",
     "texto": "Lo que hoy funciona para Lo Que No Sabías: Título que plantea una pregunta intrigante o una afirmación impactante + elemento de misterio o dato sorprendente + referencia a un caso/objeto específico El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25718 vistas/hora)."
-  },
-  {
-    "id": "mwuxi40wzp12",
-    "fecha": "2026-11-24T16:48:22.496Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Título con pregunta intrigante o afirmación impactante + elemento de misterio o dato sorprendente + referencia a un caso/objeto concreto El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25774 vistas/hora)."
   }
 ]

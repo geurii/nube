@@ -11,8 +11,8 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (7/10): Hook es demasiado genérico; la historia carece de ritmo y necesita datos más impactantes. El cierre no engancha suficientemente.
-- "What would you risk to survive a sky of poison? Comment your theory, share this video with a friend who would do same, follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
+Editor (6/10): Hook demasiado corto y falta de gancho visual; la historia está saturada y la revelación llega demasiado pronto; el cierre no conecta con la pregunta.
+- "What would you sacrifice to survive a sky of poison? Subscribe for histories, and share this video with a friend who would do same, follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
 
 ## ERROR
 Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.
