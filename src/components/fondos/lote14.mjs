@@ -251,6 +251,27 @@ L[6] = D[6];
 // 7 el expediente abierto: dos fotos y un sello con signo de pregunta
 L[7] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect(40, 180, 460, 600, PAPEL[2]); g.rect(40, 150, 200, 40, PAPEL[1]); for (const [x, o] of [[60, {}], [290, ELLA]]) { g.rect(x, 230, 190, 250, PARED[3]); for (let j = 0; j < 7; j++) g.rect(x, 250 + j * 34, 190, 2, [40, 40, 44]); busto(g, 0, x + 95, 340, 80, o); } g.rect(40, 480, 460, 50, PAPEL[2]); g.rect(250, 230, 40, 250, PAPEL[2]); g.rect(40, 230, 20, 250, PAPEL[2]); g.rect(480, 230, 20, 250, PAPEL[2]); for (let j = 0; j < 3; j++) g.rect(70, 680 + j * 26, 400 - (j % 2) * 80, 6, [90, 80, 60]); const k = cl((t - 0.5) / 0.4); if (k > 0) sello(g, 100, 525, 440, 640, k, [210, 40, 110]); };
 
+// ---------------------------------------------------------------- caso 4: el rumor (dic 2026). Personajes propios en pixel art, no retratos.
+const RS = [];
+const ROJA = {mujer: true, cadena: false, peloMujer: R('#2a0406', '#5a0a0e', '#8e1418', '#c42626', '#e85a4a'), uniforme: R('#08080a', '#141418', '#202028', '#30303a', '#44444e')};
+const chat = (g, t, x, y, w, c, k) => { const v = cl((t - k) / 0.3); if (v <= 0) return; g.rect(x, y, w * v, 34, c, 0.9); g.rect(x + 14, y + 12, (w - 40) * v, 8, [255, 255, 255], 0.8); g.disco(x - 18, y + 17, 12, 12, [200, 200, 210]); };
+// 0 gancho: los dos frente a frente, luz roja, corazon con signo de pregunta
+RS[0] = (g, t) => { escenario(g, t, [255, 40, 40]); const late = 1 + Math.max(0, Math.sin(t * 5)) * 0.08; corazon(g, 270, 230, 64 * late, [220, 30, 40], 0.8); g.luz(270, 230, 160, [255, 60, 60], 0.4); for (const [x, y, w, h] of [[252, 196, 38, 10], [280, 196, 10, 30], [262, 218, 28, 10], [262, 218, 10, 18], [262, 244, 10, 10]]) g.rect(x, y, w, h, [255, 255, 255]); busto(g, t, 150, 480, 150, {mira: 0.8}); busto(g, t, 395, 490, 140, {...ROJA, mira: -0.8}); };
+// 1 ella sola en tarima con el microfono, pelo rojo
+RS[1] = (g, t) => { escenario(g, t, [255, 70, 90]); g.luz(270, 420, 260, [255, 120, 120], 0.35); busto(g, t, 270, 450, 175, {...ROJA, mira: Math.sin(t * 0.8) * 0.4}); microfono(g, t, 270, 700, 150); };
+// 2 el estreno: pantalla gigante con los dos y barra de reproduccion
+RS[2] = (g, t) => { g.degradado(0, H, R('#040304', '#0c080a', '#160c10', '#0c080a')); g.rect(40, 250, 460, 470, [20, 18, 22]); g.rect(54, 264, 432, 442, [40, 8, 12]); g.luz(270, 480, 260, [255, 40, 40], 0.3); busto(g, t, 180, 500, 110, {mira: 0.7}); busto(g, t, 365, 505, 105, {...ROJA, mira: -0.7}); g.rect(54, 680, 432, 26, [10, 10, 12]); g.rect(70, 690, 400 * cl(t / 4), 6, [230, 30, 40]); poli(g, [[250, 440], [250, 520], [310, 480]], [255, 255, 255]); for (let k = 0; k < 6; k++) g.rect(40 + k * 80, 740, 60, 8, [255, 220, 120], 0.3 + 0.7 * (Math.sin(t * 4 + k) > 0)); };
+// 3 la historia en el telefono: barras de progreso, etiqueta y el que habla
+RS[3] = (g, t) => { g.degradado(0, H, R('#040406', '#0a0a10', '#121220', '#0a0a10')); g.rect(130, 170, 280, 560, [16, 16, 20]); g.rect(142, 196, 256, 510, [48, 20, 24]); busto(g, t, 270, 430, 110, {mira: Math.sin(t) * 0.5}); for (let k = 0; k < 3; k++) g.rect(152 + k * 82, 206, 76, 4, [255, 255, 255], k === 0 ? 1 : 0.35); g.rect(152 + 0, 206, 76 * cl(t / 3), 4, [255, 255, 255]); const v = cl((t - 0.6) / 0.3); if (v > 0) { g.rect(170, 250, 200 * v, 30, [255, 255, 255], 0.92); g.rect(180, 262, 150 * v, 6, [200, 30, 40]); } };
+// 4 la reaccion: el de cerca, signos de exclamacion y llamas
+RS[4] = (g, t) => { g.degradado(0, H, R('#0a0204', '#1e0608', '#320a0e', '#1e0608')); for (let i = 0; i < 26; i++) { const x = hs(i, 7) * W, h = 80 + hs(i, 8) * 160 + Math.sin(t * 6 + i) * 30; poli(g, [[x - 26, H], [x + 26, H], [x + Math.sin(t * 3 + i) * 10, H - h]], i % 2 ? [255, 120, 30] : [230, 40, 20]); } busto(g, t, 270, 470, 190, {mira: Math.sin(t * 2) * 0.3}); for (const [x, d] of [[90, 0], [450, 0.4]]) { const y = 200 + Math.sin(t * 6 + d * 9) * 10; g.rect(x - 9, y, 18, 70, [255, 220, 60]); g.rect(x - 9, y + 84, 18, 18, [255, 220, 60]); } };
+// 5 la pregunta en redes: burbujas de chat que van apareciendo
+RS[5] = (g, t) => { g.degradado(0, H, R('#0e0612', '#1c0c22', '#2a1234', '#1c0c22')); g.luz(270, 480, 300, [255, 60, 140], 0.15); const C = [[230, 40, 90], [90, 70, 200], [40, 160, 120], [230, 120, 40]]; for (let k = 0; k < 9; k++) chat(g, t, k % 2 ? 230 : 70, 160 + k * 74, 160 + (k % 3) * 50, C[k % 4], k * 0.35); const late = 1 + Math.max(0, Math.sin(t * 5)) * 0.1; corazon(g, 460, 820 - ((t * 80) % 300), 16 * late, [255, 60, 100], 0.9); corazon(g, 110, 860 - ((t * 60 + 120) % 300), 12, [255, 60, 100], 0.8); };
+// 6 los dos de espaldas, cada uno mirando su telefono, sin confirmar
+RS[6] = (g, t) => { g.degradado(0, H, R('#06060c', '#0e1020', '#141830', '#0e1020')); g.luz(270, 300, 240, [255, 60, 60], 0.15); busto(g, t, 150, 480, 140, {mira: -0.7}); busto(g, t, 395, 490, 130, {...ROJA, mira: 0.7}); for (const x of [150, 395]) { g.rect(x - 22, 640, 44, 74, [16, 16, 20]); g.rect(x - 18, 646, 36, 60, [90, 160, 230], 0.6 + 0.4 * Math.sin(t * 3 + x)); } for (let k = 0; k < 3; k++) g.disco(255 + k * 15, 230, 5, 5, [255, 255, 255], 0.4 + 0.6 * (Math.floor(t * 3) % 3 === k)); };
+// 7 el expediente: dos fichas y sello de signo de pregunta
+RS[7] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect(40, 180, 460, 600, PAPEL[2]); g.rect(40, 150, 200, 40, PAPEL[1]); for (const [x, o] of [[60, {}], [290, ROJA]]) { g.rect(x, 230, 190, 250, PARED[3]); for (let j = 0; j < 7; j++) g.rect(x, 250 + j * 34, 190, 2, [40, 40, 44]); busto(g, 0, x + 95, 340, 80, o); } g.rect(40, 480, 460, 50, PAPEL[2]); g.rect(250, 230, 40, 250, PAPEL[2]); g.rect(40, 230, 20, 250, PAPEL[2]); g.rect(480, 230, 20, 250, PAPEL[2]); for (let j = 0; j < 3; j++) g.rect(70, 680 + j * 26, 400 - (j % 2) * 80, 6, [90, 80, 60]); const k = cl((t - 0.5) / 0.4); if (k > 0) sello(g, 100, 525, 440, 640, k, [200, 30, 40]); };
+
 export const TEMAS14 = {
   anuel2016: {planos: D, textos: {
     0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 636, size: 30, desde: 0.2, color: '#111111'}],
@@ -280,5 +301,14 @@ export const TEMAS14 = {
     4: [{s: 'APRIL 20 2021', y: 130, size: 34, desde: 0.2, color: '#ffffff'}, {s: 'LIVE', y: 229, size: 16, desde: 0, color: '#ffffff'}],
     6: [{s: 'THE FANS', y: 150, size: 44, desde: 0.2, color: '#ffffff'}],
     7: [{s: 'TO BE CONTINUED?', y: 583, size: 26, desde: 0.7, color: '#d22a78'}],
+  }},
+  rose2026: {planos: RS, textos: {
+    0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}],
+    1: [{s: 'DE LA ROSE', y: 150, size: 46, desde: 0.2, color: '#ff4a4a'}, {s: 'PUERTO RICO', y: 215, size: 30, desde: 0.8, color: '#ffffff'}],
+    2: [{s: 'NEW VIDEO', y: 150, size: 44, desde: 0.2, color: '#ffffff'}, {s: 'RHLM 2', y: 215, size: 36, desde: 0.8, color: '#ffd84a'}],
+    3: [{s: 'THE STORY', y: 120, size: 40, desde: 0.2, color: '#ffffff'}],
+    5: [{s: 'TOGETHER?', y: 100, size: 44, desde: 0.2, color: '#ff5a8a'}],
+    6: [{s: 'NOT CONFIRMED', y: 150, size: 36, desde: 0.3, color: '#ffffff'}],
+    7: [{s: 'RUMOR', y: 583, size: 44, desde: 0.7, color: '#c82020'}],
   }},
 };
