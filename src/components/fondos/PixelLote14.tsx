@@ -32,6 +32,7 @@ const Plano: React.FC<PropsEscena & {nombre: string}> = ({parametro, nombre}) =>
   const [espera] = useState(() => delayRender('fuente pixel lote14'));
   const [listo, setListo] = useState(false);
   const liberado = useRef(false);
+  const fuera = useRef<HTMLCanvasElement | null>(null);
   useEffect(() => {
     document.fonts.load(`16px ${FUENTE_PIXEL}`).catch(() => undefined).then(() => setListo(true));
   }, []);
@@ -46,19 +47,44 @@ const Plano: React.FC<PropsEscena & {nombre: string}> = ({parametro, nombre}) =>
       dibujar(imagen.data, TEMAS[nombre], plano, t);
       guardado = {clave, imagen};
     }
-    ctx.putImageData(guardado.imagen, 0, 0);
-    ctx.textBaseline = 'middle';
-    ctx.textAlign = 'center';
-    ctx.lineJoin = 'miter';
+    // transicion de entrada: golpe de zoom, separacion roja/cian y destello que se apagan en 0,35 s
+    const k = Math.max(0, 1 - frame / (fps * 0.35));
+    const lienzoFuera = fuera.current ?? (fuera.current = document.createElement('canvas'));
+    lienzoFuera.width = W;
+    lienzoFuera.height = H;
+    const c2 = lienzoFuera.getContext('2d') as CanvasRenderingContext2D;
+    c2.putImageData(guardado.imagen, 0, 0);
+    c2.textBaseline = 'middle';
+    c2.textAlign = 'center';
+    c2.lineJoin = 'miter';
     for (const x of TEMAS[nombre].textos[plano] ?? []) {
       if (t < x.desde) continue;
       const salto = 1 + Math.max(0, 0.18 - (t - x.desde)) * 1.6;
-      ctx.font = `${Math.round(x.size * salto)}px ${FUENTE_PIXEL}`;
-      ctx.lineWidth = Math.max(6, x.size / 4);
-      ctx.strokeStyle = '#000';
-      ctx.strokeText(x.s, W / 2, x.y);
-      ctx.fillStyle = x.color;
-      ctx.fillText(x.s, W / 2, x.y);
+      c2.font = `${Math.round(x.size * salto)}px ${FUENTE_PIXEL}`;
+      c2.lineWidth = Math.max(6, x.size / 4);
+      c2.strokeStyle = '#000';
+      c2.strokeText(x.s, W / 2, x.y);
+      c2.fillStyle = x.color;
+      c2.fillText(x.s, W / 2, x.y);
+    }
+    ctx.imageSmoothingEnabled = false;
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = 'source-over';
+    if (k <= 0) ctx.drawImage(lienzoFuera, 0, 0);
+    else {
+      const e = 1 + 0.14 * k * k, w = W * e, h = H * e, dy = -40 * k * k;
+      ctx.fillStyle = '#000';
+      ctx.fillRect(0, 0, W, H);
+      ctx.drawImage(lienzoFuera, (W - w) / 2, (H - h) / 2 + dy, w, h);
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.globalAlpha = 0.35 * k;
+      ctx.drawImage(lienzoFuera, (W - w) / 2 - 14 * k, (H - h) / 2 + dy, w, h);
+      ctx.drawImage(lienzoFuera, (W - w) / 2 + 14 * k, (H - h) / 2 + dy, w, h);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.globalAlpha = 0.55 * k * k * k;
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(0, 0, W, H);
+      ctx.globalAlpha = 1;
     }
     if (listo && !liberado.current) {
       liberado.current = true;

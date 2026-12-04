@@ -19,6 +19,7 @@ const SERIE = {
   'caso-avion-1971': {nombre: 'cfcaso1971', registro: 'REGISTRO_LOTE13', archivo: 'PixelLote13', planos: [[0,8],[1,2,3],[4,5,6],[7,8,9,10],[11,9]]},
   'anuel-carcel-disco': {nombre: 'ufanuel2016', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,9],[1,2,3],[4,0,5],[6,7,5,6],[8,9,10]]},
   'anuel-delarose-rumor': {nombre: 'ufrose2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[3,0],[1,4],[2,0],[5,6],[7,1]]},
+  'lilnaay-huan62-criptox': {nombre: 'ufcriptox2026', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,4],[1,2,0],[3,4,5,7],[6,8,9],[9,10]]},
   'anuel-karol-link': {nombre: 'uflink2018', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,7],[1,0],[2,3],[4,5],[6,7]]},
   'tekashi-testigo-2020': {nombre: 'uftestigo2018', registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: [[0,5],[1,0],[2,3],[5,4,6],[7,8]]},
   'evento-carrington-1859': {nombre: 'encarrington', registro: 'REGISTRO_LOTE12', archivo: 'PixelLote12', planos: [[6,5,7],[0,1],[2,3,4],[8,9,10,11],[12,13]]},
