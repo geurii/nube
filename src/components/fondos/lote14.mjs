@@ -92,7 +92,7 @@ const TATU = [34, 40, 60];
 // busto de frente: cabeza con volumen, ojos, cejas, barba tramada, pelo en degradado, orejas, cuello, sudadera y cadena de oro
 // s = ancho de la cabeza; (cx, cy) = centro de la cabeza; mira: -1..1 (ojos a los lados); parpadeo por tiempo
 const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
-const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false} = {}) => {
+const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30')} = {}) => {
   const rx = s * 0.5, ry = s * 0.64;
   const ropa = uniforme ?? HOODIE;
   // hombros y torso
@@ -111,8 +111,16 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   g.linea(cx + s * 0.1, cy + s * 0.5, cx + s * 0.2, cy + s * 0.68, TATU, 2, 0.8); g.linea(cx + s * 0.06, cy + s * 0.6, cx + s * 0.18, cy + s * 0.58, TATU, 2, 0.8); g.disco(cx - s * 0.14, cy + s * 0.6, s * 0.035, s * 0.035, TATU, 0.8);
   // cadena de oro
   if (cadena) for (let a = 0.15; a < Math.PI - 0.15; a += 0.07) { const x = cx + Math.cos(a) * s * 0.42, y = cy + s * 0.62 + Math.sin(a) * s * 0.42; g.disco(x, y, 4, 3, ORO[Math.sin(a * 9 + t * 4) > 0.6 ? 4 : 3]); g.set(x - 1, y - 1, ORO[1]); }
+  if (mujer) { // melena larga detras de la cabeza, cae sobre los hombros
+    for (let y = Math.floor(cy - s * 0.75); y < cy + s * 1.35; y++) for (let x = Math.floor(cx - s * 0.78); x <= cx + s * 0.78; x++) {
+      const v = (y - cy) / s, u = (x - cx) / s, ancho = v < 0 ? 0.66 * Math.sqrt(Math.max(0, 1 - (v / 0.75) ** 2)) + 0.06 : 0.72 - Math.max(0, v - 0.6) * 0.3;
+      if (Math.abs(u) > ancho) continue;
+      const mecha = Math.sin(u * 40 + v * 6 + Math.sin(v * 9 + t) * 0.6);
+      g.set(x, y, g.tono(peloMujer, cl(0.45 - u * 0.5 + mecha * 0.18 - Math.max(0, v - 0.8) * 0.3), x, y));
+    }
+  }
   // orejas
-  for (const k of [-1, 1]) { g.bola(cx + k * rx * 0.98, cy + s * 0.02, s * 0.09, s * 0.15, PIEL_T, -k * 0.6, -0.4); g.disco(cx + k * rx * 0.98, cy + s * 0.12, 3, 3, ORO[4]); }
+  if (!mujer) for (const k of [-1, 1]) { g.bola(cx + k * rx * 0.98, cy + s * 0.02, s * 0.09, s * 0.15, PIEL_T, -k * 0.6, -0.4); g.disco(cx + k * rx * 0.98, cy + s * 0.12, 3, 3, ORO[4]); }
   // cabeza con luz lateral (llave desde la izquierda) y relleno frio
   for (let y = Math.floor(cy - ry); y <= cy + ry; y++) for (let x = Math.floor(cx - rx); x <= cx + rx; x++) {
     const u = (x - cx) / rx, v = (y - cy) / ry;
@@ -124,7 +132,8 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     luz -= Math.exp(-((u - 0.1) ** 2 / 0.006 + (v - 0.18) ** 2 / 0.03)) * 0.25; // sombra de la nariz
     g.set(x, y, q > 0.9 ? PIEL_T[0] : g.tono(PIEL_T, cl(luz), x, y));
   }
-  // pelo: fade corto con volumen arriba
+  // pelo: fade corto con volumen arriba (en ella: flequillo y raya al medio)
+  if (mujer) { for (let y = Math.floor(cy - ry - s * 0.06); y < cy - ry * 0.3; y++) for (let x = Math.floor(cx - rx * 1.06); x <= cx + rx * 1.06; x++) { const u = (x - cx) / (rx * 1.06), v = (y - (cy - ry * 0.3)) / (ry * 0.8); const lado = Math.abs(u) > 0.08 + (y - (cy - ry)) / ry * 0.9; if (u * u + v * v <= 1 && (lado || y < cy - ry * 0.75)) g.set(x, y, g.tono(peloMujer, cl(0.5 - u * 0.4 + Math.sin(u * 30) * 0.12), x, y)); } } else {
   for (let y = Math.floor(cy - ry - s * 0.08); y < cy - ry * 0.35; y++) for (let x = Math.floor(cx - rx * 1.02); x <= cx + rx * 1.02; x++) {
     const u = (x - cx) / (rx * 1.02), v = (y - (cy - ry * 0.35)) / (ry * 0.74);
     if (u * u + v * v > 1) continue;
@@ -134,8 +143,9 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     g.set(x, y, g.tono(PELO, cl(0.5 - u * 0.4 + (ruido(x / 3, y / 3) - 0.5) * 0.6), x, y));
   }
   for (const k of [-1, 1]) for (let y = cy - ry * 0.45; y < cy + ry * 0.1; y++) for (let x = cx + k * rx * 0.86; Math.abs(x - cx) < rx * 1.0; x += k) if (hs(x, y) > 0.55) g.set(x, y, PELO[1], 0.8); // patillas en degradado
+  }
   // cejas gruesas, un poco fruncidas
-  for (const k of [-1, 1]) g.linea(cx + k * s * 0.08, cy - s * 0.12 + (serio ? 2 : 0), cx + k * s * 0.33, cy - s * 0.16, PELO[0], Math.max(4, s * 0.06));
+  for (const k of [-1, 1]) g.linea(cx + k * s * 0.08, cy - s * 0.12 + (serio && !mujer ? 2 : 0), cx + k * s * 0.33, cy - s * (mujer ? 0.18 : 0.16), PELO[0], Math.max(mujer ? 2 : 4, s * (mujer ? 0.025 : 0.06)));
   // ojos con parpado y brillo; parpadeo
   const cerrado = (t % 3.2) < 0.12;
   for (const k of [-1, 1]) {
@@ -151,7 +161,8 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   // nariz: puente iluminado, aletas y fosas
   g.linea(cx - s * 0.03, cy - s * 0.02, cx - s * 0.04, cy + s * 0.17, PIEL_T[4], 2, 0.7);
   g.disco(cx, cy + s * 0.2, s * 0.09, s * 0.05, PIEL_T[2]); g.disco(cx - s * 0.04, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]); g.disco(cx + s * 0.04, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]);
-  // barba corta tramada y bigote
+  // barba corta tramada y bigote (en ella: pestanas, labios y aretes)
+  if (mujer) { for (const k of [-1, 1]) { const ex = cx + k * s * 0.2, ey = cy - s * 0.04; for (let q = -2; q <= 2; q++) g.linea(ex + q * s * 0.035, ey - s * 0.04, ex + q * s * 0.045 + k * 2, ey - s * 0.075, [10, 6, 6], 2); g.disco(cx + k * rx * 1.0, cy + s * 0.2, s * 0.035, s * 0.035, ORO[4]); } g.disco(cx, cy + s * 0.3, s * 0.12, s * 0.045, [170, 60, 80]); g.linea(cx - s * 0.11, cy + s * 0.3, cx + s * 0.11, cy + s * 0.3, [90, 24, 40], 2); g.disco(cx - s * 0.03, cy + s * 0.28, s * 0.03, s * 0.012, [230, 140, 160]); } else {
   for (let y = Math.floor(cy + s * 0.18); y < cy + ry; y++) for (let x = Math.floor(cx - rx); x <= cx + rx; x++) {
     const u = (x - cx) / rx, v = (y - cy) / ry; const ancho = v > 0.35 ? 1 - (v - 0.35) * 0.55 : 1;
     if (u * u / (ancho * ancho) + v * v > 0.97) continue;
@@ -159,9 +170,12 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     const boca = Math.abs(u) < 0.24 && v > 0.42 && v < 0.5;
     if (zona && !boca && hs(x, y) > 0.3) g.set(x, y, hs(x + 1, y) > 0.5 ? PELO[1] : PELO[2], 0.9);
   }
+  }
+  if (!mujer) {
   // boca seria
   g.linea(cx - s * 0.12, cy + s * 0.29 + (serio ? 1 : -1), cx + s * 0.12, cy + s * 0.29, [60, 26, 20], 3);
   g.linea(cx - s * 0.1, cy + s * 0.32, cx + s * 0.1, cy + s * 0.32, PIEL_T[3], 2, 0.7);
+  }
   if (audifonos) { for (let a = Math.PI * 1.08; a < Math.PI * 1.92; a += 0.02) g.disco(cx + Math.cos(a) * rx * 1.12, cy - s * 0.05 + Math.sin(a) * ry * 1.08, 4, 4, [20, 20, 24]); for (const k of [-1, 1]) { g.bola(cx + k * rx * 1.05, cy + s * 0.02, s * 0.14, s * 0.2, METAL, -k * 0.5, -0.5); g.disco(cx + k * rx * 1.05, cy + s * 0.02, s * 0.08, s * 0.12, [200, 40, 60], 0.6); } }
 };
 
@@ -214,6 +228,29 @@ T[7] = (g, t) => { g.degradado(0, H, R('#140e0a', '#2a1e16', '#3e2c20', '#2a1e16
 // 8 la ficha con sello
 T[8] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect(50, 180, 440, 600, PAPEL[2]); g.rect(50, 150, 200, 40, PAPEL[1]); g.rect(80, 230, 190, 260, PARED[3]); for (let j = 0; j < 7; j++) g.rect(80, 250 + j * 36, 190, 2, [40, 40, 44]); busto(g, 0, 175, 340, 84, {arcoiris: true}); g.rect(50, 490, 250, 50, PAPEL[2]); g.rect(270, 230, 30, 260, PAPEL[2]); g.rect(50, 230, 30, 260, PAPEL[2]); for (let j = 0; j < 9; j++) g.rect(300, 250 + j * 26, 160 - (j % 3) * 30, 6, [90, 80, 60]); for (let j = 0; j < 3; j++) g.rect(80, 680 + j * 26, 380 - (j % 2) * 80, 6, [90, 80, 60]); const k = cl((t - 0.5) / 0.4); if (k > 0) sello(g, 100, 525, 440, 640, k, [200, 40, 40]); };
 
+
+// ---------------------------------------------------------------- caso 3: la pareja (2018-2021). Personajes propios en pixel art, no retratos.
+const L = [];
+const ELLA = {mujer: true, cadena: false, uniforme: R('#1a0610', '#3a0c22', '#5a1434', '#7a1e48', '#9a2a5c')};
+const corazon = (g, x, y, r, c, a = 1) => { g.disco(x - r * 0.5, y - r * 0.2, r * 0.55, r * 0.55, c, a); g.disco(x + r * 0.5, y - r * 0.2, r * 0.55, r * 0.55, c, a); poli(g, [[x - r * 1.02, y - r * 0.05], [x + r * 1.02, y - r * 0.05], [x, y + r * 1.05]], c); };
+const escenario = (g, t, tono = [255, 60, 140]) => { g.degradado(0, H, R('#04020a', '#0c0618', '#160a26', '#0c0618')); for (let k = 0; k < 4; k++) { const a = Math.sin(t * 0.9 + k * 1.7) * 0.35; for (let i = 0; i < 20; i++) g.linea(80 + k * 125, 0, 80 + k * 125 + Math.sin(a + (i - 10) * 0.01) * 1000, Math.cos(a + (i - 10) * 0.01) * 1000, k % 2 ? tono : [120, 80, 255], 1, 0.05); } };
+// 0 los dos frente a frente bajo el foco, corazon que late
+L[0] = (g, t) => { escenario(g, t); const late = 1 + Math.max(0, Math.sin(t * 5)) * 0.08; corazon(g, 270, 230, 70 * late, [230, 40, 90], 0.8); g.luz(270, 230, 160, [255, 80, 140], 0.4); busto(g, t, 150, 470, 150, {mira: 0.8}); busto(g, t, 395, 480, 140, {...ELLA, mira: -0.8}); };
+// 1 en el estudio, cada uno con audifonos
+L[1] = (g, t) => { g.degradado(0, H, R('#050308', '#0e0814', '#1a0e22', '#0e0814')); for (let x = 0; x < W; x += 40) for (let y = 0; y < H; y += 40) g.rect(x + 2, y + 2, 36, 36, [22, 14, 28], 0.6); g.luz(270, 400, 320, [255, 60, 160], 0.25); busto(g, t, 150, 420, 140, {audifonos: true, mira: 0.8}); busto(g, t, 395, 430, 130, {...ELLA, audifonos: true, mira: -0.8}); microfono(g, t, 270, 620, 130); };
+// 2 el concierto en Nueva York: dos siluetas juntas en tarima y el publico con luces
+L[2] = (g, t) => { escenario(g, t, [255, 210, 80]); g.rect(0, 640, W, 60, [30, 20, 40]); g.luz(270, 560, 180, [255, 230, 200], 0.5); const v = cl(t / 2.5); persona(g, 230 + v * 22, 650, 230, 0, {pose: 'quieto', sombra: true}); persona(g, 310 - v * 22, 650, 215, 0, {pose: 'quieto', sombra: true, dir: -1}); if (v > 0.9) corazon(g, 270, 380, 26, [255, 70, 120], 0.9); for (let i = 0; i < 18; i++) { const x = i * 32 + 8; gente(g, x, 1010, 220, t * 0.6 + i, {pose: 'quieto', sombra: true}); if (i % 3 === 0) g.luz(x + 6, 790 + Math.sin(t * 3 + i) * 8, 10, [255, 255, 220], 0.9); } };
+// 3 el anillo de compromiso con destellos
+L[3] = (g, t) => { g.degradado(0, H, R('#0a0406', '#1a0a10', '#2a121c', '#1a0a10')); g.luz(270, 480, 280, [255, 200, 220], 0.25); g.rect(130, 520, 280, 200, [90, 14, 34]); g.rect(130, 520, 280, 20, [120, 24, 48]); poli(g, [[130, 520], [410, 520], [380, 380], [160, 380]], [110, 20, 42]); g.rect(170, 540, 200, 120, [40, 6, 16]); for (let a = 0; a < 6.28; a += 0.04) g.disco(270 + Math.cos(a) * 60, 560 + Math.sin(a) * 22, 5, 5, ORO[a > 3.14 ? 2 : 4]); poli(g, [[245, 520], [295, 520], [310, 500], [270, 470], [230, 500]], (px, py) => [200 + ((px + py) % 3) * 18, 230, 255]); for (let k = 0; k < 5; k++) { const a = t * 2 + k * 1.26, r = 40 + Math.sin(t * 4 + k) * 10; const x = 270 + Math.cos(a) * r, y = 495 + Math.sin(a) * r * 0.6; g.linea(x - 8, y, x + 8, y, [255, 255, 255], 2); g.linea(x, y - 8, x, y + 8, [255, 255, 255], 2); } };
+// 4 el directo en el telefono
+L[4] = (g, t) => { g.degradado(0, H, R('#040406', '#0a0a10', '#121220', '#0a0a10')); g.rect(130, 170, 280, 560, [16, 16, 20]); g.rect(142, 196, 256, 510, [30, 20, 40]); busto(g, t, 270, 400, 110, {mira: Math.sin(t) * 0.5}); g.rect(142, 196, 256, 4, [16, 16, 20]); g.rect(160, 216, 64, 26, [230, 30, 60]); for (let k = 0; k < 6; k++) { const y = 680 - ((t * 60 + k * 40) % 220); g.rect(160, y, 120 + (k % 3) * 30, 12, [255, 255, 255], 0.5); } corazon(g, 370, 660 - ((t * 90) % 260), 12, [255, 60, 100], 0.9); };
+// 5 separados: cada uno en su lado y una grieta entre los dos
+L[5] = (g, t) => { g.degradado(0, H, R('#06060c', '#0e1020', '#141830', '#0e1020')); const sep = cl(t / 2) * 30; busto(g, t, 140 - sep, 470, 140, {mira: -0.6}); busto(g, t, 400 + sep, 480, 130, {...ELLA, mira: 0.6}); let x = 270; for (let y = 120; y < 900; y += 20) { const nx = 270 + (hs(y, 4) - 0.5) * 40; g.linea(x, y - 20, nx, y, [255, 255, 255], 3, 0.8); x = nx; } corazon(g, 270, 230, 50, [120, 20, 40], 0.7); };
+// 6 los fans pidiendo que vuelvan
+L[6] = D[6];
+// 7 el expediente abierto: dos fotos y un sello con signo de pregunta
+L[7] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect(40, 180, 460, 600, PAPEL[2]); g.rect(40, 150, 200, 40, PAPEL[1]); for (const [x, o] of [[60, {}], [290, ELLA]]) { g.rect(x, 230, 190, 250, PARED[3]); for (let j = 0; j < 7; j++) g.rect(x, 250 + j * 34, 190, 2, [40, 40, 44]); busto(g, 0, x + 95, 340, 80, o); } g.rect(40, 480, 460, 50, PAPEL[2]); g.rect(250, 230, 40, 250, PAPEL[2]); g.rect(40, 230, 20, 250, PAPEL[2]); g.rect(480, 230, 20, 250, PAPEL[2]); for (let j = 0; j < 3; j++) g.rect(70, 680 + j * 26, 400 - (j % 2) * 80, 6, [90, 80, 60]); const k = cl((t - 0.5) / 0.4); if (k > 0) sello(g, 100, 525, 440, 640, k, [210, 40, 110]); };
+
 export const TEMAS14 = {
   anuel2016: {planos: D, textos: {
     0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 636, size: 30, desde: 0.2, color: '#111111'}],
@@ -234,5 +271,14 @@ export const TEMAS14 = {
     6: [{s: 'APRIL 2020', y: 160, size: 42, desde: 0.3, color: '#ffffff'}],
     7: [{s: 'GPS', y: 150, size: 48, desde: 0.3, color: '#5aff8a'}],
     8: [{s: 'EARLY RELEASE', y: 583, size: 32, desde: 0.7, color: '#c82020'}],
+  }},
+  link2018: {planos: L, textos: {
+    0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}],
+    1: [{s: '2018', y: 160, size: 54, desde: 0.2, color: '#ffd84a'}],
+    2: [{s: 'NOV 2018 - NYC', y: 150, size: 34, desde: 0.3, color: '#ffffff'}],
+    3: [{s: '2019', y: 170, size: 54, desde: 0.2, color: '#ffd84a'}],
+    4: [{s: 'APRIL 20 2021', y: 130, size: 34, desde: 0.2, color: '#ffffff'}, {s: 'LIVE', y: 229, size: 16, desde: 0, color: '#ffffff'}],
+    6: [{s: 'THE FANS', y: 150, size: 44, desde: 0.2, color: '#ffffff'}],
+    7: [{s: 'TO BE CONTINUED?', y: 583, size: 26, desde: 0.7, color: '#d22a78'}],
   }},
 };
