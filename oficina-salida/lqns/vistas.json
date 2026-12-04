@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-04T01:50:02.490Z",
+  "fecha": "2026-12-04T08:07:07.439Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1482,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 1492,
+  "ganadasDesdeElUltimoCiclo": 10,
   "videos": [
     {
       "id": "BLM908n26yE",
       "titulo": "The royal tomb hidden inside a Maya pyramid",
       "publicado": "2026-12-04T00:11:39+00:00",
-      "vistas": 4
+      "vistas": 10
     },
     {
       "id": "ooCGDTpFdE0",
@@ -20,7 +20,7 @@
       "id": "3kh__YJF5RY",
       "titulo": "El refugio de las monarcas que la ciencia buscaba",
       "publicado": "2026-12-03T17:03:57+00:00",
-      "vistas": 6
+      "vistas": 10
     },
     {
       "id": "3ehxlEOus_M",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T17:44:26.358Z",
-      "total": 1150
-    },
     {
       "fecha": "2026-11-24T18:04:50.839Z",
       "total": 1148
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-04T01:50:02.490Z",
       "total": 1482
+    },
+    {
+      "fecha": "2026-12-04T08:07:07.439Z",
+      "total": 1492
     }
   ]
 }
