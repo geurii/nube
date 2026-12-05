@@ -97,8 +97,11 @@ const PIEL_C = R('#2e1a10', '#5a3a24', '#86593c', '#ad7a56', '#c99a72', '#e0b890
 const ANUEL = {pelo: 'rizoCorto', gafas: true, barba: 'llena', tatuajes: true, plata: true, estampado: true, liso: true, uniforme: R('#1e0a06', '#3a140c', '#5a2014', '#74301c', '#8a4026')};
 const NAAY = {piel: PIEL_O, pelo: 'locs', gorro: true, barba: 'chiva', liso: true, plata: true, uniforme: R('#8a8a86', '#b0b0aa', '#d0d0ca', '#e6e6e0', '#f6f6f2')};
 const HUAN = {piel: PIEL_C, pelo: 'rizos', barba: 'chiva', tatuajes: true, liso: true, plata: true, colgante: true, peloColor: R('#140c06', '#2a1a0e', '#46301a', '#6a4a28'), uniforme: R('#8a8478', '#b0aa9c', '#cec8ba', '#e2ddd0', '#f0ece2')};
+const ARCANGEL = {piel: PIEL_C, pelo: 'fade', gafas: 'negras', barba: 'llena', tatuajes: true, liso: true, uniforme: R('#04060c', '#0a0e1a', '#141c30', '#1e2a46', '#2a3a5e')};
+const KAROL = {mujer: true, cadena: false, peloMujer: R('#04203a', '#0a3a6a', '#1460a0', '#2a8ad0', '#60b8f0'), uniforme: R('#1a0a14', '#341428', '#4e1e3c', '#6a2a52', '#883a6a')};
 const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
 const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO, sinBrazos = false, gesto = null} = {}) => {
+  const MARCO = gafas === 'negras' ? [20, 20, 24] : [240, 236, 226], LENTE = gafas === 'negras' ? [30, 34, 44] : [214, 150, 96];
   const PIEL_T = piel, PELO = peloColor;
   const rx = s * 0.5, ry = s * 0.64;
   const ropa = uniforme ?? HOODIE;
@@ -202,7 +205,7 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   }
   if (audifonos) { for (let a = Math.PI * 1.08; a < Math.PI * 1.92; a += 0.02) g.disco(cx + Math.cos(a) * rx * 1.12, cy - s * 0.05 + Math.sin(a) * ry * 1.08, 4, 4, [20, 20, 24]); for (const k of [-1, 1]) { g.bola(cx + k * rx * 1.05, cy + s * 0.02, s * 0.14, s * 0.2, METAL, -k * 0.5, -0.5); g.disco(cx + k * rx * 1.05, cy + s * 0.02, s * 0.08, s * 0.12, [200, 40, 60], 0.6); } }  if (gesto === 'sonrisa' || gesto === 'guino') { g.disco(cx, cy + s * 0.3, s * 0.13, s * 0.06, mujer ? [190, 40, 70] : [70, 24, 20]); g.rect(cx - s * 0.1, cy + s * 0.27, s * 0.2, s * 0.03, [250, 250, 246]); }
   if (gesto === 'sorpresa') { g.disco(cx, cy + s * 0.31, s * 0.07, s * 0.09, [50, 14, 14]); g.disco(cx, cy + s * 0.34, s * 0.04, s * 0.03, [190, 70, 80]); }
-  if (gafas) for (const k of [-1, 1]) { const ex = cx + k * s * 0.21, ey = cy - s * 0.05; g.rect(ex - s * 0.19, ey - s * 0.1, s * 0.38, s * 0.2, [240, 236, 226]); g.rect(ex - s * 0.15, ey - s * 0.065, s * 0.3, s * 0.13, [214, 150, 96], 0.85); g.rect(ex - s * 0.13, ey - s * 0.055, s * 0.08, s * 0.03, [255, 220, 180], 0.6); if (k < 0) g.rect(cx - s * 0.03, ey - s * 0.05, s * 0.06, s * 0.04, [240, 236, 226]); g.rect(ex + k * s * 0.19 - (k > 0 ? 0 : s * 0.12), ey - s * 0.08, s * 0.12, s * 0.04, [230, 226, 216]); }
+  if (gafas) for (const k of [-1, 1]) { const ex = cx + k * s * 0.21, ey = cy - s * 0.05; g.rect(ex - s * 0.19, ey - s * 0.1, s * 0.38, s * 0.2, MARCO); g.rect(ex - s * 0.15, ey - s * 0.065, s * 0.3, s * 0.13, LENTE, 0.92); g.rect(ex - s * 0.13, ey - s * 0.055, s * 0.08, s * 0.03, [255, 220, 180], 0.6); if (k < 0) g.rect(cx - s * 0.03, ey - s * 0.05, s * 0.06, s * 0.04, MARCO); g.rect(ex + k * s * 0.19 - (k > 0 ? 0 : s * 0.12), ey - s * 0.08, s * 0.12, s * 0.04, MARCO); }
 };
 
 const D = [];
@@ -390,6 +393,28 @@ CX[9] = (g, t) => { g.degradado(0, H, R('#140e06', '#241a0c', '#342614', '#241a0
 // 10 encuesta final: dos barras que se llenan
 CX[10] = (g, t) => { discoteca(g, t); g.rect(50, 300, 440, 80, [255, 255, 255], 0.95); for (const [y, p] of [[430, 0.52], [560, 0.48]]) { g.rect(60, y, 420, 90, [120, 20, 60]); g.rect(60, y, 420 * p * cl(t / 1.5), 90, [230, 40, 110]); g.rect(60, y, 420, 6, [255, 120, 180]); } emoji(g, t, 'diablo', 90, 780, 36, 0.8); emoji(g, t, 'risa', 450, 780, 36, 1.2); };
 
+// ---------------------------------------------------------------- caso 6: la guerra (dic 2023). Rasgos de cada uno en pixel art.
+const GU = [];
+const rayo = (g, t, x, y0, y1) => { let px = x, py = y0; for (let y = y0 + 40; y <= y1; y += 40) { const nx = x + (hs(y, Math.floor(t * 8)) - 0.5) * 70; g.linea(px, py, nx, y, [255, 255, 200], 6); g.linea(px, py, nx, y, [255, 240, 120], 12, 0.3); px = nx; py = y; } };
+const arbol = (g, t, x, y, s) => { for (let k = 0; k < 4; k++) poli(g, [[x - s * (0.35 + k * 0.15), y + k * s * 0.3 + s * 0.3], [x + s * (0.35 + k * 0.15), y + k * s * 0.3 + s * 0.3], [x, y + k * s * 0.3 - s * 0.15]], [20 + k * 6, 90 + k * 12, 50 + k * 6]); g.rect(x - s * 0.08, y + s * 1.2, s * 0.16, s * 0.2, MADERA[2]); for (let i = 0; i < 14; i++) { const a = hs(i, 91), b = hs(i, 92); g.disco(x + (a - 0.5) * s * (0.4 + b * 0.8), y + b * s * 1.1, 5, 5, [[255, 60, 60], [255, 220, 60], [80, 160, 255]][i % 3], Math.sin(t * 5 + i) > 0 ? 1 : 0.4); } poli(g, [[x - 12, y - s * 0.1], [x + 12, y - s * 0.1], [x, y - s * 0.3]], [255, 230, 80]); };
+const nieve = (g, t) => { for (let i = 0; i < 70; i++) { const x = (hs(i, 93) * W + Math.sin(t + i) * 12) % W, y = (hs(i, 94) * H + t * 60) % H; g.rect(x, y, 4, 4, [255, 255, 255], 0.8); } };
+// 0 cara a cara: rojo contra azul, rayo en el medio
+GU[0] = (g, t) => { g.degradado(0, H, R('#140404', '#2a0808', '#3e0c0c')); for (let y = 0; y < H; y++) for (let x = 270 + Math.round(Math.sin(y * 0.05) * 10); x < W; x += 2) g.rect(x, y, 2, 1, [8, 14, 40]); g.luz(130, 480, 220, [255, 40, 40], 0.3); g.luz(410, 480, 220, [40, 100, 255], 0.3); busto(g, t, 135, 470, 140, {...ANUEL, mira: 0.8, gesto: Math.floor(t * 2) % 3 === 1 ? 'sonrisa' : null}); busto(g, t, 405, 480, 140, {...ARCANGEL, mira: -0.8}); rayo(g, t, 270, 120, 900); emoji(g, t, 'fuego', 270, 250, 36, 0.3); };
+// 1 calendario de diciembre: los dias se tachan
+GU[1] = (g, t) => { g.degradado(0, H, R('#0c0c10', '#18181e', '#24242c')); g.rect(50, 220, 440, 520, [236, 232, 222]); g.rect(50, 220, 440, 70, [200, 30, 40]); for (let d = 0; d < 21; d++) { const x = 66 + (d % 7) * 60, y = 310 + Math.floor(d / 7) * 130; g.rect(x, y, 52, 110, [250, 248, 242]); g.rect(x, y, 52, 4, [200, 196, 186]); const dia = d + 1; const marca = [10, 17, 18, 19].indexOf(dia); if (marca >= 0 && t > 0.3 + marca * 0.5) { g.disco(x + 26, y + 55, 24, 24, [200, 30, 40], 0.85); emoji(g, t, 'fuego', x + 26, y + 50, 14, 0.3 + marca * 0.5); } } };
+// 2 la demanda: el exmanager entre los dos, papeles y mazo
+GU[2] = (g, t) => { g.degradado(0, H, R('#120c06', '#22180c', '#342414')); g.luz(270, 400, 280, [255, 220, 150], 0.25); busto(g, t, 270, 430, 120, {uniforme: R('#141418', '#24242c', '#363640', '#4a4a56', '#5e5e6a'), traje: true, cadena: false, mira: Math.sin(t) * 0.6}); busto(g, t, 90, 560, 100, {...ANUEL, mira: 0.8}); busto(g, t, 450, 570, 100, {...ARCANGEL, mira: -0.8}); for (let k = 0; k < 6; k++) { const x = 80 + ((k * 97 + t * 40) % 380), y = 140 + ((k * 61 + t * 90) % 120); g.rect(x, y, 60, 76, [240, 236, 226]); for (let j = 0; j < 4; j++) g.rect(x + 8, y + 12 + j * 14, 44, 4, [120, 116, 108]); } const a = Math.sin(t * 4) * 0.4; g.linea(420, 820, 420 + Math.cos(a - 2) * 90, 820 + Math.sin(a - 2) * 90, MADERA[3], 10); g.rect(340, 840, 160, 24, MADERA[2]); };
+// 3 Feliz Navidad 8: Arcangel con arbol, nieve y microfono
+GU[3] = (g, t) => { g.degradado(0, H, R('#04081a', '#0a1430', '#122048', '#0a1430')); nieve(g, t); arbol(g, t, 440, 280, 150); busto(g, t, 230, 460, 160, {...ARCANGEL, mira: 0.6, gesto: Math.floor(t * 2) % 4 === 1 ? 'sonrisa' : null}); microfono(g, t, 230, 720, 140); emoji(g, t, 'diablo', 90, 280, 36, 0.6); };
+// 4 Glock Glock Glock: Anuel en el estudio con el reloj de 10 minutos
+GU[4] = (g, t) => { g.degradado(0, H, R('#0a0404', '#1a0808', '#2a0c0c', '#1a0808')); for (let x = 0; x < W; x += 40) for (let y = 0; y < H; y += 40) g.rect(x + 2, y + 2, 36, 36, [30, 10, 12], 0.6); g.luz(270, 400, 300, [255, 40, 40], 0.3); busto(g, t, 270, 430, 160, {...ANUEL, audifonos: true, mira: Math.sin(t * 1.5) * 0.5}); microfono(g, t, 270, 700, 130); g.rect(360, 150, 150, 60, [10, 10, 12]); g.rect(366, 156, 138, 48, [40, 10, 10]); const seg = Math.floor(t * 30) % 60; for (let i = 0; i < 4; i++) g.rect(376 + i * 32, 166, 22, 28, [255, 40, 40], 0.4 + 0.6 * ((seg + i) % 2)); emoji(g, t, 'fuego', 80, 220, 34, 0.5); };
+// 5 Narcan: vinilo girando y bocinas que vibran
+GU[5] = (g, t) => { discoteca(g, t); bocina(g, t, 90, 560, 130); bocina(g, t, 450, 560, 130); vinilo(g, t, 270, 520, 130); busto(g, t, 270, 830, 80, {...ARCANGEL, mira: 0}); emoji(g, t, 'sorpresa', 270, 260, 36, 0.5); };
+// 6 Bichota: Anuel recuerda a Karol G en una burbuja
+GU[6] = (g, t) => { g.degradado(0, H, R('#08041a', '#140a30', '#20104a', '#140a30')); busto(g, t, 160, 600, 140, {...ANUEL, mira: 0.7, gesto: 'sonrisa'}); for (let k = 0; k < 3; k++) g.disco(250 + k * 30, 420 - k * 40, 10 + k * 5, 10 + k * 5, [255, 255, 255], 0.85); g.disco(390, 250, 140, 130, [255, 255, 255], 0.92); busto(g, t, 390, 230, 90, {...KAROL, mira: -0.5, gesto: 'guino'}); g.rect(250, 380, 280, 30, [255, 255, 255], 0.92); emoji(g, t, 'sorpresa', 470, 520, 34, 0.8); emoji(g, t, 'risa', 80, 300, 34, 1.2); };
+// 7 ring de boxeo con marcador: quien gano
+GU[7] = (g, t) => { g.degradado(0, H, R('#06060a', '#101018', '#1a1a26')); g.luz(270, 500, 300, [255, 255, 220], 0.25); poli(g, [[40, 900], [500, 900], [440, 640], [100, 640]], [40, 60, 140]); for (let k = 0; k < 3; k++) g.linea(100 - k * 20, 640 - k * 50, 440 + k * 20, 640 - k * 50, [[220, 40, 40], [240, 240, 240], [40, 80, 220]][k], 6); busto(g, t, 150, 560, 110, {...ANUEL, mira: 0.7}); busto(g, t, 390, 565, 110, {...ARCANGEL, mira: -0.7}); for (const [y, c, p] of [[150, [220, 40, 40], 0.55], [250, [40, 90, 230], 0.45]]) { g.rect(60, y, 420, 70, [24, 24, 30]); g.rect(60, y, 420 * p * cl(t / 1.5), 70, c); } emoji(g, t, 'risa', 470, 340, 30, 0.9); emoji(g, t, 'diablo', 70, 340, 30, 1.3); };
+
 export const TEMAS14 = {
   anuel2016: {planos: D, textos: {
     0: [{s: 'URBAN FILES', y: 110, size: 40, desde: 0, color: '#ffffff'}, {s: 'APR 3 2016', y: 636, size: 30, desde: 0.2, color: '#111111'}],
@@ -441,5 +466,15 @@ export const TEMAS14 = {
     8: [{s: 'THE "TUMBE"', y: 170, size: 44, desde: 0.2, color: '#ff4a4a'}],
     9: [{s: 'NO VERDICT', y: 150, size: 46, desde: 0.2, color: '#ffffff'}, {s: 'HUAN62 DENIES IT', y: 830, size: 26, desde: 0.8, color: '#ffd84a'}],
     10: [{s: 'WHO IS MORE GUILTY?', y: 340, size: 22, desde: 0, color: '#c8205a'}, {s: 'THE SELLER', y: 475, size: 30, desde: 0.3, color: '#ffffff'}, {s: 'THE SINGER', y: 605, size: 30, desde: 0.5, color: '#ffffff'}],
+  }},
+  guerra2023: {planos: GU, textos: {
+    0: [{s: 'URBAN FILES', y: 90, size: 36, desde: 0, color: '#ffffff'}, {s: 'VS', y: 380, size: 70, desde: 0.2, color: '#ffd84a'}],
+    1: [{s: 'DEC 2023', y: 255, size: 34, desde: 0, color: '#ffffff'}, {s: '10 DAYS', y: 150, size: 46, desde: 0.3, color: '#ff4a4a'}, {s: '4 DISS TRACKS', y: 800, size: 30, desde: 1.8, color: '#ffd84a'}],
+    2: [{s: 'THE EX-MANAGER', y: 120, size: 32, desde: 0.2, color: '#ffffff'}, {s: "ARCANGEL'S IN-LAW", y: 760, size: 24, desde: 0.9, color: '#ffd84a'}],
+    3: [{s: 'FELIZ NAVIDAD 8', y: 140, size: 30, desde: 0.2, color: '#ff4a4a'}, {s: 'DEC 10', y: 200, size: 30, desde: 0.6, color: '#ffffff'}],
+    4: [{s: 'GLOCK GLOCK GLOCK', y: 290, size: 26, desde: 0.2, color: '#ff4a4a'}, {s: 'DEC 17', y: 110, size: 30, desde: 0.6, color: '#ffffff'}],
+    5: [{s: 'NARCAN', y: 150, size: 50, desde: 0.2, color: '#5ab0ff'}, {s: 'DEC 18', y: 215, size: 30, desde: 0.6, color: '#ffffff'}],
+    6: [{s: 'BICHOTA', y: 396, size: 26, desde: 0.3, color: '#2a6ad0'}, {s: 'DEC 19', y: 110, size: 30, desde: 0.2, color: '#ffffff'}],
+    7: [{s: 'WHO WON?', y: 90, size: 40, desde: 0.2, color: '#ffffff'}, {s: 'ANUEL', y: 185, size: 30, desde: 0.4, color: '#ffffff'}, {s: 'ARCANGEL', y: 285, size: 30, desde: 0.6, color: '#ffffff'}],
   }},
 };

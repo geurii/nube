@@ -38,7 +38,7 @@ export const Subtitulos: React.FC<Props> = ({escena}) => {
     // Urban Files: palabra gigante en el centro, de 1 a 3 palabras que cambian al ritmo de la voz
     if ((escena as {grande?: boolean}).grande) {
       const fichas: {w: string; m: boolean}[] = [];
-      String(en[k][1]).split(/(\*[^*]+\*)/).filter(Boolean).forEach((x) => { const m = x.startsWith('*'); (m ? x.slice(1, -1) : x).split(/\s+/).filter(Boolean).forEach((w) => fichas.push({w, m})); });
+      String(en[k][1]).split(/(\*[^*]+\*)/).filter(Boolean).forEach((x) => { const m = x.startsWith('*'); (m ? x.slice(1, -1) : x).split(/\s+/).filter(Boolean).forEach((w) => { if (/^[.,:;!?…]+$/.test(w) && fichas.length) fichas[fichas.length - 1].w += w; else fichas.push({w, m}); }); });
       const grupos: {w: string; m: boolean}[][] = [];
       for (const f of fichas) { const g = grupos[grupos.length - 1]; if (!g || g.length >= 3 || (g.length >= 2 && (f.m || g.some((x) => x.m))) || /[.,:?!]$/.test(g[g.length - 1].w)) grupos.push([f]); else g.push(f); }
       const ini = inicios[k], fin = k + 1 < en.length ? inicios[k + 1] : escena.fin;
