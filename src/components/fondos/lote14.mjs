@@ -94,16 +94,17 @@ const TATU = [34, 40, 60];
 const PIEL_O = R('#140a06', '#2a170e', '#432818', '#5e3a24', '#7a5034', '#946a48'); // piel oscura
 const PIEL_C = R('#2e1a10', '#5a3a24', '#86593c', '#ad7a56', '#c99a72', '#e0b890'); // piel canela
 // looks de personas publicas, en pixel art por rasgos conocidos (no son fotos)
-const ANUEL = {pelo: 'rizoCorto', gafas: true, barba: 'llena', tatuajes: true, plata: true, estampado: true, liso: true, uniforme: R('#1e0a06', '#3a140c', '#5a2014', '#74301c', '#8a4026')};
-const NAAY = {piel: PIEL_O, pelo: 'locs', gorro: true, barba: 'chiva', liso: true, plata: true, uniforme: R('#8a8a86', '#b0b0aa', '#d0d0ca', '#e6e6e0', '#f6f6f2')};
-const HUAN = {piel: PIEL_C, pelo: 'rizos', barba: 'chiva', tatuajes: true, liso: true, plata: true, colgante: true, peloColor: R('#140c06', '#2a1a0e', '#46301a', '#6a4a28'), uniforme: R('#8a8478', '#b0aa9c', '#cec8ba', '#e2ddd0', '#f0ece2')};
-const ARCANGEL = {piel: PIEL_C, pelo: 'calvo', gafas: 'negras', barba: 'llena', tatuajes: true, liso: true, uniforme: R('#04060c', '#0a0e1a', '#141c30', '#1e2a46', '#2a3a5e')};
-const KAROL = {mujer: true, cadena: false, peloMujer: R('#04203a', '#0a3a6a', '#1460a0', '#2a8ad0', '#60b8f0'), uniforme: R('#1a0a14', '#341428', '#4e1e3c', '#6a2a52', '#883a6a')};
+const ANUEL = {cara: {ancho: 1, alto: 1.02, mandibula: 0.55, ojo: 0.9, sep: 1, nariz: 1.1, ceja: 1}, pelo: 'rizoCorto', gafas: true, barba: 'llena', tatuajes: true, plata: true, estampado: true, liso: true, uniforme: R('#1e0a06', '#3a140c', '#5a2014', '#74301c', '#8a4026')};
+const NAAY = {cara: {ancho: 0.9, alto: 1.06, mandibula: 0.68, ojo: 1.12, sep: 0.96, nariz: 1.3, ceja: 0.75}, piel: PIEL_O, pelo: 'locs', gorro: true, barba: 'chiva', liso: true, plata: true, uniforme: R('#8a8a86', '#b0b0aa', '#d0d0ca', '#e6e6e0', '#f6f6f2')};
+const HUAN = {cara: {ancho: 0.94, alto: 1, mandibula: 0.62, ojo: 1.05, sep: 0.94, nariz: 0.95, ceja: 0.9}, piel: PIEL_C, pelo: 'rizos', barba: 'chiva', tatuajes: true, liso: true, plata: true, colgante: true, peloColor: R('#140c06', '#2a1a0e', '#46301a', '#6a4a28'), uniforme: R('#8a8478', '#b0aa9c', '#cec8ba', '#e2ddd0', '#f0ece2')};
+const ARCANGEL = {cara: {ancho: 1.1, alto: 1.06, mandibula: 0.38, ojo: 0.95, sep: 1.06, nariz: 1.35, ceja: 1.25}, piel: PIEL_C, pelo: 'calvo', gafas: 'negras', barba: 'llena', tatuajes: true, liso: true, uniforme: R('#04060c', '#0a0e1a', '#141c30', '#1e2a46', '#2a3a5e')};
+const KAROL = {cara: {ancho: 1.12, alto: 0.9, mandibula: 0.4, ojo: 0.95, sep: 1.06, nariz: 0.9, ceja: 1, labios: 1.05, labioColor: [200, 110, 110], onda: 1, mechas: 22, rasgado: 0.3}, mujer: true, cadena: false, peloMujer: R('#04203a', '#0a3a6a', '#1460a0', '#2a8ad0', '#60b8f0'), uniforme: R('#1a0a14', '#341428', '#4e1e3c', '#6a2a52', '#883a6a')};
 const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
-const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO, sinBrazos = false, gesto = null} = {}) => {
+const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO, sinBrazos = false, gesto = null, cara = {}} = {}) => {
+  const C = {ancho: 1, alto: 1, mandibula: 0.55, ojo: 1, sep: 1, nariz: 1, ceja: 1, labios: 1, labioColor: [190, 40, 70], onda: 0, mechas: 40, rasgado: 0, ...cara};
   const MARCO = gafas === 'negras' ? [20, 20, 24] : [240, 236, 226], LENTE = gafas === 'negras' ? [30, 34, 44] : [214, 150, 96];
   const PIEL_T = piel, PELO = peloColor;
-  const rx = s * 0.5, ry = s * 0.64;
+  const rx = s * 0.5 * C.ancho, ry = s * 0.64 * C.alto;
   const ropa = uniforme ?? HOODIE;
   // hombros y torso
   if (mujer) { // silueta femenina con proporciones reales: brazos, hombros finos, busto natural y cintura
@@ -133,9 +134,9 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   if (colgante) { const px = cx, py = cy + s * 1.1, u = Math.max(2, Math.round(s * 0.028)); g.rect(px - u * 6, py - u * 4, u * 12, u * 11, MET[2]); g.rect(px - u * 5, py - u * 3, u * 10, u * 9, MET[1]); const D6 = ['111', '100', '111', '101', '111'], D2 = ['111', '001', '111', '100', '111']; [D6, D2].forEach((d, n) => d.forEach((f, j) => [...f].forEach((c, i) => { if (c === '1') g.rect(px - u * 4 + n * u * 4 + i * u, py - u * 2 + j * u * 1.4, u, u * 1.4, MET[4]); }))); if (Math.sin(t * 5) > 0.7) g.luz(px + u * 3, py - u * 2, u * 6, [255, 255, 255], 0.7); }
   if (mujer) { // melena larga detras de la cabeza, cae sobre los hombros
     for (let y = Math.floor(cy - s * 0.75); y < cy + s * 1.35; y++) for (let x = Math.floor(cx - s * 0.78); x <= cx + s * 0.78; x++) {
-      const v = (y - cy) / s, u = (x - cx) / s, ancho = v < 0 ? 0.66 * Math.sqrt(Math.max(0, 1 - (v / 0.75) ** 2)) + 0.06 : 0.72 - Math.max(0, v - 0.6) * 0.3;
+      const v = (y - cy) / s, u = (x - cx) / s, ancho = (v < 0 ? 0.66 * Math.sqrt(Math.max(0, 1 - (v / 0.75) ** 2)) + 0.06 : 0.72 - Math.max(0, v - 0.6) * 0.3) + (v > 0 ? Math.sin(v * 12) * C.onda * 0.08 + C.onda * 0.08 : 0);
       if (Math.abs(u) > ancho) continue;
-      const mecha = Math.sin(u * 40 + v * 6 + Math.sin(v * 9 + t) * 0.6);
+      const mecha = Math.sin(u * C.mechas + v * 6 + Math.sin(v * 9 + t) * 0.6 + Math.sin(v * 16) * C.onda * 6);
       g.set(x, y, g.tono(peloMujer, cl(0.45 - u * 0.5 + mecha * 0.18 - Math.max(0, v - 0.8) * 0.3), x, y));
     }
   }
@@ -146,7 +147,7 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   // cabeza con luz lateral (llave desde la izquierda) y relleno frio
   for (let y = Math.floor(cy - ry); y <= cy + ry; y++) for (let x = Math.floor(cx - rx); x <= cx + rx; x++) {
     const u = (x - cx) / rx, v = (y - cy) / ry;
-    const ancho = v > 0.35 ? 1 - (v - 0.35) * 0.55 : 1; // mandibula mas estrecha
+    const ancho = v > 0.35 ? 1 - (v - 0.35) * C.mandibula : 1; // mandibula mas estrecha
     if (u * u / (ancho * ancho) + v * v > 1) continue;
     const q = u * u / (ancho * ancho) + v * v;
     let luz = 0.62 - u * 0.32 - v * 0.1 + Math.sqrt(Math.max(0, 1 - q)) * 0.2;
@@ -170,15 +171,15 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   if (gorro) { for (let y = Math.floor(cy - ry - s * 0.14); y < cy - ry * 0.42; y++) for (let x = Math.floor(cx - rx * 1.08); x <= cx + rx * 1.08; x++) { const u = (x - cx) / (rx * 1.08), v = (y - (cy - ry * 0.42)) / (ry * 0.72); if (u * u + v * v > 1) continue; const n = ruido(x / 16, y / 16), c = n > 0.62 ? [70, 66, 62] : n > 0.45 ? [150, 144, 132] : [214, 208, 196]; g.set(x, y, c.map((q) => Math.round(q * (0.85 - u * 0.2)))); } g.rect(cx - rx * 1.06, cy - ry * 0.5, rx * 2.12, s * 0.07, [120, 114, 104]); }
   if (pelo === 'locs') for (const k of [-1, 1]) for (let j = 0; j < 3; j++) { const x0 = cx + k * rx * (0.78 + j * 0.14); for (let y = cy - ry * 0.45; y < cy + s * (0.85 + j * 0.15); y += 2) { const x = x0 + Math.sin((y - cy) / s * 6 + j) * s * 0.02 + k * Math.max(0, (y - cy) / s) * s * 0.1; g.rect(x - s * 0.03, y, s * 0.06, 3, g.tono(PELO, cl(0.5 + Math.sin(y * 0.5 + j) * 0.2), x, y)); } }
   // cejas gruesas, un poco fruncidas
-  for (const k of [-1, 1]) { if (mujer) { g.linea(cx + k * s * 0.1, cy - s * 0.14, cx + k * s * 0.24, cy - s * 0.19, [30, 16, 12], Math.max(2, s * 0.02)); g.linea(cx + k * s * 0.24, cy - s * 0.19, cx + k * s * 0.33, cy - s * 0.15, [30, 16, 12], Math.max(2, s * 0.018)); } else g.linea(cx + k * s * 0.08, cy - s * 0.12 + (serio ? 2 : 0), cx + k * s * 0.33, cy - s * 0.16, PELO[0], Math.max(4, s * 0.06)); }
+  for (const k of [-1, 1]) { if (mujer) { g.linea(cx + k * s * 0.1, cy - s * 0.14, cx + k * s * 0.24, cy - s * 0.19, [30, 16, 12], Math.max(2, s * 0.02)); g.linea(cx + k * s * 0.24, cy - s * 0.19, cx + k * s * 0.33, cy - s * 0.15, [30, 16, 12], Math.max(2, s * 0.018)); } else g.linea(cx + k * s * 0.08, cy - s * 0.12 + (serio ? 2 : 0) * C.ceja, cx + k * s * 0.33 * C.sep, cy - s * (0.16 + (C.ceja - 1) * 0.05), PELO[0], Math.max(3, s * 0.06 * C.ceja)); }
   // ojos con parpado y brillo; parpadeo
   const cerrado = (t % 3.2) < 0.12;
   for (const k of [-1, 1]) {
-    const ex = cx + k * s * 0.2, ey = cy - s * 0.04;
+    const ex = cx + k * s * 0.2 * C.sep, ey = cy - s * 0.04;
     if (cerrado || (gesto === 'guino' && k > 0)) { g.linea(ex - s * 0.09, ey, ex + s * 0.09, ey + (gesto === 'guino' ? -s * 0.02 : 0), PIEL_T[0], 3); continue; }
     if (gesto === 'sorpresa') { g.disco(ex, ey, s * 0.1, s * 0.07, [236, 230, 222]); g.disco(ex, ey, s * 0.04, s * 0.045, [30, 18, 12]); g.set(ex - 2, ey - 2, [255, 255, 255]); continue; }
-    g.disco(ex, ey, s * 0.095, s * 0.04, [226, 220, 210]);
-    g.disco(ex + mira * s * 0.04, ey, s * 0.042, s * 0.04, [40, 24, 16]);
+    g.disco(ex, ey, s * 0.095 * C.ojo, s * 0.04 * C.ojo, [226, 220, 210]);
+    g.disco(ex + mira * s * 0.04, ey, s * 0.042 * C.ojo, s * 0.04 * C.ojo, [40, 24, 16]);
     g.disco(ex + mira * s * 0.04, ey, s * 0.02, s * 0.02, [6, 4, 4]);
     g.set(ex + mira * s * 0.04 - 2, ey - 2, [255, 255, 255]); g.set(ex + mira * s * 0.04 - 1, ey - 2, [255, 255, 255]);
     g.linea(ex - s * 0.1, ey - s * 0.035, ex + s * 0.1, ey - s * 0.04, PIEL_T[0], 3); // parpado superior
@@ -186,11 +187,11 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
   }
   // nariz: puente iluminado, aletas y fosas
   g.linea(cx - s * 0.03, cy - s * 0.02, cx - s * 0.04, cy + s * 0.17, PIEL_T[4], 2, 0.7);
-  g.disco(cx, cy + s * 0.2, s * 0.09, s * 0.05, PIEL_T[2]); g.disco(cx - s * 0.04, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]); g.disco(cx + s * 0.04, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]);
+  g.disco(cx, cy + s * 0.2, s * 0.09 * C.nariz, s * 0.05 * C.nariz, PIEL_T[2]); g.disco(cx - s * 0.04 * C.nariz, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]); g.disco(cx + s * 0.04 * C.nariz, cy + s * 0.22, s * 0.025, s * 0.015, PIEL_T[0]);
   // barba corta tramada y bigote (en ella: pestanas, labios y aretes)
-  if (mujer) { for (const k of [-1, 1]) { const ex = cx + k * s * 0.2, ey = cy - s * 0.04; for (let q = -2; q <= 2; q++) g.linea(ex + q * s * 0.035, ey - s * 0.04, ex + q * s * 0.045 + k * 2, ey - s * 0.075, [10, 6, 6], 2); g.disco(cx + k * rx * 1.0, cy + s * 0.2, s * 0.035, s * 0.035, ORO[4]); } for (const k of [-1, 1]) { g.disco(cx + k * s * 0.27, cy + s * 0.12, s * 0.07, s * 0.035, [230, 120, 120], 0.35); g.linea(cx + k * s * 0.29, cy - s * 0.05, cx + k * s * 0.35, cy - s * 0.09, [10, 6, 6], 2); } g.disco(cx, cy + s * 0.3, s * 0.12, s * 0.05, [190, 40, 70]); g.disco(cx, cy + s * 0.32, s * 0.07, s * 0.018, [255, 170, 190], 0.6); g.linea(cx - s * 0.11, cy + s * 0.3, cx + s * 0.11, cy + s * 0.3, [90, 24, 40], 2); g.disco(cx - s * 0.03, cy + s * 0.28, s * 0.03, s * 0.012, [230, 140, 160]); } else {
+  if (mujer) { for (const k of [-1, 1]) { const ex = cx + k * s * 0.2, ey = cy - s * 0.04; for (let q = -2; q <= 2; q++) g.linea(ex + q * s * 0.035, ey - s * 0.04, ex + q * s * 0.045 + k * 2, ey - s * 0.075, [10, 6, 6], 2); g.disco(cx + k * rx * 1.0, cy + s * 0.2, s * 0.035, s * 0.035, ORO[4]); } for (const k of [-1, 1]) { g.disco(cx + k * s * 0.27, cy + s * 0.12, s * 0.07, s * 0.035, [230, 120, 120], 0.35); g.linea(cx + k * s * 0.29, cy - s * 0.05, cx + k * s * (0.35 + C.rasgado * 0.06), cy - s * (0.09 + C.rasgado * 0.04), [10, 6, 6], 2 + Math.round(C.rasgado * 2)); } g.disco(cx, cy + s * 0.3, s * 0.12 * C.labios, s * 0.05 * C.labios, C.labioColor); g.disco(cx, cy + s * 0.32, s * 0.07, s * 0.018, [255, 170, 190], 0.6); g.linea(cx - s * 0.11 * C.labios, cy + s * 0.3, cx + s * 0.11 * C.labios, cy + s * 0.3, C.labioColor.map((q) => Math.round(q * 0.45)), 2); g.disco(cx - s * 0.03, cy + s * 0.28, s * 0.03, s * 0.012, [230, 140, 160]); } else {
   for (let y = Math.floor(cy + s * 0.18); y < cy + ry; y++) for (let x = Math.floor(cx - rx); x <= cx + rx; x++) {
-    const u = (x - cx) / rx, v = (y - cy) / ry; const ancho = v > 0.35 ? 1 - (v - 0.35) * 0.55 : 1;
+    const u = (x - cx) / rx, v = (y - cy) / ry; const ancho = v > 0.35 ? 1 - (v - 0.35) * C.mandibula : 1;
     if (u * u / (ancho * ancho) + v * v > 0.97) continue;
     const zona = (v > 0.36 && (Math.abs(u) > 0.5 ? v > 0.5 : true)) || (v > 0.27 && v < 0.36 && Math.abs(u) < 0.26);
     const boca = Math.abs(u) < 0.24 && v > 0.42 && v < 0.5;
@@ -282,7 +283,7 @@ L[7] = (g, t) => { g.degradado(0, H, R('#0c0a08', '#1c1610', '#2a2018')); g.rect
 
 // ---------------------------------------------------------------- caso 4: el rumor (dic 2026). Personajes propios en pixel art, no retratos.
 const RS = [];
-const ROJA = {mujer: true, cadena: false, flequillo: true, peloMujer: R('#2a0406', '#5a0a0e', '#8e1418', '#c42626', '#e85a4a'), uniforme: R('#08080a', '#141418', '#202028', '#30303a', '#44444e')};
+const ROJA = {cara: {ancho: 0.84, alto: 1.12, mandibula: 0.85, ojo: 1.18, sep: 0.96, nariz: 0.75, ceja: 1, labios: 0.95, labioColor: [210, 30, 90], onda: 0, mechas: 46, rasgado: 1}, mujer: true, cadena: false, flequillo: true, peloMujer: R('#2a0406', '#5a0a0e', '#8e1418', '#c42626', '#e85a4a'), uniforme: R('#08080a', '#141418', '#202028', '#30303a', '#44444e')};
 const chat = (g, t, x, y, w, c, k) => { const v = cl((t - k) / 0.3); if (v <= 0) return; g.rect(x, y, w * v, 34, c, 0.9); g.rect(x + 14, y + 12, (w - 40) * v, 8, [255, 255, 255], 0.8); g.disco(x - 18, y + 17, 12, 12, [200, 200, 210]); };
 // cuerpo entero de ella para tarima: busto + falda de cuero + piernas + botas altas, contraluz
 const cuerpoEntero = (g, t, cx0, cy0, s, look, luz = [255, 50, 60]) => {
@@ -363,7 +364,7 @@ const corcho = (g) => { g.degradado(0, H, R('#3a2412', '#5a3a1e', '#6e4a26', '#5
 const polaroid = (g, t, x, y, o, gira = 0) => { const dy = Math.sin(t * 1.3 + gira) * 3; g.rect(x - 28, y + 8 + dy, 268, 314, [0, 0, 0], 0.35); g.rect(x, y + dy, 200, 250, [236, 230, 214]); g.rect(x + 12, y + 12 + dy, 176, 176, [60, 56, 60]); for (let j = 0; j < 6; j++) g.rect(x + 12, y + 26 + j * 28 + dy, 176, 2, [40, 38, 42]); busto(g, t, x + 100, y + 112 + dy, 88, o); const P = [236, 230, 214]; g.rect(x - 34, y + 188 + dy, 268, 126, P); g.rect(x - 34, y + dy, 46, 314, P); g.rect(x + 188, y + dy, 46, 314, P); g.rect(x - 34, y + dy, 268, 12, P); for (let j = 0; j < 2; j++) g.rect(x + 30, y + 272 + j * 16 + dy, 140 - j * 40, 6, [70, 64, 56]); g.disco(x + 100, y + 6 + dy, 10, 10, [220, 30, 40]); g.disco(x + 97, y + 3 + dy, 3, 3, [255, 160, 160]); };
 const etiqueta = (g, x, y, w) => { g.rect(x, y, w, 34, [190, 40, 34]); g.rect(x + 4, y + 4, w - 8, 26, [214, 60, 44]); };
 const OTRO = {uniforme: R('#0a1418', '#14262e', '#1e3a46', '#2a4e5e', '#3a667a')};
-const YA = {mujer: true, cadena: true, peloMujer: R('#2a1a06', '#5a3a0e', '#8a5a18', '#c08a2a', '#e8b84a'), uniforme: R('#1a0a14', '#341428', '#4e1e3c', '#6a2a52', '#883a6a')};
+const YA = {piel: PIEL_C, cara: {ancho: 0.98, alto: 1.02, mandibula: 0.66, ojo: 1.28, sep: 1.04, nariz: 0.85, ceja: 1, labios: 1.3, labioColor: [150, 50, 50], onda: 0, mechas: 70, rasgado: 0.6}, mujer: true, cadena: true, peloMujer: R('#0a0604', '#1e120a', '#3a2412', '#7a5226', '#d0a050'), uniforme: R('#e8e0d8', '#f0eae2', '#f6f2ec', '#faf8f4', '#ffffff')};
 const isla = [[70, 360], [140, 326], [230, 318], [300, 336], [360, 346], [420, 366], [470, 396], [505, 428], [484, 468], [432, 470], [384, 480], [334, 500], [284, 516], [236, 536], [196, 596], [160, 560], [118, 520], [88, 478], [66, 420]];
 const pin = (g, t, x, y, k) => { const v = cl((t - k) / 0.25); if (v <= 0) return; const r = 18 + Math.sin(t * 6 + k * 5) * 4; g.disco(x, y, r * 1.9, r * 1.9, [255, 40, 40], 0.18); g.disco(x, y - 14 * v, 12, 12, [220, 30, 40]); g.disco(x, y - 14 * v, 5, 5, [255, 255, 255]); poli(g, [[x - 8, y - 8], [x + 8, y - 8], [x, y + 6]], [220, 30, 40]); };
 const billete = (g, x, y, a = 1) => { g.rect(x, y, 90, 44, [70, 110, 70], a); g.rect(x + 4, y + 4, 82, 36, [130, 170, 110], a); g.disco(x + 45, y + 22, 12, 12, [70, 110, 70], a); g.rect(x + 10, y + 10, 18, 6, [70, 110, 70], a); };
@@ -478,3 +479,6 @@ export const TEMAS14 = {
     7: [{s: 'WHO WON?', y: 90, size: 40, desde: 0.2, color: '#ffffff'}, {s: 'ANUEL', y: 185, size: 30, desde: 0.4, color: '#ffffff'}, {s: 'ARCANGEL', y: 285, size: 30, desde: 0.6, color: '#ffffff'}],
   }},
 };
+
+// hoja de control: todas las caras juntas para comprobar que nadie se parece
+export const galeria = (g, t) => { g.degradado(0, H, R('#101014', '#1a1a20', '#24242c')); const L = [ANUEL, ARCANGEL, NAAY, HUAN, ROJA, KAROL, YA, {}]; L.forEach((o, i) => busto(g, t, 75 + (i % 4) * 130, 160 + Math.floor(i / 4) * 420, 70, o)); };
