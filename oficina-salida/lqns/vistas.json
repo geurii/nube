@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-05T08:52:23.723Z",
+  "fecha": "2026-12-05T19:01:08.420Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1687,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 1715,
+  "ganadasDesdeElUltimoCiclo": 28,
   "videos": [
     {
       "id": "BLM908n26yE",
@@ -20,7 +20,7 @@
       "id": "3kh__YJF5RY",
       "titulo": "El refugio de las monarcas que la ciencia buscaba",
       "publicado": "2026-12-03T17:03:57+00:00",
-      "vistas": 199
+      "vistas": 227
     },
     {
       "id": "3ehxlEOus_M",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-24T20:51:17.864Z",
-      "total": 1158
-    },
     {
       "fecha": "2026-11-24T21:02:57.586Z",
       "total": 1159
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-05T08:52:23.722Z",
       "total": 1687
+    },
+    {
+      "fecha": "2026-12-05T19:01:08.419Z",
+      "total": 1715
     }
   ]
 }

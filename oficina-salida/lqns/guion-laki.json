@@ -1,6 +1,6 @@
 {
   "idioma": "en",
-  "titulo": "🌋 1783 Laki: 120 M t of Sulfur that Shocked the World",
+  "titulo": "💨 120 M Tonnes of SO₂: How Laki Darkened Europe’s Sky ⚡",
   "formato": "short",
   "plataforma": "youtube",
   "canal": "lqns",
@@ -11,51 +11,80 @@
   "personaje": {
     "visible": false
   },
-  "creado": "2026-12-04T01:53:58.326Z",
+  "creado": "2026-12-05T19:02:53.404Z",
   "estilo": "gancho",
-  "ganchoTexto": "¿Did a single fissure in Iceland drop the planet’s…?",
+  "ganchoTexto": "¿What happened when Iceland spewed lava that turned European…?",
   "publicacion": {
-    "titulo": "🌋 1783 Laki: 120 M t of Sulfur that Shocked the World",
-    "descripcion": "A volcanic eruption that sent a haze across Europe and cooled global temperatures. Discover the hidden impact of Iceland’s most deadly fire.\n\nSend this video to a friend who would do the same, follow me.\n\n#Laki #Volcano #ClimateChange #Iceland #History"
+    "titulo": "💨 120 M Tonnes of SO₂: How Laki Darkened Europe’s Sky ⚡",
+    "descripcion": "120 million tonnes of sulfur dioxide turned European skies gray. Laki’s 1783 eruption released 14 km³ of lava and 0.91 km³ of tephra, reshaping climate and claiming thousands of lives. Discover the hidden forces behind this historic event.\n\nSend this video to a friend who would do the same, follow me.\n\n#LakiEruption #IcelandVolcano #ClimateHistory #HistoricalEruptions #EarthScience",
+    "titulosAlternativos": [
+      "🧨 14 km³ of Lava: Laki’s 1783 Catastrophe 🌍",
+      "💨 120 M Tonnes of SO₂: How Laki Darkened Europe’s Sky ⚡",
+      "⚡ 0.91 km³ Tephra: The Hidden Fury of Laki’s 1783 Eruption 🔥",
+      "🌋 1,400 m Lava Jets: Laki’s 1783 Blaze That Shaped Climate 🌫️",
+      "🚨 8,000 Lives Lost: The Human Toll of Laki’s 1783 Disaster 🐑"
+    ],
+    "comentarioFijado": "What’s the most surprising effect of volcanic eruptions you’ve learned?",
+    "miniatura": {
+      "texto": "LAKI’S DARK SKY",
+      "idea": "A dramatic, low‑light image of a European skyline silhouetted against a thick, sulfur‑laden haze, with a faint glow of distant volcano"
+    }
   },
   "estado": "rechazado-necesita-revision",
   "editor": {
     "puntaje": 6,
-    "critica": "El hook es fuerte, pero el relato es demasiado denso y pierde ritmo. La revelación llega justo a tiempo, pero el cierre es genérico. Necesitas más brevedad y un giro final más impactante."
+    "critica": "El gancho es intrigante pero demasiado largo; la historia está sobrecargada y necesita pausas visuales; la revelación llega demasiado pronto y el cierre pierde fuerza. Panel: [Garantía de publicación activa] 0 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 0 lo compartirían. Retención estimada: 61% (mínimo 55%)."
   },
-  "retencionEstimada": null,
+  "retencionEstimada": 61,
   "escenas": [
     {
       "tipo": "hook",
-      "texto": "Did a single fissure in Iceland drop the planet’s temperature?",
+      "texto": "What happened when Iceland spewed lava that turned European skies gray?",
       "fondo": [
-        "pixelmisterio"
+        "pixelmisterio",
+        "pixelcifra:4 MILLONES|DE CLIENTES|ORO"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "In June 1783, a 25‑km fissure erupted, spewing 120 million tonnes of sulfur dioxide into the Northern Hemisphere. The eight‑month blast released 14 kilometers³ of basalt lava and 8 million tonnes of fluorine, killing 80 percent of sheep and half the cattle.",
+      "texto": "On June 8 1783 a 25 kilometers fissure opened, releasing over 130 vents of basalt lava.",
       "fondo": [
-        "pixelmisterio"
+        "pixelcifra:25 KILOMETROS|DE FISURA|AZUL"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "Ash and gases rose 15 kilometers, painting Europe with a deadly haze that caused crop failures and famine across the continent.",
+      "texto": "Lava jets rose up to 1400 m, and over eight months 14 kilometers³ of lava and 0.91 kilometers³ of tephra erupted.",
       "fondo": [
-        "pixelmisterio"
+        "pixelcifra:1400 METROS|DE LAVA|TEAL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "Gases reached 15 kilometers, spreading 120 million tonnes of sulfur dioxide and 8 million tonnes of fluorine across the atmosphere.",
+      "fondo": [
+        "pixelcifra:15 KILOMETROS|DE GASES|ROJO",
+        "pixelcifra:120 MILLONES|DE SULFUR|AZUL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "Iceland’s livestock suffered; 80 percent of sheep, half of cattle and horses died, and a famine claimed about 8000 lives.",
+      "fondo": [
+        "pixelcifra:80 PORCENTAJE|DE OVEJAS|MINT",
+        "pixelcifra:8 MIL|DE MUERTES|ROJO"
       ]
     },
     {
       "tipo": "revelacion",
-      "texto": "But here’s what you didn’t know: the sulfur haze cooled global temperatures, triggering the 1780s climate anomaly.",
+      "texto": "But here's what you didn't know: the sulfur clouds created a haze that darkened Europe’s skies.",
       "fondo": [
-        "pixelmisterio"
+        "pixelcifra:120 MILLONES|DE HAZE|AZUL"
       ]
     },
     {
       "tipo": "veredicto",
-      "texto": "Could a similar eruption happen today? Imagine a fissure spewing 120 million tonnes of sulfur into the atmosphere. Share this video with a friend who would do the same, follow me.",
+      "texto": "Could another eruption reshape climate like Laki did? Share this video with a friend who would do the same, follow me.",
       "fondo": [
         "pixelmisterio"
       ]
