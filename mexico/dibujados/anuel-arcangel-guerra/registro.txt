@@ -1,17 +1,60 @@
-node:fs:440
-    return binding.readFileUtf8(path, stringToFlags(options.flag));
-                   ^
+  escena 1/5 (edge)... 8.9 s, 20 palabras
+  escena 2/5 (edge)... 10.3 s, 21 palabras
+  escena 3/5 (edge)... 15.5 s, 32 palabras
+  escena 4/5 (edge)... 12.4 s, 27 palabras
+  escena 5/5 (edge)... 10.7 s, 19 palabras
 
-Error: ENOENT: no such file or directory, open 'mexico/resultados/anuel-arcangel-guerra/estado.json'
-    at Object.readFileSync (node:fs:440:20)
-    at file:///home/runner/work/nube/nube/mexico/dibujado.mjs:38:30
-    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
-    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
-  errno: -2,
-  code: 'ENOENT',
-  syscall: 'open',
-  path: 'mexico/resultados/anuel-arcangel-guerra/estado.json'
-}
+Audio: public/audio/lqns-anuel-arcangel-guerra.wav (60.2 s)
+Tiempos: guion/palabras.json (119 palabras alineadas)
+Aviso: es un Short y la narración dura 60.2 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.2 s (dentro de 59.7-61.2)
 
-Node.js v22.23.5
+Lo Que No Sabías · "Anuel vs Arcángel: 10 days, 4 diss tracks" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.8 s  (3646 frames a 60 fps)
+Escenas:
+    0.0s →   8.7s    0%  hook       6 fondos               Diez días, cuatro tiraderas y un cuñado en el me…
+    8.7s →  19.3s   14%  historia   5 fondos               Todo empezó con el exmánager de Anuel, Frabián E…
+   19.3s →  35.4s   32%  historia   7 fondos               El diez de diciembre de dos mil veintitrés, Arcá…
+   35.4s →  48.5s   58%  revelacion 7 fondos               Al otro día, Arcángel saca Narcan. Y al siguient…
+   48.5s →  60.8s   80%  veredicto  4 fondos               ¿Quién ganó la guerra? Comenta: Anuel o Arcángel…
+
+Avisos:
+  ⚠ No encontré la música public/musica/youtube.mp3. El video se renderiza SIN música. Pon una pista libre de derechos en public/musica/youtube.mp3.
+  ⚠ El hook termina en 7.9 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 58% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-anuel-arcangel-guerra.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-anuel-arcangel-guerra.mp4
+  compresión 1197 kbps → 9.45 MB
+  ✔ out/serie/lqns-anuel-arcangel-guerra-subida.mp4 (9.45 MB)
+
+Lote terminado.
