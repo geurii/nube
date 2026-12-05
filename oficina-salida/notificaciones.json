@@ -1,5 +1,32 @@
 [
   {
+    "id": "mxav737rnk7e",
+    "fecha": "2026-12-05T20:28:07.815Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Llevan más de 36 horas sin publicar",
+    "texto": "El último video público salió hace 44 horas. La meta exige constancia."
+  },
+  {
+    "id": "mxav732a5uyy",
+    "fecha": "2026-12-05T20:28:07.618Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
+    "texto": "6 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47540732943"
+  },
+  {
+    "id": "mxav7329mn63",
+    "fecha": "2026-12-05T20:28:07.617Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Falló \"Oficina\" en GitHub | Falló \"Mexico - evaluar guiones\" en GitHub | Llevan más de 36 horas sin publicar"
+  },
+  {
     "id": "mxas5h0hbqc7",
     "fecha": "2026-12-05T19:02:53.537Z",
     "canal": "lqns",
@@ -669,31 +696,5 @@
     "tipo": "reporte",
     "titulo": "Fórmula del momento",
     "texto": "Lo que hoy funciona para Lo Que No Sabías: Título con pregunta intrigante o afirmación impactante + elemento misterioso o inesperado + pista de contenido (ej.: \"¿Por qué…? El misterio de…\") El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25265 vistas/hora)."
-  },
-  {
-    "id": "mwv41g3ife6x",
-    "fecha": "2026-11-24T19:51:22.302Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Título con pregunta intrigante o afirmación impactante + elemento misterioso o prohibido + pista de revelación El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25282 vistas/hora)."
-  },
-  {
-    "id": "mwv08iepwad6",
-    "fecha": "2026-11-24T18:04:53.425Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Título con pregunta intrigante o afirmación impactante + referencia a un misterio/evento desconocido + elemento de sorpresa o número El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (25554 vistas/hora)."
-  },
-  {
-    "id": "mwuzj79lj7pn",
-    "fecha": "2026-11-24T17:45:12.585Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"🕰️ ¿297 años falsos? La teoría que borra a Carlomagno\" quedó PÚBLICO ahora mismo: https://youtu.be/i0w6F46yv3o"
   }
 ]
