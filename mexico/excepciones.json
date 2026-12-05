@@ -8,5 +8,10 @@
     "fecha": "2026-12-05",
     "retencion_panel": null,
     "motivo": "El usuario pidio lanzar el render sin esperar al panel (\"empieza a lanzar el render\"); el panel seguia en curso tras 9 min."
+  },
+  "yankee-mireddys-millones": {
+    "fecha": "2026-12-05",
+    "retencion_panel": 68,
+    "motivo": "El usuario pidio terminarlo y renderizarlo (\"Haz que salga bien terminalo y muéstrame\") tras 3 evaluaciones (66/68/61 %)."
   }
 }
