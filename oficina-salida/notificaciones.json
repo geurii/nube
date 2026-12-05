@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxa3uyj0xj0e",
+    "fecha": "2026-12-05T07:42:52.236Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "3 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47465620942"
+  },
+  {
     "id": "mx9ghgppmsfv",
     "fecha": "2026-12-04T20:48:31.453Z",
     "canal": "lqns",
@@ -684,14 +693,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: 🕰️ ¿297 años falsos? La teoría que borra a Carlomagno",
     "texto": "Se renderizó \"🕰️ ¿297 años falsos? La teoría que borra a Carlomagno\" para Lo Que No Sabías (35 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwuz4q7tmoj3",
-    "fecha": "2026-11-24T17:33:57.305Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Guion aprobado: The phantom time hypothesis",
-    "texto": "Short de \"The phantom time hypothesis\" aprobado en el intento 3. 60 palabras, 5 escenas. Editor: Puntaje: 6/10. El gancho es intrigante pero falta impacto en la revelación. Ritmo adecuado, aunque la historia podría ser más concisa. El cierre es efectivo. Panel: 4 de 8 aprobaron el guion, 8 pasaro Aprobados: 14. Rechazados: 73. Con error: 18. Próximo ciclo en 8 h."
   }
 ]
