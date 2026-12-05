@@ -97,7 +97,7 @@ const PIEL_C = R('#2e1a10', '#5a3a24', '#86593c', '#ad7a56', '#c99a72', '#e0b890
 const ANUEL = {cara: {ancho: 1, alto: 1.02, mandibula: 0.55, ojo: 0.9, sep: 1, nariz: 1.1, ceja: 1}, pelo: 'rizoCorto', gafas: true, barba: 'llena', tatuajes: true, plata: true, estampado: true, liso: true, uniforme: R('#1e0a06', '#3a140c', '#5a2014', '#74301c', '#8a4026')};
 const NAAY = {cara: {ancho: 0.9, alto: 1.06, mandibula: 0.68, ojo: 1.12, sep: 0.96, nariz: 1.3, ceja: 0.75}, piel: PIEL_O, pelo: 'locs', gorro: true, barba: 'chiva', liso: true, plata: true, uniforme: R('#8a8a86', '#b0b0aa', '#d0d0ca', '#e6e6e0', '#f6f6f2')};
 const HUAN = {cara: {ancho: 0.94, alto: 1, mandibula: 0.62, ojo: 1.05, sep: 0.94, nariz: 0.95, ceja: 0.9}, piel: PIEL_C, pelo: 'rizos', barba: 'chiva', tatuajes: true, liso: true, plata: true, colgante: true, peloColor: R('#140c06', '#2a1a0e', '#46301a', '#6a4a28'), uniforme: R('#8a8478', '#b0aa9c', '#cec8ba', '#e2ddd0', '#f0ece2')};
-const ARCANGEL = {cara: {ancho: 1.1, alto: 1.06, mandibula: 0.38, ojo: 0.95, sep: 1.06, nariz: 1.35, ceja: 1.25}, piel: PIEL_C, pelo: 'calvo', gafas: 'negras', barba: 'llena', tatuajes: true, liso: true, uniforme: R('#04060c', '#0a0e1a', '#141c30', '#1e2a46', '#2a3a5e')};
+const ARCANGEL = {cara: {ancho: 1.1, alto: 1.06, mandibula: 0.38, ojo: 0.95, sep: 1.06, nariz: 1.35, ceja: 1.25}, piel: PIEL_C, pelo: 'calvo', gafas: false, barba: 'larga', tatuajes: true, liso: true, uniforme: R('#04060c', '#0a0e1a', '#141c30', '#1e2a46', '#2a3a5e')};
 const KAROL = {cara: {ancho: 1.12, alto: 0.9, mandibula: 0.4, ojo: 0.95, sep: 1.06, nariz: 0.9, ceja: 1, labios: 1.05, labioColor: [200, 110, 110], onda: 1, mechas: 22, rasgado: 0.3}, mujer: true, cadena: false, peloMujer: R('#04203a', '#0a3a6a', '#1460a0', '#2a8ad0', '#60b8f0'), uniforme: R('#1a0a14', '#341428', '#4e1e3c', '#6a2a52', '#883a6a')};
 const ARCOIRIS = [[230, 40, 60], [250, 140, 30], [250, 220, 50], [60, 200, 90], [50, 140, 240], [150, 70, 220]];
 const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, uniforme = null, cadena = true, arcoiris = false, traje = false, mujer = false, peloMujer = R('#140a06', '#2a160c', '#4a2a16', '#6a4022', '#8a5a30'), piel = PIEL_T, pelo = 'fade', gafas = false, gorro = false, barba = 'corta', estampado = false, liso = false, colgante = false, plata = false, tatuajes = false, flequillo = false, peloColor = PELO, sinBrazos = false, gesto = null, cara = {}} = {}) => {
@@ -195,9 +195,11 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     if (u * u / (ancho * ancho) + v * v > 0.97) continue;
     const zona = (v > 0.36 && (Math.abs(u) > 0.5 ? v > 0.5 : true)) || (v > 0.27 && v < 0.36 && Math.abs(u) < 0.26);
     const boca = Math.abs(u) < 0.24 && v > 0.42 && v < 0.5;
-    const zonaB = barba === 'llena' ? (v > 0.18 && Math.abs(u) > 0.55) || v > 0.27 : barba === 'chiva' ? (v > 0.62 && Math.abs(u) < 0.22) || (v > 0.28 && v < 0.36 && Math.abs(u) < 0.24) : zona;
+    const zonaB = (barba === 'llena' || barba === 'larga') ? (v > 0.18 && Math.abs(u) > 0.55) || v > 0.27 : barba === 'chiva' ? (v > 0.62 && Math.abs(u) < 0.22) || (v > 0.28 && v < 0.36 && Math.abs(u) < 0.24) : zona;
     if (barba !== 'nada' && zonaB && !boca && hs(x, y) > (barba === 'llena' ? 0.08 : 0.3)) g.set(x, y, hs(x + 1, y) > 0.5 ? PELO[1] : PELO[2], 0.9);
   }
+  // barba larga y tupida que baja del menton (Arcangel)
+  if (barba === 'larga') for (let y = Math.floor(cy + ry * 0.6); y < cy + ry + s * 0.34; y++) { const v = (y - cy - ry * 0.6) / (ry * 0.4 + s * 0.34); const w = rx * (0.78 - v * 0.42) * (1 + Math.sin(y * 0.5) * 0.03); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const n = hs(x, y); if (Math.abs(x - cx) > w - 3 && n < 0.5) continue; g.set(x, y, n > 0.7 ? PELO[3] ?? PELO[2] : n > 0.35 ? PELO[1] : PELO[0], 0.96); } }
   }
   if (!mujer) {
   // boca seria
