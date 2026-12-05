@@ -1,3 +1,12 @@
 {
-  "anuel-delarose-rumor": {"fecha": "2026-12-04", "retencion_panel": 66, "motivo": "El usuario pidio por escrito renderizarlo aunque no pase el panel (\"Haz que pasen de todas formas\")."}
+  "anuel-delarose-rumor": {
+    "fecha": "2026-12-04",
+    "retencion_panel": 66,
+    "motivo": "El usuario pidio por escrito renderizarlo aunque no pase el panel (\"Haz que pasen de todas formas\")."
+  },
+  "anuel-arcangel-guerra": {
+    "fecha": "2026-12-05",
+    "retencion_panel": null,
+    "motivo": "El usuario pidio lanzar el render sin esperar al panel (\"empieza a lanzar el render\"); el panel seguia en curso tras 9 min."
+  }
 }
