@@ -1,6 +1,6 @@
 {
   "idioma": "en",
-  "titulo": "1783: 120 Million Tonnes of Sulfur Dioxide 🌫️",
+  "titulo": "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
   "formato": "short",
   "plataforma": "youtube",
   "canal": "lqns",
@@ -11,59 +11,86 @@
   "personaje": {
     "visible": false
   },
-  "creado": "2026-12-06T01:21:42.373Z",
+  "creado": "2026-12-06T08:39:29.163Z",
   "estilo": "gancho",
-  "ganchoTexto": "¿What catastrophic haze swept across Europe after Iceland’s…?",
+  "ganchoTexto": "¿What happened when Iceland spewed fire and poison across…?",
   "publicacion": {
-    "titulo": "1783: 120 Million Tonnes of Sulfur Dioxide 🌫️",
-    "descripcion": "Laki’s 1783 eruption sent a toxic haze across Europe, releasing 120 million tonnes of sulfur dioxide. The eruption also brought severe famine to Iceland, claiming about 8,000 lives.\n\nSend this video to a friend who would do the same, follow me.\n\n#Laki #Iceland #VolcanicEruption #VolcanicHaze #1783",
+    "titulo": "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
+    "descripcion": "Laki's 1783 eruption released 14 km³ of lava and sulfur‑dioxide clouds that cooled Europe, causing widespread crop failures. The event killed 8,000 Icelanders, about 20% of the population, and devastated livestock across the continent.\n\nSend this video to a friend who would do the same, follow me.\n\n#LakiEruption #1783Volcano #IcelandHistory #ClimateImpact #HistoricalCatastrophe",
     "titulosAlternativos": [
-      "Laki’s 1783 Eruption: 14 km³ of Lava and a Toxic Haze 🌋",
-      "1783: 120 Million Tonnes of Sulfur Dioxide 🌫️",
-      "Laki’s 25 km Fissure Unleashed a European Haze 🌋",
-      "How 8,000 Icelanders Died After Laki Erupted 🌫️",
-      "Laki’s 1,400 m Lava Fountains Filled the Sky 🌋"
+      "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
+      "⚡ 8,000 Lives Lost: How Laki's Smoke Devoured Iceland",
+      "🌍 80% Sheep Killed: The Silent Death of Laki's 1783 Eruption",
+      "❄️ 130 Vents, 8 Months: Laki's 1783 Breath Shaped History",
+      "💥 20% Population Gone: Laki's 1783 Cataclysm in Numbers"
     ],
-    "comentarioFijado": "Could a volcanic haze cause distant droughts?",
+    "comentarioFijado": "What do you think caused the crop failures in Europe after Laki?",
     "miniatura": {
-      "texto": "TOXIC HAZE",
-      "idea": "Show a fissure erupting beneath a dark haze drifting across a simple map of Europe."
+      "texto": "LAKI 1783",
+      "idea": "A dramatic fissure erupting with a plume of ash and a map of Europe in the background"
     }
   },
   "estado": "rechazado-necesita-revision",
   "editor": {
     "puntaje": 6,
-    "critica": "El gancho es débil y el cierre carece de pregunta. El ritmo es irregular y el texto supera el límite de palabras por escena. Panel: [Garantía de publicación activa] 6 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 3 lo compartirían. Retención estimada: 77% (mínimo 55%)."
+    "critica": "El hook es intrigante pero demasiado largo; la historia se vuelve densa y necesita frases más breves; la revelación debería estar más integrada en el flujo para mantener la tensión. Panel: [Garantía de publicación activa] 0 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 0 lo compartirían. Retención estimada: 60% (mínimo 55%)."
   },
-  "retencionEstimada": 77,
+  "retencionEstimada": 60,
   "escenas": [
     {
       "tipo": "hook",
-      "texto": "What catastrophic haze swept across Europe after Iceland’s Laki erupted in 1783?",
+      "texto": "What happened when Iceland spewed fire and poison across Europe in 1783?",
       "fondo": [
         "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "From June 8 1783 to February 7 1784 a 25‑km fissure opened with over 130 vents, pouring 14 kilometers³ of basalt lava and fountains up to 1400 m high. The eruption spewed 120 million tonnes of sulfur dioxide and 8 million tonnes of fluorine, forming a toxic “Laki haze” that drifted over Europe. Livestock suffered: roughly 80 percent of sheep, half of cattle and horses died from fluorosis, and the ensuing severe famine claimed about 8000 Icelanders, one‑fifth of the island’s people.",
+      "texto": "On June 8, a 25 kilometers fissure opened with over 130 vents, blasting basalt lava for eight months.",
       "fondo": [
-        "pixelcifra:130 VENTAS|FUEGO|ROJO",
-        "pixelmisterio"
+        "pixelcifra:25 KM|VENTILACION|ROJO"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "The eruption released 14 kilometers³ of lava and massive sulfur‑dioxide clouds that drifted over Europe.",
+      "fondo": [
+        "pixelcifra:14 KM3|LAVA|AZUL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "In Iceland, the gases killed 80 percent of sheep, half of cattle and horses, sparking a famine.",
+      "fondo": [
+        "pixelcifra:80%|OVINOS|ROJO"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "About 8000 Icelanders died, roughly 20 percent of the population, while crops failed across the continent.",
+      "fondo": [
+        "pixelcifra:8000|MUERTOS|AZUL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "The lingering haze cooled the summer, blamed for the widespread crop failures.",
+      "fondo": [
+        "pixelcifra:COCINA|FRIO|TEAL"
       ]
     },
     {
       "tipo": "revelacion",
-      "texto": "But here's what you didn't know: the ash cloud cooled Europe, sparking droughts in North Africa.",
+      "texto": "But here's what you didn't know: the Laki haze cooled Europe enough to cause those crop failures.",
       "fondo": [
-        "pixelcifra:4 MILLONES|DE CLIENTES|ORO"
+        "pixelcifra:COOLING|EUROPA|ORO"
       ]
     },
     {
       "tipo": "veredicto",
-      "texto": "Could a volcanic ash cloud really trigger droughts in distant deserts? Share this video with a friend who would do the same, follow me.",
+      "texto": "Did the volcanic breath of Laki reshape history more than we realize? Share this video with a friend who would do the same, follow me.",
       "fondo": [
-        "pixelmisterio"
+        "pixelcifra:REASIGNACION|HISTORIA|MINT"
       ]
     }
   ]
