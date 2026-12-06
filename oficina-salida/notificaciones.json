@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxc7mszofpmm",
+    "fecha": "2026-12-06T19:04:02.628Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 194 errores. Próximo ciclo en 6 h."
+  },
+  {
     "id": "mxblbmglijm1",
     "fecha": "2026-12-06T08:39:29.397Z",
     "canal": "lqns",
@@ -687,14 +696,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: 1958 Lituya Bay earthquake and megatsunami",
     "texto": "El Verificador no aprobó \"1958 Lituya Bay earthquake and megatsunami\" tras 4 intentos: La fuente indica que el terremoto fue de magnitud 8.3 Mw, no 7.8. Aprobados: 15. Rechazados: 76. Con error: 19. No se publica. Próximo ciclo en 5 h."
-  },
-  {
-    "id": "mwv572y8mzfo",
-    "fecha": "2026-11-24T20:23:44.816Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Lake Peigneur",
-    "texto": "El Verificador no aprobó \"Lake Peigneur\" tras 4 intentos: El guion salió demasiado corto: escribe al menos 5 escenas. Aprobados: 15. Rechazados: 75. Con error: 19. No se publica. Próximo ciclo en 5 h."
   }
 ]

@@ -10,6 +10,12 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 ## Investigación (1 fuente(s) web)
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
-(El Editor no pudo revisar este intento: Groq no respondió tras 1 intentos (límite de Groq (429)). Respaldos: ninguno con llave.)
+## Intento 1: RECHAZADO
+Editor (6/10): El guion original es demasiado denso; necesita frases más cortas y ritmo más rápido. Falta una pregunta antes del CTA. La revelación está justo fuera del rango de retención ideal.
+- "The Laki disaster reshaped Iceland’s landscape and warned world about volcanic threats. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
+- "Even farms in Denmark reported yellowed grass, sick cattle." → No se menciona en la fuente consultada que las granjas en Dinamarca reportaran pasto amarillo y ganado enfermo.
+- "But here's what you didn't know: the ash cloud cooled Europe by up to 2 °C." → La fuente no proporciona una cifra específica de enfriamiento de 2 °C; solo indica que hubo un descenso de temperaturas globales y fallas de cosechas en Europa.
+- "(verificador)" → El Verificador no confirmó una aprobación explícita.
+
 ## ERROR
 Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.

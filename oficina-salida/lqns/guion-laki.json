@@ -1,6 +1,6 @@
 {
   "idioma": "en",
-  "titulo": "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
+  "titulo": "Laki 1783: How a volcanic fissure froze the world 🌍",
   "formato": "short",
   "plataforma": "youtube",
   "canal": "lqns",
@@ -11,86 +11,74 @@
   "personaje": {
     "visible": false
   },
-  "creado": "2026-12-06T08:39:29.163Z",
+  "creado": "2026-12-06T19:03:17.557Z",
   "estilo": "gancho",
-  "ganchoTexto": "¿What happened when Iceland spewed fire and poison across…?",
+  "ganchoTexto": "¿What happened when Iceland erupted a 25‑kilometer fissure…?",
   "publicacion": {
-    "titulo": "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
-    "descripcion": "Laki's 1783 eruption released 14 km³ of lava and sulfur‑dioxide clouds that cooled Europe, causing widespread crop failures. The event killed 8,000 Icelanders, about 20% of the population, and devastated livestock across the continent.\n\nSend this video to a friend who would do the same, follow me.\n\n#LakiEruption #1783Volcano #IcelandHistory #ClimateImpact #HistoricalCatastrophe",
-    "titulosAlternativos": [
-      "🔥 14 km³ of Lava: Laki's 1783 Fury Unleashed Europe",
-      "⚡ 8,000 Lives Lost: How Laki's Smoke Devoured Iceland",
-      "🌍 80% Sheep Killed: The Silent Death of Laki's 1783 Eruption",
-      "❄️ 130 Vents, 8 Months: Laki's 1783 Breath Shaped History",
-      "💥 20% Population Gone: Laki's 1783 Cataclysm in Numbers"
-    ],
-    "comentarioFijado": "What do you think caused the crop failures in Europe after Laki?",
-    "miniatura": {
-      "texto": "LAKI 1783",
-      "idea": "A dramatic fissure erupting with a plume of ash and a map of Europe in the background"
-    }
+    "titulo": "Laki 1783: How a volcanic fissure froze the world 🌍",
+    "descripcion": "In 1783 Iceland unleashed a massive eruption that sent ash and gases across Europe. Discover how this hidden disaster reshaped climate and lives.\n\nSend this video to a friend who would do the same, follow me.\n\n#Laki #volcano #1783 #climate #history"
   },
   "estado": "rechazado-necesita-revision",
   "editor": {
     "puntaje": 6,
-    "critica": "El hook es intrigante pero demasiado largo; la historia se vuelve densa y necesita frases más breves; la revelación debería estar más integrada en el flujo para mantener la tensión. Panel: [Garantía de publicación activa] 0 de 8 aprobaron el guion, 7 pasaron los primeros 3 segundos, 0 lo compartirían. Retención estimada: 60% (mínimo 55%)."
+    "critica": "El gancho es vago y la revelación llega demasiado tarde; falta ritmo constante y la conclusión es poco impactante."
   },
-  "retencionEstimada": 60,
+  "retencionEstimada": 50,
   "escenas": [
     {
       "tipo": "hook",
-      "texto": "What happened when Iceland spewed fire and poison across Europe in 1783?",
+      "texto": "What happened when Iceland erupted a 25‑kilometer fissure in 1783?",
       "fondo": [
         "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "On June 8, a 25 kilometers fissure opened with over 130 vents, blasting basalt lava for eight months.",
+      "texto": "On June 8 1783 the fissure opened with over 130 vents, blasting basalt and steam across the landscape.",
       "fondo": [
-        "pixelcifra:25 KM|VENTILACION|ROJO"
+        "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "The eruption released 14 kilometers³ of lava and massive sulfur‑dioxide clouds that drifted over Europe.",
+      "texto": "Within weeks the eruption shifted to Hawaiian‑style lava flows, pouring about 14 kilometers³ of basalt and sending fountains up to 1400 m high.",
       "fondo": [
-        "pixelcifra:14 KM3|LAVA|AZUL"
+        "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "In Iceland, the gases killed 80 percent of sheep, half of cattle and horses, sparking a famine.",
+      "texto": "The gas column rose 15 kilometers, releasing 120 million tonnes of sulfur dioxide and 8 million tonnes of fluorine, creating the deadly “Laki haze” over Europe.",
       "fondo": [
-        "pixelcifra:80%|OVINOS|ROJO"
+        "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "About 8000 Icelanders died, roughly 20 percent of the population, while crops failed across the continent.",
+      "texto": "Crop failures followed; famine killed roughly 8000 Icelanders—20 percent of the population—and 80 percent of the sheep vanished.",
       "fondo": [
-        "pixelcifra:8000|MUERTOS|AZUL"
-      ]
-    },
-    {
-      "tipo": "historia",
-      "texto": "The lingering haze cooled the summer, blamed for the widespread crop failures.",
-      "fondo": [
-        "pixelcifra:COCINA|FRIO|TEAL"
+        "pixelmisterio"
       ]
     },
     {
       "tipo": "revelacion",
-      "texto": "But here's what you didn't know: the Laki haze cooled Europe enough to cause those crop failures.",
+      "texto": "But here's what you didn't know: the sulfur cloud cooled the Northern Hemisphere, dropping temperatures worldwide.",
       "fondo": [
-        "pixelcifra:COOLING|EUROPA|ORO"
+        "pixelmisterio"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "The cooling led to harsh winters across Europe, sparking social unrest.",
+      "fondo": [
+        "pixelmisterio"
       ]
     },
     {
       "tipo": "veredicto",
-      "texto": "Did the volcanic breath of Laki reshape history more than we realize? Share this video with a friend who would do the same, follow me.",
+      "texto": "Could another eruption repeat this climate shock? Think about it. Share this video with a friend who would do the same, follow me.",
       "fondo": [
-        "pixelcifra:REASIGNACION|HISTORIA|MINT"
+        "pixelmisterio"
       ]
     }
   ]
