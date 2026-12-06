@@ -838,3 +838,7 @@ export const TEMAS14 = {
 export const galeria = (g, t) => { g.degradado(0, H, R('#101014', '#1a1a20', '#24242c')); const L = [ANUEL, ARCANGEL, NAAY, YANKEE, ROJA, KAROL, YA, MIRE]; L.forEach((o, i) => busto(g, t, 75 + (i % 4) * 130, 160 + Math.floor(i / 4) * 420, 70, o)); };
 export const bustoPrueba = (g, t, cx, cy, s, o) => busto(g, t, cx, cy, s, {...o, piel: PIEL_T, uniforme: R('#5a4a3c', '#7a6a5a', '#9a8a78', '#b8a894', '#d2c4b0')});
 export const bustoLibre = busto;
+// portadas de los reels: una cara grande y un numero, nada tapa la cara
+export const portadas = {
+  ozuna: (g, t) => { g.degradado(0, H, R('#02120a', '#062414', '#0c3a1e', '#062414')); rayos(g, 0.4, 270, 400, [120, 255, 150], 12); g.luz(270, 400, 340, [120, 255, 140], 0.25); for (const [x, y] of [[20, 140], [430, 170], [10, 560], [450, 600], [40, 820], [400, 860], [180, 900]]) billete(g, x, y, 0.85); busto(g, t, 270, 430, 215, {...OZUNA, mira: 0}); g.rect(50, 660, 440, 96, [6, 10, 8], 0.92); g.rect(50, 660, 440, 5, [90, 255, 140]); g.rect(50, 751, 440, 5, [90, 255, 140]); contador(g, 9, 270, 708, 10, 50000, 1, [110, 255, 150]); },
+};
