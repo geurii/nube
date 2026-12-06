@@ -1,0 +1,60 @@
+  escena 2/5 (edge)... 14.6 s, 39 palabras
+  escena 3/5 (edge)... 12.6 s, 32 palabras
+  escena 4/5 (edge)... 14.7 s, 37 palabras
+  escena 5/5 (edge)... 8.2 s, 17 palabras
+
+Audio: public/audio/lqns-cdobleta-45-anos.wav (60.6 s)
+Tiempos: guion/palabras.json (148 palabras alineadas)
+Aviso: es un Short y la narración dura 60.6 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.6 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "CDobleta: 45 years at 23" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.2 s  (3671 frames a 60 fps)
+Escenas:
+    0.0s →   7.9s    0%  hook       5 fondos               Veintitrés años de edad y cuarenta y cinco años …
+    7.9s →  22.9s   13%  historia   7 fondos               El veintinueve de marzo de dos mil veinticuatro …
+   22.9s →  36.1s   37%  historia   6 fondos               Hizo un acuerdo: se declaró culpable de narcotrá…
+   36.1s →  51.5s   59%  revelacion 8 fondos               Pero el veintinueve de octubre, la Fiscalía pidi…
+   51.5s →  61.2s   84%  veredicto  5 fondos               ¿Le deben rebajar la pena? Comenta. Comparte est…
+
+Avisos:
+  ⚠ No encontré la música public/musica/youtube.mp3. El video se renderiza SIN música. Pon una pista libre de derechos en public/musica/youtube.mp3.
+  ⚠ El hook termina en 7.3 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 59% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 9.6 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-cdobleta-45-anos.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-cdobleta-45-anos.mp4
+  compresión 1188 kbps → 9.49 MB
+  ✔ out/serie/lqns-cdobleta-45-anos-subida.mp4 (9.49 MB)
+
+Lote terminado.
