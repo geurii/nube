@@ -1,10 +1,10 @@
 {
   "alertas": {
-    "corrida-Oficina": "2026-12-05T07:42:52.236Z",
+    "corrida-Oficina": "2026-12-06T07:28:33.491Z",
     "corrida-Mexico - evaluar guiones": "2026-12-05T20:28:07.618Z",
     "sin-publicar": "2026-12-05T20:28:07.618Z"
   },
-  "fecha": "2026-12-05T20:28:08.003Z",
+  "fecha": "2026-12-06T07:28:33.724Z",
   "ok": [
     "YouTube conectado",
     "analítica autorizada",
@@ -14,8 +14,8 @@
     "Buffer responde"
   ],
   "problemas": [
-    "Falló \"Oficina\" en GitHub",
     "Falló \"Mexico - evaluar guiones\" en GitHub",
+    "Falló \"Oficina\" en GitHub",
     "Llevan más de 36 horas sin publicar"
   ],
   "resumenDia": "2026-12-05"

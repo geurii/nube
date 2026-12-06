@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxbisekzdu8d",
+    "fecha": "2026-12-06T07:28:33.491Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "4 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47592396286"
+  },
+  {
     "id": "mxb05ebzia0k",
     "fecha": "2026-12-05T22:46:46.991Z",
     "canal": "lqns",
@@ -687,14 +696,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: Great Stink",
     "texto": "El Verificador no aprobó \"Great Stink\" tras 4 intentos: El material menciona que un tren con pepinillos incurtidos se descarriló y causó un hedor, pero no especifica que fuera el 'peor' hedor en Stars Hollow. Aprobados: 15. Rechazados: 74. Con error: 19. No se publica. Próximo ciclo en 5 h."
-  },
-  {
-    "id": "mwv4zf3euhc5",
-    "fecha": "2026-11-24T20:17:47.306Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Guion aprobado: London Beer Flood",
-    "texto": "Short de \"London Beer Flood\" aprobado en el intento 3. 81 palabras, 5 escenas. Editor: Puntaje: 6/10. El gancho es efectivo pero la historia carece de ritmo; la revelación llega tarde y el veredicto es débil. Panel: 4 de 8 aprobaron el guion, 8 pasaron los primeros 3 segundos, 1 lo comp Aprobados: 15. Rechazados: 73. Con error: 19. Próximo ciclo en 5 h."
   }
 ]
