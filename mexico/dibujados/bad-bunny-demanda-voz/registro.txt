@@ -1,0 +1,60 @@
+  escena 2/5 (edge)... 10.4 s, 33 palabras
+  escena 3/5 (edge)... 11.6 s, 32 palabras
+  escena 4/5 (edge)... 18.2 s, 52 palabras
+  escena 5/5 (edge)... 7.8 s, 15 palabras
+
+Audio: public/audio/lqns-bad-bunny-demanda-voz.wav (60.6 s)
+Tiempos: guion/palabras.json (163 palabras alineadas)
+Aviso: es un Short y la narración dura 60.6 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.6 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "Bad Bunny sued for $16M over a voice note" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.2 s  (3675 frames a 60 fps)
+Escenas:
+    0.0s →  10.1s    0%  hook       5 fondos               Una nota de voz de WhatsApp ahora vale dieciséis…
+   10.1s →  20.8s   17%  historia   6 fondos               Es la que dice: no me quiten el perreo. Una muje…
+   20.8s →  33.0s   34%  historia   5 fondos               Pero según la demanda, nadie le dijo que iba a s…
+   33.0s →  52.1s   54%  revelacion 8 fondos               La demanda se presentó el cinco de enero en Puer…
+   52.1s →  61.2s   85%  veredicto  5 fondos               ¿Le deben pagar? Comenta. Comparte este video co…
+
+Avisos:
+  ⚠ No encontré la música public/musica/youtube.mp3. El video se renderiza SIN música. Pon una pista libre de derechos en public/musica/youtube.mp3.
+  ⚠ El hook termina en 9.5 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 54% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 9.2 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-bad-bunny-demanda-voz.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-bad-bunny-demanda-voz.mp4
+  compresión 1186 kbps → 9.64 MB
+  ✔ out/serie/lqns-bad-bunny-demanda-voz-subida.mp4 (9.64 MB)
+
+Lote terminado.
