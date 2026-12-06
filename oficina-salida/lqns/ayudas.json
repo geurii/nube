@@ -1,41 +1,43 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos breves, emojis y preguntas intrigantes, y publicar el primero el 5 de noviembre: Equipo de Producción y Guion: Generar al menos 50,000 vistas y 2,000 s",
-    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre el megatsunami, y optimizar la publicación a los días de mayor actividad (miércoles y viernes): Equipo de Diseño y Marketing: Aumentar la tasa de cli",
-    "Implementar llamadas a la acción claras (suscribirse, comentar) al final de cada video y medir la retención en tiempo real para ajustar el guion y la edición: Equipo de Análisis de Datos y Postproducción: Lograr un 60% de retención media y "
+    "Crear y publicar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y emojis, garantizando al menos 10k vistas cada episodio y 50k suscriptores nuevos antes del 13/12: Departamento de Producción: Monetizar ",
+    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para los episodios sobre Laki, optimizando la tasa de clics a >6% y alcanzando 30k vistas en total antes del 13/12: Equipo de Diseño Gráfico: Generar 1500 USD de ingreso",
+    "Programar y promocionar los tres episodios con intervalos de 1‑2 días, enfocándose en los días de mayor actividad de la audiencia y añadiendo CTA claros para aumentar la retención >70% y la interacción: Equipo de Social Media y Analytics: L"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto marcado",
-    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua con un brillo misterioso",
-    "¿Qué [VERBO] realmente [SUSTANTIVO]? | Imagen de un objeto histórico envuelto en sombras",
-    "¿Sabías que [SUSTANTIVO] pagó [MONTO] por [OBJETO]? | Imagen de una moneda antigua sobre un fondo de pergamino",
-    "¿Cómo [VERBO] [SUSTANTIVO] cuando [CIFRA] cambió el mundo? | Imagen de un reloj de arena con partículas luminosas"
+    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto resaltado",
+    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua con luz filtrándose",
+    "¿Conoces la historia de [TEMA] y cómo [CIFRA] lo cambió? | Imagen de una brújula antigua apuntando al horizonte",
+    "¿Qué pasaría si [TEMA] y [CIFRA] se cruzaran? | Imagen de un cráter de lava con destellos de luz",
+    "¿Qué misterio rodea a [TEMA] cuando [CIFRA] se hace presente? | Imagen de un mapa de la Tierra con una zona marcada en rojo"
   ],
   "mejorasGuion": [
-    "1️⃣ Gancho más impactante: cambia la apertura a algo como \"¿Luces misteriosas en Texas? ¡El secreto que la ciencia no quiere que conozcas!\" para captar curiosidad de inmediato.\n2️⃣ Ritmo y estructura: divide el guion en "
+    "1️⃣ Gancho inicial más impactante: cambia “Sabías que la colonia de Roanoke desapareció sin dejar rastro en 1590?” por “¿Qué pasó con la colonia desaparecida de Roanoke? ¡Descubre la verdad! 🕵️‍♂️” para captar curiosida",
+    "2️⃣ Ritmo narrativo: agrupa la cronología en bloques breves y añade transiciones dinámicas (“Primero… Luego… Finalmente…”). Así el espectador sigue la historia sin perder el hilo y la retención mejora.",
+    "3️⃣ Cierre con CTA más fuerte: sustituye “¿Qué crees que ocurrió? Comparte este video con un amigo que haría lo mismo, sígueme.” por “¿Qué crees que ocurrió? Deja tu teoría en los comentarios, comparte con un amigo curio"
   ],
   "temas": [
-    "The Great Molasses Flood",
-    "The Green Man of Galloway",
-    "The Sinking of the Mary Celeste",
-    "The Mystery of the Voynich Manuscript",
-    "The Bloop: A Deep-Sea Sound Mystery"
+    "The Mystery of the Oak Island Treasure",
+    "The Enigma of the Voynich Manuscript",
+    "The Case of the Lost City of Ubar",
+    "The Phenomenon of the Aurora Australis",
+    "The Mystery of the Bermuda Triangle"
   ],
   "titulos": [
-    "El [substantivo] que [acción] y [resultado]",
-    "El [substantivo] de las [grupo] que [acción]",
-    "La [acción] que [resultado]",
-    "The [substantivo] hidden inside a [ubicación]"
+    "El [profesión] que [acción] y [acción]",
+    "El [objeto] de las [grupo] que [acción]",
+    "La [tipo] que [acción]",
+    "Los [grupo] que [acción] en [evento]"
   ],
-  "fecha": "2026-12-06T08:03:52.927Z",
+  "fecha": "2026-12-06T20:52:29.089Z",
   "iniciativas": [
-    "Valentina (Directora de contenido): Definir una línea editorial clara y documentarla en un manual interno para que todo el equipo siga la visión sin depender de métricas tempranas.",
-    "Carolina (Coordinador de producción): Crear una tabla de Gantt con buffers de 2 h y asignar responsables de revisión inmediata para cada hito del calendario.",
-    "Fernanda (Jefa de calidad): Implementar una checklist de calidad de 10 puntos que se complete antes de marcar cualquier contenido como aprobado.",
-    "Camila (Investigador de temas): Armar un repositorio de fuentes fiables y dividir la investigación en micro‑temas que puedan completarse en 2 horas cada uno.",
-    "Daniela (Cazador de fórmulas): Probar tres estructuras de video (gancho‑dato‑historia, pregunta‑respuesta‑cierre, misterio‑revelación‑acción) y medir la retención en pruebas internas.",
-    "Julieta (Vigía de tendencias): Suscribirme a 5 newsletters de tendencias y crear un reporte semanal de 5 insights aplicables al contenido.",
-    "Lucía (Guionista): Escribir un esquema de 3 actos con al menos 2 giros inesperados y compartirlo en una sesión de brainstorming con el equipo creativo.",
-    "Mariana (Editor de guion): Establecer una revisión cruzada: cada guion será editado por dos personas antes de pasar a producción."
+    "Valentina (Directora de contenido): Definir una línea editorial clara y un documento de estilo que guíe al equipo desde el primer video.",
+    "Carolina (Coordinador de producción): Crear un calendario de producción con buffers de 2 horas y asignar responsables de backup para cada fase.",
+    "Fernanda (Jefa de calidad): Implementar una checklist de calidad de 5 puntos que se revise antes de aprobar cualquier entrega.",
+    "Camila (Investigador de temas): Compilar una base de fuentes fiables sobre Laki y otros volcanes, con notas resumidas para uso rápido.",
+    "Daniela (Cazador de fórmulas): Probar tres estructuras de guion (hook‑data‑story, pregunta‑respuesta‑cierre, misterio‑revelación) y medir la retención en pruebas internas.",
+    "Julieta (Vigía de tendencias): Configurar alertas en Google Trends y TikTok Pulse para temas de volcanes y desastres cada 6 horas.",
+    "Lucía (Guionista): Escribir un guion piloto con un gancho en los primeros 5 segundos y solicitar feedback inmediato al equipo de calidad.",
+    "Mariana (Editor de guion): Usar la herramienta de comparación de versiones para marcar cambios y asignar una segunda revisión cruzada."
   ]
 }
