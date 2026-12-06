@@ -240,8 +240,8 @@ const busto = (g, t, cx, cy, s, {mira = 0, serio = true, audifonos = false, unif
     if (u * u / (ancho * ancho) + v * v > 0.97) continue;
     const zona = (v > 0.36 && (Math.abs(u) > 0.5 ? v > 0.5 : true)) || (v > 0.27 && v < 0.36 && Math.abs(u) < 0.26);
     const boca = Math.abs(u) < 0.24 && v > 0.42 && v < 0.5;
-    const zonaB = (barba === 'llena' || barba === 'larga') ? (v > 0.18 && Math.abs(u) > 0.55) || v > 0.27 : barba === 'chiva' ? (v > 0.62 && Math.abs(u) < 0.22) || (v > 0.28 && v < 0.36 && Math.abs(u) < 0.24) : barba === 'perfilada' ? (v > 0.29 && v < 0.345 && Math.abs(u) < 0.34) || (v > 0.02 && u * u / (ancho * ancho) + v * v > 0.66 - Math.max(0, v - 0.3) * 0.35) || (v > 0.6 && Math.abs(u) > 0.1) : barba === 'fina' ? (v > 0.3 && v < 0.335 && Math.abs(u) < 0.25) || (v > 0.68 && Math.abs(u) < 0.1 - (v - 0.68) * 0.1) || (v > 0.54 && v < 0.68 && Math.abs(u) < 0.035) : barba === 'ozuna' ? (v > 0.29 && v < 0.33 && Math.abs(u) < 0.26 && Math.abs(u) > 0.03) || (v > 0.62 && Math.abs(u) < 0.16) || (v > 0.52 && v < 0.62 && Math.abs(u) < 0.05) || (v > 0.3 && u * u / (ancho * ancho) + v * v > 0.86) : barba === 'candado' ? (v > 0.27 && v < 0.38 && Math.abs(u) < 0.36) || (v > 0.3 && v < 0.62 && Math.abs(u) > 0.26 && Math.abs(u) < 0.38) || (v > 0.52 && Math.abs(u) < 0.36) : zona;
-    if (barba !== 'nada' && zonaB && !boca && hs(x, y) > (barba === 'llena' || barba === 'candado' || barba === 'perfilada' ? 0.06 : barba === 'fina' ? 0.42 : barba === 'ozuna' ? 0.18 : barba === 'sombra' ? 0.62 : 0.3)) g.set(x, y, hs(x + 1, y) > 0.5 ? PELO[1] : PELO[2], 0.9);
+    const zonaB = (barba === 'llena' || barba === 'larga') ? (v > 0.18 && Math.abs(u) > 0.55) || v > 0.27 : barba === 'chiva' ? (v > 0.62 && Math.abs(u) < 0.22) || (v > 0.28 && v < 0.36 && Math.abs(u) < 0.24) : barba === 'perfilada' ? (v > 0.29 && v < 0.345 && Math.abs(u) < 0.34) || (v > 0.02 && u * u / (ancho * ancho) + v * v > 0.66 - Math.max(0, v - 0.3) * 0.35) || (v > 0.6 && Math.abs(u) > 0.1) : barba === 'fina' ? (v > 0.3 && v < 0.335 && Math.abs(u) < 0.25) || (v > 0.68 && Math.abs(u) < 0.1 - (v - 0.68) * 0.1) || (v > 0.54 && v < 0.68 && Math.abs(u) < 0.035) : barba === 'ozuna' ? (v > 0.29 && v < 0.33 && Math.abs(u) < 0.26 && Math.abs(u) > 0.03) || (v > 0.62 && Math.abs(u) < 0.16) || (v > 0.52 && v < 0.62 && Math.abs(u) < 0.05) || (v > 0.3 && u * u / (ancho * ancho) + v * v > 0.86) : barba === 'preso' ? (v > 0.27 && v < 0.33 && Math.abs(u) < 0.28 && Math.abs(u) > 0.02) || (v > 0.6 && Math.abs(u) < 0.18) || (v > 0.5 && v < 0.6 && Math.abs(u) < 0.05) || (v > 0.12 && u * u / (ancho * ancho) + v * v > 0.7) : barba === 'candado' ? (v > 0.27 && v < 0.38 && Math.abs(u) < 0.36) || (v > 0.3 && v < 0.62 && Math.abs(u) > 0.26 && Math.abs(u) < 0.38) || (v > 0.52 && Math.abs(u) < 0.36) : zona;
+    if (barba !== 'nada' && zonaB && !boca && hs(x, y) > (barba === 'llena' || barba === 'candado' || barba === 'perfilada' ? 0.06 : barba === 'fina' ? 0.42 : barba === 'ozuna' ? 0.18 : barba === 'preso' ? 0.08 : barba === 'sombra' ? 0.62 : 0.3)) g.set(x, y, hs(x + 1, y) > 0.5 ? PELO[1] : PELO[2], 0.9);
   }
   // barba larga y tupida que baja del menton (Arcangel)
   if (barba === 'larga') for (let y = Math.floor(cy + ry * 0.6); y < cy + ry + s * 0.34; y++) { const v = (y - cy - ry * 0.6) / (ry * 0.4 + s * 0.34); const w = rx * (0.78 - v * 0.42) * (1 + Math.sin(y * 0.5) * 0.03); for (let x = Math.floor(cx - w); x <= cx + w; x++) { const n = hs(x, y); if (Math.abs(x - cx) > w - 3 && n < 0.5) continue; g.set(x, y, n > 0.7 ? PELO[3] ?? PELO[2] : n > 0.35 ? PELO[1] : PELO[0], 0.96); } }
@@ -840,5 +840,19 @@ export const bustoPrueba = (g, t, cx, cy, s, o) => busto(g, t, cx, cy, s, {...o,
 export const bustoLibre = busto;
 // portadas de los reels: una cara grande y un numero, nada tapa la cara
 export const portadas = {
+  anuelPerfil: (g, t) => { // foto de perfil: Anuel preso junto a la van blanca (lienzo cuadrado 540x540 arriba)
+    g.degradado(0, H, R('#9aa0a8', '#b4bac2', '#c8ced4', '#b4bac2'));
+    for (let y = 0; y < 540; y++) for (let x = 0; x < W; x++) { const l = 0.5 + (ruido(x / 40, y / 40) - 0.5) * 0.08 - Math.abs(x - 300) / 2400; g.set(x, y, [186 * l * 2 | 0, 192 * l * 2 | 0, 200 * l * 2 | 0]); }
+    for (const yy of [300, 318]) { g.rect(0, yy, W, 3, [150, 156, 166]); g.rect(0, yy + 3, W, 2, [226, 230, 236]); }
+    g.rect(392, 0, 12, 540, [28, 30, 34]); g.rect(404, 0, 3, 540, [120, 124, 130]);
+    g.luz(250, 220, 260, [255, 255, 255], 0.18);
+    const U = R('#2a2620', '#443e34', '#625a4c', '#827a68', '#a09682');
+    busto(g, t, 262, 205, 172, {piel: PIEL_T, pelo: 'lineup', peloColor: R('#0e0a08', '#1e1610', '#30241a', '#443426', '#584432'), barba: 'preso', cara: {ancho: 0.98, alto: 1.04, mandibula: 0.5, ojo: 0.86, sep: 1, nariz: 1.05, ceja: 0.85}, serio: true, mira: 0.75, uniforme: U, cadena: false, liso: true, aretes: false, tatuCuello: false});
+    // cuello alto del uniforme y esposas
+    for (const k of [-1, 1]) poli(g, [[262 + k * 38, 318], [262 + k * 80, 346], [262 + k * 68, 368], [262 + k * 28, 340]], U[3]);
+    g.rect(242, 340, 40, 40, U[2]); g.rect(260, 344, 4, 36, U[0]); for (const k of [-1, 1]) g.linea(262 + k * 110, 400, 262 + k * 90, 540, U[1], 3, 0.6);
+    for (const x of [212, 312]) { g.disco(x, 470, 20, 12, [210, 214, 220]); g.disco(x, 500, 13, 6, U[1]); g.disco(x - 4, 464, 6, 3, [255, 255, 255], 0.8); }
+    for (let x = 232; x < 292; x += 8) { g.disco(x + 4, 470 + Math.sin(x) * 2, 4, 3, [170, 176, 184]); g.disco(x + 4, 470, 2, 1, U[1]); }
+  },
   ozuna: (g, t) => { g.degradado(0, H, R('#02120a', '#062414', '#0c3a1e', '#062414')); rayos(g, 0.4, 270, 400, [120, 255, 150], 12); g.luz(270, 400, 340, [120, 255, 140], 0.25); for (const [x, y] of [[20, 140], [430, 170], [10, 560], [450, 600], [40, 820], [400, 860], [180, 900]]) billete(g, x, y, 0.85); busto(g, t, 270, 430, 215, {...OZUNA, mira: 0}); g.rect(50, 660, 440, 96, [6, 10, 8], 0.92); g.rect(50, 660, 440, 5, [90, 255, 140]); g.rect(50, 751, 440, 5, [90, 255, 140]); contador(g, 9, 270, 708, 10, 50000, 1, [110, 255, 150]); },
 };
