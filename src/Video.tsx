@@ -110,7 +110,7 @@ export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
 
       {gancho && guion.ganchoTexto && (
         <Sequence from={0} durationInFrames={Math.round(2.8 * fps)}>
-          <Titular texto={guion.ganchoTexto} />
+          <Titular texto={guion.ganchoTexto} arriba={(guion as {serie?: string}).serie === 'urban-files'} />
         </Sequence>
       )}
 

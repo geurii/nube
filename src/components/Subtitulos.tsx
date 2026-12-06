@@ -45,7 +45,7 @@ export const Subtitulos: React.FC<Props> = ({escena}) => {
       const j = Math.min(grupos.length - 1, Math.floor(((t - ini) / Math.max(0.1, fin - ini)) * grupos.length));
       const t0 = ini + ((fin - ini) * j) / grupos.length;
       const golpe = interpolate(t - t0, [0, 0.08, 0.16], [0.6, 1.12, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-      const est: React.CSSProperties = {position: 'absolute', left: 40, right: 40, top: '72%', transform: `translateY(-50%) scale(${golpe}) rotate(${(j % 2 ? 1 : -1) * 2}deg)`, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 104, lineHeight: 1.02, letterSpacing: 1};
+      const est: React.CSSProperties = {position: 'absolute', left: 40, right: 40, top: '80%', transform: `translateY(-50%) scale(${golpe}) rotate(${(j % 2 ? 1 : -1) * 2}deg)`, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 92, lineHeight: 1.02, letterSpacing: 1};
       const capaG = (borde: boolean) => (
         <div style={est}>
           {grupos[j].map((f, i) => (

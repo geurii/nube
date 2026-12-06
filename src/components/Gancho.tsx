@@ -12,18 +12,19 @@ export const sinTildes = (t: string): string => t.replace(/[ÁÀÂÄ]/g, 'A').re
 
 /** Parte el titular en líneas de máximo `max` letras (sin cortar palabras). */
 export const partirTitular = (texto: string, max: number, maxLineas = 4): string[] => {
-  const palabras = sinTildes(texto.trim().toUpperCase()).split(/\s+/).filter(Boolean);
   const lineas: string[] = [];
-  let actual = '';
-  for (const p of palabras) {
-    if ((actual + ' ' + p).trim().length > max && actual) { lineas.push(actual); actual = p; } else actual = (actual + ' ' + p).trim();
+  for (const parrafo of sinTildes(texto.trim().toUpperCase()).split(/\n+/)) {
+    let actual = '';
+    for (const p of parrafo.split(/\s+/).filter(Boolean)) {
+      if ((actual + ' ' + p).trim().length > max && actual) { lineas.push(actual); actual = p; } else actual = (actual + ' ' + p).trim();
+    }
+    if (actual) lineas.push(actual);
   }
-  if (actual) lineas.push(actual);
   return lineas.slice(0, maxLineas);
 };
 
 /** Titular gigante de los primeros segundos (la pregunta imposible). La última línea va en rojo. */
-export const Titular: React.FC<{texto: string; segundos?: number}> = ({texto, segundos = 2.8}) => {
+export const Titular: React.FC<{texto: string; segundos?: number; arriba?: boolean}> = ({texto, segundos = 2.8, arriba = false}) => {
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const vertical = height > width;
@@ -41,7 +42,7 @@ export const Titular: React.FC<{texto: string; segundos?: number}> = ({texto, se
   const salida = interpolate(frame, [fin - 6, fin], [1, 0], {extrapolateLeft: 'clamp'});
   const dx = frame % 4 < 2 ? 5 : -5; // temblor RGB
   return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-start', paddingTop: height * (vertical ? 0.33 : 0.14), opacity: salida, pointerEvents: 'none'}}>
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-start', paddingTop: height * (vertical ? (arriba ? 0.07 : 0.33) : 0.14), opacity: salida, pointerEvents: 'none'}}>
       <div style={{transform: `scale(${entrada})`, textAlign: 'center', fontFamily: FUENTE_PIXEL, fontSize: tam, lineHeight: 1.45, width: '92%'}}>
         {lineas.map((l, i) => {
           const ultima = i === lineas.length - 1 && lineas.length > 1;
