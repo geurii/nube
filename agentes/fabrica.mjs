@@ -64,6 +64,7 @@ export const revisarVideo = (mp4, registro = '') => {
 const [, , cmd, a1, a2, ...resto] = process.argv;
 if (cmd === 'plan') {
   const c = cfg();
+  salida('publicar', c.publicarAuto ? '1' : '0'); // el trabajo "publicar" de fabrica.yml solo corre si esto es 1
   const h = new Date();
   const hoy = h.toISOString().slice(0, 10), hora = h.getUTCHours();
   const todos = cola();
@@ -73,6 +74,8 @@ if (cmd === 'plan') {
   let motivo = '';
   if (!c.activo && !forzado) motivo = 'fábrica apagada en config/fabrica.json';
   else if (!forzado && !c.horasUTC.some((x) => x <= hora)) motivo = `todavía no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
+  // separación mínima entre videos (config minHorasEntre): evita dos publicaciones seguidas cuando la fábrica "se pone al día"
+  else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
   else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length)) motivo = 'ya se produjo lo que tocaba hasta ahora';
   else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa hasta que se revise`;
@@ -81,7 +84,7 @@ if (cmd === 'plan') {
     let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);
     if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; }
     if (!pendiente) { avisarTelefono('alerta', 'Fábrica sin tema', 'No se pudo escribir un guion verificado hoy (cuotas de IA o Wikipedia). Reintenta a la próxima hora configurada.'); salida('temas', '[]'); salida('motivo', 'sin tema'); }
-    else { pendiente.slotDia = hoy; guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
+    else { pendiente.slotDia = hoy; pendiente.slotAt = ahora(); guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
   }
 } else if (cmd === 'revisar') {
   const slug = a1, mp4 = `out/serie/lqns-${slug}-subida.mp4`;

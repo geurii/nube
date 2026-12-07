@@ -1,9 +1,10 @@
 {
   "activo": true,
-  "horasUTC": [14],
-  "maxPorDia": 1,
+  "horasUTC": [4, 10, 16, 22],
+  "maxPorDia": 4,
+  "minHorasEntre": 5,
   "maxFallosSeguidos": 3,
-  "publicarAuto": false,
+  "publicarAuto": true,
   "canal": "lqns",
-  "nota": "horasUTC = horas (UTC) a las que la fábrica produce 1 video. República Dominicana = UTC-4 (14 UTC = 10:00 am). publicarAuto=true publica solo los videos que pasen la revisión técnica. Cambia estos valores y listo; no hay que tocar código."
+  "nota": "SHORTS: 4 al dia, uno cada 6 h. horasUTC = horas UTC a las que toca producir (Republica Dominicana = UTC-4: 4->00:00, 10->06:00, 16->12:00, 22->18:00). minHorasEntre = separacion minima entre dos videos. publicarAuto=true publica solo los videos que pasen la revision tecnica (YouTube, Facebook, Instagram, TikTok). Para parar todo: activo=false o publicarAuto=false. El LARGO horizontal 16:9 diario (publicado antes de las 12:00 RD) aun no esta construido."
 }
