@@ -22,7 +22,7 @@ export const PIEZAS14 = {
   liso: {tipo: 'fondo', ayuda: 'fondo de un solo color con degradado (color opcional)', f: (g, t, p) => { const c = p.color ?? [24, 26, 40]; g.degradado(0, H, [c.map((v) => Math.max(0, v - 14)), c, c.map((v) => Math.min(255, v + 26))]); }},
   // ---- props (se colocan con x, y, s o w, h)
   documento: {tipo: 'prop', ayuda: 'hoja/contrato con cabecera azul (x,y esquina, w,h)', f: (g, t, p) => documento(g, n_(p.x, 130), n_(p.y, 300), n_(p.w, 280), n_(p.h, 360))},
-  pasaporte: {tipo: 'prop', ayuda: 'pasaporte azul (x,y,w,h)', f: (g, t, p) => pasaporte(g, t, n_(p.x, 150), n_(p.y, 280), n_(p.w, 240), n_(p.h, 330), null)},
+  pasaporte: {tipo: 'prop', ayuda: 'pasaporte azul (x,y,w,h)', f: (g, t, p) => pasaporte(g, t, n_(p.x, 150), n_(p.y, 280), n_(p.w, 240), n_(p.h, 330), {})},
   tele: {tipo: 'prop', ayuda: 'television con noticiero (x,y,w,h)', f: (g, t, p) => tele(g, t, n_(p.x, 70), n_(p.y, 240), n_(p.w, 400), n_(p.h, 300))},
   celular: {tipo: 'prop', ayuda: 'telefono celular con pantalla (x,y,w,h)', f: (g, t, p) => celular(g, t, n_(p.x, 170), n_(p.y, 250), n_(p.w, 200), n_(p.h, 360))},
   selloRojo: {tipo: 'prop', ayuda: 'sello rojo grande que cae (x,y,w,h, desde=segundo)', f: (g, t, p) => selloRojo(g, t, n_(p.x, 90), n_(p.y, 420), n_(p.w, 360), n_(p.h, 110), p.color ?? [210, 30, 40], n_(p.desde, 0.4))},

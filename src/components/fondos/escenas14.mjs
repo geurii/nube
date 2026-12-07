@@ -117,12 +117,14 @@ export const validarToma = (raw, {fichas = {}, primera = false} = {}) => {
 };
 
 export const pintarToma = (g, t, toma, fichas = {}) => {
+  // Red de seguridad: una pieza que falle NO tumba el render del video; se omite y el resto se pinta.
+  const seguro = (fn) => { try { fn(); } catch (e) { if (!pintarToma.avisado?.has(e.message)) { (pintarToma.avisado ??= new Set()).add(e.message); console.warn('pieza omitida: ' + e.message); } } };
   const f = PIEZAS[toma.fondo.tipo] ?? PIEZAS[FONDO_SEGURO];
-  f.f(g, t, toma.fondo);
-  for (const p of toma.props.filter((q) => q.capa === 'atras')) PIEZAS[p.tipo].f(g, t, p);
-  for (const s of toma.sujetos) dibujarSujeto(g, t, s, fichas);
-  for (const p of toma.props.filter((q) => q.capa !== 'atras')) PIEZAS[p.tipo].f(g, t, p);
-  for (const e of toma.efectos) PIEZAS[e].f(g, t, {});
+  seguro(() => f.f(g, t, toma.fondo));
+  for (const p of toma.props.filter((q) => q.capa === 'atras')) seguro(() => PIEZAS[p.tipo].f(g, t, p));
+  for (const s of toma.sujetos) seguro(() => dibujarSujeto(g, t, s, fichas));
+  for (const p of toma.props.filter((q) => q.capa !== 'atras')) seguro(() => PIEZAS[p.tipo].f(g, t, p));
+  for (const e of toma.efectos) seguro(() => PIEZAS[e].f(g, t, {}));
 };
 
 // --- tema completo: spec = {nombre, escenas:[{tomas:[...]}]}  ->  planos/textos/series (la forma de TEMAS14 + el agrupado por escena)
