@@ -56,7 +56,10 @@ jobs:
       - id: p
         env:
           FORZAR: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.forzar)) && '1' || '0' }}
-        run: node agentes/fabrica.mjs plan
+        run: |
+          node agentes/fabrica.mjs plan 2>&1 | tee /tmp/plan.log
+          # deja el registro en el repositorio cuando de verdad se intento producir (para poder ver por que fallo un tema)
+          grep -q "^No se produce" /tmp/plan.log || { mkdir -p estado; cp /tmp/plan.log estado/ultimo-plan.log; }
       - name: Guardar cola y cuotas
         if: always()
         run: |
