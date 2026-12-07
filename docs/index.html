@@ -1,67 +1,84 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fábrica · Lo Que No Sabías</title>
+<title>Panel · Lo Que No Sabías</title>
 <style>
-:root{--bg:#f6f7fb;--c:#fff;--t:#1d2233;--m:#6b7390;--a:#3b5bdb;--ok:#2f9e44;--mal:#e03131;--aviso:#e8890c;--l:#e3e6f0}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:18px 14px 60px}h1{font-size:26px;margin:6px 0 2px}h2{font-size:19px;margin:0 0 10px}
-.sub{color:var(--m);margin:0 0 16px}.card{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:16px;margin:0 0 14px;box-shadow:0 1px 3px #0001}
-.barra{height:16px;background:var(--l);border-radius:9px;overflow:hidden;margin:6px 0 12px}.barra i{display:block;height:100%;background:var(--a)}
-button,a.b{background:var(--a);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block;margin:4px 6px 4px 0}
-button.g,a.g{background:#e9ecf6;color:var(--t)}input,textarea{font:inherit;padding:9px;border:1px solid var(--l);border-radius:9px;width:100%}label{display:block;margin:8px 0 3px;color:var(--m);font-size:15px}
-.fila{display:flex;gap:10px;flex-wrap:wrap}.fila>div{flex:1;min-width:150px}.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:14px;color:#fff}
-.v{border-top:1px solid var(--l);padding:10px 0}.v:first-of-type{border-top:0}.peq{color:var(--m);font-size:14px}.j{background:#f1f3ff;border-radius:10px;padding:8px 10px;margin:6px 0}
-</style></head><body><main>
-<h1>Fábrica · Lo Que No Sabías</h1>
-<p class="sub" id="estado">Cargando…</p>
-
-<section class="card" id="cMon" hidden><h2>Camino a la monetización</h2><div id="mon"></div>
-<details><summary class="peq">Actualizar mis números (los escribes tú; nada se inventa)</summary>
-<div class="fila"><div><label>Suscriptores ahora</label><input id="sus" type="number" min="0"></div><div><label>Horas vistas ahora</label><input id="hor" type="number" min="0"></div></div>
-<button onclick="enviarMon()">Guardar números</button></details></section>
-
-<section class="card"><h2>Horario y videos por día</h2><div id="hor-actual" class="sub"></div>
-<div class="fila"><div><label>Horas de producción (hora de República Dominicana, separadas por coma)</label><input id="horas" placeholder="10, 18"></div>
-<div><label>Videos por día</label><input id="max" type="number" min="1" max="8" value="1"></div></div>
-<button onclick="enviarHorario()">Aplicar horario</button><button class="g" onclick="cmd({accion:'pausa',activo:false},'Pausar la fábrica')">Pausar</button><button class="g" onclick="cmd({accion:'pausa',activo:true},'Reanudar la fábrica')">Reanudar</button>
-<p class="peq">Al pulsar se abre GitHub con la orden ya escrita: solo pulsa «Submit new issue». Jules la aplica y te contesta aquí abajo. (Funciona para el dueño de la cuenta.)</p>
-<p><b>Publicación automática:</b> <span id="pub"></span> <button class="g" onclick="cmd({accion:'publicar',activo:false},'Apagar publicación automática')">Apagar</button> <button class="g" onclick="if(confirm('¿Seguro? Los videos que pasen la revisión técnica se publicarán SIN pedirte permiso.'))cmd({accion:'publicar',activo:true,confirmo:true},'Activar publicación automática')">Activar</button></p></section>
-
-<section class="card"><h2>Cuentas</h2><div id="cuentas"></div></section>
-<section class="card"><h2>Videos</h2><div id="videos">Cargando…</div></section>
-
-<section class="card"><h2>Hablar con Jules</h2><textarea id="q" rows="3" placeholder="Pregunta lo que quieras sobre la fábrica…"></textarea>
-<button onclick="preguntar()">Preguntar</button><div id="jules" class="peq" style="margin-top:10px"></div></section>
-<section class="card"><h2>Cuotas de IA de hoy</h2><div id="cuotas" class="peq">…</div></section>
-<p class="peq">Los datos se leen del repositorio; se actualizan solos cada vez que la fábrica trabaja. Sin claves en esta página.</p>
+:root{--bg:#f3f5f9;--c:#fff;--t:#14192b;--m:#667089;--l:#e4e8f1;--a:#2f5bea;--a2:#6d8cff;--ok:#12a150;--mal:#d92d3a;--w:#e8890c;--r:16px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:linear-gradient(135deg,#101a3d,#1d2f78);color:#fff;padding:22px 16px 56px}
+.w{max-width:980px;margin:0 auto}header h1{margin:0;font-size:22px;letter-spacing:.2px}header p{margin:4px 0 0;color:#b9c4ee;font-size:14px}
+.est{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:#ffffff1f;border-radius:99px;padding:5px 13px;font-size:14px}.pt{width:9px;height:9px;border-radius:50%;background:#7a86b8}.pt.on{background:#3ddc84}.pt.off{background:#ffb454}
+main{max-width:980px;margin:-38px auto 0;padding:0 14px 50px}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.g2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));margin-top:14px}
+.card{background:var(--c);border:1px solid var(--l);border-radius:var(--r);padding:18px;box-shadow:0 2px 10px #1a2a6c10}
+.k small{display:block;color:var(--m);font-size:13px;text-transform:uppercase;letter-spacing:.6px}.k b{display:block;font-size:30px;line-height:1.15;margin-top:4px}.k span{font-size:13px;color:var(--m)}
+h2{font-size:16px;margin:0 0 12px;letter-spacing:.2px}.sub{color:var(--m);font-size:13px}
+.ruta{margin:10px 0 4px}.ruta .f{display:flex;justify-content:space-between;font-size:14px}.bar{height:10px;background:var(--l);border-radius:9px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--a2));border-radius:9px;min-width:2px}
+.ban{border-radius:12px;padding:10px 13px;font-size:14px;margin:0 0 14px}.ban.e{background:#fff4e5;color:#8a4b00;border:1px solid #ffd9a8}.ban.i{background:#eef3ff;color:#27408f;border:1px solid #cfdcff}
+button,.b{font:inherit;border:0;border-radius:11px;padding:10px 15px;cursor:pointer;text-decoration:none;display:inline-block;margin:4px 6px 0 0;background:var(--a);color:#fff;font-weight:600}
+button.s{background:#eaeefb;color:var(--t)}input,textarea{font:inherit;width:100%;padding:10px;border:1px solid var(--l);border-radius:10px;background:#fafbff}label{display:block;font-size:13px;color:var(--m);margin:10px 0 4px}
+.f2{display:flex;gap:10px;flex-wrap:wrap}.f2>div{flex:1;min-width:130px}
+.v{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--l)}.v:first-child{border-top:0}.v>div{flex:1;min-width:0}.v b{display:block;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:#fff;border-radius:99px;padding:2px 10px;white-space:nowrap}
+.cc{display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:6px}.cc i{flex:1;background:linear-gradient(180deg,var(--a2),var(--a));border-radius:5px 5px 0 0;min-height:3px}
+.j{background:#f2f5ff;border-radius:11px;padding:9px 12px;margin:7px 0;font-size:14px;overflow-wrap:anywhere}
+footer{margin-top:22px;text-align:center;color:var(--m);font-size:12px}a{color:var(--a)}
+</style></head><body>
+<header><div class="w"><h1>Lo Que No Sabías · Panel</h1><p>Fábrica automática de videos</p><div class="est"><span class="pt" id="pt"></span><span id="estado">Cargando…</span></div></div></header>
+<main>
+<div id="ban"></div>
+<section class="g" id="kpis"></section>
+<section class="g2">
+ <div class="card" id="cMon" hidden><h2>Camino a la monetización</h2><div id="mon"></div></div>
+ <div class="card"><h2>Rendimiento por video <span class="sub">(vistas, últimos 90 días)</span></h2><div class="cc" id="cc"></div><div class="sub" id="ccn" style="margin-top:8px"></div></div>
+</section>
+<section class="g2">
+ <div class="card"><h2>Videos de la fábrica</h2><div id="videos">Cargando…</div></div>
+ <div class="card"><h2>Horario y producción</h2><div id="hact" class="sub"></div>
+  <div class="f2"><div><label>Horas (hora de República Dominicana, separadas por coma)</label><input id="horas" placeholder="10, 18"></div><div><label>Videos por día</label><input id="max" type="number" min="1" max="8" value="1"></div></div>
+  <button onclick="enviarHorario()">Aplicar horario</button><button class="s" onclick="cmd({accion:'pausa',activo:false},'Pausar la fábrica')">Pausar</button><button class="s" onclick="cmd({accion:'pausa',activo:true},'Reanudar la fábrica')">Reanudar</button>
+  <p class="sub">Se abre GitHub con la orden escrita: pulsa <b>Submit new issue</b>. Jules la aplica y responde aquí.</p>
+  <p style="margin:6px 0 0"><b>Publicación automática:</b> <span id="pub"></span></p>
+  <button class="s" onclick="cmd({accion:'publicar',activo:false},'Apagar publicación automática')">Apagar</button><button class="s" onclick="if(confirm('¿Seguro? Los videos que pasen la revisión técnica se publicarán SIN pedirte permiso.'))cmd({accion:'publicar',activo:true,confirmo:true},'Activar publicación automática')">Activar</button>
+ </div>
+</section>
+<section class="g2">
+ <div class="card"><h2>Cuentas</h2><div id="cuentas"></div></div>
+ <div class="card"><h2>Hablar con Jules</h2><textarea id="q" rows="3" placeholder="Pregunta sobre la fábrica…"></textarea><button onclick="preguntar()">Preguntar</button><div id="jules" class="sub" style="margin-top:8px"></div></div>
+</section>
+<section class="card" style="margin-top:14px"><h2>IA gratuita · uso de hoy</h2><div id="cuotas" class="sub">…</div></section>
+<footer>Datos reales leídos del repositorio y de YouTube · sin claves en esta página</footer>
 </main>
 <script>
-const REPO='geurii/nube', RAMA='mexico-prueba';
+const REPO='geurii/nube',RAMA='mexico-prueba';
 const raw=p=>`https://raw.githubusercontent.com/${REPO}/${RAMA}/${p}?t=${Math.floor(Date.now()/60000)}`;
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const J=async p=>{try{const r=await fetch(raw(p));return r.ok?await r.json():null}catch{return null}};
-const rd=h=>String((h+20)%24).padStart(2,'0')+':00', utc=h=>(h+4)%24;
-const issue=(t,b)=>open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(t)}&body=${encodeURIComponent(b)}`,'_blank');
+const J=async p=>{try{const r=await fetch(raw(p));return r.ok?await r.json():null}catch(e){return null}};
+const $=id=>document.getElementById(id);
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=n=>n==null?'—':Number(n).toLocaleString('es');
+const fecha=d=>{try{return new Date(d).toLocaleString('es',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}};
+const rd=h=>String((h+20)%24).padStart(2,'0')+':00',utc=h=>(h+4)%24;
+const issue=(t,b)=>window.open('https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(t)+'&body='+encodeURIComponent(b),'_blank');
 const cmd=(o,t)=>issue('Jules: '+t,'JULES-CMD '+JSON.stringify(o));
-const enviarHorario=()=>{const h=document.getElementById('horas').value.split(',').map(x=>parseInt(x.trim(),10)).filter(x=>x>=0&&x<24).map(utc);const m=parseInt(document.getElementById('max').value,10);if(!h.length)return alert('Escribe al menos una hora, por ejemplo 10, 18');cmd({accion:'horario',horasUTC:h,maxPorDia:m},'Cambiar horario')};
-const enviarMon=()=>cmd({accion:'monetizacion',suscriptores:parseInt(sus.value,10),horasVistas:parseInt(hor.value,10)},'Actualizar marcador');
-const preguntar=()=>{const t=q.value.trim();if(t)issue('Pregunta para Jules',t)};
-const E={pendiente:['En espera de turno','#6b7390'],dibujando:['Dibujando y grabando','#e8890c'],revisado:['Listo · esperando tu aprobación','#2f9e44'],publicado:['Publicado','#3b5bdb'],fallido:['Falló y se saltó','#e03131'],reemplazado:['Descartado (se rehízo)','#868e96']};
+function enviarHorario(){const h=$('horas').value.split(',').map(x=>parseInt(x.trim(),10)).filter(x=>x>=0&&x<24).map(utc);if(!h.length)return alert('Escribe al menos una hora, por ejemplo 10, 18');cmd({accion:'horario',horasUTC:h,maxPorDia:parseInt($('max').value,10)||1},'Cambiar horario')}
+function preguntar(){const t=$('q').value.trim();if(t)issue('Pregunta para Jules',t)}
+const E={pendiente:['En espera','#667089'],dibujando:['Produciendo','#e8890c'],revisado:['Listo para aprobar','#12a150'],publicado:['Publicado','#2f5bea'],fallido:['Falló · se saltó','#d92d3a'],reemplazado:['Descartado','#9aa3b8']};
+const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div class="ruta"><div class="f"><span>${n}</span><b>${num(a)} / ${num(t)}${u||''}</b></div><div class="bar"><i style="width:${p.toFixed(1)}%"></i></div><div class="sub">${p.toFixed(1)} %</div></div>`};
 (async()=>{
- try{
- const [f,m,c,cu,res]=await Promise.all([J('config/fabrica.json'),J('config/monetizacion.json'),J('config/cuentas.json'),J('estado/cuotas.json'),J('cola/resumen.json')]);
- if(f){estado.textContent=(f.activo?'Fábrica ACTIVA':'Fábrica EN PAUSA')+' · '+f.maxPorDia+' video(s) al día';
-  document.getElementById('hor-actual').textContent='Ahora produce a las: '+f.horasUTC.map(rd).join(', ')+' (hora de República Dominicana)';
-  horas.value=f.horasUTC.map(h=>(h+20)%24).join(', ');max.value=f.maxPorDia;
-  pub.textContent=f.publicarAuto?'ACTIVADA (publica sola)':'apagada (nada se publica sin tu permiso)';}
- if(m){const ks=[['suscriptores','Suscriptores'],['horasVistas','Horas vistas']];const falta=ks.filter(([k])=>(m.actual[k]??0)<m.metas[k]);
-  if(falta.length){cMon.hidden=false;mon.innerHTML=ks.map(([k,n])=>{const a=m.actual[k]??0,t=m.metas[k],p=Math.min(100,Math.round(a/t*100));return `<div>${n}: <b>${a}</b> de ${t} (${p}%)<div class="barra"><i style="width:${p}%"></i></div></div>`}).join('')+(m.actualizado?`<div class="peq">Actualizado: ${new Date(m.actualizado).toLocaleString()}</div>`:'<div class="peq">Aún no has puesto tus números.</div>');}
-  sus.value=m.actual.suscriptores;hor.value=m.actual.horasVistas;}
- if(c)cuentas.innerHTML=c.cuentas.map(x=>`<div class="v"><b>${x.nombre}</b><br><span class="peq">${x.estado}</span></div>`).join('');
- if(cu){cuotas.innerHTML=Object.entries(cu.usadas||{}).map(([n,u])=>`${n}: ${u}`).join(' · ')||'Aún sin uso hoy.';if(Object.keys(cu.agotados||{}).length)cuotas.innerHTML+='<br>Descansando hasta mañana: '+Object.keys(cu.agotados).join(', ')}else cuotas.textContent='Sin datos todavía.';
- try{const vs=((await J('cola/indice.json'))||[]).sort((a,b)=>(b.actualizado||'').localeCompare(a.actualizado||''));
-  videos.innerHTML=vs.length?vs.map(v=>{const e=E[v.estado]||[v.estado,'#6b7390'];const link=v.estado==='revisado'||v.estado==='publicado'?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${v.slug}/${v.slug}.mp4" target="_blank" rel="noopener">ver video</a>`:'';return `<div class="v"><b>${esc(v.titulo||v.slug)}</b> <span class="pill" style="background:${e[1]}">${e[0]}</span>${link}<div class="peq">${esc(v.motivo?v.motivo+' · ':'')}${v.actualizado?new Date(v.actualizado).toLocaleString():''}</div></div>`}).join(''):'Todavía no hay videos en la cola.';}catch(e){videos.textContent='No pude leer la lista de videos ahora. Recarga en un minuto.'}
- try{const is=await (await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=4`)).json();let h='';for(const i of is.filter(x=>!x.pull_request)){const cs=await (await fetch(i.comments_url)).json();h+=`<div class="j"><b>Tú:</b> ${(i.title||'').replace(/</g,'&lt;')}${cs.map(c=>`<br><b>Jules:</b> ${c.body.replace(/</g,'&lt;')}`).join('')}</div>`}jules.innerHTML=h||'Aún no hay conversación.'}catch{jules.textContent='La conversación no cargó ahora (GitHub limita las consultas). Tus preguntas igual se envían con el botón.'}
-}catch(e){estado.textContent='No pude cargar los datos: '+e.message+'. Recarga la página.'}
-})();
+ const [f,mo,me,c,cu,ind]=await Promise.all([J('config/fabrica.json'),J('config/monetizacion.json'),J('estado/metricas.json'),J('config/cuentas.json'),J('estado/cuotas.json'),J('cola/indice.json')]);
+ try{if(f){$('pt').className='pt '+(f.activo?'on':'off');$('estado').textContent=(f.activo?'Fábrica activa':'Fábrica en pausa')+' · '+f.maxPorDia+' video(s) por día';
+  $('hact').textContent='Produce a las '+f.horasUTC.map(rd).join(' y ')+' (hora de República Dominicana)';$('horas').value=f.horasUTC.map(h=>(h+20)%24).join(', ');$('max').value=f.maxPorDia;
+  $('pub').textContent=f.publicarAuto?'ACTIVADA (publica sola)':'apagada · nada se publica sin tu permiso'}}catch(e){}
+ try{if(me&&me.suscriptores!=null){
+  $('kpis').innerHTML=[['Suscriptores',num(me.suscriptores),me.suscriptoresGanados28!=null?'+'+me.suscriptoresGanados28+' en 28 días':''],['Horas vistas (12 meses)',num(me.horas12Meses),'meta de YouTube: 4.000'],['Vistas (28 días)',num(me.vistas28),me.retencionPct28!=null?'retención media '+Math.round(me.retencionPct28)+' %':''],['Vistas de Shorts (90 días)',num(me.vistasShorts90),'alternativa: 10 millones']].map(k=>`<div class="card k"><small>${k[0]}</small><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
+  const m=(mo&&mo.metas)||{suscriptores:1000,horasVistas:4000};const okSub=me.suscriptores>=m.suscriptores,okH=me.horas12Meses>=m.horasVistas||me.vistasShorts90>=10000000;
+  if(!(okSub&&okH)){$('cMon').hidden=false;$('mon').innerHTML=ruta('Suscriptores',me.suscriptores,m.suscriptores)+ruta('Horas vistas · 12 meses',me.horas12Meses,m.horasVistas,' h')+'<div class="sub" style="margin-top:8px">Camino alterno para Shorts: 10 millones de vistas en 90 días ('+num(me.vistasShorts90)+' ahora). Dato de YouTube del '+fecha(me.datoDe)+'.</div>'}
+  const pv=me.porVideo||[];if(pv.length){const mx=Math.max.apply(null,pv.map(x=>x.vistas||0))||1;$('cc').innerHTML=pv.map(x=>`<i title="${num(x.vistas)} vistas" style="height:${Math.max(4,(x.vistas||0)/mx*100)}%"></i>`).join('');$('ccn').textContent='Tus '+pv.length+' videos con más vistas; el más visto tiene '+num(mx)+'.'}
+  if(me.error)$('ban').innerHTML='<div class="ban e">YouTube no entregó datos nuevos la última vez ('+esc(me.error)+'). Se muestra el último dato bueno del '+fecha(me.datoDe)+'.</div>';
+ }else{$('ban').innerHTML='<div class="ban i">Todavía no hay cifras reales del canal. Se leen solas de YouTube cada 6 horas'+(me&&me.error?' · '+esc(me.error):'')+'.</div>'}}catch(e){}
+ try{$('cuentas').innerHTML=((c&&c.cuentas)||[]).map(x=>`<div class="v"><div><b>${esc(x.nombre)}</b><span class="sub">${esc(x.estado)}</span></div></div>`).join('')||'<span class="sub">Sin cuentas configuradas.</span>'}catch(e){}
+ try{const vs=(ind||[]).slice().sort((a,b)=>String(b.actualizado||'').localeCompare(String(a.actualizado||'')));
+  $('videos').innerHTML=vs.length?vs.map(v=>{const e=E[v.estado]||[v.estado,'#667089'];const l=(v.estado==='revisado'||v.estado==='publicado')?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${esc(v.slug)}/${esc(v.slug)}.mp4" target="_blank" rel="noopener">ver</a>`:'';return `<div class="v"><div><b>${esc(v.titulo||v.slug)}</b><span class="sub">${esc(v.motivo?v.motivo+' · ':'')}${fecha(v.actualizado)}</span></div><div style="flex:0 0 auto"><span class="tag" style="background:${e[1]}">${e[0]}</span>${l}</div></div>`}).join(''):'<span class="sub">Todavía no hay videos en la cola.</span>'}catch(e){$('videos').textContent='No pude leer la lista ahora. Recarga en un minuto.'}
+ try{const u=(cu&&cu.usadas)||{};$('cuotas').textContent=(Object.keys(u).map(n=>n+': '+u[n]).join(' · ')||'Aún sin uso hoy.')+(cu&&cu.agotados&&Object.keys(cu.agotados).length?' · Descansando hasta mañana: '+Object.keys(cu.agotados).join(', '):'')}catch(e){}
+ try{const r=await fetch('https://api.github.com/repos/'+REPO+'/issues?state=all&per_page=4');if(!r.ok)throw 0;const is=(await r.json()).filter(x=>!x.pull_request);let h='';for(const i of is){const cs=await (await fetch(i.comments_url)).json();h+=`<div class="j"><b>Tú:</b> ${esc(i.title)}${cs.map(x=>`<br><b>Jules:</b> ${esc(x.body)}`).join('')}</div>`}$('jules').innerHTML=h||'Aún no hay conversación.'}catch(e){$('jules').textContent='La conversación no cargó ahora. Tus preguntas igual se envían con el botón.'}
+})().catch(function(e){$('estado').textContent='No pude cargar los datos. Recarga la página.'});
 </script></body></html>
