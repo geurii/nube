@@ -13,7 +13,7 @@ const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } 
 const cfg = () => ({activo: true, horasUTC: [14], maxPorDia: 1, maxFallosSeguidos: 3, publicarAuto: false, ...leer('config/fabrica.json', {})});
 const ahora = () => new Date().toISOString();
 const salida = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); console.log(`${k}=${v}`); };
-const cola = () => (fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json').map((f) => leer(`cola/${f}`, null)).filter(Boolean) : []);
+const cola = () => (fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json' && f !== 'indice.json').map((f) => leer(`cola/${f}`, null)).filter(Boolean) : []);
 const guardar = (c) => { fs.mkdirSync('cola', {recursive: true}); fs.writeFileSync(`cola/${c.slug}.json`, JSON.stringify({...c, actualizado: ahora()}, null, 2)); };
 export const marcar = (slug, estado, motivo = '') => { const c = leer(`cola/${slug}.json`, {slug}); c.estado = estado; c.motivo = motivo; if (estado === 'dibujando') c.intentos = (c.intentos ?? 0) + 1; guardar(c); };
 
@@ -98,6 +98,7 @@ else if (cmd === 'cierre') {
   const cuenta = (e) => todos.filter((x) => x.estado === e).length;
   const res = {fecha: ahora(), pendiente: cuenta('pendiente'), dibujando: cuenta('dibujando'), revisado: cuenta('revisado'), publicado: cuenta('publicado'), fallido: cuenta('fallido'), ultimos: todos.sort((x, y) => (y.actualizado ?? '').localeCompare(x.actualizado ?? '')).slice(0, 10).map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo}))};
   fs.writeFileSync('cola/resumen.json', JSON.stringify(res, null, 2));
+  fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado})), null, 1));
   const u = res.ultimos[0];
   if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : 'listo', u.estado === 'fallido' ? 'Un video falló y se saltó' : 'Video listo para revisar', `${u.titulo}\nEstado: ${u.estado}${u.motivo ? '\n' + u.motivo : ''}\nRevisados: ${res.revisado} · Publicados: ${res.publicado} · Fallidos: ${res.fallido}`);
 }

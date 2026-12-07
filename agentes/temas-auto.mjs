@@ -25,7 +25,7 @@ export const articulo = async (titulo) => {
   } catch { return null; }
 };
 
-const usados = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json').map((f) => norm(leer(`cola/${f}`, {}).fuenteTitulo ?? '')) : []);
+const usados = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json' && f !== 'indice.json').map((f) => norm(leer(`cola/${f}`, {}).fuenteTitulo ?? '')) : []);
 
 /** Candidatos: sugerencias del LLM (si responde) + lista semilla. Se barajan por día para variar. */
 const candidatos = async (usarLLM) => {

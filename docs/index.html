@@ -38,6 +38,7 @@ button.g,a.g{background:#e9ecf6;color:var(--t)}input,textarea{font:inherit;paddi
 <script>
 const REPO='geurii/nube', RAMA='mexico-prueba';
 const raw=p=>`https://raw.githubusercontent.com/${REPO}/${RAMA}/${p}?t=${Math.floor(Date.now()/60000)}`;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const J=async p=>{try{const r=await fetch(raw(p));return r.ok?await r.json():null}catch{return null}};
 const rd=h=>String((h+20)%24).padStart(2,'0')+':00', utc=h=>(h+4)%24;
 const issue=(t,b)=>open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(t)}&body=${encodeURIComponent(b)}`,'_blank');
@@ -47,6 +48,7 @@ const enviarMon=()=>cmd({accion:'monetizacion',suscriptores:parseInt(sus.value,1
 const preguntar=()=>{const t=q.value.trim();if(t)issue('Pregunta para Jules',t)};
 const E={pendiente:['En espera de turno','#6b7390'],dibujando:['Dibujando y grabando','#e8890c'],revisado:['Listo · esperando tu aprobación','#2f9e44'],publicado:['Publicado','#3b5bdb'],fallido:['Falló y se saltó','#e03131'],reemplazado:['Descartado (se rehízo)','#868e96']};
 (async()=>{
+ try{
  const [f,m,c,cu,res]=await Promise.all([J('config/fabrica.json'),J('config/monetizacion.json'),J('config/cuentas.json'),J('estado/cuotas.json'),J('cola/resumen.json')]);
  if(f){estado.textContent=(f.activo?'Fábrica ACTIVA':'Fábrica EN PAUSA')+' · '+f.maxPorDia+' video(s) al día';
   document.getElementById('hor-actual').textContent='Ahora produce a las: '+f.horasUTC.map(rd).join(', ')+' (hora de República Dominicana)';
@@ -57,8 +59,9 @@ const E={pendiente:['En espera de turno','#6b7390'],dibujando:['Dibujando y grab
   sus.value=m.actual.suscriptores;hor.value=m.actual.horasVistas;}
  if(c)cuentas.innerHTML=c.cuentas.map(x=>`<div class="v"><b>${x.nombre}</b><br><span class="peq">${x.estado}</span></div>`).join('');
  if(cu){cuotas.innerHTML=Object.entries(cu.usadas||{}).map(([n,u])=>`${n}: ${u}`).join(' · ')||'Aún sin uso hoy.';if(Object.keys(cu.agotados||{}).length)cuotas.innerHTML+='<br>Descansando hasta mañana: '+Object.keys(cu.agotados).join(', ')}else cuotas.textContent='Sin datos todavía.';
- try{const l=await (await fetch(`https://api.github.com/repos/${REPO}/contents/cola?ref=${RAMA}`)).json();const vs=(await Promise.all(l.filter(x=>x.name.endsWith('.json')&&x.name!=='resumen.json').map(x=>fetch(x.download_url).then(r=>r.json())))).sort((a,b)=>(b.actualizado||'').localeCompare(a.actualizado||''));
-  videos.innerHTML=vs.length?vs.map(v=>{const [t,col]=E[v.estado]||[v.estado,'#6b7390'];const link=v.estado==='revisado'||v.estado==='publicado'?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${v.slug}/${v.slug}.mp4" target="_blank">ver video</a>`:'';return `<div class="v"><b>${v.titulo||v.slug}</b> <span class="pill" style="background:${col}">${t}</span>${link}<div class="peq">${v.motivo?v.motivo+' · ':''}${v.actualizado?new Date(v.actualizado).toLocaleString():''}</div></div>`}).join(''):'Todavía no hay videos en la cola.';}catch{videos.textContent='No pude leer la cola ahora.'}
- try{const is=await (await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=4`)).json();let h='';for(const i of is.filter(x=>!x.pull_request)){const cs=await (await fetch(i.comments_url)).json();h+=`<div class="j"><b>Tú:</b> ${(i.title||'').replace(/</g,'&lt;')}${cs.map(c=>`<br><b>Jules:</b> ${c.body.replace(/</g,'&lt;')}`).join('')}</div>`}jules.innerHTML=h||'Aún no hay conversación.'}catch{}
+ try{const vs=((await J('cola/indice.json'))||[]).sort((a,b)=>(b.actualizado||'').localeCompare(a.actualizado||''));
+  videos.innerHTML=vs.length?vs.map(v=>{const e=E[v.estado]||[v.estado,'#6b7390'];const link=v.estado==='revisado'||v.estado==='publicado'?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${v.slug}/${v.slug}.mp4" target="_blank" rel="noopener">ver video</a>`:'';return `<div class="v"><b>${esc(v.titulo||v.slug)}</b> <span class="pill" style="background:${e[1]}">${e[0]}</span>${link}<div class="peq">${esc(v.motivo?v.motivo+' · ':'')}${v.actualizado?new Date(v.actualizado).toLocaleString():''}</div></div>`}).join(''):'Todavía no hay videos en la cola.';}catch(e){videos.textContent='No pude leer la lista de videos ahora. Recarga en un minuto.'}
+ try{const is=await (await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=4`)).json();let h='';for(const i of is.filter(x=>!x.pull_request)){const cs=await (await fetch(i.comments_url)).json();h+=`<div class="j"><b>Tú:</b> ${(i.title||'').replace(/</g,'&lt;')}${cs.map(c=>`<br><b>Jules:</b> ${c.body.replace(/</g,'&lt;')}`).join('')}</div>`}jules.innerHTML=h||'Aún no hay conversación.'}catch{jules.textContent='La conversación no cargó ahora (GitHub limita las consultas). Tus preguntas igual se envían con el botón.'}
+}catch(e){estado.textContent='No pude cargar los datos: '+e.message+'. Recarga la página.'}
 })();
 </script></body></html>
