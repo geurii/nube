@@ -1,0 +1,61 @@
+{
+ "slug": "anuel-aa",
+ "descripcion": "Anuel AA en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#1e191a",
+   "#352d2e",
+   "#514446",
+   "#6c5b5e",
+   "#8f7e7d",
+   "#ab9a96"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#090b0e",
+   "#13161d",
+   "#1e232e",
+   "#2a3040",
+   "#363d52"
+  ],
+  "peloColor": [
+   "#080605",
+   "#100c0a",
+   "#1a1410",
+   "#5a5653"
+  ],
+  "cara": {
+   "ancho": 1,
+   "alto": 1.02,
+   "mandibula": 0.48,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "cejaColor": [
+   16,
+   12,
+   10
+  ]
+ }
+}
