@@ -1,0 +1,47 @@
+{
+ "slug": "joven-moreno-gen",
+ "descripcion": "joven de 25 anos, piel bronceada, pelo corto negro, chaqueta azul oscuro",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "bronceada",
+  "pelo": "corto",
+  "barba": "nada",
+  "serio": false,
+  "cara": {
+   "ancho": 0.97,
+   "alto": 1.02,
+   "mandibula": 0.48,
+   "ojo": 1.05,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "peloColor": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16"
+  ],
+  "uniforme": [
+   "#0a1830",
+   "#14305a",
+   "#1e4a86",
+   "#2e64ac",
+   "#4682cc"
+  ],
+  "cejaColor": [
+   14,
+   9,
+   6
+  ]
+ }
+}

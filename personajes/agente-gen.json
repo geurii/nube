@@ -1,0 +1,35 @@
+{
+ "slug": "agente-gen",
+ "descripcion": "agente de policia generico, uniforme azul oscuro con la palabra POLICIA, gesto severo",
+ "base": "SGT",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "canela",
+  "barba": "sombra",
+  "serio": true,
+  "policia": true,
+  "policiaTexto": "POLICIA",
+  "cara": {
+   "ancho": 1.02,
+   "alto": 1.04,
+   "mandibula": 0.46,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "cejaColor": [
+   18,
+   12,
+   8
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "hombre-traje-gen",
+ "descripcion": "hombre de negocios de unos 40 anos, traje oscuro, camisa blanca y corbata, pelo corto castano, sin barba",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "traje": true,
+  "serio": true,
+  "cara": {
+   "ancho": 0.98,
+   "alto": 1.04,
+   "mandibula": 0.5,
+   "ojo": 1,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "peloColor": [
+   "#1a0e06",
+   "#3a2210",
+   "#5a3a1e",
+   "#7a5430"
+  ],
+  "uniforme": [
+   "#04060a",
+   "#0c1018",
+   "#161c28",
+   "#222a3a",
+   "#303a4e"
+  ],
+  "cejaColor": [
+   22,
+   14,
+   10
+  ]
+ }
+}

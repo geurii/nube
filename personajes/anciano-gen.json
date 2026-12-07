@@ -1,0 +1,48 @@
+{
+ "slug": "anciano-gen",
+ "descripcion": "hombre mayor, calvo con canas a los lados, bigote blanco, cardigan marron, piel clara",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "clara",
+  "pelo": "calvo",
+  "barba": "nada",
+  "viejo": true,
+  "serio": true,
+  "cara": {
+   "ancho": 1.02,
+   "alto": 1.0,
+   "mandibula": 0.4,
+   "ojo": 0.9,
+   "sep": 1.02,
+   "nariz": 1.2,
+   "ceja": 1.2
+  },
+  "peloColor": [
+   "#6a6a70",
+   "#8c8c92",
+   "#aeaeb4",
+   "#d0d0d6"
+  ],
+  "uniforme": [
+   "#1a0e06",
+   "#3a2412",
+   "#5a3a20",
+   "#7a5230",
+   "#9a6c42"
+  ],
+  "cejaColor": [
+   110,
+   106,
+   100
+  ]
+ }
+}

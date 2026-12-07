@@ -1,0 +1,47 @@
+{
+ "slug": "hombre-oscuro-gen",
+ "descripcion": "hombre de piel oscura, barba corta, camisa azul, expresion tranquila, cejas negras",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "oscura",
+  "pelo": "corto",
+  "barba": "corta",
+  "serio": true,
+  "cara": {
+   "ancho": 1.0,
+   "alto": 1.06,
+   "mandibula": 0.55,
+   "ojo": 1,
+   "sep": 1,
+   "nariz": 1.2,
+   "ceja": 1.1
+  },
+  "peloColor": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16"
+  ],
+  "uniforme": [
+   "#0a1830",
+   "#14305a",
+   "#1e4a86",
+   "#2e64ac",
+   "#4682cc"
+  ],
+  "cejaColor": [
+   10,
+   6,
+   4
+  ]
+ }
+}

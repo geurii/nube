@@ -5,12 +5,14 @@
 // si una toma es invalida se SUSTITUYE por una segura que muestra lo mismo. Nunca se rechaza el video por una toma.
 import {W, H, R} from './olmecas.mjs';
 import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
+import {PIEZAS_GENERICAS, FONDOS_PARIS, PROPS_PARIS, FONDOS_GENERICOS} from './generico14.mjs';
 import {PIEZAS_PARIS, estacionTren, cafeParis, oficinaMinisterio, reloj, sobreCarta, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca, kepiEpoca} from './paris1925.mjs';
 
 const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isFinite(x) ? Math.min(b, Math.max(a, x)) : d; };
 
 export const PIEZAS = {
   ...PIEZAS14,
+  ...PIEZAS_GENERICAS,
   parisNoche: {tipo: 'fondo', ayuda: PIEZAS_PARIS.parisNoche.ayuda, f: (g, t) => parisNoche(g, t)},
   hotelLujo: {tipo: 'fondo', ayuda: PIEZAS_PARIS.hotelLujo.ayuda, f: (g, t) => hotelLujo(g, t)},
   torreEiffel: {tipo: 'prop', ayuda: PIEZAS_PARIS.torreEiffel.ayuda, f: (g, t, p) => torreEiffel(g, t, n_(p.x, 270), n_(p.y, 800), n_(p.s, 640))},
@@ -29,9 +31,9 @@ export const FONDO_SEGURO = 'liso';
 // piezas que muestran numeros: el LLM NO puede pedirlas (regla: nunca inventar cifras). Solo el guion manual las usa.
 const SOLO_MANUAL = new Set(['contador']);
 // objetos de mano: si hay un sujeto, se achican y bajan para no tapar la cara. Valores por defecto [x, y, w, h].
-const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110], sobreCarta: [140, 320, 260, 170]};
+const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110], sobreCarta: [140, 320, 260, 170], mapa: [110, 230, 320, 300], lupaGrande: [150, 260, 240, 300]};
 // decorados grandes: con sujetos van DETRAS de ellos
-const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj']);
+const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj', 'vitrina']);
 const BANDA = [735, 800]; // zona de subtitulos
 const CAMARAS = [0, 1, 3, 2, 4, 5];
 
@@ -157,8 +159,8 @@ export const compilarTema = (spec, fichas = {}) => {
 };
 
 // --- texto que se le da al LLM: la lista cerrada de piezas y las reglas, sin nada mas
-export const catalogoParaLLM = (fichas = {}) => {
-  const lista = (tipo) => Object.entries(PIEZAS).filter(([k, v]) => v.tipo === tipo && !SOLO_MANUAL.has(k)).map(([k, v]) => `  - ${k}: ${v.ayuda}`).join('\n');
+export const catalogoParaLLM = (fichas = {}, contexto = 'paris') => {
+  const lista = (tipo) => Object.entries(PIEZAS).filter(([k, v]) => v.tipo === tipo && !SOLO_MANUAL.has(k) && (contexto === 'paris' || !(FONDOS_PARIS.includes(k) || PROPS_PARIS.includes(k)))).map(([k, v]) => `  - ${k}: ${v.ayuda}`).join('\n');
   return [
     'FONDOS (campo "fondo", uno por toma):', lista('fondo'),
     'PROPS (lista "props": {tipo,x,y,w,h,s,...}; lienzo 540x960; capa:"atras" los pone detras de los personajes):', lista('prop'),
@@ -167,3 +169,17 @@ export const catalogoParaLLM = (fichas = {}) => {
     'REGLAS: 4 a 8 tomas por escena; cada toma = un cambio de imagen de 1,5-2 s; un sujeto grande y centrado (s 150-230, y 300-480) o dos sujetos (s 110-150); NADA entre y=735 y y=800 (subtitulos); textos de maximo 3 palabras en MAYUSCULAS en el idioma de la voz, y 100-200 o 600-700; usa cada ficha solo si la historia la pide.',
   ].join('\n');
 };
+
+// --- coherencia de epoca/lugar: si el guion NO es de Paris 1925, ninguna toma puede usar fondos, objetos ni personajes de Paris.
+export const esParis = (texto) => /par[ií]s|franc[eé]s|francia|eiffel|1925/i.test(texto);
+const ROTA_GEN = ['museo', 'ciudadDia', 'biblioteca', 'laboratorio', 'excavacion', 'oficinaModerna', 'puerto', 'tribunal'];
+export const sanear = (toma, contexto, i = 0) => {
+  if (contexto === 'paris' || !toma) return toma;
+  const t = JSON.parse(JSON.stringify(toma));
+  const nombre = typeof t.fondo === 'string' ? t.fondo : t.fondo?.tipo;
+  if (FONDOS_PARIS.includes(nombre)) t.fondo = {tipo: ROTA_GEN[i % ROTA_GEN.length]};
+  t.props = (t.props ?? []).filter((p) => !PROPS_PARIS.includes(p?.tipo));
+  t.sujetos = (t.sujetos ?? []).filter((su) => !/1925/.test(su?.ficha ?? ''));
+  return t;
+};
+export {FONDOS_GENERICOS};

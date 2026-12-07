@@ -1,0 +1,46 @@
+{
+ "slug": "mujer-morena-gen",
+ "descripcion": "mujer de piel morena, pelo negro largo, pendientes, blusa roja",
+ "base": "ELLA",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "mujer": true,
+  "piel": "morena",
+  "cara": {
+   "ancho": 0.98,
+   "alto": 1.02,
+   "mandibula": 0.5,
+   "ojo": 1.1,
+   "sep": 1,
+   "nariz": 1.0,
+   "ceja": 1
+  },
+  "peloMujer": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16",
+   "#2e261e"
+  ],
+  "uniforme": [
+   "#1a0408",
+   "#3a0a12",
+   "#5a121e",
+   "#7a1c2c",
+   "#9a2c3c"
+  ],
+  "cejaColor": [
+   12,
+   8,
+   5
+  ]
+ }
+}

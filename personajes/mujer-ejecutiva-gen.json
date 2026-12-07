@@ -1,0 +1,45 @@
+{
+ "slug": "mujer-ejecutiva-gen",
+ "descripcion": "mujer de unos 35 anos, pelo largo castano, labios rojos, saco gris",
+ "base": "ELLA",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "mujer": true,
+  "cara": {
+   "ancho": 0.95,
+   "alto": 1.04,
+   "mandibula": 0.5,
+   "ojo": 1.1,
+   "sep": 1,
+   "nariz": 0.9,
+   "ceja": 1
+  },
+  "peloMujer": [
+   "#0a0604",
+   "#1e120a",
+   "#3a2412",
+   "#5a3a20",
+   "#7a5230"
+  ],
+  "uniforme": [
+   "#14161a",
+   "#262a30",
+   "#3c4048",
+   "#585e68",
+   "#7a8088"
+  ],
+  "cejaColor": [
+   22,
+   14,
+   10
+  ]
+ }
+}

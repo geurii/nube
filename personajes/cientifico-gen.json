@@ -1,0 +1,48 @@
+{
+ "slug": "cientifico-gen",
+ "descripcion": "cientifico de unos 50 anos con gafas redondas, pelo gris, bata blanca",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": "redondas",
+  "serio": true,
+  "cara": {
+   "ancho": 0.9,
+   "alto": 1.08,
+   "mandibula": 0.5,
+   "ojo": 0.95,
+   "sep": 0.98,
+   "nariz": 1,
+   "ceja": 0.95
+  },
+  "peloColor": [
+   "#6a6a70",
+   "#8c8c92",
+   "#aeaeb4",
+   "#d0d0d6"
+  ],
+  "uniforme": [
+   "#8a929a",
+   "#aeb6bc",
+   "#cfd6da",
+   "#e6eaec",
+   "#f6f8f8"
+  ],
+  "cejaColor": [
+   60,
+   56,
+   52
+  ]
+ }
+}

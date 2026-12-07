@@ -18,6 +18,21 @@ const guardar = (c) => { fs.mkdirSync('cola', {recursive: true}); fs.writeFileSy
 export const marcar = (slug, estado, motivo = '') => { const c = leer(`cola/${slug}.json`, {slug}); c.estado = estado; c.motivo = motivo; if (estado === 'dibujando') c.intentos = (c.intentos ?? 0) + 1; guardar(c); };
 
 /** Revisión técnica del MP4. Devuelve {ok, fallos[], datos}. Los problemas de GUSTO no rechazan; solo imagen/sonido rotos. */
+/** Coherencia imagen-guion: si el guion NO es de Paris 1925, ninguna toma puede usar fondos, objetos ni personajes de Paris/1925. */
+export const revisarCoherencia = (rutaEscenas) => {
+  const spec = leer(rutaEscenas, null); if (!spec) return [];
+  const PARIS = ['parisNoche', 'hotelLujo', 'estacionTren', 'cafeParis', 'oficinaMinisterio', 'torreEiffel', 'trenNoche', 'sobreCarta', 'mesaReunion'];
+  if (spec.contexto !== 'generico') return [];
+  const malos = new Set();
+  for (const e of spec.escenas ?? []) for (const t of e.tomas ?? []) {
+    const f = typeof t.fondo === 'string' ? t.fondo : t.fondo?.tipo;
+    if (PARIS.includes(f)) malos.add(f);
+    for (const p of t.props ?? []) if (PARIS.includes(p.tipo)) malos.add(p.tipo);
+    for (const s of t.sujetos ?? []) if (/1925/.test(s.ficha ?? '')) malos.add(s.ficha);
+  }
+  return malos.size ? [`imagen de otra época/lugar en un tema sin relación con París 1925: ${[...malos].join(', ')}`] : [];
+};
+
 export const revisarVideo = (mp4, registro = '') => {
   const fallos = [];
   if (!fs.existsSync(mp4) || fs.statSync(mp4).size < 300_000) return {ok: false, fallos: ['no existe el MP4 o está vacío'], datos: {}};
@@ -71,6 +86,7 @@ if (cmd === 'plan') {
   const slug = a1, mp4 = `out/serie/lqns-${slug}-subida.mp4`;
   const reg = fs.existsSync(`mexico/dibujados/${slug}/registro.txt`) ? fs.readFileSync(`mexico/dibujados/${slug}/registro.txt`, 'utf8') : '';
   const r = revisarVideo(mp4, reg);
+  const inco = revisarCoherencia(`mexico/auto/${slug}.json`); if (inco.length) { r.ok = false; r.fallos.push(...inco); }
   const dir = `mexico/dibujados/${slug}`; fs.mkdirSync(dir, {recursive: true});
   fs.writeFileSync(`${dir}/revision.json`, JSON.stringify({fecha: ahora(), ...r}, null, 2));
   marcar(slug, r.ok ? 'revisado' : 'fallido', r.ok ? '' : 'revisión técnica: ' + r.fallos.join('; '));

@@ -1,0 +1,47 @@
+{
+ "slug": "hombre-casual-gen",
+ "descripcion": "hombre joven casual, piel canela, barba corta, sudadera verde, pelo negro corto",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico (no es una persona real); sin sombrero ni bigote de epoca",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "piel": "canela",
+  "pelo": "corto",
+  "barba": "corta",
+  "serio": false,
+  "cara": {
+   "ancho": 1.04,
+   "alto": 1.0,
+   "mandibula": 0.45,
+   "ojo": 1,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "peloColor": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16"
+  ],
+  "uniforme": [
+   "#06100a",
+   "#0e2216",
+   "#183a26",
+   "#265238",
+   "#386e4c"
+  ],
+  "cejaColor": [
+   14,
+   9,
+   6
+  ]
+ }
+}
