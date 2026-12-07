@@ -30,9 +30,16 @@ const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{')
 const llamarJSON = async (mensajes, maxTokens = 1400) => { const r = await pedirIA(mensajes, {maxTokens, temperatura: 0.3, json: true}, {esperas: 4}); return r ? json(r) : null; };
 
 // ---------------------------------------------------------------- validaciones deterministas (exportadas para probarlas)
+const PALABRA_NUM = {0: 'cero', 1: 'uno', 2: 'dos', 3: 'tres', 4: 'cuatro', 5: 'cinco', 6: 'seis', 7: 'siete', 8: 'ocho', 9: 'nueve', 10: 'diez', 11: 'once', 12: 'doce', 13: 'trece', 14: 'catorce', 15: 'quince', 16: 'dieciseis', 17: 'diecisiete', 18: 'dieciocho', 19: 'diecinueve', 20: 'veinte', 30: 'treinta', 40: 'cuarenta', 50: 'cincuenta', 60: 'sesenta', 70: 'setenta', 80: 'ochenta', 90: 'noventa', 100: 'cien'};
+/** ¿El numero (<= 100) aparece en el texto escrito con letras? ("trece", "veintiuno", "treinta y dos"...). Los secretos suelen escribir las cifras pequeñas con letras. */
+const numeroEnLetras = (n, textoNorm) => {
+  const v = Number(n); if (!Number.isInteger(v) || v < 0 || v > 100) return false;
+  const palabra = PALABRA_NUM[v] ?? (v > 20 && v < 30 ? 'veinti' : PALABRA_NUM[Math.floor(v / 10) * 10]);
+  return !!palabra && textoNorm.includes(palabra);
+};
 export const cifrasNoRespaldadas = (texto, fuente) => {
-  const base = norm(fuente).replace(/[.,\s]/g, '');
-  return (String(texto).replace(CTA, '').match(/\d[\d.,]*/g) ?? []).filter((n) => !['5', '5.', '5,'].includes(n) && !base.includes(n.replace(/[.,]/g, '')));
+  const conLetras = norm(fuente), enFuente = new Set((String(fuente).match(/\d[\d.,]*/g) ?? []).map((x) => x.replace(/[.,]+$/, '').replace(/[.,]/g, ''))); // numeros COMPLETOS de la fuente (antes "99" pasaba por estar dentro de "1990")
+  return (String(texto).replace(CTA, '').match(/\d[\d.,]*/g) ?? []).map((n) => n.replace(/[.,]+$/, '')).filter((n) => n !== '5' && !enFuente.has(n.replace(/[.,]/g, '')) && !numeroEnLetras(n.replace(/[.,]/g, ''), conLetras));
 };
 export const validarSeccion = (s, n, fuente) => {
   const fallos = [];
@@ -81,7 +88,7 @@ const candidatos = async () => {
   const tema = nichoDe('lqns') || (c.temas[dia % Math.max(1, c.temas.length)] ?? 'historias reales con giro sorprendente'); // nicho elegido en el panel > temas por defecto
   let lista = [];
   const r = await llamarJSON([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 14 titulos EXACTOS de articulos de Wikipedia en ingles, TODOS distintos entre si, sobre: ${tema}. Deben ser historias reales, bien documentadas, con un giro o revelacion. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias recientes con muchas victimas. Formato: {"titulos":["..."]}`}], 600);
-  if (Array.isArray(r?.titulos)) lista = r.titulos.filter((x) => typeof x === 'string' && x.length < 60 && !/ - | – |:/.test(x));
+  if (Array.isArray(r?.titulos)) lista = r.titulos.filter((x) => typeof x === 'string' && x.length < 60 && !/ - | – |:/.test(x) && !/^(the )?(resolution|uncovering|identification|discovery|solving|mystery|story|case|search|hunt|history) of/i.test(x));
   const base = [...new Set([...lista, ...c.semilla])];
   const rot = dia % Math.max(1, base.length);
   return {tema, titulos: [...new Set([...temasPedidos(), ...base.slice(rot), ...base.slice(0, rot)])]}; // los temas pedidos por chat van primero
@@ -99,7 +106,7 @@ const VERIFICA = (fuente, texto) => [
 export const escribirSeccion = async (art, n) => {
   let correcciones = '';
   for (let intento = 0; intento < 3; intento++) {
-    const r = await pedirIA(PROMPT_SECCION(art, n, correcciones), {maxTokens: 1500, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    const r = await pedirIA(PROMPT_SECCION(art, n, correcciones), {maxTokens: 1100, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)', sinIA: true};
     const g = json(r);
     const fallos = validarSeccion(g, n, art.texto);
@@ -121,7 +128,7 @@ export const escribirCierre = async (secciones, tema) => {
   const fuente = secciones.map((s) => s.texto).join('\n\n');
   let correcciones = '';
   for (let intento = 0; intento < 3; intento++) {
-    const r = await pedirIA(PROMPT_CIERRE(secciones, tema, correcciones), {maxTokens: 1600, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    const r = await pedirIA(PROMPT_CIERRE(secciones, tema, correcciones), {maxTokens: 1200, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió', sinIA: true};
     const g = json(r);
     const fallos = validarCierre(g, fuente);
@@ -203,10 +210,14 @@ if (esEjecucionDirecta && cmd === 'plan') {
   const fecha = new Date().toISOString().slice(0, 10);
   const slug = `largo-${fecha}`;
   const fallar = (m) => { console.log('LARGO FALLÓ: ' + m); guardarMarca(fecha, {estado: 'fallido', motivo: m}); try { avisarTelefono('alerta', 'El video largo de hoy falló', m.slice(0, 280)); } catch { /* el aviso no debe fallar */ } process.exit(1); };
-  const {tema, titulos} = await candidatos();
+  // si hoy ya se escribieron y verificaron los 5 secretos (y fallo algo despues), se reutilizan: no se repite la investigacion ni se gasta IA
+  const cacheSec = leer('estado/largo-secciones.json', null);
+  const usarCache = cacheSec?.fecha === fecha && Array.isArray(cacheSec.secciones) && cacheSec.secciones.length === 5;
+  const {tema, titulos} = usarCache ? {tema: cacheSec.tema, titulos: []} : await candidatos();
+  if (usarCache) console.log('Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).');
   console.log(`Tema del largo: ${tema} (${titulos.length} candidatos)`);
   const ya = new Set([...usadosLargos(), ...usadosCola()]);
-  const secciones = []; const probados = []; let sinIA = false;
+  const secciones = usarCache ? cacheSec.secciones : []; const probados = []; let sinIA = false;
   for (const t of titulos) {
     if (secciones.length >= 5 || probados.length >= 16 || sinIA) break;
     if (ya.has(norm(t))) continue;
@@ -221,6 +232,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
     if (r.error) { console.log('  descartado: ' + r.error); if (r.sinIA) sinIA = true; continue; }
     secciones.push(r.seccion); ya.add(norm(art.titulo)); consumirPedido(t); consumirPedido(art.titulo);
   }
+  if (secciones.length === 5 && !usarCache) { fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync('estado/largo-secciones.json', JSON.stringify({fecha, tema, secciones}, null, 1)); }
   if (secciones.length < 5) fallar(`solo se lograron ${secciones.length} de 5 secretos verificados (${sinIA ? 'las IA no respondieron: cuotas o red' : 'faltan historias con fuentes suficientes'})`);
   const rc = await escribirCierre(secciones, tema);
   if (rc.error) fallar(rc.error);

@@ -27,6 +27,7 @@ const nota = (t) => { console.log(t); diagnosticoRespaldo.push(t); };
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const modelos = new Map();
 const bloqueadoHasta = new Map();
+const modelosBloqueados = new Map(); // "Proveedor/modelo" -> hasta cuando (ms): limites por minuto de un modelo concreto
 const rutaCooldown = path.resolve('oficina-salida', process.env.CANAL || 'lqns', 'cooldowns-ia.json');
 const leerCooldowns = () => { try { return JSON.parse(fs.readFileSync(rutaCooldown, 'utf8')); } catch { return {}; } };
 const guardarCooldowns = () => {
@@ -101,7 +102,8 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
     const lista = await elegirModelos(p, key);
     if (!lista.length) { nota(`${p.nombre}: sin modelo`); continue; }
     let fallos = 0;
-    for (const modelo of lista.slice(0, 3)) { // prueba hasta 3 modelos anunciados; se detiene en el primero que responda y nunca insiste tras 429
+    for (const modelo of lista.slice(0, 3)) { // prueba hasta 3 modelos anunciados; se detiene en el primero que responda
+      if ((modelosBloqueados.get(p.nombre + '/' + modelo) ?? 0) > Date.now()) continue; // este modelo esta en su limite por minuto: se prueba el siguiente del MISMO proveedor
       if (fallos >= 2) { descansar(p.nombre, {}); break; } // proveedor lento o caído: se pasa al siguiente sin perder minutos
       try {
         const r = await fetch(`${p.base}/chat/completions`, {
@@ -111,7 +113,13 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         if (!r.ok) {
           const motivo = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 140);
           nota(p.nombre + '/' + modelo + ': ' + r.status + (motivo ? ' · ' + motivo : ''));
-          if (r.status === 429) { registrarLimite(p.nombre); descansar(p.nombre, r, 150); break; } // si el proveedor manda Retry-After se respeta; si no, 2,5 min (límite por minuto)
+          if (r.status === 429) { // limite por minuto de ESTE modelo (en Groq cada modelo tiene su propio cupo): se bloquea el modelo, no el proveedor, y se prueba el siguiente
+            registrarLimite(p.nombre);
+            const ra = Number.parseFloat(r.headers?.get?.('retry-after') ?? '');
+            modelosBloqueados.set(p.nombre + '/' + modelo, Date.now() + (Number.isFinite(ra) && ra > 0 ? Math.min(ra + 3, 600) : 60) * 1000);
+            continue;
+          }
+          if (r.status === 402 && /FREE_LIMIT|retry after/i.test(motivo)) { descansar(p.nombre, null, 60); nota(p.nombre + ': limite gratis por IP; descansa 1 minuto.'); break; }
           if (r.status === 402) { descansar(p.nombre, r, 21600); nota(p.nombre + ': bloqueado 6 horas por HTTP 402.'); break; }
           if (r.status === 401 || r.status === 403) { descansar(p.nombre, r, 3600); nota(p.nombre + ': bloqueado 1 hora por HTTP ' + r.status + '.'); break; }
           if (r.status >= 500) { descansar(p.nombre, r, 900); nota(p.nombre + ': bloqueado 15 minutos por error del servidor.'); break; }
@@ -133,6 +141,9 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         }
       }
     }
+    // si todos los modelos de este proveedor quedaron en su limite por minuto, el proveedor descansa hasta que se libere el primero
+    const libera = lista.slice(0, 3).map((m) => modelosBloqueados.get(p.nombre + '/' + m) ?? 0);
+    if (libera.length && libera.every((t) => t > Date.now())) descansar(p.nombre, null, Math.max(5, Math.ceil((Math.min(...libera) - Date.now()) / 1000)));
   }
   return null;
 };
