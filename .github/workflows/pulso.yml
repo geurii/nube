@@ -1,0 +1,38 @@
+name: Pulso - despierta la fabrica
+# GitHub casi no dispara los horarios (cron) de este repositorio: en 5 horas solo corrieron 2 tareas programadas. Sin esto, "un Short cada 6 horas" y
+# "el largo antes de las 12:00" no estan garantizados. Este latido es una cadena propia: cada 15 minutos despierta la fabrica de Shorts y el largo
+# (cada uno decide solo si le toca producir; si no toca, termina en segundos) y, antes de acabar su tiempo maximo (6 h), se relanza a si mismo.
+# Respaldo: un cron cada 3 horas lo reinicia si la cadena se rompe (si ya hay una cadena viva, el reinicio espera y no se duplica).
+# Para PARAR todo: Actions > "Pulso - despierta la fabrica" > ... > Disable workflow (o config/fabrica.json activo=false para que no produzca).
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  push:
+    branches: [main]
+    paths: ['pulso.txt']
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: pulso
+  cancel-in-progress: false
+jobs:
+  latido:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - name: Latido cada 15 minutos y relevo
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          fin=$(( $(date +%s) + 20400 ))   # 5 h 40 min de latidos; luego relevo
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            echo "latido $(date -u +%FT%TZ)"
+            gh workflow run fabrica.yml --repo "$REPO" --ref main -f forzar=false || echo "no se pudo despertar la fabrica de Shorts"
+            gh workflow run largo.yml --repo "$REPO" --ref main -f forzar=false -f solo_guion=false || echo "no se pudo despertar el largo"
+            sleep 900
+          done
+          gh workflow run pulso.yml --repo "$REPO" --ref main || echo "no se pudo relevar el latido (lo reiniciara el cron de respaldo)"
