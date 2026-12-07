@@ -1,0 +1,39 @@
+{
+  "nombre": "Karol G",
+  "slug": "karol-g",
+  "fecha": "2026-12-07T20:10:36.921Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Karol_G"
+  ],
+  "avisos": [],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 74,
+  "pielDibujadaDistancia": 23,
+  "rasgos": {
+    "genero": "mujer",
+    "piel": "#d4997c",
+    "pelo": "corto",
+    "peloColor": "#f2b9b8",
+    "barba": "nada",
+    "gafas": "no",
+    "gorra": "no",
+    "gorraColor": "#000000",
+    "capucha": false,
+    "aretes": "plata",
+    "aros": false,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": true,
+    "cadena": "no",
+    "metal": "oro",
+    "colgante": false,
+    "ropa": "#c5332f",
+    "cara": "normal",
+    "mandibula": "normal",
+    "confianza": 0.95
+  },
+  "pielFinal": "#d4997c",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}

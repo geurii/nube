@@ -19,3 +19,24 @@ OK  Karol G: origen neutro · confianza 0.1 · accesorios: cadena no, aretes no,
   visión OpenRouter/meta-llama/llama-3.2-11b-vision-instruct:free: 404 {"error":{"message":"meta-llama/llama-3.2-11b-vision-instruct:free is no longer available on OpenRouter: no provider ser
   visión OpenRouter/google/gemini-2.0-flash-exp:free: 404 {"error":{"message":"google/gemini-2.0-flash-exp:free is no longer available on OpenRouter: no provider serves this mode
 OK  Ozuna: origen neutro · confianza 0.1 · accesorios: cadena no, aretes no, gafas no, gorra no, tatuajes no · avisos: no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)
+  visión Groq: modelos ninguno
+  visión Gemini: modelos gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image
+  visión Gemini/gemini-flash-latest: The operation was aborted due to timeout
+  visión Gemini/gemini-flash-latest: The operation was aborted due to timeout
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión: Gemini/gemini-flash-lite-latest describió la foto
+OK  Anuel AA: origen Gemini/gemini-flash-lite-latest · confianza 0.95 · accesorios: cadena no, aretes no, gafas no, gorra gorraBandana, tatuajes brazos
+  visión Groq: modelos ninguno
+  visión Gemini: modelos gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image
+  visión Gemini/gemini-flash-latest: 503 [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually te
+  visión Gemini/gemini-flash-latest: 503 [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually te
+  visión Gemini/gemini-flash-latest: The operation was aborted due to timeout
+  visión: Gemini/gemini-flash-lite-latest describió la foto
+OK  Karol G: origen Gemini/gemini-flash-lite-latest · confianza 0.95 · accesorios: cadena no, aretes plata, gafas no, gorra no, tatuajes brazos
+  visión Groq: modelos ninguno
+  visión Gemini: modelos gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión Gemini/gemini-flash-latest: 503 [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually te
+  visión: Gemini/gemini-flash-lite-latest describió la foto
+OK  Ozuna: origen Gemini/gemini-flash-lite-latest · confianza 0.95 · accesorios: cadena no+colgante, aretes plata, gafas no, gorra no, tatuajes no

@@ -1,0 +1,68 @@
+{
+ "slug": "anuel-aa",
+ "descripcion": "Anuel AA en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#33251c",
+   "#5b4132",
+   "#8b634c",
+   "#ba8566",
+   "#d1a184",
+   "#ddb59b"
+  ],
+  "pelo": "corto",
+  "barba": "fina",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorraBandana",
+  "capColor": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#515151"
+  ],
+  "uniforme": [
+   "#313131",
+   "#656565",
+   "#a1a1a1",
+   "#e0e0e0",
+   "#ffffff"
+  ],
+  "peloColor": [
+   "#080707",
+   "#110f0e",
+   "#1c1817",
+   "#5c5958"
+  ],
+  "cara": {
+   "ancho": 1,
+   "alto": 1.02,
+   "mandibula": 0.48,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "cejaColor": [
+   17,
+   15,
+   14
+  ]
+ }
+}

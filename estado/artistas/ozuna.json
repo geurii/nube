@@ -1,0 +1,39 @@
+{
+  "nombre": "Ozuna",
+  "slug": "ozuna",
+  "fecha": "2026-12-07T20:12:31.066Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Ozuna"
+  ],
+  "avisos": [],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 24,
+  "pielDibujadaDistancia": 36,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#b87a55",
+    "pelo": "rizoLineup",
+    "peloColor": "#33281c",
+    "barba": "fina",
+    "gafas": "no",
+    "gorra": "no",
+    "gorraColor": "#000000",
+    "capucha": true,
+    "aretes": "plata",
+    "aros": false,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": false,
+    "cadena": "no",
+    "metal": "plata",
+    "colgante": true,
+    "ropa": "#0c0f12",
+    "cara": "normal",
+    "mandibula": "fuerte",
+    "confianza": 0.95
+  },
+  "pielFinal": "#ad7555",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}

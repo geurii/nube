@@ -1,0 +1,39 @@
+{
+  "nombre": "Anuel AA",
+  "slug": "anuel-aa",
+  "fecha": "2026-12-07T20:08:11.883Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Anuel_AA"
+  ],
+  "avisos": [],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 94,
+  "pielDibujadaDistancia": 27,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#c68d6d",
+    "pelo": "corto",
+    "peloColor": "#1c1817",
+    "barba": "fina",
+    "gafas": "no",
+    "gorra": "gorraBandana",
+    "gorraColor": "#0d0d0d",
+    "capucha": false,
+    "aretes": "no",
+    "aros": false,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": true,
+    "cadena": "no",
+    "metal": "oro",
+    "colgante": false,
+    "ropa": "#e0e0e0",
+    "cara": "normal",
+    "mandibula": "normal",
+    "confianza": 0.95
+  },
+  "pielFinal": "#c68d6d",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}
