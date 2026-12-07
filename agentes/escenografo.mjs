@@ -94,6 +94,24 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
   return {tomas};
 };
 
+/** RELEVANCIA imagen-frase: cada toma se empareja con la frase que suena en ese momento (reparto proporcional). Si la frase pide
+ *  un lugar/objeto claro (reglas por palabras clave) y el fondo de la toma no es ninguno de los que esa frase pide, se corrige
+ *  con el de la regla. Nunca rechaza: arregla y cuenta. Devuelve {tomas, corregidas, total}. */
+export const alinearConFrases = (texto, tomas, contexto = 'paris') => {
+  const REG = contexto === 'paris' ? REGLAS : REGLAS_GEN;
+  const fr = frases(texto); let corregidas = 0;
+  if (!fr.length || !tomas.length) return {tomas, corregidas, total: tomas.length};
+  const nuevas = tomas.map((t, k) => {
+    const f = fr[Math.min(fr.length - 1, Math.floor((k * fr.length) / tomas.length))];
+    const reglas = REG.filter(([re]) => re.test(f));
+    const fondoActual = t.fondo?.tipo ?? t.fondo;
+    if (!reglas.length || reglas.some(([, r]) => r.fondo === fondoActual)) return t;
+    const r = JSON.parse(JSON.stringify(reglas[0][1])); corregidas++;
+    return {...t, fondo: r.fondo, props: t.props?.length ? t.props : r.props, ...(r.efectos ? {efectos: [...new Set([...(t.efectos ?? []), ...r.efectos])]} : {})};
+  });
+  return {tomas: nuevas, corregidas, total: tomas.length};
+};
+
 // ---- LLM: una llamada pequeña por escena ---------------------------------------------------------------------------------
 const PROMPT = (titulo, escenas, i, fichas, usado, contexto) => [
   {role: 'system', content: 'Eres escenografo de videos verticales en pixel art. Conviertes UNA escena de un guion en tomas dibujables usando SOLO el catalogo dado. Respondes UNICAMENTE con JSON valido y corto.'},
@@ -121,6 +139,7 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
     const utiles = (esc?.tomas ?? []).filter((t) => t && typeof t === 'object' && (validarToma(t, {fichas}).toma.sujetos.length || validarToma(t, {fichas}).toma.props.length));
     if (utiles.length >= 4) { crudo.escenas[i] = esc; esc = {tomas: utiles}; }
     else { if (esc) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo`); esc = respaldoEscena(escenas[i], fichas, i === 0, i, contexto); origen = 'respaldo'; }
+    if (origen !== 'respaldo') { const al = alinearConFrases(escenas[i], esc.tomas, contexto); esc = {...esc, tomas: al.tomas}; if (al.corregidas) avisos.push(`escena ${i + 1}: ${al.corregidas} de ${al.total} tomas no encajaban con la frase y se corrigieron`); }
     esc = {...esc, tomas: esc.tomas.map((t, k) => sanear(t, contexto, i + k))};
     origenes.push(origen);
     const r2 = resumen(esc.tomas); usado.fondos.push(...r2.fondos); usado.fichas.push(...r2.fichas);
