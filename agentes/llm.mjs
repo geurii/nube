@@ -105,11 +105,12 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
       if (fallos >= 2) { descansar(p.nombre, {}); break; } // proveedor lento o caído: se pasa al siguiente sin perder minutos
       try {
         const r = await fetch(`${p.base}/chat/completions`, {
-          method: 'POST', headers: {...(key ? {Authorization: `Bearer ${key}`} : {}), 'Content-Type': 'application/json', ...(p.cabeceras ?? {})}, signal: AbortSignal.timeout(Math.min(18000, Math.max(1000, limite - Date.now()))),
-          body: JSON.stringify({model: modelo, messages: mensajes, temperature: temperatura, max_tokens: json ? Math.round(maxTokens * 1.8) : maxTokens, ...(json ? {response_format: {type: 'json_object'}} : {}), ...(/gpt-oss/i.test(modelo) && p.nombre === 'Cerebras' ? {reasoning_effort: 'low'} : {})}),
+          method: 'POST', headers: {...(key ? {Authorization: `Bearer ${key}`} : {}), 'Content-Type': 'application/json', ...(p.cabeceras ?? {})}, signal: AbortSignal.timeout(Math.min(Math.max(18000, 12000 + maxTokens * 10), Math.max(1000, limite - Date.now()))), // pedidos largos (guion de 1.500 tokens) necesitan mas de 18 s
+          body: JSON.stringify({model: modelo, messages: mensajes, temperature: temperatura, max_tokens: json ? Math.round(maxTokens * 1.8) : maxTokens, ...(json ? {response_format: {type: 'json_object'}} : {}), ...(/gpt-oss/i.test(modelo) && ['Cerebras', 'Groq'].includes(p.nombre) ? {reasoning_effort: 'low'} : {})}),
         });
         if (!r.ok) {
-          nota(p.nombre + '/' + modelo + ': ' + r.status);
+          const motivo = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 140);
+          nota(p.nombre + '/' + modelo + ': ' + r.status + (motivo ? ' · ' + motivo : ''));
           if (r.status === 429) { registrarLimite(p.nombre); descansar(p.nombre, r, 150); break; } // si el proveedor manda Retry-After se respeta; si no, 2,5 min (límite por minuto)
           if (r.status === 402) { descansar(p.nombre, r, 21600); nota(p.nombre + ': bloqueado 6 horas por HTTP 402.'); break; }
           if (r.status === 401 || r.status === 403) { descansar(p.nombre, r, 3600); nota(p.nombre + ': bloqueado 1 hora por HTTP ' + r.status + '.'); break; }
@@ -126,8 +127,8 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         const detalle = String(e.message ?? e).slice(0, 50);
         nota(p.nombre + '/' + modelo + ': ' + detalle);
         if (e.name === 'TimeoutError' || /timed out|timeout|aborted/i.test(detalle)) {
-          descansar(p.nombre, null, 900);
-          nota(p.nombre + ': bloqueado 15 minutos tras timeout para evitar solicitudes repetidas que no responden.');
+          descansar(p.nombre, null, 240);
+          nota(p.nombre + ': bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.');
           break;
         }
       }

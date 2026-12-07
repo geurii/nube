@@ -114,7 +114,7 @@ export const buscarCandidatas = async (consulta, usadas = new Set(), necesarias 
   return buenas.sort((a, b) => b.punto - a.punto);
 };
 
-const descargar = async (url, destino) => {
+export const descargar = async (url, destino) => {
   const r = await pedir(url, 30000);
   if (!r.ok) throw new Error('descarga ' + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
