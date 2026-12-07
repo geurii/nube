@@ -304,5 +304,53 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1796669407452
+ },
+ "d1e920f6a1cd262d5663": {
+  "texto": "{\n  \"titulo\": \"El gran impostor de mil rostros\",\n  \"ganchoTexto\": \"¿QUIÉN ERA?\\n¿EL MAESTRO?\",\n  \"descripcion\": \"Descubre la vida del impostor que se coló en mil profesiones sin ser descubierto. Un relato lleno de ingenio y misterio que te sorprenderá. #Impostor #Historia #Misterio #Ingenio #Curiosidad\",\n  \"escenas\": [\n    \"¿Sabias que en 1921 nació un hombre que viviría mil falsas identidades?\",\n    \"Abandonó su hogar a los dieciséis, se unió a monjes trapenses y, tras ser expulsado, pasó por varios hogares de caridad donde llegó a enseñar cuarto grado antes muy pronto alistarse en el.\",\n    \"Se convirtió en un impostor incansable: se hizo ingeniero civil, sheriff, doctor de psicología, monje benedictino y docente, apoyado en una memoria fotográfica y dos reglas: la carga de la prueba recae en el acusador y, ante el peligro, atacar.\",\n    \"Su truco fue hacerse pasar por cirujano naval en la Guerra de Corea, atendiendo heridos fuego antes de ser descubierto.\",\n    \"Después de tantos rostros, la historia deja una duda. ¿Era un astuto estafador o un genio de la adaptación? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796686053295
+ },
+ "cb6346c17bd7386b5006": {
+  "texto": "{\"no_respaldadas\":[\"En 1921 nació un hombre que viviría mil falsas identidades\"],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796686054707
+ },
+ "c3b2d80771b854add875": {
+  "texto": "{\n  \"titulo\":\"El Gran Impostor\",\n  \"ganchoTexto\":\"¿IDENTIDADES?\\n¿INFINITAS?\",\n  \"descripcion\":\"Una vida de falsas profesiones que desafía la realidad. Descubre cómo logró engañar a todos sin ser quien decía ser. #Impostor #Historia #Misterio #Ingenio #Curiosidades\",\n  \"escenas\":[\n    \"¿Sabías que en 1941 un joven escapó y comenzó una vida de imposturas?\",\n    \"Durante años, adoptó identidades como ingeniero civil, sheriff, abogado, monje, investigador de cáncer y profesor, siempre confiando en su memoria fotográfica y en reglas ingeniosas para eludir cualquier control y sobrevivir, en cada paso.\",\n    \"Su mayor hazaña ocurrió en la Guerra de Corea, cuando se hizo pasar por el cirujano Joseph Cyr a bordo del destructor HMCS Cayuga, atendiendo a heridos bajo fuego y ganando una medalla increíble valor y dedicación legendaria.\",\n    \"El giro: nunca estudió medicina; usó su memoria para replicar técnicas y salvar vidas sin ser doctor oficialmente reconocidas por.\",\n    \"¿Estafador o genio? La historia nos obliga a cuestionar los límites del ingenio humano. Comparte este video con un amigo que haría lo mismo, sígueme y aprende de él hoy\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796686057744
+ },
+ "c9eeb1207bb62e1befe0": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"En 1941 un joven escapó y comenzó una vida de imposturas\",\n    \"Ganó una medalla increíble de valor y dedicación legendaria por su actuación en el HMCS Cayuga\"\n  ],\n  \"nombres_de_personas\": [\n    \"Joseph Cyr\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796686058277
+ },
+ "46b4c723e618dc419baa": {
+  "texto": "{\n  \"titulo\": \"La farsa de Poyais\",\n  \"ganchoTexto\": \"¿TIERRA FANTASMA?\\n¿QUIÉN MIENTE?\",\n  \"descripcion\": \"Un estafador creó una nación inexistente y engañó a cientos de inversores. La historia revela los peligros de las promesas sin fundamento. #HistoriaOscura #Estafas #Poyais #ColoniasFicticias #Misterio\",\n  \"escenas\": [\n    \"¿Sabías que en 1822 cientos soñaron con una tierra prometida?\",\n    \"Un hombre carismático, antiguo soldado, empezó a vender títulos de propiedad y bonos de un supuesto reino llamado Poyais, describiéndolo como una floreciente colonia con fértiles campos y puertos seguros para los inversores europeos ansiosos.\",\n    \"Atraídos por promesas de riquezas, cientos de británicos y franceses financiaron la expedición, comprando tierras y preparando familias para emigrar. En 1823, la primera nave llegó, solo para encontrar una selva impenetrable y ausencia de cualquier asentamiento sin señal de civilización alguna.\",\n    \"La verdadera sorpresa fue que el estafador había usado documentos falsos y mapas inventados, engañando incluso a autoridades de ambos países principales.\",\n    \"Al final, pocos sobrevivieron y la tragedia quedó en los anales como una de las mayores farsas. ¿Ingenio criminal o visionario loco? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796686059847
+ },
+ "186dc47fc2e77002ea35": {
+  "texto": "{\n  \"titulo\":\"¿EXISTIÓ POYAIS?\\n¿FUE UN FRAUDE?\",\n  \"ganchoTexto\":\"¿EXISTIÓ POYAIS?\\n¿FUE UN FRAUDE?\",\n  \"descripcion\":\"Descubre la increíble estafa del llamado reino de Poyais. Un plan que engañó a cientos y terminó en tragedia. #Poyais #EstafaHistórica #Aventuras #Misterio #HistoriaReal\",\n  \"escenas\":[\n    \"¿Sabías que en 1822 cientos fueron engañados por un falso caudillo?\",\n    \"Este hombre vendió la ilusión de una tierra próspera en Centroamérica, llamada Poyais, y prometió bonos y parcelas a inversores británicos y franceses. Con documentos falsos y relatos exuberantes, logró captar el interés de la alta sociedad.\",\n    \"En 1823, alrededor de doscientos cincuenta aventureros partieron hacia esa promesa, solo para encontrar una selva impenetrable en Honduras, donde la mayoría pereció por enfermedades y hambre. Sin rutas, sin suministros, y sin la supuesta ciudad que MacGregor describía como floreciente.\",\n    \"La verdad: nunca existió Poyais; el estafador usó su pasado militar para dar credibilidad al engaño, y manipuló documentos oficiales para convencer a las autoridades.\",\n    \"Su legado quedó marcado por la tragedia de los colonos perdidos. ¿Fue un visionario audaz o simplemente un fraude sin escrúpulos? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796686063534
+ },
+ "8c8b8da06a33cd8ce456": {
+  "texto": "{\"titulo\":\"¿Quién fue D. B. Cooper?\",\"ganchoTexto\":\"¿Conoces el misterio\\nmás grande del aire?\",\"descripcion\":\"Un caso sin resolver que cambió la seguridad aérea. Descubre los hechos más sorprendentes y la incógnita que aún perdura. #Cooper #Aviación #Misterio #Historia #Crimen\",\"escenas\":[\"¿Sabías que en 1971 un hombre se convirtió en el misterio aéreo más famoso?\",\"Compró un billete a Seattle, se presentó como Dan Cooper, exigió 200.000 dólares y cuatro paracaídas, reveló una bomba y, con calma, obligó a la tripulación a seguir sus órdenes hasta que el avión aterrizó.\",\"Al aterrizar, liberó a los pasajeros y pidió reabastecer el avión. Tras despegar de Seattle, abrió la puerta trasera, desplegó la escalera y saltó con los paracaídas, desapareciendo en un bosque remoto de Washington sin dejar rastro ni pista nunca.\",\"Años después, solo se encontró 6.000 dólares; el resto y la identidad siguen un misterio sin resolver en la historia.\",\"¿Un ladrón audaz o un genio enigmático? La verdad permanece oculta en la historia. Comparte este video con un amigo que haría lo mismo, sígueme y sigue canal.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796686065938
+ },
+ "612b6c922d830bea027c": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796686066492
  }
 }
