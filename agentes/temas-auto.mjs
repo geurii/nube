@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
 import {nichoDe, formulaDe, temasPedidos, consumirPedido, fallaPedido} from './cuentas.mjs';
+import {temaApto} from './seguridad-tema.mjs';
 const pedirIAcorto = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 120_000}); // los Shorts esperan poco: el plan de fabrica.yml dura 20 min como maximo
 import {investigarEnLaWeb} from './investigar-web.mjs';
 
@@ -128,6 +129,7 @@ export const sembrar = async ({usarLLM = true, intentos = 4} = {}) => {
     if (!art) { console.log(`  sin fuentes utilizables (ni Wikipedia ni web): ${titulo}`); fallaPedido(titulo); continue; }
     console.log(`  fuentes: ${art.soloWeb ? '' : 'wikipedia + '}${art.extra.length ? art.extra.join(', ') : 'sin otras páginas'}`);
     if (ya.has(norm(art.titulo))) continue;
+    { const apto = temaApto(art.titulo, art.texto); if (!apto.ok) { console.log(`  tema descartado (${art.titulo}): ${apto.motivo}`); consumirPedido(titulo); continue; } }
     probados++;
     console.log(`Probando tema: ${art.titulo}`);
     const r = await escribirGuion(art);

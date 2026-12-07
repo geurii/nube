@@ -12,6 +12,7 @@ import {spawnSync} from 'node:child_process';
 import {pedirIA} from './ia-paciente.mjs';
 import {CTA, slugDe, articulo, paginasWeb} from './temas-auto.mjs';
 import {buscarCandidatas, descargar, leerUsadas, guardarUsadas, creditosDe} from './fotos.mjs';
+import {temaApto} from './seguridad-tema.mjs';
 import {avisarTelefono} from './aviso.mjs';
 import {nichoDe, formatoActivo, formulaDe, temasPedidos, consumirPedido, fallaPedido} from './cuentas.mjs';
 
@@ -213,6 +214,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
     if (art) { const extra = await paginasWeb(art.titulo, 3); art = {...art, texto: extra.length ? `${art.texto}\n\n${extra.map((x) => `[OTRA FUENTE: ${x.dominio}]\n${x.texto}`).join('\n\n')}` : art.texto, urls: [art.url, ...extra.map((x) => x.url)], extra: extra.map((x) => x.dominio)}; }
     if (!art) { console.log(`  sin artículo utilizable: ${t}`); fallaPedido(t); continue; }
     if (ya.has(norm(art.titulo))) continue;
+    { const apto = temaApto(art.titulo, art.texto); if (!apto.ok) { console.log(`  tema descartado (${art.titulo}): ${apto.motivo}`); consumirPedido(t); continue; } }
     probados.push(art.titulo);
     console.log(`Secreto ${secciones.length + 1}: probando "${art.titulo}" (fuentes: wikipedia${art.extra?.length ? ' + ' + art.extra.join(', ') : ''})`);
     const r = await escribirSeccion(art, secciones.length + 1);
