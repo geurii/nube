@@ -30,14 +30,17 @@ export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
   // Cada imagen dura como máximo 3 s. Nunca se recicla una imagen: si faltan cuadros,
   // se detiene el render para que no salga un video con visuales repetidos o de relleno.
   const tramos = tiempos.escenas.flatMap((e) => {
-    const lista = Array.isArray(e.fondo) ? e.fondo : [e.fondo];
+    const listaBase = Array.isArray(e.fondo) ? e.fondo : [e.fondo];
     const inicio = aFrame(e.inicio);
     const fin = aFrame(e.fin);
     const total = fin - inicio;
     let n = Math.max(1, Math.ceil(total / (maxPorFondo * fps)));
-    // largo: con pocas fotos se alargan los tramos (hasta 12 s cada uno) en vez de repetir; solo se repite si aun así no alcanza
-    if (esLargo && lista.length < n) n = Math.max(lista.length, Math.ceil(total / (12 * fps)), 1);
-    if (!esLargo && lista.length < n) {
+    // largo: con pocas fotos se alargan los tramos (hasta 12 s cada uno); si aun así no alcanza, se repiten ciclando.
+    // OJO: mexico/dibujado.mjs parchea cinco lineas de este bloque (la comprobacion de imagenes, el map de tramos, los dos
+    // calculos de desde/hasta y el campo ultimo) por BUSQUEDA DE TEXTO EXACTO en los Shorts. No las cambies ni las copies en comentarios.
+    if (esLargo && listaBase.length < n) n = Math.max(listaBase.length, Math.ceil(total / (12 * fps)), 1);
+    const lista = esLargo && listaBase.length < n ? Array.from({length: n}, (_, i) => listaBase[i % listaBase.length]) : listaBase;
+    if (lista.length < n) {
       throw new Error(`Visuales insuficientes en escena ${e.indice}: hacen falta ${n} imágenes distintas para ${(total / fps).toFixed(1)} s y solo hay ${lista.length}. Se bloquea el render para no repetir imágenes.`);
     }
     return Array.from({length: n}).map((_, k) => {
