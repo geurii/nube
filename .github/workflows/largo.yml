@@ -1,0 +1,231 @@
+name: Largo - video largo diario 16:9
+# Cada dia produce UN video largo horizontal (8-10 min, "5 secretos"), lo revisa y, si publicarAuto=true en config/fabrica.json,
+# lo publica en YouTube y TikTok. Empieza a la hora UTC de config/fabrica.json -> largo.horaUTC (por defecto 8 = 04:00 hora RD) para
+# estar publicado antes de las 12:00 RD. Si falla se reintenta (maximo 2 veces al dia) y avisa al celular. No requiere a Claude ni al PC.
+on:
+  schedule:
+    - cron: '23 8-15 * * *'
+  # GitHub retrasa o salta cron: ademas se despierta cuando terminan workflows que si corren a menudo.
+  workflow_run:
+    workflows: ['Fabrica - produccion automatica', 'Lote 30 - publicar cada dos horas', 'Rondas', 'Redes pendientes', 'Vigilante', 'Metricas del canal (panel)']
+    types: [completed]
+  push:
+    branches: [mexico-prueba]
+    paths: ['mexico/largo.txt']
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Producir ahora aunque no sea la hora o ya haya uno hoy'
+        type: boolean
+        default: true
+      solo_guion:
+        description: 'Solo escribir el guion y buscar fotos (sin voz ni render ni publicar)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: largo
+  cancel-in-progress: false
+env:
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+  NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+  COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+  ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+  OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+  LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+  REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+  POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+  OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+  MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      producir: ${{ steps.p.outputs.producir }}
+      publicar: ${{ steps.p.outputs.publicar }}
+      motivo: ${{ steps.p.outputs.motivo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: p
+        shell: bash
+        env:
+          FORZAR: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.forzar)) && '1' || '0' }}
+        run: node agentes/largo-auto.mjs plan
+      - name: Guardar la marca del dia
+        if: steps.p.outputs.producir == '1'
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add -f cola/largos
+          git diff --cached --quiet && exit 0
+          git commit -m "Largo: producir $(date -u +%F)"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
+  largo:
+    needs: plan
+    if: needs.plan.outputs.producir == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    outputs:
+      ok: ${{ steps.rev.outputs.ok }}
+      slug: ${{ steps.g.outputs.slug }}
+    env:
+      NODE_OPTIONS: --max-old-space-size=7168
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Modo de la ejecucion
+        id: modo
+        run: |
+          solo=0
+          if [ "${{ github.event_name }}" = "push" ] && [ "$(head -c 10 mexico/largo.txt 2>/dev/null)" = "solo-guion" ]; then solo=1; fi
+          if [ "${{ github.event.inputs.solo_guion }}" = "true" ]; then solo=1; fi
+          echo "solo=$solo" >> "$GITHUB_OUTPUT"
+      - name: Preparar FFmpeg, Chrome y la voz
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+          timeout 15m npm install --no-audit --no-fund
+          timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1
+      - name: Escribir el guion y buscar las fotos
+        id: g
+        shell: bash
+        run: |
+          mkdir -p estado
+          node agentes/largo-auto.mjs guion 2>&1 | tee estado/ultimo-largo.log
+      - name: Grabar la voz
+        id: voz
+        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1'
+        shell: bash
+        run: node agentes/largo-auto.mjs voz "${{ steps.g.outputs.slug }}" 2>&1 | tee -a estado/ultimo-largo.log
+      - name: Renderizar el video horizontal
+        id: render
+        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1'
+        shell: bash
+        run: |
+          mkdir -p out/serie
+          slug="${{ steps.g.outputs.slug }}"
+          node scripts/render.mjs --guion guion/serie/lqns-$slug.json --salida out/serie/lqns-$slug.mp4 --escala 0.5 2>&1 | tee -a estado/ultimo-largo.log
+      - name: Revision tecnica
+        id: rev
+        if: steps.render.outcome == 'success'
+        shell: bash
+        run: node agentes/largo-auto.mjs revisar "${{ steps.g.outputs.slug }}" 2>&1 | tee -a estado/ultimo-largo.log
+      - name: Marcar fallo si el render no termino
+        if: always() && (steps.voz.outcome == 'failure' || steps.render.outcome == 'failure' || steps.rev.outcome == 'failure')
+        run: |
+          fecha=$(date -u +%F)
+          node agentes/largo-auto.mjs marcar "largo-$fecha" fallido "el proceso del largo no terminó: $(grep -iE 'error|fail|bloquead' estado/ultimo-largo.log 2>/dev/null | tail -n 1 | cut -c1-200)"
+      - name: Guardar el video para publicarlo
+        if: steps.rev.outputs.ok == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: largo-video
+          path: |
+            out/serie/lqns-${{ steps.g.outputs.slug }}.mp4
+            guion/serie/lqns-${{ steps.g.outputs.slug }}.json
+          retention-days: 3
+          if-no-files-found: error
+      - name: Guardar resultado en el repositorio
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add -f cola/largos mexico/largos estado/ultimo-largo.log guion/serie/lqns-largo-*.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Largo: resultado $(date -u +%F)"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
+          exit 1
+  publicar:
+    # Solo si publicarAuto=true y el largo paso la revision tecnica. Mismo camino de publicacion que los Shorts (subir.mjs + facebook.mjs):
+    # los largos van a YouTube y a TikTok (Buffer); Facebook e Instagram reciben solo Shorts.
+    needs: [plan, largo]
+    if: always() && needs.plan.outputs.publicar == '1' && needs.largo.outputs.ok == '1' && github.event.inputs.solo_guion != 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    concurrency:
+      group: publicar-lote-30
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: largo-video
+          path: descarga
+      - name: Colocar el video y su descripcion
+        env:
+          SLUG: ${{ needs.largo.outputs.slug }}
+        run: |
+          case "$SLUG" in largo-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) echo "slug no valido"; exit 1;; esac
+          echo "TEMA=$SLUG" >> "$GITHUB_ENV"
+          echo "ID=lqns-$SLUG" >> "$GITHUB_ENV"
+          mkdir -p out/serie guion/serie
+          f=$(find descarga -name "lqns-$SLUG.mp4" | head -n 1); g=$(find descarga -name "lqns-$SLUG.json" | head -n 1)
+          test -s "$f" && test -s "$g"
+          cp "$f" out/serie/lqns-$SLUG.mp4; cp "$f" out/serie/lqns-$SLUG-subida.mp4; cp "$g" guion/serie/lqns-$SLUG.json
+          ls -la out/serie
+      - name: Publicar el largo en YouTube y TikTok
+        env:
+          CANAL: lqns
+          PUBLICACION_LOTE: '1'
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_VIDEOS_TOKEN: ${{ secrets.FB_VIDEOS_TOKEN }}
+        run: |
+          set +e
+          node agentes/subir.mjs 2>&1 | tee /tmp/registro.txt
+          YT=${PIPESTATUS[0]}
+          node agentes/facebook.mjs 2>&1 | tee -a /tmp/registro.txt
+          echo "resultado: youtube=$YT redes=${PIPESTATUS[0]}" | tee -a /tmp/registro.txt
+          echo "YT_OK=$YT" >> "$GITHUB_ENV"
+          exit 0
+      - name: Guardar los registros de publicacion en main
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A oficina-salida
+          git diff --cached --quiet || git commit -m "Largo: registrar publicacion de $TEMA"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; sleep 15; done
+      - name: Marcar el largo como publicado
+        if: env.YT_OK == '0'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin mexico-prueba
+          git checkout -f -B largo-publicado FETCH_HEAD
+          node agentes/largo-auto.mjs marcar "$TEMA" publicado
+          mkdir -p mexico/publicados
+          grep -v -i "token\|secret\|api_key" /tmp/registro.txt > mexico/publicados/$TEMA.txt || true
+          git add -f cola/largos mexico/publicados
+          git commit -m "Largo: publicado $TEMA" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
+          exit 1
