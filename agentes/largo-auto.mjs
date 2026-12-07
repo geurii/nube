@@ -26,6 +26,7 @@ const cfgLargo = () => ({activo: true, horaUTC: 8, maxIntentos: 2, ...(cfg().lar
 const rutaMarca = (fecha) => `cola/largos/${fecha}.json`;
 const guardarMarca = (fecha, datos) => { fs.mkdirSync('cola/largos', {recursive: true}); const m = {...leer(rutaMarca(fecha), {}), ...datos, fecha, actualizado: ahora()}; fs.writeFileSync(rutaMarca(fecha), JSON.stringify(m, null, 2)); return m; };
 const NUM = ['', 'uno', 'dos', 'tres', 'cuatro', 'cinco'];
+const nombresDe = (vj) => (Array.isArray(vj?.nombres_de_personas) ? vj.nombres_de_personas.filter((x) => typeof x === 'string' && x.trim().length > 2) : []); // regla del dueño: sin nombres de personas reales en los videos
 const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { return null; } };
 const llamarJSON = async (mensajes, maxTokens = 1400) => { const r = await pedirIA(mensajes, {maxTokens, temperatura: 0.3, json: true}, {esperas: 4}); return r ? json(r) : null; };
 
@@ -100,7 +101,7 @@ const PROMPT_SECCION = (art, n, correcciones) => [
 ];
 const VERIFICA = (fuente, texto) => [
   {role: 'system', content: 'Eres verificador de datos. Respondes solo JSON valido.'},
-  {role: 'user', content: `TEXTO FUENTE:\n"""\n${fuente}\n"""\n\nGUION:\n${texto}\n\nLista cada afirmacion factica del guion (hechos, cifras, fechas, causas) que NO este respaldada por el TEXTO FUENTE o lo contradiga. Si todo esta respaldado devuelve lista vacia. Formato: {"no_respaldadas":["..."]}`},
+  {role: 'user', content: `TEXTO FUENTE:\n"""\n${fuente}\n"""\n\nGUION:\n${texto}\n\nLista cada afirmacion factica del guion (hechos, cifras, fechas, causas) que NO este respaldada por el TEXTO FUENTE o lo contradiga. Si todo esta respaldado devuelve lista vacia. Ademas lista en nombres_de_personas cualquier nombre o apellido de PERSONA real que aparezca en el guion (ignora nombres de lugares, museos, empresas, instituciones y animales). Formato: {"no_respaldadas":["..."],"nombres_de_personas":["..."]}`},
 ];
 /** Escribe un secreto y lo verifica contra sus fuentes. Devuelve {seccion} o {error}. */
 export const escribirSeccion = async (art, n) => {
@@ -114,6 +115,7 @@ export const escribirSeccion = async (art, n) => {
     const v = await pedirIA(VERIFICA(art.texto, g.texto), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar: no se produce sin verificar', sinIA: true};
+    if (nombresDe(vj).length) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; }
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
     return {seccion: {n, tituloSecreto: String(g.tituloSecreto ?? `Secreto ${n}`).slice(0, 80), texto: g.texto.trim(), fuente: art.titulo, urls: art.urls ?? [art.url]}};
   }
@@ -136,6 +138,7 @@ export const escribirCierre = async (secciones, tema) => {
     const v = await pedirIA(VERIFICA(fuente, `${g.intro}\n${g.outro}`), {maxTokens: 600, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar la introducción y el cierre', sinIA: true};
+    if (nombresDe(vj).length) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; }
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por los secretos, quitalas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
     return {cierre: g};
   }

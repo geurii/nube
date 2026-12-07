@@ -93,8 +93,9 @@ const PROMPT = (art, correcciones) => [
 ];
 const VERIFICA = (art, g) => [
   {role: 'system', content: 'Eres verificador de datos. Respondes solo JSON valido.'},
-  {role: 'user', content: `TEXTO FUENTE:\n"""\n${art.texto}\n"""\n\nGUION:\n${g.escenas.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nLista cada afirmacion factica del guion (hechos, cifras, fechas, causas) que NO este respaldada por el TEXTO FUENTE o lo contradiga. Si todo esta respaldado devuelve lista vacia. Formato: {"no_respaldadas":["..."]}`},
+  {role: 'user', content: `TEXTO FUENTE:\n"""\n${art.texto}\n"""\n\nGUION:\n${g.escenas.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nLista cada afirmacion factica del guion (hechos, cifras, fechas, causas) que NO este respaldada por el TEXTO FUENTE o lo contradiga. Si todo esta respaldado devuelve lista vacia. Ademas lista en nombres_de_personas cualquier nombre o apellido de PERSONA real que aparezca en el guion (ignora nombres de lugares, museos, empresas, instituciones y animales). Formato: {"no_respaldadas":["..."],"nombres_de_personas":["..."]}`},
 ];
+const nombresDe = (vj) => (Array.isArray(vj?.nombres_de_personas) ? vj.nombres_de_personas.filter((x) => typeof x === 'string' && x.trim().length > 2) : []); // regla del dueño: sin nombres de personas reales en los videos
 const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { return null; } };
 
 /** Escribe y verifica el guion de un artículo. Devuelve {guion} o {error}. */
@@ -110,6 +111,7 @@ export const escribirGuion = async (art) => {
     const v = await pedirIAcorto(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar el guion contra la fuente: no se produce sin verificar'};
+    if (nombresDe(vj).length) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; }
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
     return {guion: g, verificadoPor: v.proveedor};
   }
