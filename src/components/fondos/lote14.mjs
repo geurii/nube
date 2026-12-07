@@ -753,7 +753,7 @@ RV[16] = (g, t) => { const L = cl(t / 0.4); g.rect(0, 0, W / 2, H, [8, 40, 20]);
 
 export const TEMAS14 = {
   rochyvisa: {planos: RV, textos: {
-    0: [{s: '5 YEARS', y: 100, size: 40, desde: 0.2, color: '#ffffff'}, {s: '1 PROMISE', y: 155, size: 34, desde: 0.6, color: '#ffd84a'}, {s: 'VISA?', y: 640, size: 40, desde: 0.9, color: '#ffffff'}],
+    0: [{s: 'VISA?', y: 640, size: 40, desde: 0.9, color: '#ffffff'}],
     1: [{s: '5 YEARS LATER', y: 120, size: 34, desde: 0.2, color: '#ffffff'}, {s: 'CONFIRMED?', y: 610, size: 34, desde: 1.4, color: '#ffffff'}, {s: 'NO', y: 680, size: 44, desde: 2.0, color: '#ff4a4a'}],
     2: [{s: 'JULY 2021', y: 90, size: 38, desde: 0.2, color: '#ffffff'}, {s: 'USA TOUR', y: 315, size: 28, desde: 0.4, color: '#ffd84a'}, {s: 'VISA DENIED?', y: 590, size: 30, desde: 1.6, color: '#ff4a4a'}],
     3: [{s: 'HE NEVER', y: 120, size: 38, desde: 0.2, color: '#ffffff'}, {s: 'COMMENTED', y: 175, size: 38, desde: 0.5, color: '#ffffff'}],
