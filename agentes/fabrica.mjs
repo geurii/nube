@@ -72,8 +72,9 @@ if (cmd === 'plan') {
   const forzado = process.env.FORZAR === '1';
   let motivo = '';
   if (!c.activo && !forzado) motivo = 'fábrica apagada en config/fabrica.json';
-  else if (!forzado && !c.horasUTC.includes(hora)) motivo = `no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
-  else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= c.maxPorDia) motivo = 'ya se produjo el máximo de hoy';
+  else if (!forzado && !c.horasUTC.some((x) => x <= hora)) motivo = `todavía no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
+  // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
+  else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length)) motivo = 'ya se produjo lo que tocaba hasta ahora';
   else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa hasta que se revise`;
   if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
   else {

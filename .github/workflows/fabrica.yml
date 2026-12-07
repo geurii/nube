@@ -3,7 +3,7 @@ name: Fabrica - produccion automatica
 # Un video que falla se salta (cola/<slug>.json = fallido) y la fabrica sigue. No requiere a Claude ni al PC.
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,37 * * * *'
   push:
     branches: [mexico-prueba]
     paths: ['mexico/fabrica.txt']
