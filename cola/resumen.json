@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-12-07T05:48:50.412Z",
+  "pendiente": 0,
+  "dibujando": 0,
+  "revisado": 0,
+  "publicado": 0,
+  "fallido": 1,
+  "ultimos": [
+    {
+      "slug": "el-misterio-del-fosil-9641",
+      "titulo": "El misterio del fósil",
+      "estado": "fallido",
+      "motivo": "el render no terminó: Error: render.mjs falló: 1"
+    }
+  ]
+}
