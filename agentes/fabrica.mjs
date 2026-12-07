@@ -23,7 +23,9 @@ export const marcar = (slug, estado, motivo = '') => { const c = leer(`cola/${sl
 export const revisarCoherencia = (rutaEscenas) => {
   const spec = leer(rutaEscenas, null); if (!spec) return [];
   const PARIS = ['parisNoche', 'hotelLujo', 'estacionTren', 'cafeParis', 'oficinaMinisterio', 'torreEiffel', 'trenNoche', 'sobreCarta', 'mesaReunion'];
-  if (spec.contexto !== 'generico') return [];
+  // control de calidad visual (agentes/qa-escenas.mjs): si algo NO se pudo reparar, el video no se publica
+  const qa = spec.qa && spec.qa.ok === false ? [`control de calidad visual no aprobado: ${(spec.qa.fallos ?? []).join('; ').slice(0, 220)}`] : [];
+  if (spec.contexto !== 'generico') return qa;
   const malos = new Set();
   for (const e of spec.escenas ?? []) for (const t of e.tomas ?? []) {
     const f = typeof t.fondo === 'string' ? t.fondo : t.fondo?.tipo;
@@ -31,7 +33,7 @@ export const revisarCoherencia = (rutaEscenas) => {
     for (const p of t.props ?? []) if (PARIS.includes(p.tipo)) malos.add(p.tipo);
     for (const s of t.sujetos ?? []) if (/1925/.test(s.ficha ?? '')) malos.add(s.ficha);
   }
-  return malos.size ? [`imagen de otra época/lugar en un tema sin relación con París 1925: ${[...malos].join(', ')}`] : [];
+  return [...qa, ...(malos.size ? [`imagen de otra época/lugar en un tema sin relación con París 1925: ${[...malos].join(', ')}`] : [])];
 };
 
 export const revisarVideo = (mp4, registro = '') => {

@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {chatAlternativo} from './llm.mjs';
+import {controlYReparo} from './qa-escenas.mjs';
 import {compilarTema, catalogoParaLLM, validarToma, PIEZAS, esParis, sanear} from '../src/components/fondos/escenas14.mjs';
 
 export const cargarFichas = (dir = 'personajes', contexto = 'paris') => {
@@ -200,6 +201,9 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
     spec.escenas.push({tomas: esc.tomas.slice(0, 8), origen});
   }
   if (crudo.escenas.some(Boolean)) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
+  // CONTROL DE CALIDAD VISUAL (agentes/qa-escenas.mjs): cada toma debe mostrar lo que dice la frase, sin tomas iguales seguidas ni rotas. Repara solo.
+  spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: contexto === 'paris' ? REGLAS : REGLAS_GEN, frases});
+  if (spec.qa.reparadas) avisos.push(`control de calidad: ${spec.qa.reparadas} de ${spec.qa.total} tomas reparadas (sin objeto/acción ${spec.qa.sinRepresentacion}, no cumplían su frase ${spec.qa.noCumplian}, repetidas ${spec.qa.repetidas}, rotas ${spec.qa.rotas})`);
   spec.origenes = origenes; spec.contexto = contexto;
   const c = compilarTema(spec, fichas); // comprobación: debe compilar siempre
   const fichasUsadas = new Set(spec.escenas.flatMap((e) => e.tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha))));
@@ -215,5 +219,6 @@ if (process.argv[1]?.endsWith('escenografo.mjs')) {
   fs.mkdirSync('mexico/auto', {recursive: true});
   fs.writeFileSync(`mexico/auto/${slug}.json`, JSON.stringify(r.spec, null, 1));
   console.log(`escenas de ${slug} listas · origen por escena: ${r.origenes.join(' | ')} · ${r.spec.escenas.map((e) => e.tomas.length).join('+')} tomas · ${r.personajes} personajes distintos · ${r.fondos} fondos distintos`);
+  const q = r.spec.qa; console.log(`CONTROL DE CALIDAD VISUAL: ${q.ok ? 'APROBADO' : 'NO APROBADO'} · cobertura ${Math.round(q.cobertura * 100)} % · reparadas ${q.reparadas}/${q.total} · irreparables ${q.irreparables}${q.fallos.length ? ' · ' + q.fallos.join('; ') : ''}`);
   if (r.avisos.length) console.log('avisos:\n - ' + [...new Set(r.avisos)].join('\n - '));
 }
