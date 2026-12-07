@@ -1,14 +1,14 @@
 {
   "slug": "el-misterio-del-fosil-9641",
   "titulo": "El misterio del fósil",
-  "estado": "pendiente",
-  "motivo": "",
-  "intentos": 0,
+  "estado": "fallido",
+  "motivo": "el render no terminó: Error: render.mjs falló: 1",
+  "intentos": 1,
   "fuenteTitulo": "Piltdown Man",
   "fuentes": [
     "https://en.wikipedia.org/wiki/Piltdown_Man"
   ],
   "creado": "2026-12-07T05:42:24.551Z",
-  "actualizado": "2026-12-07T05:42:24.552Z",
+  "actualizado": "2026-12-07T05:48:06.883Z",
   "slotDia": "2026-12-07"
 }

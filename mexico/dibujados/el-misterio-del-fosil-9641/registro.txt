@@ -1,0 +1,140 @@
+
+SymbolicateableError [TypeError]: Cannot read properties of null (reading 'mira')
+    at busto (http://localhost:3000/bundle.js:6235:34)
+    at retrato (http://localhost:3000/bundle.js:6652:183)
+    at pasaporte (http://localhost:3000/bundle.js:6857:326)
+    at Object.f (http://localhost:3000/bundle.js:7074:80)
+    at pintarToma (http://localhost:3000/bundle.js:7519:80)
+    at http://localhost:3000/bundle.js:7537:29
+    at PixelLote14_dibujar (http://localhost:3000/bundle.js:7590:3)
+    at http://localhost:3000/bundle.js:7620:7
+    at Qj (http://localhost:3000/bundle.js:9776:332)
+    at kk (http://localhost:3000/bundle.js:9793:147) {
+  stackFrame: [
+    {
+      columnNumber: 33,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'busto',
+      lineNumber: 6234
+    },
+    {
+      columnNumber: 182,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'retrato',
+      lineNumber: 6651
+    },
+    {
+      columnNumber: 325,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'pasaporte',
+      lineNumber: 6856
+    },
+    {
+      columnNumber: 79,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'f',
+      lineNumber: 7073
+    },
+    {
+      columnNumber: 79,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'pintarToma',
+      lineNumber: 7518
+    },
+    {
+      columnNumber: 28,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '',
+      lineNumber: 7536
+    },
+    {
+      columnNumber: 2,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'PixelLote14_dibujar',
+      lineNumber: 7589
+    },
+    {
+      columnNumber: 6,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '',
+      lineNumber: 7619
+    },
+    {
+      columnNumber: 331,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'Qj',
+      lineNumber: 9775
+    },
+    {
+      columnNumber: 146,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'kk',
+      lineNumber: 9792
+    },
+    {
+      columnNumber: 445,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'ik',
+      lineNumber: 9791
+    },
+    {
+      columnNumber: 342,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'ik',
+      lineNumber: 9791
+    },
+    {
+      columnNumber: 430,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'hk',
+      lineNumber: 9790
+    },
+    {
+      columnNumber: 95,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'Wk',
+      lineNumber: 9814
+    },
+    {
+      columnNumber: 397,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'Pk',
+      lineNumber: 9812
+    },
+    {
+      columnNumber: 268,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'Gk',
+      lineNumber: 9801
+    },
+    {
+      columnNumber: 202,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'J',
+      lineNumber: 10032
+    },
+    {
+      columnNumber: 127,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'R',
+      lineNumber: 10033
+    }
+  ],
+  delayRenderCall: null,
+  frame: 1783,
+  chunk: null
+}
+
+Node.js v22.23.5
+file:///home/runner/work/nube/nube/scripts/lote.mjs:24
+  if (r.error || r.status !== 0) throw new Error(`${script} falló: ${r.error?.message ?? r.signal ?? r.status}`);
+                                       ^
+
+Error: render.mjs falló: 1
+    at correr (file:///home/runner/work/nube/nube/scripts/lote.mjs:24:40)
+    at file:///home/runner/work/nube/nube/scripts/lote.mjs:79:38
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.23.5
