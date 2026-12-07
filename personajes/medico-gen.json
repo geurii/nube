@@ -1,0 +1,43 @@
+{
+ "slug": "medico-gen",
+ "descripcion": "medico o enfermero con uniforme quirurgico verde azulado y gafas",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": false,
+  "piel": "canela",
+  "pelo": "corto",
+  "barba": "sombra",
+  "gafas": "redondas",
+  "uniforme": [
+   "#0a2a2a",
+   "#12423f",
+   "#1e5c58",
+   "#2e7a74",
+   "#4a9a92"
+  ],
+  "peloColor": [
+   "#0a0806",
+   "#16100c",
+   "#241a12",
+   "#362a1e"
+  ],
+  "cara": {
+   "ancho": 1,
+   "alto": 1.02,
+   "mandibula": 0.5,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  }
+ }
+}

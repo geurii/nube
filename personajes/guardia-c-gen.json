@@ -1,0 +1,54 @@
+{
+ "slug": "guardia-c-gen",
+ "descripcion": "guardia de seguridad de museo o banco: camisa gris azulada con hombreras, gorra oscura, gesto serio (variante: calvo con barba larga)",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": true,
+  "piel": "morena",
+  "pelo": "rapado",
+  "barba": "larga",
+  "gorro": "gorra",
+  "capColor": [
+   "#0a0e14",
+   "#141c28",
+   "#202c3e",
+   "#303f58"
+  ],
+  "uniforme": [
+   "#10161e",
+   "#1c2634",
+   "#2c3c50",
+   "#405670",
+   "#5a7494"
+  ],
+  "peloColor": [
+   "#14100c",
+   "#241c14",
+   "#3a2c20",
+   "#52402e"
+  ],
+  "cara": {
+   "ancho": 0.94,
+   "alto": 1.06,
+   "mandibula": 0.44,
+   "ojo": 1,
+   "sep": 0.98,
+   "nariz": 0.95,
+   "ceja": 0.9
+  },
+  "cejaColor": [
+   40,
+   28,
+   18
+  ]
+ }
+}

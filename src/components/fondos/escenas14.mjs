@@ -40,13 +40,14 @@ const BANDA = [735, 800]; // zona de subtitulos
 const CAMARAS = [0, 1, 3, 2, 4, 5];
 
 // --- fichas de personaje: parametros de busto() en JSON. base = nombre de un look existente; piel por nombre; rampas como listas de hex
-const RAMPAS = ['peloColor', 'uniforme', 'capColor', 'peloMujer'];
+const RAMPAS = ['peloColor', 'uniforme', 'capColor', 'peloMujer', 'piel']; // 'piel' puede ser una rampa de hex (artistas: color exacto medido en su foto)
 export const lookDeFicha = (ficha = {}) => {
   const base = LOOKS14[String(ficha.base ?? '').toUpperCase()] ?? {};
   const o = {...base, ...(ficha.busto ?? {})};
   for (const k of RAMPAS) if (Array.isArray(o[k]) && typeof o[k][0] === 'string') o[k] = R(...o[k].filter((h) => /^#[0-9a-fA-F]{6}$/.test(h)));
   if (typeof o.piel === 'string') o.piel = PIELES14[o.piel] ?? PIELES14.canela;
   if (!o.cejaColor) o.cejaColor = o.pelo === 'calvo' || o.pelo === 'rapado' ? [40, 26, 18] : [24, 15, 10];
+  if (o.cadena === undefined) o.cadena = false; // SIN cadena por defecto: cada personaje lleva solo los accesorios que su ficha pide (antes TODOS heredaban la misma cadena dorada del dibujo)
   delete o.tatuCuello_epoca;
   return o;
 };

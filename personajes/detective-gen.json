@@ -1,0 +1,42 @@
+{
+ "slug": "detective-gen",
+ "descripcion": "detective con gabardina color arena, expresion atenta y barba de unos dias",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": true,
+  "piel": "clara",
+  "pelo": "copete",
+  "barba": "sombra",
+  "uniforme": [
+   "#3a2e1c",
+   "#5c4a2e",
+   "#7e6842",
+   "#a08a5c",
+   "#c2ae7e"
+  ],
+  "peloColor": [
+   "#1a1208",
+   "#2e2012",
+   "#46341e",
+   "#62482a"
+  ],
+  "cara": {
+   "ancho": 1,
+   "alto": 1.04,
+   "mandibula": 0.46,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  }
+ }
+}

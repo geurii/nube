@@ -1,0 +1,49 @@
+name: Artista en pixel art
+# Genera el personaje en pixel art de uno o varios artistas (uno por linea en agentes/artista.pedido): busca su foto publica en Wikipedia,
+# un modelo con vision describe solo lo visible, y se arma su ficha con SUS accesorios. Deja personajes-artistas/<slug>.json,
+# estado/artistas/<slug>.json (rasgos y avisos) y estado/artistas/<slug>.png (vista previa). La foto NO se guarda.
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['agentes/artista.pedido']
+permissions:
+  contents: write
+concurrency:
+  group: artista
+jobs:
+  artista:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Generar a los artistas
+        shell: bash
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          mkdir -p estado
+          while IFS= read -r nombre; do
+            nombre="$(echo "$nombre" | tr -d '\r')"
+            [ -z "$nombre" ] && continue
+            node agentes/artista-pixel.mjs "$nombre" 2>&1 | tee -a estado/ultimo-artista.log
+          done < agentes/artista.pedido
+      - name: Guardar los resultados
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          for p in personajes-artistas estado/artistas estado/ultimo-artista.log; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Artistas en pixel art generados"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done

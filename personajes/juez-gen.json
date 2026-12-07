@@ -1,0 +1,49 @@
+{
+ "slug": "juez-gen",
+ "descripcion": "juez de pelo canoso con toga negra y camisa blanca con corbata",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": true,
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": "redondas",
+  "traje": true,
+  "uniforme": [
+   "#04040a",
+   "#0c0c14",
+   "#16161f",
+   "#22222e",
+   "#30303e"
+  ],
+  "peloColor": [
+   "#6a6a70",
+   "#8c8c92",
+   "#aeaeb4",
+   "#d0d0d6"
+  ],
+  "cara": {
+   "ancho": 0.95,
+   "alto": 1.06,
+   "mandibula": 0.5,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "cejaColor": [
+   90,
+   90,
+   96
+  ]
+ }
+}

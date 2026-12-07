@@ -1,0 +1,48 @@
+{
+ "slug": "explorador-b-gen",
+ "descripcion": "explorador o arqueologo con sombrero de ala, camisa caqui y barba corta (variante: piel oscura, barba perfilada)",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": false,
+  "piel": "oscura",
+  "pelo": "rapado",
+  "barba": "perfilada",
+  "gorro": "pava",
+  "uniforme": [
+   "#3a3016",
+   "#5c4e26",
+   "#7e6c3a",
+   "#a08c52",
+   "#c4b078"
+  ],
+  "peloColor": [
+   "#2a1c0e",
+   "#443020",
+   "#5c4630",
+   "#765e44"
+  ],
+  "cara": {
+   "ancho": 1.08,
+   "alto": 0.98,
+   "mandibula": 0.5,
+   "ojo": 0.92,
+   "sep": 1.02,
+   "nariz": 1.15,
+   "ceja": 1.1
+  },
+  "cejaColor": [
+   10,
+   7,
+   5
+  ]
+ }
+}

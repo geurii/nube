@@ -87,6 +87,15 @@ const REGLAS_GEN = [
   [/estafador o genio|opinas|crees|genio/i, {fondo: 'ciudadNoche', props: [{tipo: 'encuesta', y: 540, si: 0.5, no: 0.5}]}],
 ];
 const REPARTO_GEN = [
+  // OFICIOS: quien sale en pantalla debe VESTIR como lo que dice la frase (un guardia lleva uniforme y gorra, no una sudadera).
+  [/guardia|vigilante|seguridad|centinela|custodi/i, ['guardia-gen', 'guardia-b-gen', 'guardia-c-gen']],
+  [/\bjuez\b|jueza|jurado|fiscal|abogado|tribunal|magistrad/i, ['juez-gen', 'juez-b-gen', 'juez-c-gen']],
+  [/m[eé]dic|doctor|hospital|enferm|cirug|paciente/i, ['medico-gen', 'medico-b-gen', 'medico-c-gen']],
+  [/soldad|militar|ej[eé]rcito|guerra|batall|general\b/i, ['soldado-gen', 'soldado-b-gen', 'soldado-c-gen']],
+  [/marinero|capit[aá]n|tripula|naufrag|pirata|barco|buque/i, ['marinero-gen', 'marinero-b-gen', 'marinero-c-gen']],
+  [/detective|investigador|inspector|sabueso/i, ['detective-gen', 'detective-b-gen', 'detective-c-gen', 'agente-gen']],
+  [/ladr[oó]n|ladrones|criminal|asaltante|intruso|bandido|rob[oó]/i, ['ladron-gen', 'ladron-b-gen', 'ladron-c-gen']],
+  [/explorador|arque[oó]log|expedici|excav|tesoro|cueva/i, ['explorador-gen', 'explorador-b-gen', 'explorador-c-gen', 'cientifico-gen']],
   [/cient[ií]fic|an[aá]lisis|prueba|laboratorio|fósil|fosil|cr[aá]neo|datac/i, ['cientifico-gen', 'mujer-ejecutiva-gen', 'hombre-traje-gen']],
   [/polic[ií]a|arrest|sospech|investigad/i, ['agente-gen', 'hombre-oscuro-gen']],
   [/empresa|inversi|dinero|negocio|fraude|banco/i, ['hombre-traje-gen', 'mujer-ejecutiva-gen', 'hombre-oscuro-gen']],
@@ -202,7 +211,7 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
   }
   if (crudo.escenas.some(Boolean)) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
   // CONTROL DE CALIDAD VISUAL (agentes/qa-escenas.mjs): cada toma debe mostrar lo que dice la frase, sin tomas iguales seguidas ni rotas. Repara solo.
-  spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: contexto === 'paris' ? REGLAS : REGLAS_GEN, frases});
+  spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: contexto === 'paris' ? REGLAS : REGLAS_GEN, reparto: contexto === 'paris' ? [] : REPARTO_GEN, frases});
   if (spec.qa.reparadas) avisos.push(`control de calidad: ${spec.qa.reparadas} de ${spec.qa.total} tomas reparadas (sin objeto/acción ${spec.qa.sinRepresentacion}, no cumplían su frase ${spec.qa.noCumplian}, repetidas ${spec.qa.repetidas}, rotas ${spec.qa.rotas})`);
   spec.origenes = origenes; spec.contexto = contexto;
   const c = compilarTema(spec, fichas); // comprobación: debe compilar siempre

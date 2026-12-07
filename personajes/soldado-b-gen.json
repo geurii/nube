@@ -1,0 +1,54 @@
+{
+ "slug": "soldado-b-gen",
+ "descripcion": "soldado con uniforme verde oliva y gorra militar (variante: piel oscura, barba perfilada)",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": true,
+  "piel": "oscura",
+  "pelo": "rapado",
+  "barba": "nada",
+  "gorro": "gorra",
+  "capColor": [
+   "#1a2210",
+   "#2a3818",
+   "#3e5226",
+   "#566e36"
+  ],
+  "uniforme": [
+   "#1a2210",
+   "#2c3a1a",
+   "#42562a",
+   "#5a7438",
+   "#76924a"
+  ],
+  "peloColor": [
+   "#3a2a14",
+   "#5a4222",
+   "#7a5c32",
+   "#9a7a46"
+  ],
+  "cara": {
+   "ancho": 1.08,
+   "alto": 0.98,
+   "mandibula": 0.5,
+   "ojo": 0.92,
+   "sep": 1.02,
+   "nariz": 1.15,
+   "ceja": 1.1
+  },
+  "cejaColor": [
+   10,
+   7,
+   5
+  ]
+ }
+}

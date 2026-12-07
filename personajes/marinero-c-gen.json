@@ -1,0 +1,54 @@
+{
+ "slug": "marinero-c-gen",
+ "descripcion": "marinero o capitan de barco con gorra blanca, barba y camisa azul marino (variante: calvo con barba larga)",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": true,
+  "piel": "morena",
+  "pelo": "rapado",
+  "barba": "larga",
+  "gorro": "gorra",
+  "capColor": [
+   "#a8a89c",
+   "#c8c8bc",
+   "#e4e4d8",
+   "#f6f6ee"
+  ],
+  "uniforme": [
+   "#060c1a",
+   "#0e1a34",
+   "#182c52",
+   "#264272",
+   "#385a92"
+  ],
+  "peloColor": [
+   "#5a5a60",
+   "#7c7c82",
+   "#a0a0a6",
+   "#c4c4ca"
+  ],
+  "cara": {
+   "ancho": 0.94,
+   "alto": 1.06,
+   "mandibula": 0.44,
+   "ojo": 1,
+   "sep": 0.98,
+   "nariz": 0.95,
+   "ceja": 0.9
+  },
+  "cejaColor": [
+   40,
+   28,
+   18
+  ]
+ }
+}

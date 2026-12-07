@@ -1,0 +1,48 @@
+{
+ "slug": "medico-b-gen",
+ "descripcion": "medico o enfermero con uniforme quirurgico verde azulado y gafas (variante: piel oscura, barba perfilada)",
+ "base": "OTRO",
+ "epoca": "generico",
+ "fotos": [],
+ "notas": "personaje generico por oficio (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "liso": true,
+  "serio": false,
+  "piel": "oscura",
+  "pelo": "corto",
+  "barba": "perfilada",
+  "gafas": "redondas",
+  "uniforme": [
+   "#0a2a2a",
+   "#12423f",
+   "#1e5c58",
+   "#2e7a74",
+   "#4a9a92"
+  ],
+  "peloColor": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16"
+  ],
+  "cara": {
+   "ancho": 1.08,
+   "alto": 0.98,
+   "mandibula": 0.5,
+   "ojo": 0.92,
+   "sep": 1.02,
+   "nariz": 1.15,
+   "ceja": 1.1
+  },
+  "cejaColor": [
+   10,
+   7,
+   5
+  ]
+ }
+}

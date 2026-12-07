@@ -14,13 +14,13 @@ const firma = (t) => JSON.stringify([fondoDe(t), (t.props ?? []).map((p) => p.ti
 const GENERICAS = ['pensando', 'idea', 'asustado'];
 
 /** Aplica una regla (fondo / props / accion / efectos) a una toma. */
-const aplicar = (t, r, fichas) => {
+const aplicar = (t, r, fichas, prefer = null) => {
   const o = clon(t);
   if (r.fondo) o.fondo = {tipo: r.fondo};
   if (r.props?.length) o.props = clon(r.props);
   if (r.efectos?.length) o.efectos = [...new Set([...(o.efectos ?? []), ...r.efectos])].slice(0, 2);
   if (r.accion) {
-    if (!o.sujetos?.length) { const f = Object.keys(fichas)[0]; if (f) o.sujetos = [{ficha: f, x: 270, s: 150, y: 430, mira: 0}]; }
+    if (!o.sujetos?.length) { const f = prefer ?? Object.keys(fichas)[0]; if (f) o.sujetos = [{ficha: f, x: 270, s: 150, y: 430, mira: 0}]; }
     if (o.sujetos?.length) o.sujetos = o.sujetos.map((s, j) => (j === 0 ? {...s, accion: r.accion} : s));
   }
   return o;
@@ -52,7 +52,7 @@ export const pinturaSana = (toma, fichas, t = 0.8) => {
  * spec.escenas[i].tomas se repara EN SITIO. textos[i] = texto de la escena i. reglas = lista [regex, {fondo,props,accion,efectos}].
  * frases = funcion que parte un texto en frases. Devuelve el informe.
  */
-export const controlYReparo = ({spec, textos, fichas, reglas, frases, pintar = true}) => {
+export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = [], pintar = true}) => {
   const rep = {total: 0, sinRepresentacion: 0, noCumplian: 0, repetidas: 0, rotas: 0, irreparables: 0, reparadas: 0, fallos: []};
   const ficha0 = Object.keys(fichas)[0];
   let giro = 0;
@@ -64,15 +64,18 @@ export const controlYReparo = ({spec, textos, fichas, reglas, frases, pintar = t
       const match = reglas.filter(([re]) => re.test(f));
       const primera = match.find(([, r]) => r.fondo || r.props?.length || r.efectos?.length)?.[1];
       const accion = match.map(([, r]) => r.accion).find(Boolean);
+      const rolLista = (reparto.find(([re]) => re.test(f))?.[1] ?? []).filter((k) => fichas[k]); // oficio que nombra la frase (guardia, juez, medico...)
+      const rol = rolLista.length ? rolLista[(ei * 5 + k) % rolLista.length] : null; // rota entre las variantes del oficio: nunca la misma cara una y otra vez
       let reparada = false;
       // 1) relevancia: lo que la frase pide
-      if ((primera && !cumple(t, primera, null)) || (accion && !cumple(t, {}, accion))) { rep.noCumplian++; t = aplicar(t, primera ?? {}, fichas); if (accion) t = aplicar(t, {accion}, fichas); reparada = true; }
+      if ((primera && !cumple(t, primera, null)) || (accion && !cumple(t, {}, accion))) { rep.noCumplian++; t = aplicar(t, primera ?? {}, fichas, rol); if (accion) t = aplicar(t, {accion}, fichas, rol); reparada = true; }
       // 2) representacion: nunca solo caras
       if (representacion(t) === 0) {
         rep.sinRepresentacion++; reparada = true;
-        if (t.sujetos?.length) t = aplicar(t, {accion: GENERICAS[giro++ % GENERICAS.length]}, fichas);
+        if (t.sujetos?.length) t = aplicar(t, {accion: GENERICAS[giro++ % GENERICAS.length]}, fichas, rol);
         else t = {...t, props: [{tipo: 'lupaGrande'}]};
       }
+      if (rolLista.length && t.sujetos?.length && !t.sujetos.some((s) => rolLista.includes(s.ficha))) { t = {...t, sujetos: t.sujetos.map((s, j) => (j === 0 ? {...s, ficha: rol} : s))}; rep.oficios = (rep.oficios ?? 0) + 1; reparada = true; }
       if (reparada) rep.reparadas++;
       return t;
     });
