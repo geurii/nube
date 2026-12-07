@@ -45,6 +45,7 @@ jobs:
     outputs:
       temas: ${{ steps.p.outputs.temas }}
       motivo: ${{ steps.p.outputs.motivo }}
+      publicar: ${{ steps.p.outputs.publicar }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -139,3 +140,87 @@ jobs:
           git add -f cola
           git commit -m "Fabrica: resumen" || exit 0
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
+  publicar:
+    # Publicacion AUTOMATICA (solo si publicarAuto=true en config/fabrica.json). Publica unicamente un video que paso la revision tecnica.
+    # Es el mismo camino probado de "Mexico - publicar un video aprobado": YouTube + Facebook/Instagram/TikTok con el mismo video y descripcion.
+    needs: [plan, video]
+    if: always() && needs.plan.outputs.publicar == '1' && needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    concurrency:
+      group: publicar-lote-30
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Traer el video revisado y su descripcion
+        id: traer
+        env:
+          TEMAS: ${{ needs.plan.outputs.temas }}
+        run: |
+          tema=$(node -e "console.log(JSON.parse(process.env.TEMAS)[0])")
+          case "$tema" in *[!a-z0-9-]*|'') echo "slug no valido: no se publica"; echo "listo=0" >> "$GITHUB_OUTPUT"; exit 0;; esac
+          git fetch --depth 1 origin mexico-prueba
+          estado=$(git show FETCH_HEAD:cola/$tema.json 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).estado)}catch{console.log('?')}})")
+          if [ "$estado" != "revisado" ]; then echo "No se publica $tema: estado=$estado (solo se publica lo que paso la revision tecnica)"; echo "listo=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "TEMA=$tema" >> "$GITHUB_ENV"
+          echo "ID=lqns-$tema" >> "$GITHUB_ENV"
+          echo "listo=1" >> "$GITHUB_OUTPUT"
+          mkdir -p out/serie guion/serie
+          git show FETCH_HEAD:mexico/dibujados/$tema/$tema.mp4 > out/serie/lqns-$tema-subida.mp4
+          cp out/serie/lqns-$tema-subida.mp4 out/serie/lqns-$tema.mp4
+          git show FETCH_HEAD:mexico/guion-auto/$tema.json > /tmp/guion-auto.json
+          TEMA=$tema node -e "const fs=require('fs');const g=JSON.parse(fs.readFileSync('/tmp/guion-auto.json','utf8'));fs.writeFileSync('guion/serie/lqns-'+process.env.TEMA+'.json',JSON.stringify({titulo:g.titulo,formato:'short',canal:'lqns',publicacion:{titulo:g.titulo,descripcion:g.descripcion},escenas:g.escenas.map(texto=>({texto}))},null,1))"
+          test -s out/serie/lqns-$tema.mp4
+      - name: Publicar en YouTube, Facebook, Instagram y TikTok
+        if: steps.traer.outputs.listo == '1'
+        env:
+          CANAL: lqns
+          PUBLICACION_LOTE: '1'
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_VIDEOS_TOKEN: ${{ secrets.FB_VIDEOS_TOKEN }}
+        run: |
+          set +e
+          node agentes/subir.mjs 2>&1 | tee /tmp/registro.txt
+          YT=${PIPESTATUS[0]}
+          node agentes/facebook.mjs 2>&1 | tee -a /tmp/registro.txt
+          echo "resultado: youtube=$YT redes=${PIPESTATUS[0]}" | tee -a /tmp/registro.txt
+          echo "YT_OK=$YT" >> "$GITHUB_ENV"
+          exit 0
+      - name: Guardar los registros de publicacion en main
+        if: steps.traer.outputs.listo == '1'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A oficina-salida
+          git diff --cached --quiet || git commit -m "Fabrica: registrar publicacion de $TEMA"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; sleep 15; done
+      - name: Marcar el video como publicado en la cola
+        if: steps.traer.outputs.listo == '1' && env.YT_OK == '0'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin mexico-prueba
+          git checkout -f -B cola-publicado FETCH_HEAD
+          node agentes/fabrica.mjs marcar "$TEMA" publicado
+          mkdir -p mexico/publicados
+          grep -v -i "token\|secret\|api_key" /tmp/registro.txt > mexico/publicados/$TEMA.txt || true
+          git add -f cola mexico/publicados
+          git commit -m "Fabrica: publicado $TEMA" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
+          exit 1
