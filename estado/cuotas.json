@@ -1,11 +1,14 @@
 {
  "usadas": {
-  "Cerebras": 14,
-  "Groq": 8
+  "Cerebras": 19,
+  "Groq": 8,
+  "Pollinations": 1
  },
  "limites": {
   "Cohere": 3,
-  "Groq": 3
+  "Groq": 3,
+  "Cerebras": 1,
+  "OVHcloud": 1
  },
  "agotados": {
   "Cohere": true,
