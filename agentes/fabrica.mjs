@@ -80,7 +80,7 @@ if (cmd === 'plan') {
   else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
   else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length)) motivo = 'ya se produjo lo que tocaba hasta ahora';
-  else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa hasta que se revise`;
+  else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) < 6 * 3600_000) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa 6 h desde el último fallo (se reanuda sola)`;
   if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
   else {
     let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);

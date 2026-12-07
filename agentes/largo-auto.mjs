@@ -203,6 +203,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
   else if (!forzado && hora < l.horaUTC) motivo = `todavía no es hora del largo (ahora ${hora} UTC; empieza a las ${l.horaUTC} UTC)`;
   else if (!forzado && marca && ['revisado', 'publicado'].includes(marca.estado)) motivo = `el largo de hoy ya está hecho (${marca.estado})`;
   else if (!forzado && marca?.estado === 'produciendo' && Date.now() - Date.parse(marca.actualizado) < 4 * 3600_000) motivo = 'el largo de hoy se está produciendo ahora';
+  else if (!forzado && marca?.estado === 'fallido' && Date.now() - Date.parse(marca.actualizado) < 20 * 60_000) motivo = 'esperando 20 min para reintentar el largo (evita gastar los intentos del día en una racha de límites de IA)';
   else if (!forzado && (marca?.intentos ?? 0) >= l.maxIntentos) motivo = `el largo de hoy ya falló ${marca.intentos} veces: se reintenta mañana`;
   if (motivo) { console.log('No se produce el largo: ' + motivo); salida('producir', '0'); salida('motivo', motivo); }
   else { guardarMarca(fecha, {estado: 'produciendo', intentos: (marca?.intentos ?? 0) + 1, motivo: ''}); salida('producir', '1'); salida('fecha', fecha); salida('motivo', 'ok'); }
