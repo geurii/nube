@@ -6,7 +6,7 @@ Las reglas antiguas y contradictorias están archivadas en `docs/archivo/CLAUDE-
 ## Qué es esto
 Una fábrica 100 % en la nube (GitHub Actions + IA gratuita) que escribe, dibuja, narra, renderiza y revisa videos verticales sin la laptop ni Claude.
 Un solo diseño para los dos canales: **Lo Que No Sabías** (YouTube, historias con giro; ver `.github/workflows/fabrica.yml`) y **Urban Files** (Instagram `urbanfiles._`, mismo motor, otro estilo de temas).
-Meta del usuario: monetizar. Nunca prometer resultados ni inventar cifras (suscriptores, vistas, dinero): los números del marcador los escribe el usuario.
+Meta del usuario: monetizar. Nunca prometer resultados ni inventar cifras (suscriptores, vistas, dinero): las cifras del canal (suscriptores, horas) se leen solas de YouTube cada 6 h (`metricas.yml` → `estado/metricas.json`).
 
 ## Reglas que no se negocian
 - **Claves**: JAMÁS en el repositorio (es público). Solo en GitHub Secrets.
@@ -17,7 +17,7 @@ Meta del usuario: monetizar. Nunca prometer resultados ni inventar cifras (suscr
 - **No borrar videos publicados antes de 24 h.**
 
 ## Estilo del video (vigente)
-- Short vertical 1080x1920, **menos de 60 s** (guion de 125-148 palabras), pixel art dibujado por código (`src/components/fondos/`), muchos personajes y muchas tomas distintas (4-8 por escena, un cambio cada 1,5-2 s).
+- Short vertical 1080x1920, unos 60 s (la voz se ajusta sola a 59,7-61,2 s; guion de 125-148 palabras), pixel art dibujado por código (`src/components/fondos/`), muchos personajes y muchas tomas distintas (4-8 por escena, un cambio cada 1,5-2 s).
 - Primera frase: "¿Sabías que …" de máx. 14 palabras con una cifra o año de la fuente. Titular gigante en forma de pregunta los primeros 3 s. Revelación al 62-78 %. Pregunta final de dos opciones.
 - Cierre fijo en voz y texto: "Comparte este video con un amigo que haría lo mismo, sígueme" (nunca "Mándaselo").
 - Subtítulos blancos, borde negro, palabra actual en amarillo, siempre visibles (banda y 735-800). Nada tapa las caras.
