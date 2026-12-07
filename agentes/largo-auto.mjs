@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {chatAlternativo} from './llm.mjs';
+import {pedirIA} from './ia-paciente.mjs';
 import {CTA, slugDe, articulo, paginasWeb} from './temas-auto.mjs';
 import {reunirFotos, creditosDe} from './fotos.mjs';
 import {avisarTelefono} from './aviso.mjs';
@@ -25,7 +25,7 @@ const rutaMarca = (fecha) => `cola/largos/${fecha}.json`;
 const guardarMarca = (fecha, datos) => { fs.mkdirSync('cola/largos', {recursive: true}); const m = {...leer(rutaMarca(fecha), {}), ...datos, fecha, actualizado: ahora()}; fs.writeFileSync(rutaMarca(fecha), JSON.stringify(m, null, 2)); return m; };
 const NUM = ['', 'uno', 'dos', 'tres', 'cuatro', 'cinco'];
 const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { return null; } };
-const llamarJSON = async (mensajes, maxTokens = 1400) => { const r = await chatAlternativo(mensajes, {maxTokens, temperatura: 0.3, json: true}).catch(() => null); return r ? json(r) : null; };
+const llamarJSON = async (mensajes, maxTokens = 1400) => { const r = await pedirIA(mensajes, {maxTokens, temperatura: 0.3, json: true}, {esperas: 4}); return r ? json(r) : null; };
 
 // ---------------------------------------------------------------- validaciones deterministas (exportadas para probarlas)
 export const cifrasNoRespaldadas = (texto, fuente) => {
@@ -97,12 +97,12 @@ const VERIFICA = (fuente, texto) => [
 export const escribirSeccion = async (art, n) => {
   let correcciones = '';
   for (let intento = 0; intento < 3; intento++) {
-    const r = await chatAlternativo(PROMPT_SECCION(art, n, correcciones), {maxTokens: 1500, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    const r = await pedirIA(PROMPT_SECCION(art, n, correcciones), {maxTokens: 1500, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)', sinIA: true};
     const g = json(r);
     const fallos = validarSeccion(g, n, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
-    const v = await chatAlternativo(VERIFICA(art.texto, g.texto), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
+    const v = await pedirIA(VERIFICA(art.texto, g.texto), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar: no se produce sin verificar', sinIA: true};
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
@@ -119,12 +119,12 @@ export const escribirCierre = async (secciones, tema) => {
   const fuente = secciones.map((s) => s.texto).join('\n\n');
   let correcciones = '';
   for (let intento = 0; intento < 3; intento++) {
-    const r = await chatAlternativo(PROMPT_CIERRE(secciones, tema, correcciones), {maxTokens: 1600, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    const r = await pedirIA(PROMPT_CIERRE(secciones, tema, correcciones), {maxTokens: 1600, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió', sinIA: true};
     const g = json(r);
     const fallos = validarCierre(g, fuente);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
-    const v = await chatAlternativo(VERIFICA(fuente, `${g.intro}\n${g.outro}`), {maxTokens: 600, temperatura: 0.1, json: true}).catch(() => null);
+    const v = await pedirIA(VERIFICA(fuente, `${g.intro}\n${g.outro}`), {maxTokens: 600, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar la introducción y el cierre', sinIA: true};
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por los secretos, quitalas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }

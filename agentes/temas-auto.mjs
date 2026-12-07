@@ -6,7 +6,8 @@
 // Salida: mexico/guion-auto/<slug>.json + cola/<slug>.json (estado "pendiente"). Uso: node agentes/temas-auto.mjs [--sin-llm]
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {chatAlternativo} from './llm.mjs';
+import {pedirIA} from './ia-paciente.mjs';
+const pedirIAcorto = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 120_000}); // los Shorts esperan poco: el plan de fabrica.yml dura 20 min como maximo
 import {investigarEnLaWeb} from './investigar-web.mjs';
 
 export const CTA = 'Comparte este video con un amigo que haría lo mismo, sígueme';
@@ -56,7 +57,7 @@ const candidatos = async (usarLLM) => {
   const tema = cfg.temas[dia % Math.max(1, cfg.temas.length)] ?? 'historias reales con giro sorprendente';
   let lista = [];
   if (usarLLM) {
-    const r = await chatAlternativo([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 12 titulos EXACTOS de articulos de Wikipedia en ingles sobre: ${tema}. Deben ser historias reales, con un giro o revelacion, que se cuenten en 60 segundos. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias con muchas victimas recientes. Formato: {"titulos":["..."]}`}], {maxTokens: 500, temperatura: 0.8, json: true}).catch(() => null);
+    const r = await pedirIAcorto([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 12 titulos EXACTOS de articulos de Wikipedia en ingles sobre: ${tema}. Deben ser historias reales, con un giro o revelacion, que se cuenten en 60 segundos. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias con muchas victimas recientes. Formato: {"titulos":["..."]}`}], {maxTokens: 500, temperatura: 0.8, json: true}).catch(() => null);
     try { if (r) lista = JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)).titulos ?? []; } catch { lista = []; }
   }
   const limpio = lista.filter((x) => typeof x === 'string').map((x) => { try { return decodeURIComponent(x); } catch { return x; } }).filter((x) => x.length < 55 && !/ - | – |:/.test(x));
@@ -98,13 +99,13 @@ const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{')
 export const escribirGuion = async (art) => {
   let correcciones = '';
   for (let intento = 0; intento < 2; intento++) {
-    const r = await chatAlternativo(PROMPT(art, correcciones), {maxTokens: 1800, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    const r = await pedirIAcorto(PROMPT(art, correcciones), {maxTokens: 1800, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)'};
     const g = json(r);
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
     const fallos = validarGuion(g, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
-    const v = await chatAlternativo(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
+    const v = await pedirIAcorto(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar el guion contra la fuente: no se produce sin verificar'};
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
