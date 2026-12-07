@@ -1,0 +1,8 @@
+{
+  "cuentas": [
+    {"nombre": "YouTube - Lo Que No Sabías", "red": "youtube", "idioma": "es", "estado": "por confirmar (editar en config/cuentas.json)"},
+    {"nombre": "Instagram - urbanfiles._", "red": "instagram", "idioma": "es", "estado": "por confirmar (editar en config/cuentas.json)"},
+    {"nombre": "YouTube - Lo Que No Sabías (inglés)", "red": "youtube", "idioma": "en", "estado": "pendiente: falta crear la cuenta"}
+  ],
+  "nota": "El estado lo cambias tú. La fábrica solo publica si publicarAuto=true en config/fabrica.json."
+}
