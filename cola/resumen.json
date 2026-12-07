@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-07T06:02:13.658Z",
+  "fecha": "2026-12-07T11:11:41.480Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
@@ -7,10 +7,16 @@
   "fallido": 0,
   "ultimos": [
     {
-      "slug": "el-misterio-del-fosil-9641",
-      "titulo": "El misterio del fósil",
+      "slug": "el-misterio-de-la-mina-perdida-4552",
+      "titulo": "El misterio de la mina perdida",
       "estado": "revisado",
       "motivo": ""
+    },
+    {
+      "slug": "el-misterio-del-fosil-9641",
+      "titulo": "El misterio del fósil",
+      "estado": "reemplazado",
+      "motivo": "video con imagen de Paris en tema britanico; se rehace con fondos y personajes genericos"
     }
   ]
 }
