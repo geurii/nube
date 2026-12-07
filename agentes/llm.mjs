@@ -110,7 +110,7 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         });
         if (!r.ok) {
           nota(p.nombre + '/' + modelo + ': ' + r.status);
-          if (r.status === 429) { registrarLimite(p.nombre); descansar(p.nombre, r, 900); break; }
+          if (r.status === 429) { registrarLimite(p.nombre); descansar(p.nombre, r, 150); break; } // si el proveedor manda Retry-After se respeta; si no, 2,5 min (límite por minuto)
           if (r.status === 402) { descansar(p.nombre, r, 21600); nota(p.nombre + ': bloqueado 6 horas por HTTP 402.'); break; }
           if (r.status === 401 || r.status === 403) { descansar(p.nombre, r, 3600); nota(p.nombre + ': bloqueado 1 hora por HTTP ' + r.status + '.'); break; }
           if (r.status >= 500) { descansar(p.nombre, r, 900); nota(p.nombre + ': bloqueado 15 minutos por error del servidor.'); break; }

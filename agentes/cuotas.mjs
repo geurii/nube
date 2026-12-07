@@ -13,7 +13,7 @@ const RUTA_CFG = path.resolve('config', 'cuotas.json');
 const RUTA_CACHE = path.resolve('estado', 'cache-llm.json');
 // Topes conservadores (por debajo de los planes gratuitos habituales). Se pueden cambiar en config/cuotas.json sin tocar código.
 export const TOPES_POR_DEFECTO = {Gemini: 200, Groq: 400, Cerebras: 400, OpenRouter: 40, Mistral: 250, SambaNova: 250, 'NVIDIA NIM': 250, Cohere: 60, 'Z.ai (GLM)': 150, 'Ollama Cloud': 80, LLM7: 150, Requesty: 80, Pollinations: 60, OVHcloud: 60, Cloudflare: 100};
-const MAX_LIMITES = 3; // tres 429 en un día = ese proveedor descansa hasta mañana
+const MAX_LIMITES = 12; // doce 429 en un día = ese proveedor descansa hasta mañana (la mayoría de 429 son límites POR MINUTO: con 3 se eliminaban proveedores buenos a media tarde)
 
 const hoy = () => new Date(Date.now() - 4 * 3600_000).toISOString().slice(0, 10);
 const leerJson = (ruta, defecto) => { try { return JSON.parse(fs.readFileSync(ruta, 'utf8')); } catch { return defecto; } };
