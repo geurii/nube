@@ -128,7 +128,9 @@ if (esDirecto) {
     const mensaje = mensajeCrudo.replace(/CHAT-CUENTA\s+\S+/, '').trim();
     const links = []; for (const u of extraerLinks(mensaje)) links.push(await analizarLink(u));
     const cx = await contexto(cuenta, process.env.ISSUE_NUMERO);
-    const r = await pedirIA([{role: 'system', content: SISTEMA(cx)}, {role: 'user', content: USUARIO(mensaje, links)}], {maxTokens: 1800, temperatura: 0.5, json: true}, {esperas: 4});
+    const entrada = [{role: 'system', content: SISTEMA(cx)}, {role: 'user', content: USUARIO(mensaje, links)}];
+    // CHAT_PRUEBA=1: solo para las pruebas automaticas (no llama a ninguna IA; usa la respuesta de CHAT_PRUEBA_RESPUESTA)
+    const r = process.env.CHAT_PRUEBA === '1' ? (console.log(`[prueba] prompt de sistema ${entrada[0].content.length} car., usuario ${entrada[1].content.length} car.`), {texto: process.env.CHAT_PRUEBA_RESPUESTA ?? ''}) : await pedirIA(entrada, {maxTokens: 1800, temperatura: 0.5, json: true}, {esperas: 4});
     let j = null; try { j = r && JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { j = null; }
     if (!j?.respuesta) respuesta = 'Ahora mismo las IA gratuitas están saturadas y no pude contestar. Vuelve a escribirme en unos minutos; no cambié nada.';
     else {
