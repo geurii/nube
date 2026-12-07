@@ -255,7 +255,7 @@ if (!ffmpegSistema) {
 }
 const amp = spawnSync(
   ffmpegExe,
-  ['-y', '-loglevel', 'error', '-i', bajo, '-vf', `scale=${horizontal ? '1920:1080' : '1080:1920'}:flags=neighbor,format=yuv420p`, '-c:v', 'libx264', '-crf', '12', '-preset', 'medium', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', salida],
+  ['-y', '-loglevel', 'error', '-i', bajo, '-vf', `scale=${horizontal ? '1920:1080' : '1080:1920'}:flags=neighbor,format=yuv420p`, '-c:v', 'libx264', ...(guion.formato === 'largo' ? ['-crf', '20', '-maxrate', '3000k', '-bufsize', '6000k'] : ['-crf', '12']), '-preset', 'medium', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'copy', '-movflags', '+faststart', salida],
   {encoding: 'utf8'},
 );
 if (amp.status !== 0) {

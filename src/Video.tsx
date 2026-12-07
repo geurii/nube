@@ -13,8 +13,11 @@ import {Escaneo, Glitch, Titular} from './components/Gancho';
 const MAX_SEGUNDOS_POR_FONDO = 3;
 
 export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
-  const {fps, durationInFrames} = useVideoConfig();
+  const {fps, durationInFrames, width, height} = useVideoConfig();
   if (!tiempos) return <AbsoluteFill style={{background: '#000'}} />;
+  // VIDEO LARGO (horizontal 16:9): cada foto se queda más tiempo (zoom lento) y, si faltan fotos, se repiten con otro zoom.
+  // Los Shorts (vertical) conservan la regla estricta: máx. 3 s por imagen y jamás repetir.
+  const esLargo = width > height;
 
   const aFrame = (s: number) => Math.round(s * fps);
   const SOLAPE = Math.round(fps / 3); // fundido entre fondos (~0,33 s)
@@ -22,7 +25,7 @@ export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
   // Se fuerza aqui, en el motor, para que no pueda colarse aunque un guion lo active.
   const personajeVisible = false;
   const gancho = guion.estilo === 'gancho'; // edición de gancho: cortes más rápidos, glitch, escaneo y titular
-  const maxPorFondo = MAX_SEGUNDOS_POR_FONDO;
+  const maxPorFondo = esLargo ? 6 : MAX_SEGUNDOS_POR_FONDO;
 
   // Cada imagen dura como máximo 3 s. Nunca se recicla una imagen: si faltan cuadros,
   // se detiene el render para que no salga un video con visuales repetidos o de relleno.
@@ -31,8 +34,10 @@ export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
     const inicio = aFrame(e.inicio);
     const fin = aFrame(e.fin);
     const total = fin - inicio;
-    const n = Math.max(1, Math.ceil(total / (maxPorFondo * fps)));
-    if (lista.length < n) {
+    let n = Math.max(1, Math.ceil(total / (maxPorFondo * fps)));
+    // largo: con pocas fotos se alargan los tramos (hasta 12 s cada uno) en vez de repetir; solo se repite si aun así no alcanza
+    if (esLargo && lista.length < n) n = Math.max(lista.length, Math.ceil(total / (12 * fps)), 1);
+    if (!esLargo && lista.length < n) {
       throw new Error(`Visuales insuficientes en escena ${e.indice}: hacen falta ${n} imágenes distintas para ${(total / fps).toFixed(1)} s y solo hay ${lista.length}. Se bloquea el render para no repetir imágenes.`);
     }
     return Array.from({length: n}).map((_, k) => {
@@ -40,7 +45,7 @@ export const Video: React.FC<VideoProps> = ({guion, musica, tiempos}) => {
       const hasta = inicio + Math.round((total * (k + 1)) / n);
       return {
         clave: `${e.indice}-${k}`,
-        fondo: lista[k],
+        fondo: lista[k % lista.length],
         indice: e.indice + k,
         indiceEscena: e.indice,
         subindice: k,
