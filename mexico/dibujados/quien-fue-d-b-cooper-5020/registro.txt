@@ -1,0 +1,110 @@
+indices listos
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+escenas de quien-fue-d-b-cooper-5020 listas · origen por escena: Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 6+7+8+6+6 tomas · 18 personajes distintos · 12 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 21/33 · irreparables 0
+avisos:
+ - escena 2: 7 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 3 de 8 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 5 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 2 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 21 de 33 tomas reparadas (sin objeto/acción 0, no cumplían su frase 20, repetidas 0, rotas 0)
+ - escena 1: "selloRojo" se baja y achica para no tapar la cara
+ - escena 1: "documento" se baja y achica para no tapar la cara
+ - escena 3: "celular" se baja y achica para no tapar la cara
+ - escena 3: fondo "barioNoche" no existe: se usa fondo liso
+ - escena 5: "celular" se baja y achica para no tapar la cara
+ - escena 5: efecto "[object Object]" no existe
+avisos del pintor:
+ - escena 1: "selloRojo" se baja y achica para no tapar la cara
+ - escena 1: "documento" se baja y achica para no tapar la cara
+ - escena 3: "celular" se baja y achica para no tapar la cara
+ - escena 3: fondo "barioNoche" no existe: se usa fondo liso
+ - escena 5: "celular" se baja y achica para no tapar la cara
+ - escena 5: "celular" se baja y achica para no tapar la cara
+ - escena 5: efecto "[object Object]" no existe
+guion dibujado listo: 6 7 8 6 6 planos animados
+indices listos
+
+===== lqns-quien-fue-d-b-cooper-5020 =====
+Voz: es-MX-JorgeNeural · velocidad -2% · tono -6 Hz
+  escena 1/5 (edge)... 6.4 s, 14 palabras
+  escena 2/5 (edge)... 14.9 s, 34 palabras
+  escena 3/5 (edge)... 16.8 s, 40 palabras
+  escena 4/5 (edge)... 9.2 s, 19 palabras
+  escena 5/5 (edge)... 11.7 s, 28 palabras
+
+Audio: public/audio/lqns-quien-fue-d-b-cooper-5020.wav (61.4 s)
+Tiempos: guion/palabras.json (135 palabras alineadas)
+Aviso: es un Short y la narración dura 61.4 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 61.4 s fuera de rango -> regrabo a velocidad 0%
+Voz: es-MX-JorgeNeural · velocidad 0% · tono -6 Hz
+  escena 1/5 (edge)... 6.2 s, 14 palabras
+  escena 2/5 (edge)... 14.6 s, 34 palabras
+  escena 3/5 (edge)... 16.4 s, 40 palabras
+  escena 4/5 (edge)... 9.1 s, 19 palabras
+  escena 5/5 (edge)... 11.5 s, 28 palabras
+
+Audio: public/audio/lqns-quien-fue-d-b-cooper-5020.wav (60.2 s)
+Tiempos: guion/palabras.json (135 palabras alineadas)
+Aviso: es un Short y la narración dura 60.2 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.2 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "¿Quién fue D. B. Cooper?" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.8 s  (3648 frames a 60 fps)
+Escenas:
+    0.0s →   6.0s    0%  hook       6 fondos               ¿Sabías que en 1971 un hombre se convirtió en el…
+    6.0s →  21.0s   10%  historia   7 fondos               Compró un billete a Seattle, se presentó como Da…
+   21.0s →  38.0s   35%  historia   8 fondos               Al aterrizar, liberó a los pasajeros y pidió rea…
+   38.0s →  47.9s   63%  revelacion 6 fondos               Años después, solo se encontró 6.000 dólares; el…
+   47.9s →  60.8s   79%  veredicto  6 fondos               ¿Un ladrón audaz o un genio enigmático? La verda…
+
+Avisos:
+  ⚠ El hook termina en 5.4 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 63% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-quien-fue-d-b-cooper-5020.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-quien-fue-d-b-cooper-5020.mp4
+  compresión 1196 kbps → 9.30 MB
+  ✔ out/serie/lqns-quien-fue-d-b-cooper-5020-subida.mp4 (9.30 MB)
+
+Lote terminado.

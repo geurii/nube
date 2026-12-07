@@ -1,0 +1,1026 @@
+{
+ "slug": "quien-fue-d-b-cooper-5020",
+ "nombre": "ufquienfuedbcoop",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 80,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "1971"
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 100,
+       "y": 520,
+       "s": 110
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 310,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "tenso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "HOMBRE"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 90,
+       "y": 540,
+       "s": 115
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 260,
+       "y": 380,
+       "s": 180,
+       "mira": "arriba",
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MISTERIO"
+     ]
+    },
+    {
+     "fondo": "mar",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 70,
+       "y": 560,
+       "s": 130
+      },
+      {
+       "tipo": "linterna",
+       "x": 340,
+       "y": 380,
+       "s": 60,
+       "ang": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 240,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AÉREO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 120,
+       "y": 460,
+       "w": 300,
+       "h": 100
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 200,
+       "y": 300,
+       "w": 80,
+       "h": 80,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 320,
+       "y": 380,
+       "s": 170,
+       "mira": "arriba",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FAMOSO"
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 260,
+       "y": 400,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "¿QUIÉN?"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-c-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "BILLETE"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "DAN COOPER"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-b-gen",
+       "x": 260,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "200K"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-c-gen",
+       "x": 270,
+       "y": 380,
+       "s": 120,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "BOMBA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 180,
+       "y": 380,
+       "s": 150
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 360,
+       "y": 380,
+       "s": 150
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "ORDENES"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-b-gen",
+       "x": 270,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      "ATERRIZA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "mar"
+     },
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 270,
+       "y": 560,
+       "s": 400
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-c-gen",
+       "x": 270,
+       "y": 420,
+       "s": 120
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "CALMA"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 50,
+       "w": 100,
+       "h": 50
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ATERRIZA"
+     ]
+    },
+    {
+     "fondo": "paredFicha",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 300,
+       "y": 200,
+       "w": 80,
+       "h": 80,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 120,
+       "y": 500,
+       "s": 120
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 420,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LIBERA"
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 200,
+       "y": 300,
+       "w": 50,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "REABASTECER"
+     ]
+    },
+    {
+     "fondo": "barioNoche",
+     "props": [
+      {
+       "tipo": "patrulla",
+       "x": 100,
+       "y": 600,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "soldado-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DESPEGAR"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 200,
+       "y": 400,
+       "w": 120,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 120,
+       "y": 500,
+       "s": 120
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 420,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ABRE"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-b-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DESPLEGA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-c-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SALTA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-c-gen",
+       "x": 120,
+       "y": 500,
+       "s": 120
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DESAPARECE"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 200,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 80,
+       "y": 400,
+       "s": 120,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "6.000 DÓLARES",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 80,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 460,
+       "y": 400,
+       "s": 130,
+       "mira": 180,
+       "gesto": "sospechoso",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "IDENTIDAD",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 80,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "atento",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 400,
+       "s": 130,
+       "mira": 180,
+       "gesto": "curioso",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MISTERIO",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 80,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "concentrado",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 460,
+       "y": 400,
+       "s": 130,
+       "mira": 180,
+       "gesto": "interesada",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "INVESTIGACIÓN",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 80,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 460,
+       "y": 400,
+       "s": 130,
+       "mira": 180,
+       "gesto": "formal",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CASO SIN RESOLUCIÓN",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 460,
+       "y": 400,
+       "s": 130,
+       "mira": 180,
+       "gesto": "sigiloso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "detective-b-gen",
+       "x": 80,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "alerta",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MISTERIO PERMANENTE",
+       "y": 650
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 250,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 260,
+       "y": 380,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "atento",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 400,
+       "y": 470,
+       "w": 100,
+       "h": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 240,
+       "y": 380,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 340,
+       "y": 460,
+       "w": 50,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 200,
+       "y": 380,
+       "s": 120,
+       "mira": "centro",
+       "gesto": "sonriente",
+       "accion": ""
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 460,
+       "y": 380,
+       "s": 120,
+       "mira": "centro",
+       "gesto": "sonriente",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 380,
+       "y": 460,
+       "w": 50,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "entusiasta",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 380,
+       "y": 460,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 380,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "severo",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 33,
+  "sinRepresentacion": 0,
+  "noCumplian": 20,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 21,
+  "fallos": [],
+  "oficios": 13,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
