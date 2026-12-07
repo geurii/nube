@@ -32,7 +32,10 @@ export const VOCAB = {
   cara: ['ancha', 'normal', 'alargada'],
   mandibula: ['fuerte', 'normal', 'suave'],
   genero: ['hombre', 'mujer'],
+  simbolo: ['ninguno', 'diablo', 'hoja', 'corona', 'estrella', 'calavera', 'cruz', 'corazon', 'rayo', 'llama', 'alas', 'dado'],
 };
+// Simbolos confirmados por el dueno (colgante de su cadena). Se aplican por nombre, sin depender de la foto.
+const SIMBOLOS_CONOCIDOS = [[/^anuel/, 'diablo'], [/^jon-?z/, 'hoja']];
 const elige = (v, lista, d) => (lista.includes(v) ? v : d);
 
 /** Normaliza y VALIDA los rasgos (venga del modelo o de un archivo): lo raro se corrige a un valor seguro, nunca rompe el dibujo. */
@@ -55,6 +58,7 @@ export const normalizarRasgos = (r = {}) => {
     cadena: elige(r.cadena, VOCAB.cadena, 'no'),
     metal: elige(r.cadena_metal ?? r.metal, VOCAB.metal, 'oro'),
     colgante: r.colgante === true,
+    simbolo: elige(r.simbolo, VOCAB.simbolo, 'ninguno'),
     ropa: hexOk(r.ropa_color ?? r.ropa) ? (r.ropa_color ?? r.ropa) : '#2a3040',
     cara: elige(r.cara, VOCAB.cara, 'normal'),
     mandibula: elige(r.mandibula, VOCAB.mandibula, 'normal'),
@@ -74,7 +78,7 @@ export const rasgosAFicha = (nombre, rasgos, pielFinal) => {
   const ancho = {ancha: 1.1, normal: 1, alargada: 0.9}[r.cara], alto = {ancha: 0.98, normal: 1.02, alargada: 1.1}[r.cara], mand = {fuerte: 0.38, normal: 0.48, suave: 0.6}[r.mandibula];
   const plata = r.metal === 'plata';
   const busto = {
-    cadena: r.cadena === 'no' ? false : r.cadena === 'fina' ? true : r.cadena, plata, colgante: r.colgante, aretes: r.aretes !== 'no', aretesPlata: r.aretes === 'plata', aros: r.aros,
+    cadena: r.cadena === 'no' ? false : r.cadena === 'fina' ? true : r.cadena, plata, colgante: r.simbolo && r.simbolo !== 'ninguno' ? r.simbolo : r.colgante, aretes: r.aretes !== 'no', aretesPlata: r.aretes === 'plata', aros: r.aros,
     tatuajes: r.tatuajesBrazos || r.tatuajesCuello || r.tatuajesCara, tatuCuello: r.tatuajesCuello, tatuCara: r.tatuajesCara, liso: true, serio: false,
     piel: rampaPiel(pielFinal), pelo: r.pelo, barba: r.barba, gafas: r.gafas === 'no' ? false : r.gafas, capucha: r.capucha,
     ...(r.gorra !== 'no' ? {gorro: r.gorra, capColor: rampaPelo(r.gorraColor)} : {}), uniforme: rampaRopa(r.ropa), peloColor: rampaPelo(r.peloColor),
@@ -104,8 +108,8 @@ export const medirPiel = (rutaFoto) => {
 
 // ---------------------------------------------------------------- modelo con vision
 const PROMPT_VISION = `Mira la foto de esta persona publica y describe SOLO lo que se VE (aspecto fisico y accesorios). No intentes adivinar quien es. Responde SOLO JSON con estas claves exactas:
-{"genero":"hombre|mujer","piel":"#rrggbb (color medio de la piel de la cara a plena luz)","pelo_estilo":"${VOCAB.pelo.join('|')}","pelo_color":"#rrggbb","barba":"${VOCAB.barba.join('|')}","gafas":"${VOCAB.gafas.join('|')}","gorra":"${VOCAB.gorra.join('|')}","gorra_color":"#rrggbb","capucha":true|false,"aretes":"${VOCAB.aretes.join('|')}","aros":true|false,"tatuajes_cuello":true|false,"tatuajes_cara":true|false,"tatuajes_brazos":true|false,"cadena":"${VOCAB.cadena.join('|')}","cadena_metal":"oro|plata","colgante":true|false,"ropa_color":"#rrggbb (color de la prenda de arriba)","cara":"ancha|normal|alargada","mandibula":"fuerte|normal|suave","confianza":0.0-1.0}
-Si algo no se ve, pon el valor mas neutro ("no", false). No inventes accesorios que no se vean.`;
+{"genero":"hombre|mujer","piel":"#rrggbb (color medio de la piel de la cara a plena luz)","pelo_estilo":"${VOCAB.pelo.join('|')}","pelo_color":"#rrggbb","barba":"${VOCAB.barba.join('|')}","gafas":"${VOCAB.gafas.join('|')}","gorra":"${VOCAB.gorra.join('|')}","gorra_color":"#rrggbb","capucha":true|false,"aretes":"${VOCAB.aretes.join('|')}","aros":true|false,"tatuajes_cuello":true|false,"tatuajes_cara":true|false,"tatuajes_brazos":true|false,"cadena":"${VOCAB.cadena.join('|')}","cadena_metal":"oro|plata","colgante":true|false,"simbolo":"${VOCAB.simbolo.join('|')}","ropa_color":"#rrggbb (color de la prenda de arriba)","cara":"ancha|normal|alargada","mandibula":"fuerte|normal|suave","confianza":0.0-1.0}
+Para simbolo: solo si este artista es ampliamente conocido por un emblema, apodo o logo que encaje en la lista, si no estas seguro pon ninguno. Si algo no se ve, pon el valor mas neutro ("no", false). No inventes accesorios que no se vean.`;
 const PROVEEDORES_VISION = [
   {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', modelos: []},
   {nombre: 'Gemini', base: 'https://generativelanguage.googleapis.com/v1beta/openai', clave: 'GEMINI_API_KEY', modelos: ['gemini-flash-latest']},
@@ -169,6 +173,8 @@ export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console
   } else informe.avisos.push('Wikipedia no tiene foto principal de este artista');
   if (!crudos) { informe.avisos.push('no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)'); crudos = {confianza: 0.1}; informe.origenRasgos = 'neutro'; }
   const rasgos = normalizarRasgos(crudos);
+  const conocido = SIMBOLOS_CONOCIDOS.find(([re]) => re.test(slug)); if (conocido) rasgos.simbolo = conocido[1];
+  if (rasgos.simbolo !== 'ninguno') { rasgos.colgante = true; if (rasgos.cadena === 'no') rasgos.cadena = 'cubana'; }
   // piel: la descripcion del modelo se contrasta con el color medido en la foto
   let pielFinal = rasgos.piel ?? (pielMedida ? aHex(pielMedida) : '#b9825a');
   if (rasgos.piel && pielMedida) { const d = dist(rgb(rasgos.piel), pielMedida); pielFinal = d < 70 ? aHex(mezcla(rgb(rasgos.piel), pielMedida, 0.5)) : rasgos.piel; informe.pielDistanciaModeloFoto = Math.round(d); }
