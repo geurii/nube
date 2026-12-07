@@ -1,0 +1,980 @@
+{
+ "slug": "el-robo-que-dejo-vacios-3a2d",
+ "nombre": "ufelroboquedejov",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 120,
+       "y": 350,
+       "w": 200,
+       "h": 300
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 500
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 180,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "neutral"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 360,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "celda",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 250,
+       "y": 300,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": "center",
+       "gesto": "pensativo"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 200,
+       "y": 350,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "center",
+       "gesto": "analitico"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "residencial",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 180,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "curioso"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 360,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "curioso"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 260,
+       "y": 300,
+       "w": 80,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": "center",
+       "gesto": "determinada"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "bandera",
+       "x": 100,
+       "y": 250,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 180,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 360,
+       "y": 420,
+       "s": 150,
+       "mira": "center",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 120,
+       "y": 350,
+       "w": 80,
+       "h": 120
+      },
+      {
+       "tipo": "mapa",
+       "x": 380,
+       "y": 340,
+       "w": 100,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "analitico"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MUSEO 1903",
+       "x": 200,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "tele",
+       "x": 50,
+       "y": 300,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 440,
+       "s": 200,
+       "mira": "frente",
+       "gesto": "severo"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "FUNDADO",
+       "x": 220,
+       "y": 650,
+       "size": 42
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 340,
+       "y": 340,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 420,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "tranquilo"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "SIN SEGUROS",
+       "x": 180,
+       "y": 660,
+       "size": 40
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 400,
+       "y": 360,
+       "w": 80,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 300,
+       "y": 420,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "pensativa"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 460,
+       "y": 420,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "curiosa"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "LIMITADA",
+       "x": 210,
+       "y": 640,
+       "size": 38
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 260,
+       "y": 300,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 340,
+       "y": 440,
+       "s": 190,
+       "mira": "izquierda",
+       "gesto": "determinada"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      {
+       "texto": "CÁMARAS",
+       "x": 250,
+       "y": 660,
+       "size": 44
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "candado",
+       "x": 320,
+       "y": 380,
+       "s": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 420,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "sorprendido"
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 420,
+       "y": 420,
+       "s": 170,
+       "mira": "izquierda",
+       "gesto": "alerta"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "SEGURIDAD",
+       "x": 220,
+       "y": 660,
+       "size": 40
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 300,
+       "y": 430,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "asombrado"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      {
+       "texto": "ROBO",
+       "x": 240,
+       "y": 650,
+       "size": 48
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "paredFicha",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 380,
+       "s": 180
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 340,
+       "y": 380,
+       "s": 180
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "ENTRADA",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "consulado",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 300,
+       "y": 200,
+       "w": 80,
+       "h": 80,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 400,
+       "s": 200
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "ALARMAS",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 420
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 250,
+       "y": 380,
+       "s": 170
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 350,
+       "y": 380,
+       "s": 170
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ATANDO",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 300,
+       "y": 250,
+       "s": 60,
+       "radio": 30
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 300,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      {
+       "texto": "ROBO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 200,
+       "y": 300,
+       "w": 120,
+       "h": 180
+      },
+      {
+       "tipo": "vitrina",
+       "x": 380,
+       "y": 300,
+       "w": 120,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 260,
+       "y": 380,
+       "s": 180
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 340,
+       "y": 380,
+       "s": 180
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VERMEER",
+       "y": 620
+      },
+      {
+       "texto": "REMBRANDT",
+       "y": 650
+      },
+      {
+       "texto": "DEGAS",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "fondo": "excavacion",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 300,
+       "y": 250,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 380,
+       "s": 180
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 350,
+       "y": 380,
+       "s": 180
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "VACÍOS",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "corcho",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 250,
+       "y": 200,
+       "w": 140,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 400,
+       "s": 200
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "PERSISTEN",
+       "y": 660
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 260,
+       "y": 350,
+       "s": 170
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 300,
+       "y": 350,
+       "s": 170
+      }
+     ],
+     "efectos": [],
+     "textos": [],
+     "props": []
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "luz",
+       "x": 270,
+       "y": 400,
+       "w": 200,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 350,
+       "s": 160
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 300,
+       "y": 350,
+       "s": 160
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 340,
+       "y": 350,
+       "s": 160
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 600,
+       "w": 100,
+       "h": 50
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 350,
+       "s": 180
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 350,
+       "s": 180
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 350,
+       "s": 160
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 300,
+       "y": 350,
+       "s": 160
+      }
+     ],
+     "efectos": [],
+     "textos": [],
+     "props": []
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 200,
+       "y": 500,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 350,
+       "s": 170
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 300,
+       "y": 350,
+       "s": 170
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 350,
+       "s": 170
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 300,
+       "y": 350,
+       "s": 170
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 340,
+       "y": 350,
+       "s": 170
+      }
+     ],
+     "efectos": [],
+     "textos": [],
+     "props": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "REFLEXION"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 250,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 310,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿FUE"
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "UN"
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 250,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 310,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GOLPE"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MAESTRO"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 250,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 310,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DISTRACTION"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  }
+ ],
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Groq/openai/gpt-oss-20b"
+ ],
+ "contexto": "generico"
+}
