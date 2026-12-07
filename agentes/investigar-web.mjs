@@ -74,9 +74,30 @@ const buscarBing = async (consulta, max = 6) => {
   }
   return salida;
 };
+// Buscador con API real (no se deja bloquear como DuckDuckGo/Bing desde GitHub Actions): Ollama web search, con la misma llave OLLAMA_API_KEY
+// que ya usan los LLM de la fábrica. Devuelve el texto de cada página (content), que sirve aunque luego la página no se pueda abrir.
+export const buscarOllama = async (consulta, max = 6) => {
+  const llave = (process.env.OLLAMA_API_KEY ?? '').trim();
+  if (!llave) throw new Error('sin OLLAMA_API_KEY');
+  const r = await fetch('https://ollama.com/api/web_search', {
+    method: 'POST', headers: {'Content-Type': 'application/json', Authorization: `Bearer ${llave}`},
+    body: JSON.stringify({query: consulta, max_results: Math.min(10, Math.max(1, max))}), signal: AbortSignal.timeout(25000),
+  });
+  if (!r.ok) throw new Error('Ollama web_search ' + r.status);
+  const j = await r.json();
+  const salida = [];
+  for (const x of j.results ?? []) {
+    const url = String(x.url ?? ''), titulo = limpiar(String(x.title ?? ''));
+    if (!/^https?:\/\//i.test(url) || SIN_WIKI.test(hostDe(url)) || !titulo) continue;
+    const contenido = String(x.content ?? x.snippet ?? '').replace(/\s+/g, ' ').trim();
+    salida.push({titulo: titulo.slice(0, 160), url, texto: contenido.slice(0, 500), contenido: contenido.slice(0, 5200), host: hostDe(url)});
+    if (salida.length >= max) break;
+  }
+  return salida;
+};
 export const buscarEnLaWeb = async (consulta, max = 6) => {
   const errores = [];
-  for (const buscador of [buscarDuckDuckGo, buscarBing]) {
+  for (const buscador of [buscarOllama, buscarDuckDuckGo, buscarBing]) {
     try {
       const resultados = await buscador(consulta, max);
       if (resultados.length) return resultados;
@@ -94,14 +115,16 @@ const extraerPagina = (html) => {
   return {titulo:limpiar(title).slice(0,180),texto:texto.slice(0,5200)};
 };
 const leerFuenteGeneral = async (resultado) => {
+  const dominio = hostDe(resultado.url);
+  // Si el buscador ya trajo el texto de la página (Ollama), sirve aunque la página no se deje abrir.
+  const delBuscador = (resultado.contenido ?? '').length >= 400 ? {idioma: 'web', tipo: 'fuente_consultada', institucion: dominio, dominio, titulo: resultado.titulo, url: resultado.url, texto: resultado.contenido, apoyo: false} : null;
   try {
     const r = await fetch(resultado.url, {headers: {'User-Agent': UA}, signal: AbortSignal.timeout(18000), redirect: 'follow'});
-    if (!r.ok) return null;
+    if (!r.ok) return delBuscador;
     const pagina = extraerPagina(await r.text());
-    if (pagina.texto.length < 220) return null;
-    const dominio = hostDe(resultado.url);
+    if (pagina.texto.length < 220) return delBuscador;
     return {idioma: 'web', tipo: 'fuente_consultada', institucion: dominio, dominio, titulo: pagina.titulo || resultado.titulo, url: resultado.url, texto: pagina.texto, apoyo: false};
-  } catch { return null; }
+  } catch { return delBuscador; }
 };
 const leerFuente = async (resultado, institucion) => {
   try {
