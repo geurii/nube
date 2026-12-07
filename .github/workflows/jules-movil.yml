@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   responder:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.sender.login == github.repository_owner && github.event.sender.type != 'Bot') }}
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.sender.login == github.repository_owner && github.event.sender.type != 'Bot' && !contains(github.event.issue.body, 'JULES-CMD') && !contains(github.event.comment.body, 'JULES-CMD')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

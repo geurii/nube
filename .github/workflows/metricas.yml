@@ -1,0 +1,40 @@
+name: Metricas del canal (panel)
+# Cada 6 horas lee las cifras REALES de YouTube (suscriptores, horas vistas) y las deja en estado/metricas.json para el panel.
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  push:
+    branches: [mexico-prueba]
+    paths: ['mexico/metricas.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: metricas
+jobs:
+  leer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Leer YouTube y preparar el panel
+        env:
+          CANAL: lqns
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+        run: |
+          node agentes/analytics.mjs || true
+          node agentes/metricas.mjs
+      - name: Guardar
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add -f estado/metricas.json oficina-salida/lqns/analitica.json
+          git commit -m "Metricas del canal $(date -u +%F-%H)" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
