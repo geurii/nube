@@ -1,0 +1,1222 @@
+From 7e2118f21bbbaa70efdb0c8a67bfcbd55b6c135e Mon Sep 17 00:00:00 2001
+From: claude <noreply@anthropic.com>
+Date: Mon, 7 Dec 2026 04:43:30 +0000
+Subject: [PATCH] Pintor automatico: interprete de escenas JSON, catalogo
+ cerrado, piezas de Paris 1925, fichas de personaje y escenografo
+
+- escenas14.mjs: validador (sin caras tapadas, banda de subtitulos libre, cifras inventadas prohibidas) + compilador
+- paris1925.mjs: torre Eiffel, calle, hotel, mesa, maletin, tren, periodico, sombrero y bigote de epoca
+- agentes/escenografo.mjs: LLM por escena con respaldo determinista
+- dibujado.mjs: lee mexico/auto y guion-auto; elimina el freno del panel de gusto (decision del usuario)
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01XV8aiokWRpk2MpnVCE4fGV
+---
+ .github/workflows/mexico-dibujado.yml    |   2 +-
+ .gitignore                               |   1 +
+ agentes/escenografo.mjs                  | 102 ++++++
+ mexico/auto/temas.json                   |   1 +
+ mexico/auto/torre-eiffel-1925.json       | 437 +++++++++++++++++++++++
+ mexico/dibujado.mjs                      |  22 +-
+ mexico/guion-auto/torre-eiffel-1925.json |  16 +
+ personajes/comerciante-1925.json         |  15 +
+ personajes/estafador-1925.json           |  15 +
+ personajes/index.json                    |   1 +
+ scripts/auto-indice.mjs                  |   8 +
+ src/components/fondos/PixelLote14.tsx    |   3 +-
+ src/components/fondos/escenas14.mjs      | 159 +++++++++
+ src/components/fondos/lote14.mjs         |  55 +++
+ src/components/fondos/paris1925.mjs      | 206 +++++++++++
+ src/components/fondos/temas-auto.mjs     |   9 +
+ 16 files changed, 1042 insertions(+), 10 deletions(-)
+ create mode 100644 agentes/escenografo.mjs
+ create mode 100644 mexico/auto/temas.json
+ create mode 100644 mexico/auto/torre-eiffel-1925.json
+ create mode 100644 mexico/guion-auto/torre-eiffel-1925.json
+ create mode 100644 personajes/comerciante-1925.json
+ create mode 100644 personajes/estafador-1925.json
+ create mode 100644 personajes/index.json
+ create mode 100644 scripts/auto-indice.mjs
+ create mode 100644 src/components/fondos/escenas14.mjs
+ create mode 100644 src/components/fondos/paris1925.mjs
+ create mode 100644 src/components/fondos/temas-auto.mjs
+
+diff --git a/.github/workflows/mexico-dibujado.yml b/.github/workflows/mexico-dibujado.yml
+index a1102e0..5bac38c 100644
+--- a/.github/workflows/mexico-dibujado.yml
++++ b/.github/workflows/mexico-dibujado.yml
+@@ -45,7 +45,7 @@ jobs:
+         run: |
+           set -o pipefail
+           mkdir -p mexico/dibujados/$TEMA
+-          { node mexico/dibujado.mjs $TEMA && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
++          { node scripts/auto-indice.mjs && node mexico/dibujado.mjs $TEMA && node scripts/auto-indice.mjs && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
+       - name: Copia, hoja de revision y registro
+         if: always()
+         run: |
+diff --git a/.gitignore b/.gitignore
+index 976b29b..6ce7951 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -8,3 +8,4 @@ guion/serie/lqns-*.json
+ public/pintados/lqns-*.json
+ public/generados/
+ modelos/
++mexico/auto/.cache/
+diff --git a/agentes/escenografo.mjs b/agentes/escenografo.mjs
+new file mode 100644
+index 0000000..1db12d9
+--- /dev/null
++++ b/agentes/escenografo.mjs
+@@ -0,0 +1,102 @@
++// ESCENOGRAFO: convierte las 5 escenas del guion en escenas declarativas (JSON) que dibuja el intérprete (escenas14.mjs).
++// Un solo LLM gratuito por video (1 llamada, con caché), lista cerrada de piezas. Si el LLM no responde o devuelve basura,
++// entra un respaldo determinista por palabras clave: SIEMPRE sale una escena válida. Jamás se rechaza un video por esto.
++// Uso: node agentes/escenografo.mjs <slug>   (lee mexico/guiones.json o mexico/guion-auto/<slug>.json; escribe mexico/auto/<slug>.json)
++import fs from 'node:fs';
++import crypto from 'node:crypto';
++import {chatAlternativo} from './llm.mjs';
++import {compilarTema, catalogoParaLLM, validarToma, PIEZAS} from '../src/components/fondos/escenas14.mjs';
++
++export const cargarFichas = (dir = 'personajes') => {
++  const f = {};
++  for (const n of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`${dir}/${n}`, 'utf8')); if (j.aprobado) f[j.slug] = j; }
++  return f;
++};
++
++// ---- respaldo determinista: palabras clave del texto de la escena -> tomas con piezas reales del catálogo
++const REGLAS = [
++  [/eiffel|torre/i, {fondo: 'parisNoche', props: [{tipo: 'torreEiffel', x: 270, y: 800, s: 640, capa: 'atras'}]}],
++  [/par[ií]s|francia|franc[eé]s/i, {fondo: 'parisNoche'}],
++  [/hotel|reuni[oó]n|comerciante|chatarra|funcionario|gobierno/i, {fondo: 'hotelLujo', props: [{tipo: 'mesaReunion', y: 670}]}],
++  [/contrato|documento|firm|papel/i, {fondo: 'hotelLujo', props: [{tipo: 'documento', x: 130, y: 250, w: 280, h: 340}, {tipo: 'selloRojo', x: 100, y: 420, w: 340, h: 100, desde: 0.5}]}],
++  [/dinero|pago|soborno|millon|franco|d[oó]lar|cobr/i, {fondo: 'hotelLujo', props: [{tipo: 'maletin', x: 270, y: 470, s: 200}]}],
++  [/tren|hu[iy]|escap|austria|viaj/i, {fondo: 'liso', color: [8, 10, 24], props: [{tipo: 'trenNoche', y: 640}]}],
++  [/peri[oó]dico|denunci|noticia|prensa|vergüenza|verguenza/i, {fondo: 'liso', color: [34, 30, 28], props: [{tipo: 'periodico', x: 100, y: 190, w: 340, h: 440}]}],
++  [/c[aá]rcel|preso|prisi[oó]n|celda/i, {fondo: 'celda'}],
++  [/polic[ií]a|arrest|detenid|patrulla/i, {fondo: 'ciudadNoche', props: [{tipo: 'patrulla', x: 270, y: 640, s: 170}], efectos: ['sirena']}],
++  [/avi[oó]n|vuelo|aeropuerto/i, {fondo: 'ciudadNoche', props: [{tipo: 'avion', x: 270, y: 380, s: 220}]}],
++  [/tel[eé]fono|celular|mensaje|llamada/i, {fondo: 'liso', props: [{tipo: 'celular', x: 170, y: 220, w: 200, h: 380}]}],
++  [/concierto|esc[eé]nario|canci[oó]n|disco|artista|m[uú]sica/i, {fondo: 'escenario'}],
++  [/dinero|d[oó]lares|millones|\$/i, {fondo: 'liso', props: [{tipo: 'billetes'}]}],
++  [/pasaporte|visa/i, {fondo: 'consulado', props: [{tipo: 'pasaporte', x: 150, y: 300, w: 240, h: 330}]}],
++  [/pregunta|crees|opinas|s[ií] o no|estafador o genio/i, {fondo: 'liso', props: [{tipo: 'encuesta', y: 540, si: 0.5, no: 0.5}]}],
++];
++const fraseSuelta = (texto) => texto.split(/(?<=[.!?¿])\s+/).map((s) => s.trim()).filter((s) => s.length > 3);
++
++export const respaldoEscena = (texto, fichas, primera) => {
++  const frases = fraseSuelta(texto);
++  const clave = (re) => Object.keys(fichas).find((k) => re.test(k));
++  const sujeto = (/v[ií]ctima|comerciante|chatarra|poisson/i.test(texto) && clave(/comerciante/)) || clave(/estafador|protag/) || Object.keys(fichas)[0];
++  const tomas = [];
++  const usadas = new Set();
++  let ultimoFondo = null;
++  for (let i = 0; i < Math.max(4, Math.min(8, frases.length * 2)); i++) {
++    const f = frases[i % Math.max(1, frases.length)] ?? texto;
++    const reglas = REGLAS.filter(([re]) => re.test(f));
++    const r = reglas.find(([, v]) => !usadas.has(JSON.stringify(v))) ?? reglas[0] ?? [null, {fondo: ultimoFondo ?? 'liso', color: [20 + (i * 9) % 30, 22, 44]}];
++    usadas.add(JSON.stringify(r[1]));
++    const toma = JSON.parse(JSON.stringify(r[1]));
++    if (toma.fondo !== 'liso') ultimoFondo = toma.fondo; else if (ultimoFondo && !toma.props?.length) toma.fondo = ultimoFondo;
++    if (sujeto && (i % 2 === 1 || !toma.props?.length) && !toma.props?.some((p) => ['torreEiffel', 'trenNoche', 'periodico'].includes(p.tipo))) toma.sujetos = [{ficha: sujeto, x: 270, y: 400, s: 190, mira: (i % 3 - 1) * 0.4}];
++    if (i === 0 && !primera) { const num = /\d[\d.,]*/.exec(f); if (num) toma.textos = [{s: num[0].slice(0, 12), y: 120, size: 40, color: '#ffd84a', desde: 0.3}]; }
++    tomas.push(toma);
++  }
++  return {tomas};
++};
++
++// ---- LLM: una llamada pequena por escena (JSON corto = no se trunca). Si una falla, solo esa escena usa el respaldo.
++const PROMPT = (titulo, escenas, i, fichas) => [
++  {role: 'system', content: 'Eres escenografo de videos verticales en pixel art. Conviertes UNA escena de un guion en tomas dibujables usando SOLO el catalogo dado. Respondes UNICAMENTE con JSON valido y corto.'},
++  {role: 'user', content: `${catalogoParaLLM(fichas)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 5 a 7 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Sin texto fuera del JSON.`},
++];
++
++export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true}) => {
++  const fichas = cargarFichas();
++  const clave = crypto.createHash('sha1').update(JSON.stringify([titulo, escenas, Object.keys(fichas)])).digest('hex').slice(0, 16);
++  const cache = `mexico/auto/.cache/${clave}.json`;
++  let crudo = null, origen = 'respaldo';
++  if (fs.existsSync(cache)) { crudo = JSON.parse(fs.readFileSync(cache, 'utf8')); origen = 'cache'; }
++  else if (usarLLM) {
++    crudo = {escenas: []};
++    for (let i = 0; i < escenas.length; i++) {
++      const r = await chatAlternativo(PROMPT(titulo, escenas, i, fichas), {maxTokens: 1400, temperatura: 0.5, json: true}).catch(() => null);
++      let esc = null;
++      if (r) { try { const t = r.texto; esc = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); origen = `${r.proveedor}/${r.modelo}`; } catch { esc = null; } }
++      crudo.escenas.push(esc);
++      if (!r) break; // sin LLM disponible: no se insiste, el resto va con el respaldo
++    }
++    if (!crudo.escenas.some(Boolean)) crudo = null;
++  }
++  const spec = {slug, nombre: nombre ?? 'uf' + slug.replace(/[^a-z0-9]/g, '').slice(0, 14), escenas: []};
++  const avisos = [];
++  escenas.forEach((texto, i) => {
++    let esc = crudo?.escenas?.[i];
++    const validas = (esc?.tomas ?? []).filter((t) => validarToma(t, {fichas}).toma && t && typeof t === 'object');
++    if (!esc || validas.length < 2) { if (crudo) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo por palabras clave`); esc = respaldoEscena(texto, fichas, i === 0); }
++    spec.escenas.push({tomas: esc.tomas.slice(0, 8)});
++  });
++  if (origen !== 'cache' && crudo) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
++  const c = compilarTema(spec, fichas); // comprobación: debe compilar siempre
++  return {spec, avisos: [...avisos, ...c.avisos], origen, piezas: Object.keys(PIEZAS).length};
++};
++
++if (process.argv[1]?.endsWith('escenografo.mjs')) {
++  const slug = process.argv[2];
++  const origenGuion = fs.existsSync(`mexico/guion-auto/${slug}.json`) ? JSON.parse(fs.readFileSync(`mexico/guion-auto/${slug}.json`, 'utf8')) : JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
++  if (!origenGuion) throw new Error('guion no encontrado: ' + slug);
++  const r = await escenografo({slug, titulo: origenGuion.titulo, escenas: origenGuion.escenas, usarLLM: !process.argv.includes('--sin-llm')});
++  fs.mkdirSync('mexico/auto', {recursive: true});
++  fs.writeFileSync(`mexico/auto/${slug}.json`, JSON.stringify(r.spec, null, 1));
++  console.log(`escenas de ${slug} listas (origen: ${r.origen}, ${r.spec.escenas.map((e) => e.tomas.length).join('+')} tomas)`);
++  if (r.avisos.length) console.log('avisos:\n - ' + r.avisos.join('\n - '));
++}
+diff --git a/mexico/auto/temas.json b/mexico/auto/temas.json
+new file mode 100644
+index 0000000..ff26c05
+--- /dev/null
++++ b/mexico/auto/temas.json
+@@ -0,0 +1 @@
++{"torre-eiffel-1925":{"slug":"torre-eiffel-1925","nombre":"uftorreeiffel192","escenas":[{"tomas":[{"fondo":"parisNoche","props":[{"tipo":"torreEiffel","x":270,"y":800,"s":640,"capa":"atras"}]},{"fondo":"parisNoche","sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0}]},{"fondo":"hotelLujo","props":[{"tipo":"maletin","x":270,"y":470,"s":200}]},{"fondo":"liso","color":[34,30,28],"props":[{"tipo":"periodico","x":100,"y":190,"w":340,"h":440}]},{"fondo":"parisNoche"},{"fondo":"parisNoche","props":[{"tipo":"torreEiffel","x":270,"y":800,"s":640,"capa":"atras"}]}]},{"tomas":[{"fondo":"hotelLujo","props":[{"tipo":"mesaReunion","y":670}]},{"fondo":"parisNoche","props":[{"tipo":"torreEiffel","x":270,"y":800,"s":640,"capa":"atras"}]},{"fondo":"hotelLujo","props":[{"tipo":"mesaReunion","y":670}]},{"fondo":"parisNoche","props":[{"tipo":"torreEiffel","x":270,"y":800,"s":640,"capa":"atras"}]}]},{"tomas":[{"fondo":"liso","color":[20,22,44]},{"fondo":"hotelLujo","props":[{"tipo":"documento","x":130,"y":250,"w":280,"h":340},{"tipo":"selloRojo","x":100,"y":420,"w":340,"h":100,"desde":0.5}],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0}]},{"fondo":"liso","color":[38,22,44]},{"fondo":"hotelLujo","props":[{"tipo":"maletin","x":270,"y":470,"s":200}],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":-0.4}]}]},{"tomas":[{"fondo":"hotelLujo","props":[{"tipo":"maletin","x":270,"y":470,"s":200}]},{"fondo":"liso","color":[34,30,28],"props":[{"tipo":"periodico","x":100,"y":190,"w":340,"h":440}]},{"fondo":"parisNoche"},{"fondo":"liso","color":[8,10,24],"props":[{"tipo":"trenNoche","y":640}]},{"fondo":"ciudadNoche","props":[{"tipo":"patrulla","x":270,"y":640,"s":170}],"efectos":["sirena"]},{"fondo":"parisNoche","sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0.4}]}]},{"tomas":[{"fondo":"parisNoche"},{"fondo":"liso","props":[{"tipo":"encuesta","y":540,"si":0.5,"no":0.5}],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0}]},{"fondo":"liso","color":[38,22,44]},{"fondo":"liso","color":[47,22,44],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":-0.4}]},{"fondo":"hotelLujo","props":[{"tipo":"mesaReunion","y":670}]},{"fondo":"liso","props":[{"tipo":"encuesta","y":540,"si":0.5,"no":0.5}],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0.4}]},{"fondo":"liso","color":[44,22,44]},{"fondo":"liso","color":[23,22,44],"sujetos":[{"ficha":"comerciante-1925","x":270,"y":400,"s":190,"mira":0}]}]}]}}
+\ No newline at end of file
+diff --git a/mexico/auto/torre-eiffel-1925.json b/mexico/auto/torre-eiffel-1925.json
+new file mode 100644
+index 0000000..b40ab64
+--- /dev/null
++++ b/mexico/auto/torre-eiffel-1925.json
+@@ -0,0 +1,437 @@
++{
++ "slug": "torre-eiffel-1925",
++ "nombre": "uftorreeiffel192",
++ "escenas": [
++  {
++   "tomas": [
++    {
++     "fondo": "parisNoche",
++     "props": [
++      {
++       "tipo": "torreEiffel",
++       "x": 270,
++       "y": 800,
++       "s": 640,
++       "capa": "atras"
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0
++      }
++     ]
++    },
++    {
++     "fondo": "liso",
++     "color": [
++      34,
++      30,
++      28
++     ],
++     "props": [
++      {
++       "tipo": "periodico",
++       "x": 100,
++       "y": 190,
++       "w": 340,
++       "h": 440
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "props": [
++      {
++       "tipo": "torreEiffel",
++       "x": 270,
++       "y": 800,
++       "s": 640,
++       "capa": "atras"
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "props": [
++      {
++       "tipo": "torreEiffel",
++       "x": 270,
++       "y": 800,
++       "s": 640,
++       "capa": "atras"
++      }
++     ]
++    }
++   ]
++  },
++  {
++   "tomas": [
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "mesaReunion",
++       "y": 670
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "props": [
++      {
++       "tipo": "torreEiffel",
++       "x": 270,
++       "y": 800,
++       "s": 640,
++       "capa": "atras"
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "mesaReunion",
++       "y": 670
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "props": [
++      {
++       "tipo": "torreEiffel",
++       "x": 270,
++       "y": 800,
++       "s": 640,
++       "capa": "atras"
++      }
++     ]
++    }
++   ]
++  },
++  {
++   "tomas": [
++    {
++     "fondo": "liso",
++     "color": [
++      20,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "estafador-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": -0.4
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "documento",
++       "x": 130,
++       "y": 250,
++       "w": 280,
++       "h": 340
++      },
++      {
++       "tipo": "selloRojo",
++       "x": 100,
++       "y": 420,
++       "w": 340,
++       "h": 100,
++       "desde": 0.5
++      }
++     ],
++     "sujetos": [
++      {
++       "ficha": "estafador-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "color": [
++      38,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "estafador-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0.4
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "maletin",
++       "x": 270,
++       "y": 470,
++       "s": 200
++      }
++     ],
++     "sujetos": [
++      {
++       "ficha": "estafador-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": -0.4
++      }
++     ]
++    }
++   ]
++  },
++  {
++   "tomas": [
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "maletin",
++       "x": 270,
++       "y": 470,
++       "s": 200
++      }
++     ]
++    },
++    {
++     "fondo": "liso",
++     "color": [
++      34,
++      30,
++      28
++     ],
++     "props": [
++      {
++       "tipo": "periodico",
++       "x": 100,
++       "y": 190,
++       "w": 340,
++       "h": 440
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0.4
++      }
++     ]
++    },
++    {
++     "fondo": "liso",
++     "color": [
++      8,
++      10,
++      24
++     ],
++     "props": [
++      {
++       "tipo": "trenNoche",
++       "y": 640
++      }
++     ]
++    },
++    {
++     "fondo": "ciudadNoche",
++     "props": [
++      {
++       "tipo": "patrulla",
++       "x": 270,
++       "y": 640,
++       "s": 170
++      }
++     ],
++     "efectos": [
++      "sirena"
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0.4
++      }
++     ]
++    }
++   ]
++  },
++  {
++   "tomas": [
++    {
++     "fondo": "parisNoche",
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": -0.4
++      }
++     ]
++    },
++    {
++     "fondo": "liso",
++     "props": [
++      {
++       "tipo": "encuesta",
++       "y": 540,
++       "si": 0.5,
++       "no": 0.5
++      }
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "color": [
++      38,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0.4
++      }
++     ]
++    },
++    {
++     "fondo": "parisNoche",
++     "color": [
++      47,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": -0.4
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "props": [
++      {
++       "tipo": "mesaReunion",
++       "y": 670
++      }
++     ]
++    },
++    {
++     "fondo": "liso",
++     "props": [
++      {
++       "tipo": "encuesta",
++       "y": 540,
++       "si": 0.5,
++       "no": 0.5
++      }
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0.4
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "color": [
++      44,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": -0.4
++      }
++     ]
++    },
++    {
++     "fondo": "hotelLujo",
++     "color": [
++      23,
++      22,
++      44
++     ],
++     "sujetos": [
++      {
++       "ficha": "comerciante-1925",
++       "x": 270,
++       "y": 400,
++       "s": 190,
++       "mira": 0
++      }
++     ]
++    }
++   ]
++  }
++ ]
++}
+\ No newline at end of file
+diff --git a/mexico/dibujado.mjs b/mexico/dibujado.mjs
+index bb94cc6..66c1ecd 100644
+--- a/mexico/dibujado.mjs
++++ b/mexico/dibujado.mjs
+@@ -36,15 +36,21 @@ const SERIE = {
+   'bebes-del-milagro-1985': {nombre: 'sismo', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5, 6], [7, 8, 9, 10], [11, 12, 13, 14], [15, 16, 17]]},
+   'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
+ };
+-const tema = SERIE[slug];
+-const texto = EN ?? JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
++let tema = SERIE[slug];
++// PINTOR AUTOMATICO: si no hay dibujo escrito a mano, se compila el JSON de escenas (mexico/auto/<slug>.json) con las piezas del catalogo
++const rutaAuto = `mexico/auto/${slug}.json`;
++if (!tema && fs.existsSync(rutaAuto)) {
++  const {compilarTema} = await import('../src/components/fondos/escenas14.mjs');
++  const fichas = {};
++  for (const f of fs.existsSync('personajes') ? fs.readdirSync('personajes').filter((n) => n.endsWith('.json') && n !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`personajes/${f}`, 'utf8')); if (j.aprobado) fichas[j.slug] = j; }
++  const c = compilarTema(JSON.parse(fs.readFileSync(rutaAuto, 'utf8')), fichas);
++  if (c.avisos.length) console.log('avisos del pintor:\n - ' + c.avisos.join('\n - '));
++  tema = {nombre: c.nombre, registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: c.series};
++}
++const rutaGuionAuto = `mexico/guion-auto/${slug}.json`;
++const texto = EN ?? (fs.existsSync(rutaGuionAuto) ? JSON.parse(fs.readFileSync(rutaGuionAuto, 'utf8')) : JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug));
+ if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
+-// el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
+-const propio = `mexico/resultados/${pedido}/estado.json`; // un guion en ingles con su propia evaluacion manda sobre la del tema base
+-const previo = JSON.parse(fs.readFileSync(fs.existsSync(propio) ? propio : slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
+-const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
+-const excepcion = fs.existsSync('mexico/excepciones.json') && JSON.parse(fs.readFileSync('mexico/excepciones.json', 'utf8'))[pedido]; // el usuario aprobo por escrito renderizar este guion por debajo de 70 %
+-if (!excepcion && (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70))) throw new Error('el guion no tiene 70 % de retencion estimada');
++// DECISION DEL USUARIO (7 dic 2026): ya no hay panel de gusto ni umbral de retencion. El unico freno es el revisor tecnico DESPUES del render.
+ const id = 'lqns-' + pedido;
+ const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
+ const guion = {
+diff --git a/mexico/guion-auto/torre-eiffel-1925.json b/mexico/guion-auto/torre-eiffel-1925.json
+new file mode 100644
+index 0000000..9a51047
+--- /dev/null
++++ b/mexico/guion-auto/torre-eiffel-1925.json
+@@ -0,0 +1,16 @@
++{
++  "slug": "torre-eiffel-1925",
++  "serie": "lqns",
++  "titulo": "El hombre que vendió la Torre Eiffel (dos veces)",
++  "ganchoTexto": "¿VENDIÓ LA\nTORRE EIFFEL?",
++  "descripcion": "París, 1925: un estafador se hizo pasar por funcionario del gobierno y vendió la Torre Eiffel como chatarra. La víctima, por vergüenza, nunca lo denunció... y él volvió para venderla otra vez. ¿Estafador o genio?\n\n#TorreEiffel #Paris1925 #EstafaHistorica #HistoriasReales #LoQueNoSabias",
++  "fuentes": ["https://en.wikipedia.org/wiki/Victor_Lustig", "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/", "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower", "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower"],
++  "notas_verificacion": "Cifras de dinero NO usadas: las fuentes discrepan (Wikipedia ~70.000 francos; otras 1,2 millones). Segunda venta: las fuentes coinciden en que un comerciante avisó a la policia y el estafador huyo de Francia. Las 7.300 toneladas salen del sitio oficial (segun el traspaso).",
++  "escenas": [
++    "¿Sabías que un hombre vendió la Torre Eiffel… y la víctima nunca lo denunció? París, 1925. Mantener la torre costaba una fortuna, y un estafador leyó la noticia en el periódico.",
++    "Se hizo pasar por un alto funcionario del gobierno y citó en secreto a comerciantes de chatarra en un hotel de lujo. Les dijo que la torre, miles de toneladas de hierro, se iba a desmontar.",
++    "Entre todos eligió al más ansioso por ascender en los negocios. Le pidió un soborno, cobró el pago, y le entregó un contrato sin ningún valor.",
++    "Con el dinero, huyó a Austria. Y entonces pasó lo increíble: la víctima, muerta de vergüenza, nunca fue a la policía. Así que el estafador volvió a París… para venderla otra vez.",
++    "Esta vez un comerciante sospechó y avisó a la policía, y el estafador tuvo que huir de Francia. ¿Estafador o genio? Dímelo abajo. Comparte este video con un amigo que haría lo mismo, sígueme."
++  ]
++}
+diff --git a/personajes/comerciante-1925.json b/personajes/comerciante-1925.json
+new file mode 100644
+index 0000000..7476ba0
+--- /dev/null
++++ b/personajes/comerciante-1925.json
+@@ -0,0 +1,15 @@
++{
++  "slug": "comerciante-1925",
++  "descripcion": "comerciante de chatarra de 1925: abrigo marron, sombrero gris, bigote grueso, expresion tensa",
++  "base": "OTRO",
++  "epoca": "Paris 1925",
++  "fotos": [],
++  "notas": "personaje generico de epoca",
++  "aprobado": true,
++  "sombrero": true,
++  "bigote": true,
++  "busto": {"piel": "morena", "pelo": "corto", "barba": "sombra", "traje": true, "cadena": false, "aretes": false, "tatuajes": false, "tatuCuello": false, "viejo": true, "serio": true, "liso": true,
++    "cara": {"ancho": 1.08, "alto": 0.98, "mandibula": 0.4, "ojo": 0.9, "sep": 1.04, "nariz": 1.25, "ceja": 1.1},
++    "peloColor": ["#2a2622", "#4a443c", "#6e665a", "#948a78"],
++    "uniforme": ["#1a0e06", "#3a2412", "#5a3a20", "#7a5230", "#9a6c42"]}
++}
+diff --git a/personajes/estafador-1925.json b/personajes/estafador-1925.json
+new file mode 100644
+index 0000000..ae3e135
+--- /dev/null
++++ b/personajes/estafador-1925.json
+@@ -0,0 +1,15 @@
++{
++  "slug": "estafador-1925",
++  "descripcion": "hombre elegante de 1925: traje oscuro, camisa blanca, sombrero de fieltro y bigote fino",
++  "base": "OTRO",
++  "epoca": "Paris 1925",
++  "fotos": [],
++  "notas": "personaje generico de epoca (no es una persona real identificable); sin tatuajes, sin cadena",
++  "aprobado": true,
++  "sombrero": true,
++  "bigote": true,
++  "busto": {"piel": "clara", "pelo": "corto", "barba": "nada", "traje": true, "cadena": false, "aretes": false, "tatuajes": false, "tatuCuello": false, "serio": true, "liso": true,
++    "cara": {"ancho": 0.96, "alto": 1.06, "mandibula": 0.5, "ojo": 0.95, "sep": 1.0, "nariz": 1.1, "ceja": 1.0},
++    "peloColor": ["#0a0806", "#1a120c", "#2a1c12", "#3c2a1a"],
++    "uniforme": ["#04060a", "#0c1018", "#161c28", "#222a3a", "#303a4e"]}
++}
+diff --git a/personajes/index.json b/personajes/index.json
+new file mode 100644
+index 0000000..6c233fb
+--- /dev/null
++++ b/personajes/index.json
+@@ -0,0 +1 @@
++{"comerciante-1925":{"slug":"comerciante-1925","descripcion":"comerciante de chatarra de 1925: abrigo marron, sombrero gris, bigote grueso, expresion tensa","base":"OTRO","epoca":"Paris 1925","fotos":[],"notas":"personaje generico de epoca","aprobado":true,"sombrero":true,"bigote":true,"busto":{"piel":"morena","pelo":"corto","barba":"sombra","traje":true,"cadena":false,"aretes":false,"tatuajes":false,"tatuCuello":false,"viejo":true,"serio":true,"liso":true,"cara":{"ancho":1.08,"alto":0.98,"mandibula":0.4,"ojo":0.9,"sep":1.04,"nariz":1.25,"ceja":1.1},"peloColor":["#2a2622","#4a443c","#6e665a","#948a78"],"uniforme":["#1a0e06","#3a2412","#5a3a20","#7a5230","#9a6c42"]}},"estafador-1925":{"slug":"estafador-1925","descripcion":"hombre elegante de 1925: traje oscuro, camisa blanca, sombrero de fieltro y bigote fino","base":"OTRO","epoca":"Paris 1925","fotos":[],"notas":"personaje generico de epoca (no es una persona real identificable); sin tatuajes, sin cadena","aprobado":true,"sombrero":true,"bigote":true,"busto":{"piel":"clara","pelo":"corto","barba":"nada","traje":true,"cadena":false,"aretes":false,"tatuajes":false,"tatuCuello":false,"serio":true,"liso":true,"cara":{"ancho":0.96,"alto":1.06,"mandibula":0.5,"ojo":0.95,"sep":1,"nariz":1.1,"ceja":1},"peloColor":["#0a0806","#1a120c","#2a1c12","#3c2a1a"],"uniforme":["#04060a","#0c1018","#161c28","#222a3a","#303a4e"]}}}
+\ No newline at end of file
+diff --git a/scripts/auto-indice.mjs b/scripts/auto-indice.mjs
+new file mode 100644
+index 0000000..d89eff3
+--- /dev/null
++++ b/scripts/auto-indice.mjs
+@@ -0,0 +1,8 @@
++// Junta mexico/auto/<slug>.json en mexico/auto/temas.json y personajes/*.json en personajes/index.json (solo fichas aprobadas).
++// Remotion lee estos dos indices al renderizar. Se ejecuta antes de cada render.
++import fs from 'node:fs';
++const leer = (dir, ok = () => true) => Object.fromEntries(fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !['temas.json', 'index.json'].includes(f)).map((f) => JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8'))).filter(ok).map((j) => [j.slug, j]));
++fs.mkdirSync('mexico/auto', {recursive: true}); fs.mkdirSync('personajes', {recursive: true});
++fs.writeFileSync('mexico/auto/temas.json', JSON.stringify(leer('mexico/auto')));
++fs.writeFileSync('personajes/index.json', JSON.stringify(leer('personajes', (j) => j.aprobado === true)));
++console.log('indices listos');
+diff --git a/src/components/fondos/PixelLote14.tsx b/src/components/fondos/PixelLote14.tsx
+index 6c3800d..589e832 100644
+--- a/src/components/fondos/PixelLote14.tsx
++++ b/src/components/fondos/PixelLote14.tsx
+@@ -4,12 +4,13 @@ import {AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConf
+ import {loadFont} from '@remotion/google-fonts/PressStart2P';
+ import {lienzo, B, W, H} from './olmecas.mjs';
+ import {TEMAS14} from './lote14.mjs';
++import {TEMAS_AUTO} from './temas-auto.mjs';
+ import type {PropsEscena} from './Escenas';
+ 
+ const {fontFamily: FUENTE_PIXEL} = loadFont();
+ type Texto = {s: string; y: number; size: number; desde: number; color: string};
+ type Tema = {planos: ((g: unknown, t: number) => void)[]; textos: Record<number, Texto[]>};
+-const TEMAS = {...TEMAS14} as unknown as Record<string, Tema>;
++const TEMAS = {...TEMAS14, ...TEMAS_AUTO} as unknown as Record<string, Tema>;
+ 
+ const dibujar = (datos: Uint8ClampedArray, tema: Tema, plano: number, t: number) => {
+   const g = (lienzo as (d: Uint8ClampedArray) => {rect: (x: number, y: number, w: number, h: number, c: number[], a: number) => void})(datos);
+diff --git a/src/components/fondos/escenas14.mjs b/src/components/fondos/escenas14.mjs
+new file mode 100644
+index 0000000..21034b1
+--- /dev/null
++++ b/src/components/fondos/escenas14.mjs
+@@ -0,0 +1,159 @@
++// INTERPRETE DE ESCENAS (pintor automatico). Convierte un JSON declarativo en planos de pixel art con las piezas del catalogo.
++//   escena JSON  ->  validarTema()  ->  compilarTema()  ->  {planos, textos, series}  (misma forma que TEMAS14 en lote14.mjs)
++// Reglas de oro: lista cerrada de piezas (lo que no existe se descarta, jamas rompe el render); sujetos grandes y centrados;
++// nada de caras en la banda de subtitulos (y 735-800); gancho de los primeros 3 s sin textos arriba; 4-8 tomas por escena;
++// si una toma es invalida se SUSTITUYE por una segura que muestra lo mismo. Nunca se rechaza el video por una toma.
++import {W, H, R} from './olmecas.mjs';
++import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
++import {PIEZAS_PARIS, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca} from './paris1925.mjs';
++
++const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isFinite(x) ? Math.min(b, Math.max(a, x)) : d; };
++
++export const PIEZAS = {
++  ...PIEZAS14,
++  parisNoche: {tipo: 'fondo', ayuda: PIEZAS_PARIS.parisNoche.ayuda, f: (g, t) => parisNoche(g, t)},
++  hotelLujo: {tipo: 'fondo', ayuda: PIEZAS_PARIS.hotelLujo.ayuda, f: (g, t) => hotelLujo(g, t)},
++  torreEiffel: {tipo: 'prop', ayuda: PIEZAS_PARIS.torreEiffel.ayuda, f: (g, t, p) => torreEiffel(g, t, n_(p.x, 270), n_(p.y, 800), n_(p.s, 640))},
++  mesaReunion: {tipo: 'prop', ayuda: PIEZAS_PARIS.mesaReunion.ayuda, f: (g, t, p) => mesaReunion(g, t, n_(p.y, 640))},
++  maletin: {tipo: 'prop', ayuda: PIEZAS_PARIS.maletin.ayuda, f: (g, t, p) => maletin(g, t, n_(p.x, 270), n_(p.y, 560), n_(p.s, 150), p.abierto !== false)},
++  trenNoche: {tipo: 'prop', ayuda: PIEZAS_PARIS.trenNoche.ayuda, f: (g, t, p) => trenNoche(g, t, n_(p.y, 700), n_(p.s, 1))},
++  periodico: {tipo: 'prop', ayuda: PIEZAS_PARIS.periodico.ayuda, f: (g, t, p) => periodico(g, t, n_(p.x, 100), n_(p.y, 200), n_(p.w, 340), n_(p.h, 440))},
++  lluviaFina: {tipo: 'efecto', ayuda: PIEZAS_PARIS.lluviaFina.ayuda, f: (g, t) => lluviaFina(g, t)},
++};
++export const FONDO_SEGURO = 'liso';
++// piezas que muestran numeros: el LLM NO puede pedirlas (regla: nunca inventar cifras). Solo el guion manual las usa.
++const SOLO_MANUAL = new Set(['contador']);
++// objetos de mano: si hay un sujeto, se achican y bajan para no tapar la cara. Valores por defecto [x, y, w, h].
++const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110]};
++// decorados grandes: con sujetos van DETRAS de ellos
++const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta']);
++const BANDA = [735, 800]; // zona de subtitulos
++const CAMARAS = [0, 1, 3, 2, 4, 5];
++
++// --- fichas de personaje: parametros de busto() en JSON. base = nombre de un look existente; piel por nombre; rampas como listas de hex
++const RAMPAS = ['peloColor', 'uniforme', 'capColor', 'peloMujer'];
++export const lookDeFicha = (ficha = {}) => {
++  const base = LOOKS14[String(ficha.base ?? '').toUpperCase()] ?? {};
++  const o = {...base, ...(ficha.busto ?? {})};
++  for (const k of RAMPAS) if (Array.isArray(o[k]) && typeof o[k][0] === 'string') o[k] = R(...o[k].filter((h) => /^#[0-9a-fA-F]{6}$/.test(h)));
++  if (typeof o.piel === 'string') o.piel = PIELES14[o.piel] ?? PIELES14.canela;
++  delete o.tatuCuello_epoca;
++  return o;
++};
++
++const dibujarSujeto = (g, t, su, fichas) => {
++  const ficha = fichas[su.ficha];
++  const o = lookDeFicha(ficha);
++  const gesto = ['sonrisa', 'guino', 'sorpresa'].includes(su.gesto) ? su.gesto : null;
++  busto14(g, t, su.x, su.y, su.s, {...o, mira: su.mira, ...(gesto ? {gesto, serio: false} : {})});
++  const c = o.cara ?? {};
++  if (ficha?.sombrero) sombreroEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1});
++  if (ficha?.bigote) bigoteEpoca(g, su.x, su.y, su.s, {alto: c.alto ?? 1});
++};
++
++// --- validador de una toma. Devuelve {toma, avisos}. Corrige en vez de rechazar.
++export const validarToma = (raw, {fichas = {}, primera = false} = {}) => {
++  const avisos = [];
++  const r = raw && typeof raw === 'object' ? raw : {};
++  const fondoN = typeof r.fondo === 'string' ? r.fondo : r.fondo?.tipo;
++  let fondo = {tipo: FONDO_SEGURO};
++  if (PIEZAS[fondoN]?.tipo === 'fondo') fondo = {tipo: fondoN, ...(typeof r.fondo === 'object' ? r.fondo : {})};
++  else if (fondoN) avisos.push(`fondo "${fondoN}" no existe: se usa fondo liso`);
++  const sujetos = [];
++  for (const s of (Array.isArray(r.sujetos) ? r.sujetos : []).slice(0, 3)) {
++    if (!fichas[s?.ficha]) { avisos.push(`personaje "${s?.ficha}" sin ficha aprobada: se omite`); continue; }
++    const solo = (r.sujetos.length === 1);
++    const tam = n_(s.s, solo ? 190 : 120, 90, solo ? 230 : 160);
++    let y = n_(s.y, 380, 230, 520);
++    y = Math.min(y, BANDA[0] - 0.64 * tam - 6); // la cara entera queda sobre la banda de subtitulos
++    sujetos.push({ficha: s.ficha, x: n_(s.x, 270, 120, 420), y, s: tam, mira: n_(s.mira, 0, -1, 1), gesto: s.gesto});
++  }
++  const props = [];
++  for (const p of (Array.isArray(r.props) ? r.props : []).slice(0, 5)) {
++    const nombre = p?.tipo;
++    if (PIEZAS[nombre]?.tipo !== 'prop' || SOLO_MANUAL.has(nombre)) { avisos.push(`pieza "${nombre}" no existe: se omite`); continue; }
++    const q = {...p};
++    for (const k of ['x', 'w']) if (q[k] != null) q[k] = n_(q[k], undefined, -40, W + 40);
++    for (const k of ['y', 'h']) if (q[k] != null) q[k] = n_(q[k], undefined, -40, H);
++    if (q.y != null && q.h != null && q.y + q.h > BANDA[0] && q.y < BANDA[1] && q.h < 600) q.y = Math.max(30, BANDA[0] - q.h - 8); // sube el objeto: no tapa subtitulos
++    props.push(q);
++  }
++  if (sujetos.length) { // ningun objeto tapa una cara
++    const bajoCara = Math.max(...sujetos.map((u) => u.y + 0.8 * u.s)) + 8, techo = BANDA[0] - 6;
++    for (let i = props.length - 1; i >= 0; i--) {
++      const q = props[i];
++      if (DECORADO.has(q.tipo)) { q.capa = 'atras'; continue; }
++      if (q.tipo === 'mesaReunion' || q.capa === 'atras') continue;
++      const caja = MANO[q.tipo] ? [q.x ?? MANO[q.tipo][0], q.y ?? MANO[q.tipo][1], q.w ?? MANO[q.tipo][2], q.h ?? MANO[q.tipo][3]] : q.tipo === 'maletin' ? [(q.x ?? 270) - (q.s ?? 150) / 2, q.y ?? 560, q.s ?? 150, (q.s ?? 150) * 0.55] : q.tipo === 'pistola' ? [q.x ?? 150, q.y ?? 420, q.s ?? 240, (q.s ?? 240) * 0.62] : null;
++      if (!caja) continue;
++      const [x, y, w, h] = caja;
++      const toca = sujetos.some((u) => x < u.x + 0.62 * u.s && x + w > u.x - 0.62 * u.s && y < u.y + 0.7 * u.s && y + h > u.y - 0.75 * u.s);
++      if (!toca) continue;
++      const k = Math.min(1, (techo - bajoCara) / h);
++      if (k < 0.4) { props.splice(i, 1); avisos.push(`"${q.tipo}" tapaba una cara y no cabe: se omite`); continue; }
++      const nw = w * k, nh = h * k, nx = Math.min(W - nw - 10, Math.max(10, x + (w - nw) / 2)), ny = bajoCara;
++      if (MANO[q.tipo]) Object.assign(q, {x: nx, y: ny, w: nw, h: nh}); else if (q.tipo === 'maletin') Object.assign(q, {x: nx + nw / 2, y: ny, s: nw}); else Object.assign(q, {x: nx, y: ny, s: nw});
++      avisos.push(`"${q.tipo}" se baja y achica para no tapar la cara`);
++    }
++  }
++  const efectos = (Array.isArray(r.efectos) ? r.efectos : []).filter((e) => (PIEZAS[e]?.tipo === 'efecto') || (avisos.push(`efecto "${e}" no existe`), false)).slice(0, 2);
++  const textos = [];
++  for (const x of (Array.isArray(r.textos) ? r.textos : []).slice(0, 3)) {
++    if (typeof x?.s !== 'string' || !x.s.trim()) continue;
++    let y = n_(x.y, 120, 60, 880);
++    if (y > BANDA[0] - 26 && y < BANDA[1] + 26) y = BANDA[0] - 40; // fuera de la banda
++    if (primera && y < 190) y = 200; // el gancho "URBAN FILES" ocupa arriba los primeros 3 s
++    const size = n_(x.size, 30, 18, 52);
++    textos.push({s: String(x.s).toUpperCase().slice(0, 28), y, size, desde: n_(x.desde, 0.3, 0, 3), color: /^#[0-9a-fA-F]{6}$/.test(x.color) ? x.color : '#ffffff'});
++  }
++  return {toma: {fondo, sujetos, props, efectos, textos, camara: Number.isInteger(r.camara) && r.camara >= 0 && r.camara <= 5 ? r.camara : null}, avisos};
++};
++
++export const pintarToma = (g, t, toma, fichas = {}) => {
++  const f = PIEZAS[toma.fondo.tipo] ?? PIEZAS[FONDO_SEGURO];
++  f.f(g, t, toma.fondo);
++  for (const p of toma.props.filter((q) => q.capa === 'atras')) PIEZAS[p.tipo].f(g, t, p);
++  for (const s of toma.sujetos) dibujarSujeto(g, t, s, fichas);
++  for (const p of toma.props.filter((q) => q.capa !== 'atras')) PIEZAS[p.tipo].f(g, t, p);
++  for (const e of toma.efectos) PIEZAS[e].f(g, t, {});
++};
++
++// --- tema completo: spec = {nombre, escenas:[{tomas:[...]}]}  ->  planos/textos/series (la forma de TEMAS14 + el agrupado por escena)
++export const compilarTema = (spec, fichas = {}) => {
++  const avisos = [], planos = [], textos = {}, series = [];
++  let camPrev = -1;
++  (spec.escenas ?? []).forEach((esc, ei) => {
++    let tomas = (Array.isArray(esc?.tomas) ? esc.tomas : []).map((raw, ti) => validarToma(raw, {fichas, primera: ei === 0 && ti < 2}));
++    tomas.forEach((v) => avisos.push(...v.avisos.map((a) => `escena ${ei + 1}: ${a}`)));
++    tomas = tomas.map((v) => v.toma);
++    if (!tomas.length) { avisos.push(`escena ${ei + 1} vacia: se rellena con fondo liso`); tomas = [validarToma({}).toma]; }
++    // minimo 4 tomas por escena (cambio de imagen cada 1,5-2 s): se repiten con otra camara; maximo 8
++    tomas = tomas.slice(0, 8);
++    const refs = [];
++    const emitir = (toma, repetida) => {
++      const idx = planos.length;
++      planos.push((g, t) => pintarToma(g, t, toma, fichas));
++      if (toma.textos.length && !repetida) textos[idx] = toma.textos;
++      let cam = toma.textos.length && !repetida ? 0 : (toma.camara ?? CAMARAS[(camPrev + 1) % CAMARAS.length]);
++      if (cam === camPrev && !(toma.textos.length && !repetida)) cam = CAMARAS[(CAMARAS.indexOf(cam) + 1) % CAMARAS.length];
++      camPrev = cam;
++      refs.push(`${spec.nombre}:${idx}@${cam}`);
++    };
++    for (const tm of tomas) emitir(tm, false);
++    for (let k = 0; refs.length < 4; k++) emitir(tomas[k % tomas.length], true);
++    series.push(refs);
++  });
++  return {nombre: spec.nombre, planos, textos, series, avisos};
++};
++
++// --- texto que se le da al LLM: la lista cerrada de piezas y las reglas, sin nada mas
++export const catalogoParaLLM = (fichas = {}) => {
++  const lista = (tipo) => Object.entries(PIEZAS).filter(([k, v]) => v.tipo === tipo && !SOLO_MANUAL.has(k)).map(([k, v]) => `  - ${k}: ${v.ayuda}`).join('\n');
++  return [
++    'FONDOS (campo "fondo", uno por toma):', lista('fondo'),
++    'PROPS (lista "props": {tipo,x,y,w,h,s,...}; lienzo 540x960; capa:"atras" los pone detras de los personajes):', lista('prop'),
++    'EFECTOS (lista "efectos", maximo 2):', lista('efecto'),
++    'PERSONAJES (campo "sujetos": {ficha,x,y,s,mira,gesto}; solo estas fichas):', Object.entries(fichas).map(([k, v]) => `  - ${k}: ${v.descripcion ?? ''}`).join('\n') || '  (ninguno)',
++    'REGLAS: 4 a 8 tomas por escena; cada toma = un cambio de imagen de 1,5-2 s; un sujeto grande y centrado (s 150-230, y 300-480) o dos sujetos (s 110-150); NADA entre y=735 y y=800 (subtitulos); textos de maximo 3 palabras en MAYUSCULAS en ingles, y 100-200 o 600-700; usa cada ficha solo si la historia la pide.',
++  ].join('\n');
++};
+diff --git a/src/components/fondos/lote14.mjs b/src/components/fondos/lote14.mjs
+index 0e36c00..7f89810 100644
+--- a/src/components/fondos/lote14.mjs
++++ b/src/components/fondos/lote14.mjs
+@@ -916,3 +916,58 @@ export const portadas = {
+   },
+   ozuna: (g, t) => { g.degradado(0, H, R('#02120a', '#062414', '#0c3a1e', '#062414')); rayos(g, 0.4, 270, 400, [120, 255, 150], 12); g.luz(270, 400, 340, [120, 255, 140], 0.25); for (const [x, y] of [[20, 140], [430, 170], [10, 560], [450, 600], [40, 820], [400, 860], [180, 900]]) billete(g, x, y, 0.85); busto(g, t, 270, 430, 215, {...OZUNA, mira: 0}); g.rect(50, 660, 440, 96, [6, 10, 8], 0.92); g.rect(50, 660, 440, 5, [90, 255, 140]); g.rect(50, 751, 440, 5, [90, 255, 140]); contador(g, 9, 270, 708, 10, 50000, 1, [110, 255, 150]); },
+ };
++
++// ======================================================================================================
++// CATALOGO CERRADO para el pintor automatico (escenas14.mjs). Cada pieza: (g, t, p) con p = {x, y, s, w, h, ...}.
++// Un LLM solo puede pedir piezas de esta lista; el validador descarta lo demas. Nada de aqui cambia los videos ya hechos.
++// ======================================================================================================
++export const PIELES14 = {clara: PIEL_T, canela: PIEL_C, morena: PIEL_M, oscura: PIEL_O, bronceada: PIEL_N};
++export const LOOKS14 = {ANUEL, ANUEL21, ARCANGEL, CDOB, OZUNA, FRET, FARRUKO, ALMIGHTY, ROCHY, ROCHY_GORRA, KAROL, ROJA, MIRE, ELLA, NAAY, HUAN, YANKEE, YA, HERMANA, SGT, TRUMP, BENITO, OTRO};
++export const busto14 = busto;
++export const rampa14 = R;
++const n_ = (v, d) => (Number.isFinite(Number(v)) ? Number(v) : d);
++export const PIEZAS14 = {
++  // ---- fondos (ocupan toda la pantalla)
++  paredFicha: {tipo: 'fondo', ayuda: 'pared de estaturas de ficha policial', f: (g, t) => paredFicha(g, t)},
++  celda: {tipo: 'fondo', ayuda: 'celda de carcel oscura con luz por la ventana', f: (g, t) => celda(g, t)},
++  escenario: {tipo: 'fondo', ayuda: 'escenario de concierto con luces', f: (g, t) => escenario(g, t)},
++  discoteca: {tipo: 'fondo', ayuda: 'discoteca con luces moviles', f: (g, t) => discoteca(g, t)},
++  ciudadNoche: {tipo: 'fondo', ayuda: 'ciudad de noche con edificios', f: (g, t) => ciudadNoche(g, t)},
++  residencial: {tipo: 'fondo', ayuda: 'zona residencial de noche', f: (g, t) => residencial(g, t)},
++  barrioNoche: {tipo: 'fondo', ayuda: 'barrio caribeno de noche', f: (g, t) => barrioNoche(g, t)},
++  consulado: {tipo: 'fondo', ayuda: 'fachada de consulado de dia', f: (g, t) => consulado(g, t)},
++  corcho: {tipo: 'fondo', ayuda: 'tablero de corcho de investigacion', f: (g) => corcho(g)},
++  liso: {tipo: 'fondo', ayuda: 'fondo de un solo color con degradado (color opcional)', f: (g, t, p) => { const c = p.color ?? [24, 26, 40]; g.degradado(0, H, [c.map((v) => Math.max(0, v - 14)), c, c.map((v) => Math.min(255, v + 26))]); }},
++  // ---- props (se colocan con x, y, s o w, h)
++  documento: {tipo: 'prop', ayuda: 'hoja/contrato con cabecera azul (x,y esquina, w,h)', f: (g, t, p) => documento(g, n_(p.x, 130), n_(p.y, 300), n_(p.w, 280), n_(p.h, 360))},
++  pasaporte: {tipo: 'prop', ayuda: 'pasaporte azul (x,y,w,h)', f: (g, t, p) => pasaporte(g, t, n_(p.x, 150), n_(p.y, 280), n_(p.w, 240), n_(p.h, 330), null)},
++  tele: {tipo: 'prop', ayuda: 'television con noticiero (x,y,w,h)', f: (g, t, p) => tele(g, t, n_(p.x, 70), n_(p.y, 240), n_(p.w, 400), n_(p.h, 300))},
++  celular: {tipo: 'prop', ayuda: 'telefono celular con pantalla (x,y,w,h)', f: (g, t, p) => celular(g, t, n_(p.x, 170), n_(p.y, 250), n_(p.w, 200), n_(p.h, 360))},
++  selloRojo: {tipo: 'prop', ayuda: 'sello rojo grande que cae (x,y,w,h, desde=segundo)', f: (g, t, p) => selloRojo(g, t, n_(p.x, 90), n_(p.y, 420), n_(p.w, 360), n_(p.h, 110), p.color ?? [210, 30, 40], n_(p.desde, 0.4))},
++  cinta: {tipo: 'prop', ayuda: 'cinta policial cruzada (y)', f: (g, t, p) => cinta(g, t, n_(p.y, 450))},
++  patrulla: {tipo: 'prop', ayuda: 'patrulla con sirena (x,y suelo,s)', f: (g, t, p) => patrulla(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150))},
++  carro: {tipo: 'prop', ayuda: 'carro sedan de noche (x,y suelo,s)', f: (g, t, p) => carro(g, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150))},
++  avion: {tipo: 'prop', ayuda: 'avion de pasajeros (x,y,s)', f: (g, t, p) => avion(g, t, n_(p.x, 270), n_(p.y, 400), n_(p.s, 200))},
++  billetes: {tipo: 'prop', ayuda: 'lluvia de billetes', f: (g, t) => lluviaBilletes(g, t, 14, 0.9)},
++  lapida: {tipo: 'prop', ayuda: 'lapida de cementerio (x,y,w,h)', f: (g, t, p) => lapida(g, t, n_(p.x, 170), n_(p.y, 300), n_(p.w, 200), n_(p.h, 280))},
++  vela: {tipo: 'prop', ayuda: 'vela encendida (x,y base,h)', f: (g, t, p) => vela(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.h, 80))},
++  corazon: {tipo: 'prop', ayuda: 'corazon (x,y,s radio)', f: (g, t, p) => corazon(g, n_(p.x, 270), n_(p.y, 400), n_(p.s, 60), p.color ?? [230, 40, 70])},
++  microfono: {tipo: 'prop', ayuda: 'microfono de estudio (x,y,s)', f: (g, t, p) => microfono(g, t, n_(p.x, 270), n_(p.y, 600), n_(p.s, 120))},
++  candado: {tipo: 'prop', ayuda: 'candado (x,y,s)', f: (g, t, p) => candado(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 160))},
++  boveda: {tipo: 'prop', ayuda: 'boveda de banco (x,y,s radio, abierta true/false)', f: (g, t, p) => boveda(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 150), !!p.abierta)},
++  pistola: {tipo: 'prop', ayuda: 'pistola de evidencia (x,y,s)', f: (g, t, p) => pistola(g, n_(p.x, 150), n_(p.y, 420), n_(p.s, 240))},
++  moto: {tipo: 'prop', ayuda: 'motocicleta (x,y suelo,s)', f: (g, t, p) => motoHD(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150), 1, true)},
++  vinilo: {tipo: 'prop', ayuda: 'disco de vinilo (x,y,s radio)', f: (g, t, p) => vinilo(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 120))},
++  firma: {tipo: 'prop', ayuda: 'firma que se escribe (x,y,w)', f: (g, t, p) => firma(g, t, n_(p.x, 150), n_(p.y, 560), n_(p.w, 240), n_(p.desde, 0))},
++  bandera: {tipo: 'prop', ayuda: 'bandera de EE.UU. ondeando (x,y,w,h)', f: (g, t, p) => banderaUSA(g, t, n_(p.x, 90), n_(p.y, 200), n_(p.w, 360), n_(p.h, 220))},
++  contador: {tipo: 'prop', ayuda: 'contador de dinero que sube (x centro,y,s grosor 3-8, hasta numero)', f: (g, t, p) => contador(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 6), n_(p.hasta, 1000000), 2, p.color ?? [90, 255, 130])},
++  encuesta: {tipo: 'prop', ayuda: 'barras SI/NO (y, si, no en 0-1)', f: (g, t, p) => encuesta(g, t, n_(p.y, 540), n_(p.si, 0.55), n_(p.no, 0.45))},
++  // ---- efectos de pantalla
++  flash: {tipo: 'efecto', ayuda: 'flash de camara', f: (g, t) => flash(g, t)},
++  sirena: {tipo: 'efecto', ayuda: 'luces de sirena roja y azul', f: (g, t) => sirenaCD(g, t)},
++  lluvia: {tipo: 'efecto', ayuda: 'lluvia', f: (g, t) => lluvia2(g, t)},
++  nieve: {tipo: 'efecto', ayuda: 'nieve', f: (g, t) => nieve(g, t)},
++  rayos: {tipo: 'efecto', ayuda: 'rayos de luz girando', f: (g, t, p) => rayos(g, t, n_(p.x, 270), n_(p.y, 400), p.color ?? [255, 70, 70], 10)},
++  glitch: {tipo: 'efecto', ayuda: 'glitch digital', f: (g, t) => glitch(g, t, 1)},
++  confeti: {tipo: 'efecto', ayuda: 'confeti', f: (g, t, p) => confeti(g, t, n_(p.desde, 0), 70)},
++};
+diff --git a/src/components/fondos/paris1925.mjs b/src/components/fondos/paris1925.mjs
+new file mode 100644
+index 0000000..d5e9bc8
+--- /dev/null
++++ b/src/components/fondos/paris1925.mjs
+@@ -0,0 +1,206 @@
++// Piezas de época (Paris, 1925) para el pintor automatico. Pixel art dibujado por codigo en el mismo lienzo 540x960 que lote14.
++// Cada pieza es (g, t, ...) y no depende de lote14: el interprete (escenas14.mjs) las junta con el catalogo de Urban Files.
++import {W, H, hs, cl, mix, R, ruido} from './olmecas.mjs';
++import {poli} from './lote11a.mjs';
++
++const HIERRO = R('#120e0c', '#2a2018', '#4a3828', '#7a5e44', '#b08a64');
++const PIEDRA = R('#2a2622', '#4a443c', '#6e665a', '#948a78', '#bcb09a');
++const MADERA = R('#1a0e06', '#3a2010', '#5a3418', '#7a4a24', '#a06a38');
++const ORO = R('#3a2408', '#7a5214', '#c08a24', '#f0c048', '#fff0a0');
++const CIELO_DUSK = R('#0a0e26', '#1a2250', '#3a3a78', '#7a5a86', '#d28a78', '#f2b27a');
++
++// ---- Torre Eiffel: y = suelo, s = altura en px. Entramado de hierro con cruces, plataformas y baliza.
++export const torreEiffel = (g, t, x, y, s = 700) => {
++  const mitad = (f) => s * (0.02 + 0.27 * (1 - f) ** 2.1);
++  for (let py = 0; py < s; py++) {
++    const f = py / s, hw = mitad(f), yy = Math.round(y - py);
++    if (f > 0.97) { g.rect(x - 1, yy, 2, 1, HIERRO[3]); continue; }
++    const arco = f < 0.14 ? Math.sqrt(Math.max(0, 1 - (f / 0.14) ** 2)) * 0.62 : 0; // la gran abertura de la base
++    for (const k of [-1, 1]) {
++      const exterior = x + k * hw, ancho = Math.max(3, hw * (0.26 + 0.14 * (1 - f)));
++      for (let q = 0; q < ancho; q++) g.set(exterior - k * q, yy, g.tono(HIERRO, 0.62 + (k < 0 ? 0.22 : 0) - q / ancho * 0.3 + (ruido(q, py * 0.5) - 0.5) * 0.2, exterior - k * q, yy));
++      if (f > 0.14 && f < 0.97) { // rieles interiores
++        const xi = x + k * hw * 0.45;
++        g.set(xi, yy, HIERRO[4]); g.set(xi + k, yy, HIERRO[2]);
++      }
++    }
++    if (arco === 0 && f >= 0.14) { // relleno de entramado: cruces en X entre niveles
++      const tramo = Math.max(10, s * 0.032 * (1 - f * 0.5)), v = (py % tramo) / tramo;
++      const a = x - hw * 0.9 + (x + hw * 0.9 - (x - hw * 0.9)) * v, b = x + hw * 0.9 - (hw * 1.8) * v;
++      g.set(a, yy, HIERRO[3]); g.set(b, yy, HIERRO[3]); g.set(a + 1, yy, HIERRO[2]); g.set(b + 1, yy, HIERRO[2]);
++      if (py % Math.round(tramo) === 0) g.rect(x - hw * 0.95, yy, hw * 1.9, 2, HIERRO[3]);
++    } else if (arco > 0) { // el arco: viga curva entre las patas
++      const ya = f / 0.14, borde = hw * (0.95 - Math.sqrt(Math.max(0, 1 - ya * ya)) * 0.62);
++      if (Math.abs(ya - 0.995) < 0.01) g.rect(x - borde, yy, borde * 2, 1, HIERRO[2]);
++    }
++  }
++  for (const [f, ancho, alto] of [[0.14, 1.12, 10], [0.35, 0.86, 8], [0.72, 0.62, 6]]) { // plataformas
++    const hw = mitad(f) * ancho, yy = y - s * f;
++    g.rect(x - hw - 6, yy - alto, hw * 2 + 12, alto, HIERRO[1]);
++    g.rect(x - hw - 6, yy - alto, hw * 2 + 12, 2, [214, 170, 120]);
++    for (let q = -hw; q < hw; q += 6) g.rect(x + q, yy - alto + 3, 2, alto - 4, HIERRO[3]);
++    for (let q = -hw; q < hw; q += 14) g.luz(x + q, yy - alto * 0.5, 9, [255, 214, 120], 0.35); // luces de la plataforma
++  }
++  const on = Math.sin(t * 3) > 0.2; // baliza de la punta
++  g.rect(x - 1, y - s - 26, 2, 26, HIERRO[3]);
++  g.luz(x, y - s - 28, on ? 54 : 30, [255, 80, 70], on ? 0.8 : 0.4);
++};
++
++// ---- calle de Paris de noche (edificios de mansarda, farolas de gas, adoquines). Con torre lejana opcional.
++export const parisNoche = (g, t, {torre = true} = {}) => {
++  g.degradado(0, 560, CIELO_DUSK);
++  for (let i = 0; i < 40; i++) g.set(hs(i, 1) * W, hs(i, 2) * 220, [255, 250, 220], 0.5 + Math.sin(t * 2 + i) * 0.3);
++  if (torre) torreEiffel(g, t, 400, 560, 470);
++  g.rect(0, 560, W, 400, [26, 24, 28]);
++  // fachadas haussmannianas: bloque de piedra, ventanas con balcon y tejado de mansarda de pizarra
++  const edificios = [[-10, 150, 330], [140, 130, 390], [270, 120, 310], [390, 170, 360]];
++  edificios.forEach(([bx, bw, bh], i) => {
++    const top = 560 - bh;
++    for (let yy = top; yy < 560; yy++) for (let xx = bx; xx < bx + bw; xx++) g.set(xx, yy, g.tono(PIEDRA, 0.18 + (xx - bx) / bw * 0.22 - (yy - top) / bh * 0.1, xx, yy));
++    poli(g, [[bx - 6, top], [bx + 18, top - 46], [bx + bw - 18, top - 46], [bx + bw + 6, top]], (px, py) => g.tono(R('#080a10', '#141a26', '#222c3e', '#34425a'), 0.3 + (py - top + 46) / 46 * 0.5, px, py));
++    for (let wy = top + 24; wy < 520; wy += 56) for (let wx = bx + 16; wx < bx + bw - 24; wx += 36) {
++      const enc = hs(i * 100 + wy + wx, 7) > 0.45;
++      g.rect(wx, wy, 18, 34, enc ? [255, 206, 110] : [18, 22, 36]);
++      if (enc) g.luz(wx + 9, wy + 17, 34, [255, 190, 90], 0.25);
++      g.rect(wx - 3, wy + 34, 24, 4, PIEDRA[4]); g.rect(wx - 2, wy, 1, 34, PIEDRA[1]);
++    }
++  });
++  // adoquines con perspectiva
++  for (let y = 560; y < H; y += 4) { const f = (y - 560) / 400; for (let x = 0; x < W; x += 5 + f * 14) { const c = hs(x * 3 + y, 9); g.rect(x, y, 3 + f * 12, 2 + f * 2, c > 0.5 ? [52, 50, 56] : [40, 38, 44]); } }
++  // farolas de gas con halo que parpadea
++  for (const lx of [60, 300, 500]) {
++    g.rect(lx - 3, 400, 6, 200, [10, 10, 14]); g.rect(lx - 12, 398, 24, 8, [10, 10, 14]);
++    g.rect(lx - 9, 360, 18, 38, [255, 222, 150]); g.rect(lx - 12, 354, 24, 6, [10, 10, 14]);
++    g.luz(lx, 380, 150 + Math.sin(t * 6 + lx) * 8, [255, 200, 110], 0.6);
++  }
++};
++
++// ---- salon de hotel de lujo: paneles, columnas, cortinas, candelabro, alfombra roja
++export const hotelLujo = (g, t) => {
++  g.degradado(0, H, R('#1c0e08', '#3a1e10', '#5a3018', '#3a1e10'));
++  for (let y = 0; y < 640; y += 2) for (let x = 0; x < W; x += 2) if (ruido(x / 14, y / 6) > 0.7) g.rect(x, y, 2, 2, [90, 56, 30], 0.3);
++  for (let x = 30; x < W; x += 170) { // paneles dorados de la pared
++    g.rect(x, 130, 120, 420, ORO[1]); g.rect(x + 6, 136, 108, 408, [74, 30, 28]); g.rect(x + 6, 136, 108, 3, ORO[3]);
++  }
++  for (const cx of [70, 470]) { // columnas
++    for (let y = 100; y < 660; y++) for (let x = cx - 26; x < cx + 26; x++) g.set(x, y, g.tono(PIEDRA, 0.55 + (x - cx) / 52 * 0.9 * -1 + (y % 3 === 0 ? 0.04 : 0), x, y));
++    g.rect(cx - 34, 92, 68, 18, ORO[3]); g.rect(cx - 34, 650, 68, 20, ORO[2]);
++  }
++  for (const k of [-1, 1]) { // cortinas
++    const x0 = k < 0 ? 98 : 372;
++    for (let y = 70; y < 600; y++) for (let x = x0; x < x0 + 70; x++) g.set(x, y, g.tono(R('#2a0408', '#5a0a14', '#8a1420', '#b02430'), 0.5 + Math.sin((x - x0) * 0.5 + (k < 0 ? 0 : 2)) * 0.4, x, y));
++  }
++  g.rect(60, 54, W - 120, 14, ORO[3]);
++  // candelabro
++  const cx = 270, cy = 120, vib = Math.sin(t * 2) * 1.5;
++  g.rect(cx - 1, 0, 2, cy - 30, ORO[2]);
++  for (let k = -3; k <= 3; k++) { const px = cx + k * 26 + vib, py = cy + Math.abs(k) * 7; g.linea(cx, cy - 30, px, py, ORO[3], 1); g.rect(px - 3, py, 6, 20, [250, 244, 226]); g.luz(px, py - 4, 36, [255, 214, 130], 0.65 + Math.sin(t * 9 + k) * 0.08); }
++  g.luz(cx, cy + 20, 260, [255, 210, 120], 0.35);
++  // alfombra
++  poli(g, [[130, H], [410, H], [350, 700], [190, 700]], (px, py) => g.tono(R('#2a0408', '#5a0a14', '#8a1420', '#b02430'), 0.4 + (py - 700) / 260 * 0.4, px, py));
++  g.rect(190, 700, 160, 3, ORO[3]);
++};
++
++// ---- mesa de reunion (vista frontal): mantel, papeles, copas, cenicero con humo. y = borde superior de la mesa
++export const mesaReunion = (g, t, y = 640, ancho = 520) => {
++  const x0 = (W - ancho) / 2;
++  for (let yy = y; yy < y + 150; yy++) for (let xx = x0; xx < x0 + ancho; xx++) g.set(xx, yy, g.tono(MADERA, 0.65 - (yy - y) / 150 * 0.5 + (ruido(xx / 40, yy / 3) - 0.5) * 0.2, xx, yy));
++  g.rect(x0, y, ancho, 5, MADERA[4]); g.rect(x0, y + 5, ancho, 2, MADERA[0]);
++  for (const [px, ang] of [[-150, -0.1], [-60, 0.07], [120, -0.05]]) { // hojas sueltas
++    const cx = W / 2 + px, cy = y - 3;
++    poli(g, [[cx - 34, cy], [cx + 34 + ang * 40, cy], [cx + 28, cy - 14], [cx - 28 + ang * 40, cy - 14]], [238, 232, 214]);
++    for (let l = 0; l < 3; l++) g.rect(cx - 22, cy - 11 + l * 3, 36, 1, [120, 112, 100]);
++  }
++  for (const cx of [W / 2 - 20, W / 2 + 175]) { // copas
++    g.rect(cx - 1, y - 24, 2, 22, [220, 230, 240]); g.rect(cx - 7, y - 3, 14, 3, [220, 230, 240]);
++    poli(g, [[cx - 9, y - 46], [cx + 9, y - 46], [cx + 3, y - 24], [cx - 3, y - 24]], [200, 220, 240]); g.rect(cx - 6, y - 38, 12, 6, [150, 40, 54]);
++  }
++  const hx = W / 2 + 85; // cenicero y humo
++  g.disco(hx, y - 3, 17, 5, [60, 60, 64]); g.disco(hx, y - 4, 13, 3, [26, 26, 30]);
++  for (let k = 0; k < 18; k++) { const q = (t * 0.5 + k / 18) % 1; g.disco(hx + Math.sin(q * 8 + k) * 8 + q * 14, y - 8 - q * 110, 3 + q * 9, 3 + q * 9, [200, 200, 205], (1 - q) * 0.22); }
++};
++
++// ---- maletin de dinero (cerrado o abierto con fajos)
++export const maletin = (g, t, x, y, s = 120, abierto = true) => {
++  const A = R('#0e0804', '#2a1a0c', '#46301a', '#6a4a28', '#92683a');
++  poli(g, [[x - s / 2, y], [x + s / 2, y], [x + s / 2 - 4, y + s * 0.5], [x - s / 2 + 4, y + s * 0.5]], (px, py) => g.tono(A, 0.7 - (py - y) / (s * 0.5) * 0.5, px, py));
++  g.rect(x - s / 2, y, s, 3, A[4]);
++  if (abierto) {
++    poli(g, [[x - s / 2, y], [x - s / 2 + 6, y - s * 0.46], [x + s / 2 - 6, y - s * 0.46], [x + s / 2, y]], (px, py) => g.tono(A, 0.35 + (y - py) / (s * 0.5) * 0.3, px, py));
++    for (let k = 0; k < 4; k++) for (let j = 0; j < 3; j++) { const bx = x - s * 0.42 + k * s * 0.21, by = y - 14 - j * 3; g.rect(bx, by, s * 0.19, 14, [70, 120, 74]); g.rect(bx, by, s * 0.19, 2, [150, 196, 140]); g.rect(bx + s * 0.07, by, 4, 14, [230, 220, 190]); }
++    g.luz(x, y - 12, s * 0.7, [190, 255, 190], 0.2);
++  } else { g.rect(x - 10, y - 8, 20, 8, A[4]); g.rect(x - 4, y - 14, 8, 8, A[3]); }
++  g.rect(x - 7, y + s * 0.2, 14, 8, ORO[3]); g.rect(x - 3, y + s * 0.2 + 2, 6, 4, ORO[1]);
++};
++
++// ---- tren de noche (vapor), pasando de derecha a izquierda; y = linea de los rieles
++export const trenNoche = (g, t, y = 700, s = 1) => {
++  g.rect(0, y, W, 30, [22, 20, 24]); g.rect(0, y, W, 3, [120, 120, 130]);
++  for (let x = -((t * 260) % 40); x < W; x += 40) g.rect(x, y + 8, 22, 6, MADERA[1]);
++  const x0 = W - ((t * 140) % (W + 760)) + 180; // locomotora llega por la derecha
++  const L = (px) => x0 + px * s;
++  // locomotora
++  for (let yy = y - 120 * s; yy < y; yy++) for (let xx = L(-220); xx < L(0); xx++) g.set(xx, yy, g.tono(R('#050608', '#0e1014', '#1c2026', '#2e343c'), 0.7 - (yy - (y - 120 * s)) / (120 * s) * 0.7, xx, yy));
++  g.rect(L(-60), y - 170 * s, 36 * s, 56 * s, [10, 12, 14]); g.rect(L(-210), y - 150 * s, 40 * s, 40 * s, [10, 12, 14]); // chimenea y cabina
++  g.rect(L(-200), y - 138 * s, 20 * s, 16 * s, [255, 206, 110]); g.luz(L(-190), y - 130 * s, 50, [255, 200, 100], 0.4);
++  g.disco(L(-4), y - 70 * s, 12 * s, 12 * s, [255, 244, 200]); g.luz(L(10), y - 70 * s, 200 * s, [255, 240, 190], 0.45); // faro
++  for (const px of [-175, -120, -65]) { g.disco(L(px), y - 26 * s, 26 * s, 26 * s, [16, 16, 18]); g.disco(L(px), y - 26 * s, 12 * s, 12 * s, [90, 90, 100]); g.linea(L(px), y - 26 * s, L(px + 14 * Math.cos(t * 6)), y - 26 * s + 14 * Math.sin(t * 6), [150, 150, 160], 2); }
++  for (let k = 0; k < 14; k++) { const q = (t * 0.7 + k / 14) % 1; g.disco(L(-50) + q * 160 * s, y - 180 * s - q * 130, 8 + q * 30, 8 + q * 22, [220, 220, 228], (1 - q) * 0.45); } // vapor
++  // vagones con ventanas iluminadas
++  for (let v = 0; v < 3; v++) {
++    const vx = L(-230 - v * 330);
++    for (let yy = y - 100 * s; yy < y - 10 * s; yy++) for (let xx = vx - 310 * s; xx < vx - 10 * s; xx++) g.set(xx, yy, g.tono(R('#0a0c10', '#1a2030', '#2a3248', '#3e4a66'), 0.75 - (yy - (y - 100 * s)) / (90 * s) * 0.6, xx, yy));
++    for (let w = 0; w < 6; w++) { g.rect(vx - 290 * s + w * 46 * s, y - 80 * s, 30 * s, 30 * s, [255, 210, 120]); g.luz(vx - 275 * s + w * 46 * s, y - 65 * s, 40, [255, 200, 100], 0.25); }
++  }
++};
++
++// ---- periodico de epoca (titular grande, columnas, foto). titular: 0..3 cambia el diseno del titular
++export const periodico = (g, t, x, y, w = 340, h = 440, giro = -0.04) => {
++  const dx = (yy) => (yy - y) * giro;
++  g.rect(x + 10, y + 12, w, h, [0, 0, 0], 0.4);
++  for (let yy = 0; yy < h; yy++) g.rect(x + dx(y + yy), y + yy, w, 1, [232 - yy * 0.03, 224 - yy * 0.03, 198 - yy * 0.04]);
++  g.rect(x + 12 + dx(y + 20), y + 14, w - 24, 8, [20, 18, 16]); // cabecera
++  g.rect(x + 12 + dx(y + 30), y + 30, w - 24, 2, [20, 18, 16]);
++  for (let k = 0; k < 3; k++) g.rect(x + 12 + k * 18 + dx(y + 44), y + 40, 14 + (k === 1 ? 70 : 20 + k * 22), 30, [20, 18, 16]); // titular en bloques
++  g.rect(x + 12 + dx(y + 100), y + 84, w * 0.45, h * 0.28, [96, 90, 80]); // foto granulada
++  for (let k = 0; k < 120; k++) g.set(x + 12 + hs(k, 3) * w * 0.45 + dx(y + 100), y + 84 + hs(k, 4) * h * 0.28, [150, 144, 130]);
++  for (let c = 0; c < 2; c++) for (let l = 0; l < 22; l++) { const yy = y + 84 + l * 7 + (c === 0 ? 0 : 0); if (c === 0 && l > 17) continue; g.rect(x + (c === 0 ? 12 + w * 0.5 : 12) + dx(yy), yy + (c === 0 ? 0 : h * 0.3 + 6), w * 0.38 - (hs(l, c + 5) * 20), 2, [60, 56, 50]); }
++};
++
++// ---- adornos de hombre de 1925: sombrero de fieltro y bigote. Se dibujan encima del busto con su misma geometria.
++export const sombreroEpoca = (g, cx, cy, s, {ancho = 1, alto = 1, color = R('#0a0a0c', '#1a1a1e', '#2c2c32', '#44444c', '#62626c')} = {}) => {
++  const rx = s * 0.5 * ancho, ry = s * 0.64 * alto, yb = cy - ry * 0.46, hc = s * 0.46, wc = rx * 0.86;
++  for (let y = Math.floor(yb - hc); y < yb; y++) for (let x = Math.floor(cx - wc); x <= cx + wc; x++) { // copa alta, ligeramente afilada, con hendidura central
++    const v = (yb - y) / hc, u = (x - cx) / (wc * (1 - v * 0.1));
++    if (Math.abs(u) > 1) continue;
++    if (v > 0.9 && Math.abs(u) > 0.85) continue; // esquinas redondeadas
++    const pellizco = v > 0.7 && Math.abs(u) < 0.16 ? 0.28 : 0; // hendidura de arriba
++    g.set(x, y, g.tono(color, cl(0.66 - u * 0.4 - pellizco + (1 - v) * 0.08), x, y));
++  }
++  g.rect(cx - wc, yb - s * 0.1, wc * 2, s * 0.1, [8, 8, 10]); // cinta
++  g.rect(cx - wc, yb - s * 0.1, wc * 2, 2, [96, 96, 106]);
++  for (let y = Math.floor(yb - 3); y < yb + s * 0.06; y++) for (let x = Math.floor(cx - rx * 1.45); x <= cx + rx * 1.45; x++) { // ala con la punta delantera caida
++    const u = (x - cx) / (rx * 1.45), v = (y - yb - s * 0.015) / (s * 0.055);
++    if (u * u + v * v > 1) continue;
++    g.set(x, y, g.tono(color, cl(0.55 - u * 0.25 - v * 0.25), x, y));
++  }
++  g.rect(cx - rx * 1.02, yb + s * 0.04, rx * 2.04, 2, [0, 0, 0], 0.55);
++};
++export const bigoteEpoca = (g, cx, cy, s, {alto = 1, color = [30, 20, 12]} = {}) => {
++  const ry = s * 0.64 * alto, y = cy + ry * 0.22;
++  for (const k of [-1, 1]) for (let i = 0; i < s * 0.2; i++) { const u = i / (s * 0.2); g.rect(cx + k * (1 + i), y + u * u * s * 0.045 - (1 - u) * 1, 1, Math.max(1, 5 - u * 4), color); }
++};
++
++// ---- guardia de espacio: lluvia suave opcional para dar atmosfera
++export const lluviaFina = (g, t, n = 90) => { for (let k = 0; k < n; k++) { const x = (hs(k, 41) * W + t * 30) % W, y = (hs(k, 42) * H + t * 560) % H; g.linea(x, y, x - 3, y + 12, [190, 200, 230], 1, 0.35); } };
++
++export const PIEZAS_PARIS = {
++  parisNoche: {tipo: 'fondo', ayuda: 'calle de Paris de noche con edificios de mansarda, farolas y la torre Eiffel lejana'},
++  hotelLujo: {tipo: 'fondo', ayuda: 'salon de hotel de lujo de 1925: candelabro, columnas, cortinas rojas, alfombra'},
++  torreEiffel: {tipo: 'prop', ayuda: 'torre Eiffel de hierro (x centro, y suelo, s altura en px)'},
++  mesaReunion: {tipo: 'prop', ayuda: 'mesa de reunion con papeles, copas y humo (y = borde superior de la mesa)'},
++  maletin: {tipo: 'prop', ayuda: 'maletin de cuero con fajos de billetes (abierto true/false)'},
++  trenNoche: {tipo: 'prop', ayuda: 'tren de vapor nocturno pasando (y = linea de rieles)'},
++  periodico: {tipo: 'prop', ayuda: 'periodico de epoca con titular y foto'},
++  lluviaFina: {tipo: 'efecto', ayuda: 'lluvia fina de atmosfera'},
++};
+diff --git a/src/components/fondos/temas-auto.mjs b/src/components/fondos/temas-auto.mjs
+new file mode 100644
+index 0000000..b0051ff
+--- /dev/null
++++ b/src/components/fondos/temas-auto.mjs
+@@ -0,0 +1,9 @@
++// Temas del pintor automatico: se leen de mexico/auto/temas.json (indice generado por scripts/auto-indice.mjs) y personajes/index.json.
++import specs from '../../../mexico/auto/temas.json';
++import fichas from '../../../personajes/index.json';
++import {compilarTema} from './escenas14.mjs';
++
++export const TEMAS_AUTO = Object.fromEntries(Object.values(specs).map((spec) => {
++  const c = compilarTema(spec, fichas);
++  return [c.nombre.replace(/^uf/, ''), {planos: c.planos, textos: c.textos}];
++}));
+-- 
+2.43.0
+
