@@ -12,6 +12,8 @@ import {compilarTema, catalogoParaLLM, validarToma, PIEZAS, esParis, sanear} fro
 export const cargarFichas = (dir = 'personajes', contexto = 'paris') => {
   const f = {};
   for (const n of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`${dir}/${n}`, 'utf8')); if (j.aprobado && ((contexto === 'paris') === (j.epoca !== 'generico'))) f[j.slug] = j; }
+  // canal de artistas (Urban Files): ademas de los oficios, los artistas dibujados por agentes/artista-pixel.mjs
+  if (contexto === 'artistas' && fs.existsSync('personajes-artistas')) for (const n of fs.readdirSync('personajes-artistas').filter((x) => x.endsWith('.json'))) { const j = JSON.parse(fs.readFileSync(`personajes-artistas/${n}`, 'utf8')); if (j.aprobado && j.slug) f[j.slug] = j; }
   return f;
 };
 
