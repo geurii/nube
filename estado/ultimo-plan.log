@@ -1,31 +1,29 @@
-publicar=0
+publicar=1
 Respuesta tomada de la caché (cero gasto de cuota).
   fuentes: wikipedia + sin otras páginas
 Probando tema: Ferdinand Waldo Demara
 Respuesta tomada de la caché (cero gasto de cuota).
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
-SambaNova: bloqueado 6 horas por HTTP 402.
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
   descartado: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
   fuentes: wikipedia + sin otras páginas
 Probando tema: Gregor MacGregor
 Respuesta tomada de la caché (cero gasto de cuota).
 Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
   descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): MacGregor
   fuentes: wikipedia + sin otras páginas
 Probando tema: D. B. Cooper
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
   descartado: el guion no pasó las reglas ni la verificación: la revelación empieza al 62 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)
   fuentes: wikipedia + sin otras páginas
 Probando tema: Emu War
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
   descartado: el guion no pasó las reglas ni la verificación: total de palabras 79 (debe estar entre 125 y 148, para que la voz dure menos de 60 s)
 No se pudo sembrar ningún tema esta vez.
 [ntfy] Aviso aceptado por ntfy (intento 1).
