@@ -42,9 +42,9 @@ footer{margin-top:22px;text-align:center;color:var(--m);font-size:12px}a{color:v
  </div>
 </section>
 <section class="g2">
- <div class="card"><h2>Cuentas</h2><div id="cuentas"></div></div>
  <div class="card"><h2>Hablar con Jules</h2><textarea id="q" rows="3" placeholder="Pregunta sobre la fábrica…"></textarea><button onclick="preguntar()">Preguntar</button><div id="jules" class="sub" style="margin-top:8px"></div></div>
 </section>
+<section style="margin-top:22px"><h2 style="font-size:19px;margin:0 0 4px">Mis cuentas</h2><div class="sub" style="margin-bottom:10px">Cada cuenta tiene su propio apartado: idioma, nicho, formatos y encendido. Pulsa «Guardar cambios» y luego <b>Submit new issue</b> en GitHub.</div><div id="cuentas" class="g2" style="margin-top:0"></div><div class="card" id="nueva" style="margin-top:14px"></div></section>
 <section class="card" style="margin-top:14px"><h2>IA gratuita · uso de hoy</h2><div id="cuotas" class="sub">…</div></section>
 <footer>Datos reales leídos del repositorio y de YouTube · sin claves en esta página</footer>
 </main>
@@ -61,6 +61,45 @@ const issue=(t,b)=>window.open('https://github.com/'+REPO+'/issues/new?title='+e
 const cmd=(o,t)=>issue('Jules: '+t,'JULES-CMD '+JSON.stringify(o));
 function enviarHorario(){const h=$('horas').value.split(',').map(x=>parseInt(x.trim(),10)).filter(x=>x>=0&&x<24).map(utc);if(!h.length)return alert('Escribe al menos una hora, por ejemplo 10, 18');cmd({accion:'horario',horasUTC:h,maxPorDia:parseInt($('max').value,10)||1},'Cambiar horario')}
 function preguntar(){const t=$('q').value.trim();if(t)issue('Pregunta para Jules',t)}
+const IDI={es:'Español',en:'English',pt:'Português',fr:'Français',de:'Deutsch',it:'Italiano'};
+const RED={youtube:'YouTube',instagram:'Instagram',facebook:'Facebook',tiktok:'TikTok'};
+const ICO={youtube:'▶',instagram:'◎',facebook:'f',tiktok:'♪'};
+const COMO={
+ youtube:'Se conecta UNA sola vez: autoriza el canal con Google y guarda el permiso como secreto del repositorio (YT_REFRESH_TOKEN con el nombre del canal). Después publica solo.',
+ instagram:'Conecta la cuenta en Windsor (tu cuenta de Windsor) y pon su identificador en agentes/canales-propios.json. Después publica solo.',
+ facebook:'Conecta la página en Windsor y pon su identificador en agentes/canales-propios.json. Después publica solo.',
+ tiktok:'Conecta TikTok en Buffer; la fábrica ya usa tu clave de Buffer. Después publica solo.'};
+const OK_LARGO={youtube:true,tiktok:true,instagram:false,facebook:false};
+function pintarCuentas(c,ind){
+ const lista=(c&&c.cuentas)||[];const pos=(c&&c.idiomasPosibles)||['es','en'];const prod=(c&&c.produccionIdiomas)||['es'];
+ const vids=(ind||[]).slice().sort((a,b)=>String(b.actualizado||'').localeCompare(String(a.actualizado||''))).filter(v=>v.estado==='publicado'||v.estado==='revisado').slice(0,3);
+ $('cuentas').innerHTML=lista.map(x=>{
+  const id=esc(x.id),f=x.formatos||{},con=x.estado==='conectada';
+  const idiomaOk=prod.includes(x.idioma);
+  const videos=x.canal==='lqns'&&vids.length?vids.map(v=>'<div class="sub">• '+esc(v.titulo||v.slug)+' · '+esc((E[v.estado]||[v.estado])[0])+'</div>').join(''):'<div class="sub">Sin videos todavía.</div>';
+  return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><div><b>'+esc(ICO[x.red]||'')+' '+esc(x.nombre)+'</b><div class="sub">'+esc(RED[x.red]||x.red)+' · canal '+esc(x.canal)+'</div></div>'
+  +'<span class="tag" style="background:'+(con?'#12a150':'#e8890c')+'">'+(con?'Conectada':'Sin conectar')+'</span></div>'
+  +(con?'':'<div class="ban e" style="margin:10px 0 0">'+esc(x.estado)+'</div>')
+  +'<label>Idioma de esta cuenta</label><select id="i-'+id+'" style="font:inherit;padding:9px;border:1px solid var(--l);border-radius:10px;width:100%">'+pos.map(i=>'<option value="'+i+'"'+(i===x.idioma?' selected':'')+'>'+(IDI[i]||i)+'</option>').join('')+'</select>'
+  +(idiomaOk?'':'<div class="sub" style="color:var(--w);margin-top:4px">Aún no sé producir videos en este idioma: se guarda tu elección y se activará cuando esté lista la producción en ese idioma.</div>')
+  +'<label>Nicho (de qué trata esta cuenta; vacío = temas por defecto)</label><textarea id="n-'+id+'" rows="2" maxlength="200" placeholder="Ejemplo: misterios históricos del mar">'+esc(x.nicho||'')+'</textarea>'
+  +'<div style="margin-top:8px"><label style="display:inline;margin-right:14px"><input type="checkbox" id="s-'+id+'" style="width:auto"'+(f.shorts!==false?' checked':'')+'> Shorts (cada 6 h)</label>'
+  +(OK_LARGO[x.red]?'<label style="display:inline"><input type="checkbox" id="l-'+id+'" style="width:auto"'+(f.largo!==false?' checked':'')+'> Largo diario</label>':'<span class="sub">Largo: esta red solo recibe Shorts</span>')+'</div>'
+  +'<div style="margin-top:8px"><button onclick="guardarCuenta(&quot;'+id+'&quot;)">Guardar cambios</button><button class="s" onclick="alternarCuenta(&quot;'+id+'&quot;,'+(!x.activa)+')">'+(x.activa?'Apagar cuenta':'Activar cuenta')+'</button>'+(con?'':'<button class="s" onclick="quitarCuenta(&quot;'+id+'&quot;)">Quitar</button>')+'</div>'
+  +'<div class="sub" style="margin-top:6px">Estado: <b>'+(x.activa?'recibe videos':'apagada')+'</b></div>'
+  +'<details style="margin-top:8px"><summary class="sub" style="cursor:pointer">Cómo conectar</summary><div class="sub" style="margin-top:4px">'+esc(COMO[x.red]||'')+'</div></details>'
+  +'<details style="margin-top:6px"><summary class="sub" style="cursor:pointer">Últimos videos del canal</summary><div style="margin-top:4px">'+videos+'</div></details></div>';
+ }).join('')||'<div class="card"><span class="sub">Sin cuentas configuradas.</span></div>';
+ $('nueva').innerHTML='<h2>Añadir una cuenta nueva</h2><div class="f2"><div><label>Nombre</label><input id="nn" placeholder="Ejemplo: Misterios Brasil"></div>'
+  +'<div><label>Red</label><select id="nr" style="font:inherit;padding:9px;border:1px solid var(--l);border-radius:10px;width:100%">'+Object.keys(RED).map(r=>'<option value="'+r+'">'+RED[r]+'</option>').join('')+'</select></div>'
+  +'<div><label>Idioma</label><select id="ni" style="font:inherit;padding:9px;border:1px solid var(--l);border-radius:10px;width:100%">'+pos.map(i=>'<option value="'+i+'">'+(IDI[i]||i)+'</option>').join('')+'</select></div></div>'
+  +'<label>Nicho</label><input id="nt" maxlength="200" placeholder="De qué tratará esta cuenta">'
+  +'<button onclick="nuevaCuenta()">Añadir cuenta</button><p class="sub">La cuenta nueva queda apagada hasta que la conectes (mira «Cómo conectar» en su apartado) y la actives.</p>';
+}
+function guardarCuenta(id){const o={accion:'cuenta',id:id,idioma:$('i-'+id).value,nicho:$('n-'+id).value.trim(),formatos:{shorts:$('s-'+id).checked,largo:$('l-'+id)?$('l-'+id).checked:false}};cmd(o,'ajustes de la cuenta '+id)}
+function alternarCuenta(id,activa){cmd({accion:'cuenta',id:id,activa:activa},(activa?'activar ':'apagar ')+id)}
+function quitarCuenta(id){if(confirm('¿Quitar esta cuenta de la lista?'))cmd({accion:'cuenta-quitar',id:id},'quitar '+id)}
+function nuevaCuenta(){const n=$('nn').value.trim();if(!n)return alert('Escribe el nombre de la cuenta');cmd({accion:'cuenta-nueva',nombre:n,red:$('nr').value,idioma:$('ni').value,nicho:$('nt').value.trim()},'Añadir la cuenta '+n)}
 const E={pendiente:['En espera','#667089'],dibujando:['Produciendo','#e8890c'],revisado:['Listo para aprobar','#12a150'],publicado:['Publicado','#2f5bea'],fallido:['Falló · se saltó','#d92d3a'],reemplazado:['Descartado','#9aa3b8']};
 const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div class="ruta"><div class="f"><span>${n}</span><b>${num(a)} / ${num(t)}${u||''}</b></div><div class="bar"><i style="width:${p.toFixed(1)}%"></i></div><div class="sub">${p.toFixed(1)} %</div></div>`};
 (async()=>{
@@ -75,8 +114,7 @@ const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div clas
   const pv=me.porVideo||[];if(pv.length){const mx=Math.max.apply(null,pv.map(x=>x.vistas||0))||1;$('cc').innerHTML=pv.map(x=>`<i title="${num(x.vistas)} vistas" style="height:${Math.max(4,(x.vistas||0)/mx*100)}%"></i>`).join('');$('ccn').textContent='Tus '+pv.length+' videos con más vistas; el más visto tiene '+num(mx)+'.'}
   if(me.error)$('ban').innerHTML='<div class="ban e">YouTube no entregó datos nuevos la última vez ('+esc(me.error)+'). Se muestra el último dato bueno del '+fecha(me.datoDe)+'.</div>';
  }else{$('ban').innerHTML='<div class="ban i">Todavía no hay cifras reales del canal. Se leen solas de YouTube cada 6 horas'+(me&&me.error?' · '+esc(me.error):'')+'.</div>'}}catch(e){}
- try{const IDI={es:'Español',en:'English',pt:'Português',fr:'Français',de:'Deutsch',it:'Italiano'};const pos=(c&&c.idiomasPosibles)||['es','en'];
-  $('cuentas').innerHTML=((c&&c.cuentas)||[]).map(x=>`<div class="v"><div><b>${esc(x.nombre)}</b><span class="sub">${esc(x.estado)} · ${x.activa?'activa':'apagada'}</span></div><div><select aria-label="Idioma de ${esc(x.nombre)}" onchange="cmd({accion:'cuenta',id:'${esc(x.id)}',idioma:this.value},'idioma de ${esc(x.nombre)}')">${pos.map(i=>`<option value="${i}"${i===x.idioma?' selected':''}>${IDI[i]||i}</option>`).join('')}</select> <button onclick="cmd({accion:'cuenta',id:'${esc(x.id)}',activa:${!x.activa}},'${x.activa?'apagar':'activar'} ${esc(x.nombre)}')">${x.activa?'Apagar':'Activar'}</button></div></div>`).join('')||'<span class="sub">Sin cuentas configuradas.</span>'}catch(e){}
+ try{pintarCuentas(c,ind)}catch(e){}
  try{const vs=(ind||[]).slice().sort((a,b)=>String(b.actualizado||'').localeCompare(String(a.actualizado||'')));
   $('videos').innerHTML=vs.length?vs.map(v=>{const e=E[v.estado]||[v.estado,'#667089'];const l=(v.estado==='revisado'||v.estado==='publicado')?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${esc(v.slug)}/${esc(v.slug)}.mp4" target="_blank" rel="noopener">ver</a>`:'';return `<div class="v"><div><b>${esc(v.titulo||v.slug)}</b><span class="sub">${esc(v.motivo?v.motivo+' · ':'')}${fecha(v.actualizado)}</span></div><div style="flex:0 0 auto"><span class="tag" style="background:${e[1]}">${e[0]}</span>${l}</div></div>`}).join(''):'<span class="sub">Todavía no hay videos en la cola.</span>'}catch(e){$('videos').textContent='No pude leer la lista ahora. Recarga en un minuto.'}
  try{const u=(cu&&cu.usadas)||{};$('cuotas').textContent=(Object.keys(u).map(n=>n+': '+u[n]).join(' · ')||'Aún sin uso hoy.')+(cu&&cu.agotados&&Object.keys(cu.agotados).length?' · Descansando hasta mañana: '+Object.keys(cu.agotados).join(', '):'')}catch(e){}
