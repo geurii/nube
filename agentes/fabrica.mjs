@@ -87,7 +87,7 @@ if (cmd === 'plan') {
   else {
     let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);
     if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; }
-    if (!pendiente) { avisarTelefono('alerta', 'Fábrica sin tema', 'No se pudo escribir un guion verificado hoy (cuotas de IA o Wikipedia). Reintenta a la próxima hora configurada.'); salida('temas', '[]'); salida('motivo', 'sin tema'); }
+    if (!pendiente) { if (Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000) avisarTelefono('alerta', 'Fábrica sin tema', 'No se pudo escribir un guion verificado hoy (cuotas de IA o Wikipedia). Reintenta a la próxima hora configurada.'); salida('temas', '[]'); salida('motivo', 'sin tema'); }
     else { pendiente.slotDia = hoy; pendiente.slotAt = ahora(); guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
   }
 } else if (cmd === 'revisar') {

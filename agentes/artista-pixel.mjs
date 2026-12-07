@@ -7,6 +7,7 @@
 //   5. Control de calidad: rasgos validos, el dibujo se pinta sin error y el color de piel dibujado coincide con el medido. Deja un PNG de vista previa.
 // Salida: personajes-artistas/<slug>.json (ficha), estado/artistas/<slug>.json (rasgos y fuentes) y estado/artistas/<slug>.png (vista previa).
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
@@ -32,6 +33,7 @@ export const VOCAB = {
   cara: ['ancha', 'normal', 'alargada'],
   mandibula: ['fuerte', 'normal', 'suave'],
   genero: ['hombre', 'mujer'],
+  nariz: ['fina', 'normal', 'ancha'], cejas: ['finas', 'normales', 'gruesas'], ojos: ['pequenos', 'normales', 'grandes'], separacionOjos: ['cerca', 'normal', 'lejos'],
   simbolo: ['ninguno', 'diablo', 'hoja', 'corona', 'estrella', 'calavera', 'cruz', 'corazon', 'rayo', 'llama', 'alas', 'dado'],
 };
 // Simbolos confirmados por el dueno (colgante de su cadena). Se aplican por nombre, sin depender de la foto.
@@ -59,6 +61,8 @@ export const normalizarRasgos = (r = {}) => {
     metal: elige(r.cadena_metal ?? r.metal, VOCAB.metal, 'oro'),
     colgante: r.colgante === true,
     simbolo: elige(r.simbolo, VOCAB.simbolo, 'ninguno'),
+    nariz: elige(r.nariz, VOCAB.nariz, 'normal'), cejas: elige(r.cejas, VOCAB.cejas, 'normales'), ojos: elige(r.ojos, VOCAB.ojos, 'normales'), separacionOjos: elige(r.separacion_ojos ?? r.separacionOjos, VOCAB.separacionOjos, 'normal'),
+    ojosColor: hexOk(r.ojos_color ?? r.ojosColor) ? (r.ojos_color ?? r.ojosColor) : null,
     ropa: hexOk(r.ropa_color ?? r.ropa) ? (r.ropa_color ?? r.ropa) : '#2a3040',
     cara: elige(r.cara, VOCAB.cara, 'normal'),
     mandibula: elige(r.mandibula, VOCAB.mandibula, 'normal'),
@@ -77,12 +81,14 @@ export const rasgosAFicha = (nombre, rasgos, pielFinal) => {
   const r = rasgos, mujer = r.genero === 'mujer';
   const ancho = {ancha: 1.1, normal: 1, alargada: 0.9}[r.cara], alto = {ancha: 0.98, normal: 1.02, alargada: 1.1}[r.cara], mand = {fuerte: 0.38, normal: 0.48, suave: 0.6}[r.mandibula];
   const plata = r.metal === 'plata';
+  const hn = createHash('sha1').update(String(nombre)).digest(); const v = (k) => hn[k] / 255; // 0..1 estable por nombre
   const busto = {
     cadena: r.cadena === 'no' ? false : r.cadena === 'fina' ? true : r.cadena, plata, colgante: r.simbolo && r.simbolo !== 'ninguno' ? r.simbolo : r.colgante, aretes: r.aretes !== 'no', aretesPlata: r.aretes === 'plata', aros: r.aros,
     tatuajes: r.tatuajesBrazos || r.tatuajesCuello || r.tatuajesCara, tatuCuello: r.tatuajesCuello, tatuCara: r.tatuajesCara, liso: true, serio: false,
     piel: rampaPiel(pielFinal), pelo: r.pelo, barba: r.barba, gafas: r.gafas === 'no' ? false : r.gafas, capucha: r.capucha,
     ...(r.gorra !== 'no' ? {gorro: r.gorra, capColor: rampaPelo(r.gorraColor)} : {}), uniforme: rampaRopa(r.ropa), peloColor: rampaPelo(r.peloColor),
-    cara: {ancho, alto, mandibula: mand, ojo: 0.95, sep: 1, nariz: 1, ceja: 1},
+    cara: {ancho: ancho * (0.96 + v(1) * 0.08), alto: alto * (0.97 + v(2) * 0.06), mandibula: mand * (0.92 + v(3) * 0.16), ojo: {pequenos: 0.84, normales: 0.95, grandes: 1.08}[r.ojos] * (0.95 + v(4) * 0.1), sep: {cerca: 0.88, normal: 1, lejos: 1.12}[r.separacionOjos] * (0.97 + v(5) * 0.06), nariz: {fina: 0.82, normal: 1, ancha: 1.2}[r.nariz] * (0.94 + v(6) * 0.12), ceja: {finas: 0.75, normales: 1, gruesas: 1.25}[r.cejas] * (0.95 + v(7) * 0.1)},
+    ...(r.ojosColor ? {ojoColor: rgb(r.ojosColor)} : {}),
     cejaColor: rgb(rampaPelo(r.peloColor)[1]),
     ...(mujer ? {mujer: true, peloMujer: rampaPelo(r.peloColor), labios: true, pestanas: true} : {}),
   };
@@ -108,7 +114,7 @@ export const medirPiel = (rutaFoto) => {
 
 // ---------------------------------------------------------------- modelo con vision
 const PROMPT_VISION = `Mira la foto de esta persona publica y describe SOLO lo que se VE (aspecto fisico y accesorios). No intentes adivinar quien es. Responde SOLO JSON con estas claves exactas:
-{"genero":"hombre|mujer","piel":"#rrggbb (color medio de la piel de la cara a plena luz)","pelo_estilo":"${VOCAB.pelo.join('|')}","pelo_color":"#rrggbb","barba":"${VOCAB.barba.join('|')}","gafas":"${VOCAB.gafas.join('|')}","gorra":"${VOCAB.gorra.join('|')}","gorra_color":"#rrggbb","capucha":true|false,"aretes":"${VOCAB.aretes.join('|')}","aros":true|false,"tatuajes_cuello":true|false,"tatuajes_cara":true|false,"tatuajes_brazos":true|false,"cadena":"${VOCAB.cadena.join('|')}","cadena_metal":"oro|plata","colgante":true|false,"simbolo":"${VOCAB.simbolo.join('|')}","ropa_color":"#rrggbb (color de la prenda de arriba)","cara":"ancha|normal|alargada","mandibula":"fuerte|normal|suave","confianza":0.0-1.0}
+{"genero":"hombre|mujer","piel":"#rrggbb (color medio de la piel de la cara a plena luz)","pelo_estilo":"${VOCAB.pelo.join('|')}","pelo_color":"#rrggbb","barba":"${VOCAB.barba.join('|')}","gafas":"${VOCAB.gafas.join('|')}","gorra":"${VOCAB.gorra.join('|')}","gorra_color":"#rrggbb","capucha":true|false,"aretes":"${VOCAB.aretes.join('|')}","aros":true|false,"tatuajes_cuello":true|false,"tatuajes_cara":true|false,"tatuajes_brazos":true|false,"cadena":"${VOCAB.cadena.join('|')}","cadena_metal":"oro|plata","nariz":"fina|normal|ancha","cejas":"finas|normales|gruesas","ojos":"pequenos|normales|grandes","separacion_ojos":"cerca|normal|lejos","ojos_color":"#rrggbb","colgante":true|false,"simbolo":"${VOCAB.simbolo.join('|')}","ropa_color":"#rrggbb (color de la prenda de arriba)","cara":"ancha|normal|alargada","mandibula":"fuerte|normal|suave","confianza":0.0-1.0}
 Para simbolo: solo si este artista es ampliamente conocido por un emblema, apodo o logo que encaje en la lista, si no estas seguro pon ninguno. Si algo no se ve, pon el valor mas neutro ("no", false). No inventes accesorios que no se vean.`;
 const PROVEEDORES_VISION = [
   {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', modelos: []},

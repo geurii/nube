@@ -101,8 +101,8 @@ const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{')
 /** Escribe y verifica el guion de un artículo. Devuelve {guion} o {error}. */
 export const escribirGuion = async (art) => {
   let correcciones = '';
-  for (let intento = 0; intento < 2; intento++) {
-    const r = await pedirIAcorto(PROMPT(art, correcciones), {maxTokens: 1800, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+  for (let intento = 0; intento < 4; intento++) {
+    const r = await pedirIAcorto(PROMPT(art, correcciones), {maxTokens: 1800, temperatura: 0.5 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)'};
     const g = json(r);
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
@@ -119,7 +119,7 @@ export const escribirGuion = async (art) => {
 };
 
 /** Siembra UN tema nuevo en la cola. Devuelve el slug o null (con el motivo en consola). */
-export const sembrar = async ({usarLLM = true, intentos = 4} = {}) => {
+export const sembrar = async ({usarLLM = true, intentos = 8} = {}) => {
   const ya = usados();
   let probados = 0;
   for (const titulo of await candidatos(usarLLM)) {
