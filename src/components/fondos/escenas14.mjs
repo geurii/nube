@@ -5,6 +5,7 @@
 // si una toma es invalida se SUSTITUYE por una segura que muestra lo mismo. Nunca se rechaza el video por una toma.
 import {W, H, R} from './olmecas.mjs';
 import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
+import {ACCIONES, ACCIONES_LISTA, dibujarAccion, PIEZAS15} from './acciones15.mjs';
 import {PIEZAS_GENERICAS, FONDOS_PARIS, PROPS_PARIS, FONDOS_GENERICOS} from './generico14.mjs';
 import {PIEZAS_PARIS, estacionTren, cafeParis, oficinaMinisterio, reloj, sobreCarta, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca, kepiEpoca} from './paris1925.mjs';
 
@@ -13,6 +14,7 @@ const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isF
 export const PIEZAS = {
   ...PIEZAS14,
   ...PIEZAS_GENERICAS,
+  ...PIEZAS15,
   parisNoche: {tipo: 'fondo', ayuda: PIEZAS_PARIS.parisNoche.ayuda, f: (g, t) => parisNoche(g, t)},
   hotelLujo: {tipo: 'fondo', ayuda: PIEZAS_PARIS.hotelLujo.ayuda, f: (g, t) => hotelLujo(g, t)},
   torreEiffel: {tipo: 'prop', ayuda: PIEZAS_PARIS.torreEiffel.ayuda, f: (g, t, p) => torreEiffel(g, t, n_(p.x, 270), n_(p.y, 800), n_(p.s, 640))},
@@ -33,7 +35,7 @@ const SOLO_MANUAL = new Set(['contador']);
 // objetos de mano: si hay un sujeto, se achican y bajan para no tapar la cara. Valores por defecto [x, y, w, h].
 const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110], sobreCarta: [140, 320, 260, 170], mapa: [110, 230, 320, 300], lupaGrande: [150, 260, 240, 300]};
 // decorados grandes: con sujetos van DETRAS de ellos
-const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj', 'vitrina']);
+const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj', 'vitrina', 'cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'antorcha', 'linterna', 'balanza', 'mazo', 'cofre', 'sombraLadron', 'sacoDinero', 'llave']);
 const BANDA = [735, 800]; // zona de subtitulos
 const CAMARAS = [0, 1, 3, 2, 4, 5];
 
@@ -58,6 +60,7 @@ const dibujarSujeto = (g, t, su, fichas) => {
   if (ficha?.sombrero) sombreroEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1, ...(Array.isArray(ficha.sombreroColor) ? {color: R(...ficha.sombreroColor)} : {})});
   if (ficha?.kepi) kepiEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1});
   if (ficha?.bigote) bigoteEpoca(g, su.x, su.y, su.s, {alto: c.alto ?? 1});
+  if (su.accion) dibujarAccion(g, t, su.accion, su.x, su.y, su.s, o); // lo que le pasa al personaje: amarrado, esposado, amordazado...
 };
 
 // --- validador de una toma. Devuelve {toma, avisos}. Corrige en vez de rechazar.
@@ -75,7 +78,7 @@ export const validarToma = (raw, {fichas = {}, primera = false} = {}) => {
     const tam = n_(s.s, solo ? 190 : 120, 90, solo ? 230 : 160);
     let y = n_(s.y, 380, 230, 520);
     y = Math.min(y, BANDA[0] - 0.64 * tam - 6); // la cara entera queda sobre la banda de subtitulos
-    sujetos.push({ficha: s.ficha, x: n_(s.x, 270, 120, 420), y, s: tam, mira: n_(s.mira, 0, -1, 1), gesto: s.gesto});
+    sujetos.push({ficha: s.ficha, x: n_(s.x, 270, 120, 420), y, s: tam, mira: n_(s.mira, 0, -1, 1), gesto: s.gesto, ...(ACCIONES_LISTA.includes(s.accion) ? {accion: s.accion} : {})});
   }
   const props = [];
   for (const p of (Array.isArray(r.props) ? r.props : []).slice(0, 5)) {
@@ -165,7 +168,8 @@ export const catalogoParaLLM = (fichas = {}, contexto = 'paris') => {
     'FONDOS (campo "fondo", uno por toma):', lista('fondo'),
     'PROPS (lista "props": {tipo,x,y,w,h,s,...}; lienzo 540x960; capa:"atras" los pone detras de los personajes):', lista('prop'),
     'EFECTOS (lista "efectos", maximo 2):', lista('efecto'),
-    'PERSONAJES (campo "sujetos": {ficha,x,y,s,mira,gesto}; solo estas fichas):', Object.entries(fichas).map(([k, v]) => `  - ${k}: ${v.descripcion ?? ''}`).join('\n') || '  (ninguno)',
+    'ACCIONES de un personaje (campo "accion" dentro de cada sujeto; muestran lo que le pasa; usalas cuando la frase lo cuente):', Object.entries(ACCIONES).map(([k, v]) => `  - ${k}: ${v.ayuda}`).join('\n'),
+    'PERSONAJES (campo "sujetos": {ficha,x,y,s,mira,gesto,accion}; solo estas fichas):', Object.entries(fichas).map(([k, v]) => `  - ${k}: ${v.descripcion ?? ''}`).join('\n') || '  (ninguno)',
     'REGLAS: 4 a 8 tomas por escena; cada toma = un cambio de imagen de 1,5-2 s; un sujeto grande y centrado (s 150-230, y 300-480) o dos sujetos (s 110-150); NADA entre y=735 y y=800 (subtitulos); textos de maximo 3 palabras en MAYUSCULAS en el idioma de la voz, y 100-200 o 600-700; usa cada ficha solo si la historia la pide.',
   ].join('\n');
 };

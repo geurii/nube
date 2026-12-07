@@ -147,7 +147,7 @@ export const escribirCierre = async (secciones, tema) => {
 
 // ---------------------------------------------------------------- fotos libres pixeladas
 export const pixelar = (origen, destino) => {
-  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', origen, '-filter_complex', '[0:v]scale=480:270:force_original_aspect_ratio=increase:flags=area,crop=480:270,split[a][b];[a]palettegen=max_colors=48:stats_mode=full[p];[b][p]paletteuse=dither=bayer:bayer_scale=3', '-frames:v', '1', '-update', '1', destino], {encoding: 'utf8', timeout: 60000});
+  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', origen, '-filter_complex', '[0:v]scale=384:216:force_original_aspect_ratio=increase:flags=area,crop=384:216,eq=contrast=1.12:saturation=1.2,split[a][b];[a]palettegen=max_colors=36:stats_mode=full[p];[b][p]paletteuse=dither=none', '-frames:v', '1', '-update', '1', destino], {encoding: 'utf8', timeout: 60000});
   return r.status === 0 && fs.existsSync(destino) && fs.statSync(destino).size > 1500;
 };
 

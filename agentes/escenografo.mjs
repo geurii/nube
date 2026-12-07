@@ -40,7 +40,39 @@ const REPARTO = [
   [/estafador|funcionario|falsific|mand[oó]|hombre|vend[ií]|volvi|hu[iy][oó]/i, ['estafador-1925']],
   [/genio|opinas|abajo/i, ['dama-1925', 'portero-hotel-1925', 'periodista-1925']],
 ];
+// LOTE 15: reglas que MUESTRAN lo que dice la frase con las piezas y acciones nuevas (src/components/fondos/acciones15.mjs). Van primero: ganan sobre las genericas.
+// accion = lo que le pasa al personaje (amarrado, esposado, amordazado, llorando, asustado, pensando, idea); efectos = capa por encima.
+const NUEVAS_GEN = [
+  [/amarr|\bat(?:ar|aron|an|ando|[oó])\b|atad[oa]s?|sogas?\b|cuerdas?\b|secuestr|prisioner|cautiv|encerr/i, {fondo: 'celda', accion: 'amarrado'}],
+  [/polic[ií]a|uniforme|impostor|se hicieron pasar|fingi|disfraz/i, {fondo: 'ciudadNoche', props: [{tipo: 'patrulla', x: 400, y: 660, s: 150}]}],
+  [/mordaza|amordaz|silenci|callar|tapar la boca/i, {fondo: 'celda', accion: 'amordazado'}],
+  [/esposa|arrest|detuv|detenid|captur|apres/i, {fondo: 'ciudadNoche', props: [{tipo: 'patrulla', x: 400, y: 660, s: 150}], accion: 'esposado'}],
+  [/caja fuerte|b[oó]veda|banco|cofre fuerte/i, {fondo: 'oficinaModerna', props: [{tipo: 'cajaFuerte', x: 270, y: 320, s: 300, abierta: true}]}],
+  [/cuadro|pintur|obra de arte|lienzo|retrato|museo/i, {fondo: 'museo', props: [{tipo: 'cuadroArte', x: 130, y: 150, w: 280, h: 340}]}],
+  [/rob[oó]|robar|robaron|ladr[oó]n|ladrones|hurt|sustra|se llev/i, {fondo: 'callejon', props: [{tipo: 'sombraLadron', x: 380, y: 720, s: 520}]}],
+  [/puerta|forz|irrump|allan|se col[oó]|entraron|entr[oó] por/i, {fondo: 'ciudadNoche', props: [{tipo: 'puertaForzada', x: 150, y: 120, w: 240, h: 520}]}],
+  [/ventana|cristal|vidrio|romp/i, {fondo: 'oficinaModerna', props: [{tipo: 'ventanaRota', x: 110, y: 120, w: 320, h: 380}]}],
+  [/tesoro|cofre|enterrad|oro hall|hallazgo|descubri[oó] un/i, {fondo: 'cueva', props: [{tipo: 'cofre', x: 300, y: 660, s: 300}, {tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
+  [/cueva|caverna|subterr|gruta/i, {fondo: 'cueva', props: [{tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
+  [/bosque|selva|monte|sendero|desapareci/i, {fondo: 'bosque'}],
+  [/desierto|dunas|arena|sed\b|expedici/i, {fondo: 'desierto'}],
+  [/barco|naufrag|oc[eé]ano|isla\b|navega|tripula|buque|traves[ií]a|\bmar\b/i, {fondo: 'mar', props: [{tipo: 'barco', x: 270, y: 560, s: 400}]}],
+  [/huella|evidencia|pista|rastro|identific/i, {fondo: 'laboratorio', props: [{tipo: 'huellaDactilar', x: 270, y: 330, s: 300}]}],
+  [/juez|juicio|sentencia|tribunal|condena|veredicto|justicia/i, {fondo: 'tribunal', props: [{tipo: 'balanza', x: 270, y: 300, s: 300}, {tipo: 'mazo', x: 270, y: 640, s: 260}]}],
+  [/llave|cerradura|candado|secreto guardado/i, {fondo: 'oficinaModerna', props: [{tipo: 'llave', x: 270, y: 300, s: 260}]}],
+  [/dinero|fortuna|bot[ií]n|millon|d[oó]lares|riqueza|pag[oó] /i, {fondo: 'oficinaModerna', props: [{tipo: 'sacoDinero', x: 270, y: 480, s: 230}]}],
+  [/incendi|fuego|llamas|quem[oó]/i, {fondo: 'ciudadNoche', efectos: ['fuego']}],
+  [/explo|estall|bomba|detonaci/i, {fondo: 'ciudadNoche', efectos: ['explosion']}],
+  [/tormenta|rayo|relámpago|relampago|tempestad/i, {fondo: 'mar', efectos: ['relampago']}],
+  [/llor|tristeza|dolor|perdi[oó] todo|lament/i, {accion: 'llorando'}],
+  [/miedo|asust|terror|p[aá]nico|huy[oó]|escap/i, {accion: 'asustado'}],
+  [/idea|se le ocurri|truco|plan\b|ingenio|descubri[oó] que|genial/i, {accion: 'idea'}],
+  [/misterio|se pregunt|duda|nadie sabe|sin resolver|enigma|\?/i, {accion: 'pensando'}],
+  [/linterna|busc[oó]|b[uú]squeda|rastre/i, {fondo: 'callejon', props: [{tipo: 'linterna', x: 90, y: 640, s: 640}]}],
+];
+const OBJETO_FUERTE = new Set(['cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
 const REGLAS_GEN = [
+  ...NUEVAS_GEN,
   [/fósil|fosil|cr[aá]neo|mand[ií]bula|hueso|arque|excav|descubr|hall[oó]|encontr|antig/i, {fondo: 'excavacion'}],
   [/museo|exhib|vitrina|colecci[oó]n|muestra|presentó|anunci/i, {fondo: 'museo'}],
   [/cient[ií]fic|an[aá]lisis|prueba|laboratorio|ex[aá]men|evidencia|dataci[oó]n|qu[ií]mic|descubri[oó] que|resultado/i, {fondo: 'laboratorio'}],
@@ -76,6 +108,7 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
     const reglas = REG.filter(([re]) => re.test(f));
     const r = reglas[(Math.floor(i / Math.max(1, fr.length))) % Math.max(1, reglas.length)];
     const toma = r ? JSON.parse(JSON.stringify(r[1])) : {fondo: ROTA[(i + idxEscena) % ROTA.length]};
+    if (!toma.fondo) toma.fondo = ROTA[(i + idxEscena) % ROTA.length]; // reglas que solo dan una accion o un efecto: el fondo rota
     if (toma.fondo === prevFondo && !toma.props?.length) toma.fondo = ROTA[(i + idxEscena + 1) % ROTA.length]; // nunca dos fondos iguales seguidos
     prevFondo = toma.fondo;
     // reparto: 1 sujeto grande, o grupos de 2-3 en las tomas pares; si nada coincide, se rota por todo el elenco
@@ -87,6 +120,15 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
       const cuantos = i % 3 === 2 ? Math.min(3, pool.length > 1 ? 3 : 1) : i % 3 === 1 ? Math.min(2, pool.length) : 1;
       const elegidos = []; for (let k = 0; elegidos.length < cuantos && k < ids.length * 2; k++) { const id = (k < pool.length ? pool : ids)[(i + idxEscena + k) % (k < pool.length ? pool.length : ids.length)]; if (!elegidos.includes(id)) elegidos.push(id); }
       toma.sujetos = elegidos.map((id, k) => ({ficha: id, ...POSICIONES[elegidos.length][k], y: 400, mira: (k - (elegidos.length - 1) / 2) * -0.5, ...(i % 4 === 3 && k === 0 ? {gesto: 'sorpresa'} : {})}));
+    }
+    // lote 15: lo que le pasa al personaje (amarrado, esposado, llorando...) viene de cualquier regla que encaje con la frase; con un objeto grande en pantalla,
+    // el personaje va mas chico y a un lado para que el objeto SE VEA (la historia se cuenta con la imagen, no solo con caras).
+    const accion = reglas.map(([, v]) => v.accion).find(Boolean);
+    const efectoRegla = reglas.map(([, v]) => v.efectos).find((x) => x?.length);
+    if (efectoRegla && !toma.efectos?.length) toma.efectos = efectoRegla;
+    if (toma.sujetos?.length) {
+      if (accion) toma.sujetos.forEach((su) => { su.accion = accion; });
+      if (toma.props?.some((q) => OBJETO_FUERTE.has(q.tipo))) { const lado = i % 2 ? 1 : -1; toma.sujetos = toma.sujetos.slice(0, 1).map((su) => ({...su, x: 270 + lado * 135, s: 118, y: 470})); }
     }
     if (i === 0 && !primera) { const num = /\d[\d.,]*/.exec(f); if (num) toma.textos = [{s: num[0].slice(0, 12), y: 120, size: 40, color: '#ffd84a', desde: 0.3}]; }
     tomas.push(toma);
@@ -105,9 +147,21 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris') => {
     const f = fr[Math.min(fr.length - 1, Math.floor((k * fr.length) / tomas.length))];
     const reglas = REG.filter(([re]) => re.test(f));
     const fondoActual = t.fondo?.tipo ?? t.fondo;
-    if (!reglas.length || reglas.some(([, r]) => r.fondo === fondoActual)) return t;
-    const r = JSON.parse(JSON.stringify(reglas[0][1])); corregidas++;
-    return {...t, fondo: r.fondo, props: t.props?.length ? t.props : r.props, ...(r.efectos ? {efectos: [...new Set([...(t.efectos ?? []), ...r.efectos])]} : {})};
+    if (!reglas.length) return t;
+    let out = t, cambio = false;
+    // 1) fondo: si la frase pide un lugar claro y el de la toma no es ninguno de los que pide, se corrige
+    const conFondo = reglas.filter(([, r]) => r.fondo);
+    if (conFondo.length && !conFondo.some(([, r]) => r.fondo === fondoActual)) { const r = JSON.parse(JSON.stringify(conFondo[0][1])); out = {...out, fondo: r.fondo, props: out.props?.length ? out.props : r.props}; cambio = true; }
+    // 2) objeto: si la toma no trae ningun objeto y la frase pide uno, se agrega (la imagen debe MOSTRAR lo que se dice)
+    if (!out.props?.length) { const conProps = reglas.find(([, r]) => r.props?.length); if (conProps) { out = {...out, props: JSON.parse(JSON.stringify(conProps[1].props))}; cambio = true; } }
+    // 3) accion del personaje (amarrado, esposado, llorando...)
+    const accion = reglas.map(([, r]) => r.accion).find(Boolean);
+    if (accion && out.sujetos?.length && !out.sujetos.some((s) => s.accion)) { out = {...out, sujetos: out.sujetos.map((s, j) => (j === 0 ? {...s, accion} : s))}; cambio = true; }
+    // 4) efecto (fuego, explosion, relampago)
+    const efecto = reglas.map(([, r]) => r.efectos).find((x) => x?.length);
+    if (efecto && !out.efectos?.length) { out = {...out, efectos: efecto}; cambio = true; }
+    if (cambio) corregidas++;
+    return out;
   });
   return {tomas: nuevas, corregidas, total: tomas.length};
 };
@@ -115,7 +169,7 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris') => {
 // ---- LLM: una llamada pequeña por escena ---------------------------------------------------------------------------------
 const PROMPT = (titulo, escenas, i, fichas, usado, contexto) => [
   {role: 'system', content: 'Eres escenografo de videos verticales en pixel art. Conviertes UNA escena de un guion en tomas dibujables usando SOLO el catalogo dado. Respondes UNICAMENTE con JSON valido y corto.'},
-  {role: 'user', content: `${catalogoParaLLM(fichas, contexto)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n${usado.fondos.length ? `YA USADO EN ESCENAS ANTERIORES (varia, no repitas igual): fondos ${usado.fondos.join(', ')}; personajes ${usado.fichas.join(', ')}.\n` : ''}\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 6 a 8 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Usa muchos personajes distintos (grupos de 2-3 en varias tomas) y un fondo distinto en cada toma seguida. Sin texto fuera del JSON.`},
+  {role: 'user', content: `${catalogoParaLLM(fichas, contexto)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n${usado.fondos.length ? `YA USADO EN ESCENAS ANTERIORES (varia, no repitas igual): fondos ${usado.fondos.join(', ')}; personajes ${usado.fichas.join(', ')}.\n` : ''}\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 6 a 8 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Usa muchos personajes distintos (grupos de 2-3 en varias tomas) y un fondo distinto en cada toma seguida. REGLA DE ORO: cada toma debe MOSTRAR lo que dice la frase con un objeto, un escenario o una ACCION del personaje del catalogo (si los atan: accion "amarrado"; si los arrestan: "esposado"; si roban un cuadro: props "cuadroVacio"; si hay un barco: fondo "mar" y props "barco"; si abren una caja fuerte: "cajaFuerte"; si buscan de noche: "linterna"). Nunca pongas solo caras sin contexto: toda toma lleva al menos un objeto o una accion que represente la frase. Cuando hay un objeto grande, el personaje va chico (s 110-130) a un lado. Sin texto fuera del JSON.`},
 ];
 const resumen = (tomas) => ({fondos: [...new Set(tomas.map((t) => t.fondo?.tipo ?? t.fondo).filter(Boolean))], fichas: [...new Set(tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha)))]});
 
