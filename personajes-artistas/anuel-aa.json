@@ -8,54 +8,66 @@
  "aprobado": true,
  "busto": {
   "cadena": "cubana",
-  "plata": false,
+  "plata": true,
   "colgante": "diablo",
   "aretes": false,
   "aretesPlata": false,
   "aros": false,
   "tatuajes": true,
-  "tatuCuello": true,
+  "tatuCuello": false,
   "tatuCara": false,
   "liso": true,
   "serio": false,
   "piel": [
-   "#302318",
-   "#553e2b",
-   "#815e41",
-   "#ad7e57",
-   "#c69b77",
-   "#d4b091"
+   "#30241c",
+   "#553f32",
+   "#81614c",
+   "#ad8266",
+   "#c69e84",
+   "#d4b39b"
   ],
   "pelo": "corto",
   "barba": "sombra",
   "gafas": false,
   "capucha": false,
+  "gorro": "gorraBandana",
+  "capColor": [
+   "#050606",
+   "#0b0c0d",
+   "#121315",
+   "#545557"
+  ],
   "uniforme": [
-   "#353536",
-   "#6c6d6e",
-   "#adaeb0",
-   "#f0f2f5",
+   "#383838",
+   "#737373",
+   "#b8b8b8",
+   "#ffffff",
    "#ffffff"
   ],
   "peloColor": [
-   "#080605",
-   "#100d0a",
-   "#1a1510",
-   "#5a5753"
+   "#0a0807",
+   "#14100f",
+   "#211a18",
+   "#5f5a59"
   ],
   "cara": {
-   "ancho": 1,
-   "alto": 1.02,
-   "mandibula": 0.48,
-   "ojo": 0.95,
-   "sep": 1,
-   "nariz": 1,
-   "ceja": 1
+   "ancho": 0.9869803921568627,
+   "alto": 1.03308,
+   "mandibula": 0.4861741176470588,
+   "ojo": 0.9025,
+   "sep": 1.022470588235294,
+   "nariz": 1.0298823529411765,
+   "ceja": 0.9684313725490196
   },
+  "ojoColor": [
+   50,
+   35,
+   27
+  ],
   "cejaColor": [
+   20,
    16,
-   13,
-   10
+   15
   ]
  }
 }

@@ -10,23 +10,23 @@
   "cadena": "tenis",
   "plata": true,
   "colgante": "hoja",
-  "aretes": true,
-  "aretesPlata": true,
-  "aros": true,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
   "tatuajes": true,
   "tatuCuello": false,
   "tatuCara": false,
   "liso": true,
   "serio": false,
   "piel": [
-   "#372a1e",
-   "#624b35",
-   "#947251",
-   "#c7996c",
-   "#ddb289",
-   "#e5c29f"
+   "#30241c",
+   "#554031",
+   "#81614b",
+   "#ad8365",
+   "#c69f82",
+   "#d4b39a"
   ],
-  "pelo": "rizos",
+  "pelo": "rizado",
   "barba": "sombra",
   "gafas": false,
   "capucha": false,
@@ -38,24 +38,29 @@
    "#171717"
   ],
   "peloColor": [
-   "#3b2e15",
-   "#7a5f2b",
-   "#c49a45",
-   "#d5b679"
+   "#3b3121",
+   "#7a6545",
+   "#c4a36f",
+   "#d5bd97"
   ],
   "cara": {
-   "ancho": 0.9,
-   "alto": 1.1,
-   "mandibula": 0.48,
-   "ojo": 0.95,
-   "sep": 1,
-   "nariz": 1,
-   "ceja": 1
+   "ancho": 1.0142745098039216,
+   "alto": 1.0436400000000001,
+   "mandibula": 0.4503341176470588,
+   "ojo": 0.9844607843137253,
+   "sep": 1.013764705882353,
+   "nariz": 0.948,
+   "ceja": 1.010392156862745
   },
+  "ojoColor": [
+   89,
+   67,
+   49
+  ],
   "cejaColor": [
    122,
-   95,
-   43
+   101,
+   69
   ]
  }
 }
