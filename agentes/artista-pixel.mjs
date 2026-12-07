@@ -173,7 +173,7 @@ export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console
   } else informe.avisos.push('Wikipedia no tiene foto principal de este artista');
   if (!crudos) { informe.avisos.push('no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)'); crudos = {confianza: 0.1}; informe.origenRasgos = 'neutro'; }
   const rasgos = normalizarRasgos(crudos);
-  const conocido = SIMBOLOS_CONOCIDOS.find(([re]) => re.test(slug)); if (conocido) rasgos.simbolo = conocido[1];
+  const conocido = SIMBOLOS_CONOCIDOS.find(([re]) => re.test(slug)); rasgos.simbolo = conocido ? conocido[1] : 'ninguno'; // los simbolos solo salen de la lista confirmada por el dueno: el modelo no inventa emblemas de personas reales
   if (rasgos.simbolo !== 'ninguno') { rasgos.colgante = true; if (rasgos.cadena === 'no') rasgos.cadena = 'cubana'; }
   // piel: la descripcion del modelo se contrasta con el color medido en la foto
   let pielFinal = rasgos.piel ?? (pielMedida ? aHex(pielMedida) : '#b9825a');
