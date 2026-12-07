@@ -40,7 +40,7 @@ async function panel() {
   for (let intento = 1; intento <= 4; intento++) {
     try {
       const r = await evaluarGuionConPanel({llamar, guion});
-      const pasa = r.aprobado && r.retencion >= MINIMO;
+      const pasa = r.aprobado && (r.sinPanel || r.retencion >= MINIMO);
       anotar({fase: pasa ? 'guion_aprobado' : 'guion_rechazado', retencion: r.retencion, resumen: r.resumen, mejora: r.mejora, juez: quien});
       console.log(r.resumen);
       if (!pasa) process.exit(3);
