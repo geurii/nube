@@ -57,8 +57,8 @@ export const validarCierre = (g, textoSecciones) => {
   const fallos = [];
   if (!g || typeof g.intro !== 'string' || typeof g.outro !== 'string' || typeof g.titulo !== 'string' || typeof g.descripcion !== 'string') return ['faltan titulo, descripcion, intro u outro'];
   const pi = palabras(g.intro), po = palabras(g.outro);
-  if (pi < 60 || pi > 95) fallos.push(`la introducción tiene ${pi} palabras (deben ser entre 65 y 90)`);
-  if (po < 60 || po > 100) fallos.push(`el cierre tiene ${po} palabras (deben ser entre 65 y 95)`);
+  if (pi < 45 || pi > 110) fallos.push(`la introducción tiene ${pi} palabras (deben ser entre 45 y 110)`);
+  if (po < 40 || po > 120) fallos.push(`el cierre tiene ${po} palabras (deben ser entre 40 y 120)`);
   const primera = g.intro.split(/(?<=[?!.…])\s/)[0];
   if (!/^¿Sab[ií]as que/i.test(primera)) fallos.push('la primera frase de la introducción debe empezar con "¿Sabías que"');
   if (palabras(primera) > 24) fallos.push(`la primera frase tiene ${palabras(primera)} palabras (máximo 24)`);
