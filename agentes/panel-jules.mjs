@@ -25,7 +25,20 @@ if (orden) {
   } else if (c.accion === 'monetizacion') {
     if (!entero(c.suscriptores, 0, 1e9) || !entero(c.horasVistas, 0, 1e9)) respuesta = 'Los números deben ser enteros positivos. No cambié nada.';
     else { const m = leer('config/monetizacion.json', {}); m.actual = {suscriptores: c.suscriptores, horasVistas: c.horasVistas}; m.actualizado = new Date().toISOString(); guardar('config/monetizacion.json', m); cambio = true; respuesta = `Marcador actualizado: ${c.suscriptores} suscriptores y ${c.horasVistas} horas vistas (números que tú diste).`; }
-  } else respuesta = 'Esa orden no existe. Puedo: horario, pausa, publicar, monetizacion.';
+  } else if (c.accion === 'cuenta') {
+    // idioma y encendido/apagado de UNA cuenta (config/cuentas.json). Cada cuenta recibe solo videos en su idioma.
+    const k = leer('config/cuentas.json', {cuentas: []});
+    const posibles = k.idiomasPosibles ?? ['es', 'en'];
+    const x = (k.cuentas ?? []).find((q) => q.id === c.id);
+    if (!x) respuesta = 'No encuentro esa cuenta. No cambié nada.';
+    else if (c.idioma !== undefined && !posibles.includes(c.idioma)) respuesta = `Idioma no válido. Opciones: ${posibles.join(', ')}. No cambié nada.`;
+    else {
+      if (c.idioma !== undefined) x.idioma = c.idioma;
+      if (c.activa !== undefined) x.activa = !!c.activa;
+      guardar('config/cuentas.json', k); cambio = true;
+      respuesta = `Cuenta "${x.nombre}": idioma ${x.idioma}, ${x.activa ? 'activa' : 'apagada'}. Se aplica desde el próximo video.`;
+    }
+  } else respuesta = 'Esa orden no existe. Puedo: horario, pausa, publicar, monetizacion, cuenta.';
 } else respuesta = 'Esto no es una orden del panel; Jules lo contestará en su propio hilo.';
 fs.writeFileSync('jules-respuesta.md', respuesta + '\n');
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `cambio=${cambio ? 1 : 0}\n`);

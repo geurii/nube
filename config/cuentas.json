@@ -1,8 +1,9 @@
 {
+  "idiomasPosibles": ["es", "en", "pt", "fr", "de", "it"],
   "cuentas": [
-    {"nombre": "YouTube - Lo Que No Sabías", "red": "youtube", "idioma": "es", "estado": "por confirmar (editar en config/cuentas.json)"},
-    {"nombre": "Instagram - urbanfiles._", "red": "instagram", "idioma": "es", "estado": "por confirmar (editar en config/cuentas.json)"},
-    {"nombre": "YouTube - Lo Que No Sabías (inglés)", "red": "youtube", "idioma": "en", "estado": "pendiente: falta crear la cuenta"}
+    {"id": "yt-lqns", "nombre": "YouTube - Lo Que No Sabías", "red": "youtube", "canal": "lqns", "idioma": "es", "activa": true, "estado": "conectada"},
+    {"id": "ig-urbanfiles", "nombre": "Instagram - urbanfiles._", "red": "instagram", "canal": "urbanfiles", "idioma": "es", "activa": false, "estado": "por confirmar"},
+    {"id": "yt-lqns-en", "nombre": "YouTube - Lo Que No Sabías (inglés)", "red": "youtube", "canal": "lqns-en", "idioma": "en", "activa": false, "estado": "pendiente: falta crear y conectar la cuenta"}
   ],
-  "nota": "El estado lo cambias tú. La fábrica solo publica si publicarAuto=true en config/fabrica.json."
+  "nota": "idioma = idioma de los videos que recibe cada cuenta (se cambia desde el panel). Lo Que No Sabías se queda en español. Una cuenta nueva se conecta una sola vez (secreto de YouTube del canal) y se activa desde el panel."
 }
