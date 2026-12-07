@@ -9,3 +9,5 @@ public/pintados/lqns-*.json
 public/generados/
 modelos/
 mexico/auto/.cache/
+mexico/auto/*-*.json
+!mexico/auto/temas.json

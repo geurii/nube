@@ -1,0 +1,52 @@
+{
+ "slug": "victima-1925",
+ "descripcion": "comerciante joven y ansioso de 1925: cara redonda, bigote pequeno, sombrero gris claro, traje gris",
+ "base": "OTRO",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "sombrero": true,
+ "bigote": true,
+ "sombreroColor": [
+  "#4a4a4e",
+  "#74747a",
+  "#9a9aa2",
+  "#bcbcc4",
+  "#dcdce2"
+ ],
+ "busto": {
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "traje": true,
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": false,
+  "liso": true,
+  "cara": {
+   "ancho": 1.12,
+   "alto": 0.98,
+   "mandibula": 0.35,
+   "ojo": 1.1,
+   "sep": 1.0,
+   "nariz": 0.95,
+   "ceja": 1.0
+  },
+  "peloColor": [
+   "#1a0e06",
+   "#3a2210",
+   "#5a3a1e",
+   "#7a5430"
+  ],
+  "uniforme": [
+   "#14161a",
+   "#262a30",
+   "#3c4048",
+   "#585e68",
+   "#7a8088"
+  ]
+ }
+}

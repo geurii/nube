@@ -1,0 +1,44 @@
+{
+ "slug": "portero-hotel-1925",
+ "descripcion": "portero de hotel de lujo: calvo, bigote grande, uniforme oscuro con detalles",
+ "base": "OTRO",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "sombrero": false,
+ "bigote": true,
+ "busto": {
+  "piel": "canela",
+  "pelo": "calvo",
+  "barba": "nada",
+  "traje": true,
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": true,
+  "liso": true,
+  "cara": {
+   "ancho": 1.05,
+   "alto": 1.0,
+   "mandibula": 0.4,
+   "ojo": 0.9,
+   "sep": 1.02,
+   "nariz": 1.2,
+   "ceja": 1.3
+  },
+  "uniforme": [
+   "#1a0408",
+   "#3a0a12",
+   "#5a121e",
+   "#7a1c2c",
+   "#9a2c3c"
+  ],
+  "cejaColor": [
+   28,
+   18,
+   12
+  ]
+ }
+}

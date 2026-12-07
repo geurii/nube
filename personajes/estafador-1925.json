@@ -1,15 +1,57 @@
 {
-  "slug": "estafador-1925",
-  "descripcion": "hombre elegante de 1925: traje oscuro, camisa blanca, sombrero de fieltro y bigote fino",
-  "base": "OTRO",
-  "epoca": "Paris 1925",
-  "fotos": [],
-  "notas": "personaje generico de epoca (no es una persona real identificable); sin tatuajes, sin cadena",
-  "aprobado": true,
-  "sombrero": true,
-  "bigote": true,
-  "busto": {"piel": "clara", "pelo": "corto", "barba": "nada", "traje": true, "cadena": false, "aretes": false, "tatuajes": false, "tatuCuello": false, "serio": true, "liso": true,
-    "cara": {"ancho": 0.96, "alto": 1.06, "mandibula": 0.5, "ojo": 0.95, "sep": 1.0, "nariz": 1.1, "ceja": 1.0},
-    "peloColor": ["#0a0806", "#1a120c", "#2a1c12", "#3c2a1a"],
-    "uniforme": ["#04060a", "#0c1018", "#161c28", "#222a3a", "#303a4e"]}
+ "slug": "estafador-1925",
+ "descripcion": "hombre elegante de 1925: traje oscuro, camisa blanca, sombrero de fieltro y bigote fino",
+ "base": "OTRO",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real identificable); sin tatuajes, sin cadena",
+ "aprobado": true,
+ "sombrero": true,
+ "bigote": true,
+ "busto": {
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "traje": true,
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": true,
+  "liso": true,
+  "cara": {
+   "ancho": 0.96,
+   "alto": 1.06,
+   "mandibula": 0.5,
+   "ojo": 0.95,
+   "sep": 1.0,
+   "nariz": 1.1,
+   "ceja": 1.0
+  },
+  "peloColor": [
+   "#0a0806",
+   "#1a120c",
+   "#2a1c12",
+   "#3c2a1a"
+  ],
+  "uniforme": [
+   "#04060a",
+   "#0c1018",
+   "#161c28",
+   "#222a3a",
+   "#303a4e"
+  ],
+  "cejaColor": [
+   22,
+   14,
+   10
+  ]
+ },
+ "sombreroColor": [
+  "#0a0a0c",
+  "#1a1a1e",
+  "#2c2c32",
+  "#44444c",
+  "#62626c"
+ ]
 }

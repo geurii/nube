@@ -1,0 +1,47 @@
+{
+ "slug": "dama-1925",
+ "descripcion": "dama elegante de 1925: pelo corto a la moda, labios rojos, vestido oscuro",
+ "base": "ELLA",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "busto": {
+  "mujer": true,
+  "cadena": false,
+  "aretes": true,
+  "liso": true,
+  "cara": {
+   "ancho": 0.95,
+   "alto": 1.04,
+   "mandibula": 0.5,
+   "ojo": 1.1,
+   "sep": 1.0,
+   "nariz": 0.9,
+   "ceja": 1,
+   "labios": 1.1,
+   "labioColor": [
+    170,
+    24,
+    40
+   ],
+   "onda": 0.5,
+   "mechas": 24,
+   "rasgado": 0.3
+  },
+  "peloMujer": [
+   "#0a0604",
+   "#1e120a",
+   "#3a2412",
+   "#5a3a20",
+   "#7a5230"
+  ],
+  "uniforme": [
+   "#04060a",
+   "#0c1018",
+   "#161c28",
+   "#222a3a",
+   "#303a4e"
+  ]
+ }
+}

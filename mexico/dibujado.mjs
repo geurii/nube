@@ -44,7 +44,7 @@ const SERIE = {
 let tema = SERIE[slug];
 // PINTOR AUTOMATICO: si no hay dibujo escrito a mano, se compila el JSON de escenas (mexico/auto/<slug>.json) con las piezas del catalogo
 const rutaAuto = `mexico/auto/${slug}.json`;
-if (!tema && !fs.existsSync(rutaAuto) && fs.existsSync(`mexico/guion-auto/${slug}.json`)) {
+if (!tema && fs.existsSync(`mexico/guion-auto/${slug}.json`)) { // siempre se regeneran las escenas (con cache): asi un guion nuevo nunca usa escenas viejas
   const {execFileSync} = await import('node:child_process');
   execFileSync('node', ['agentes/escenografo.mjs', slug], {stdio: 'inherit'}); // el LLM (con respaldo) escribe las escenas; ningun humano interviene
 }

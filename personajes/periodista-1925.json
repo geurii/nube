@@ -1,0 +1,53 @@
+{
+ "slug": "periodista-1925",
+ "descripcion": "periodista de 1925: gafas redondas, sombrero marron, sin bigote, cara delgada",
+ "base": "OTRO",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "sombrero": true,
+ "bigote": false,
+ "sombreroColor": [
+  "#2a1a0c",
+  "#4a3016",
+  "#6e4a24",
+  "#92683a",
+  "#b8884e"
+ ],
+ "busto": {
+  "piel": "clara",
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": "redondas",
+  "traje": true,
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": false,
+  "liso": true,
+  "cara": {
+   "ancho": 0.88,
+   "alto": 1.1,
+   "mandibula": 0.5,
+   "ojo": 1.0,
+   "sep": 0.98,
+   "nariz": 1.0,
+   "ceja": 0.9
+  },
+  "peloColor": [
+   "#1a0e06",
+   "#3a2210",
+   "#5a3a1e",
+   "#7a5430"
+  ],
+  "uniforme": [
+   "#1a0e06",
+   "#3a2412",
+   "#5a3a20",
+   "#7a5230",
+   "#9a6c42"
+  ]
+ }
+}

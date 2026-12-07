@@ -66,7 +66,8 @@ jobs:
           d=mexico/dibujados/$TEMA
           mkdir -p $d
           mp4=out/serie/lqns-$TEMA-subida.mp4
-          tail -n 60 registro.txt > $d/registro.txt || true
+          tail -n 140 registro.txt > $d/registro.txt || true
+          cp mexico/auto/$TEMA.json $d/escenas.json 2>/dev/null || true
           if [ -f "$mp4" ]; then
             cp "$mp4" $d/$TEMA.mp4
             dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$mp4")

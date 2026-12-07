@@ -5,7 +5,7 @@
 // si una toma es invalida se SUSTITUYE por una segura que muestra lo mismo. Nunca se rechaza el video por una toma.
 import {W, H, R} from './olmecas.mjs';
 import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
-import {PIEZAS_PARIS, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca} from './paris1925.mjs';
+import {PIEZAS_PARIS, estacionTren, cafeParis, oficinaMinisterio, reloj, sobreCarta, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca, kepiEpoca} from './paris1925.mjs';
 
 const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isFinite(x) ? Math.min(b, Math.max(a, x)) : d; };
 
@@ -18,15 +18,20 @@ export const PIEZAS = {
   maletin: {tipo: 'prop', ayuda: PIEZAS_PARIS.maletin.ayuda, f: (g, t, p) => maletin(g, t, n_(p.x, 270), n_(p.y, 560), n_(p.s, 150), p.abierto !== false)},
   trenNoche: {tipo: 'prop', ayuda: PIEZAS_PARIS.trenNoche.ayuda, f: (g, t, p) => trenNoche(g, t, n_(p.y, 700), n_(p.s, 1))},
   periodico: {tipo: 'prop', ayuda: PIEZAS_PARIS.periodico.ayuda, f: (g, t, p) => periodico(g, t, n_(p.x, 100), n_(p.y, 200), n_(p.w, 340), n_(p.h, 440))},
+  estacionTren: {tipo: 'fondo', ayuda: PIEZAS_PARIS.estacionTren.ayuda, f: (g, t) => estacionTren(g, t)},
+  cafeParis: {tipo: 'fondo', ayuda: PIEZAS_PARIS.cafeParis.ayuda, f: (g, t) => cafeParis(g, t)},
+  oficinaMinisterio: {tipo: 'fondo', ayuda: PIEZAS_PARIS.oficinaMinisterio.ayuda, f: (g, t) => oficinaMinisterio(g, t)},
+  reloj: {tipo: 'prop', ayuda: PIEZAS_PARIS.reloj.ayuda, f: (g, t, p) => reloj(g, t, n_(p.x, 270), n_(p.y, 300), n_(p.s, 70))},
+  sobreCarta: {tipo: 'prop', ayuda: PIEZAS_PARIS.sobreCarta.ayuda, f: (g, t, p) => sobreCarta(g, t, n_(p.x, 140), n_(p.y, 320), n_(p.w, 260), n_(p.h, 170))},
   lluviaFina: {tipo: 'efecto', ayuda: PIEZAS_PARIS.lluviaFina.ayuda, f: (g, t) => lluviaFina(g, t)},
 };
 export const FONDO_SEGURO = 'liso';
 // piezas que muestran numeros: el LLM NO puede pedirlas (regla: nunca inventar cifras). Solo el guion manual las usa.
 const SOLO_MANUAL = new Set(['contador']);
 // objetos de mano: si hay un sujeto, se achican y bajan para no tapar la cara. Valores por defecto [x, y, w, h].
-const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110]};
+const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110], sobreCarta: [140, 320, 260, 170]};
 // decorados grandes: con sujetos van DETRAS de ellos
-const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta']);
+const DECORADO = new Set(['torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj']);
 const BANDA = [735, 800]; // zona de subtitulos
 const CAMARAS = [0, 1, 3, 2, 4, 5];
 
@@ -37,6 +42,7 @@ export const lookDeFicha = (ficha = {}) => {
   const o = {...base, ...(ficha.busto ?? {})};
   for (const k of RAMPAS) if (Array.isArray(o[k]) && typeof o[k][0] === 'string') o[k] = R(...o[k].filter((h) => /^#[0-9a-fA-F]{6}$/.test(h)));
   if (typeof o.piel === 'string') o.piel = PIELES14[o.piel] ?? PIELES14.canela;
+  if (!o.cejaColor) o.cejaColor = o.pelo === 'calvo' || o.pelo === 'rapado' ? [40, 26, 18] : [24, 15, 10];
   delete o.tatuCuello_epoca;
   return o;
 };
@@ -47,7 +53,8 @@ const dibujarSujeto = (g, t, su, fichas) => {
   const gesto = ['sonrisa', 'guino', 'sorpresa'].includes(su.gesto) ? su.gesto : null;
   busto14(g, t, su.x, su.y, su.s, {...o, mira: su.mira, ...(gesto ? {gesto, serio: false} : {})});
   const c = o.cara ?? {};
-  if (ficha?.sombrero) sombreroEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1});
+  if (ficha?.sombrero) sombreroEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1, ...(Array.isArray(ficha.sombreroColor) ? {color: R(...ficha.sombreroColor)} : {})});
+  if (ficha?.kepi) kepiEpoca(g, su.x, su.y, su.s, {ancho: c.ancho ?? 1, alto: c.alto ?? 1});
   if (ficha?.bigote) bigoteEpoca(g, su.x, su.y, su.s, {alto: c.alto ?? 1});
 };
 
@@ -139,6 +146,7 @@ export const compilarTema = (spec, fichas = {}) => {
       camPrev = cam;
       refs.push(`${spec.nombre}:${idx}@${cam}`);
     };
+    if (ei === 0 && tomas[0] && !tomas[0].efectos.includes('flash') && PIEZAS.flash) tomas[0].efectos = ['flash', ...tomas[0].efectos].slice(0, 2); // gancho visual: destello al arrancar
     for (const tm of tomas) emitir(tm, false);
     for (let k = 0; refs.length < 4; k++) emitir(tomas[k % tomas.length], true);
     series.push(refs);
@@ -154,6 +162,6 @@ export const catalogoParaLLM = (fichas = {}) => {
     'PROPS (lista "props": {tipo,x,y,w,h,s,...}; lienzo 540x960; capa:"atras" los pone detras de los personajes):', lista('prop'),
     'EFECTOS (lista "efectos", maximo 2):', lista('efecto'),
     'PERSONAJES (campo "sujetos": {ficha,x,y,s,mira,gesto}; solo estas fichas):', Object.entries(fichas).map(([k, v]) => `  - ${k}: ${v.descripcion ?? ''}`).join('\n') || '  (ninguno)',
-    'REGLAS: 4 a 8 tomas por escena; cada toma = un cambio de imagen de 1,5-2 s; un sujeto grande y centrado (s 150-230, y 300-480) o dos sujetos (s 110-150); NADA entre y=735 y y=800 (subtitulos); textos de maximo 3 palabras en MAYUSCULAS en ingles, y 100-200 o 600-700; usa cada ficha solo si la historia la pide.',
+    'REGLAS: 4 a 8 tomas por escena; cada toma = un cambio de imagen de 1,5-2 s; un sujeto grande y centrado (s 150-230, y 300-480) o dos sujetos (s 110-150); NADA entre y=735 y y=800 (subtitulos); textos de maximo 3 palabras en MAYUSCULAS en el idioma de la voz, y 100-200 o 600-700; usa cada ficha solo si la historia la pide.',
   ].join('\n');
 };

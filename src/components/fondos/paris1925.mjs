@@ -186,9 +186,81 @@ export const sombreroEpoca = (g, cx, cy, s, {ancho = 1, alto = 1, color = R('#0a
   }
   g.rect(cx - rx * 1.02, yb + s * 0.04, rx * 2.04, 2, [0, 0, 0], 0.55);
 };
+// kepi de policia frances: copa azul oscuro, cinta con escudo dorado y visera corta
+export const kepiEpoca = (g, cx, cy, s, {ancho = 1, alto = 1} = {}) => {
+  const rx = s * 0.5 * ancho, ry = s * 0.64 * alto, yb = cy - ry * 0.5, hc = s * 0.3, K = R('#04081a', '#0a1236', '#142266', '#22388e', '#3a54b8');
+  for (let y = Math.floor(yb - hc); y < yb; y++) for (let x = Math.floor(cx - rx * 0.98); x <= cx + rx * 0.98; x++) { const v = (yb - y) / hc, u = (x - cx) / (rx * (0.98 + v * 0.08)); if (Math.abs(u) > 1) continue; g.set(x, y, g.tono(K, cl(0.6 - u * 0.4 + (1 - v) * 0.1), x, y)); }
+  g.rect(cx - rx * 0.98, yb - s * 0.07, rx * 1.96, s * 0.07, [230, 196, 70]); g.rect(cx - rx * 0.98, yb - s * 0.07, rx * 1.96, 2, [255, 240, 150]);
+  g.disco(cx, yb - s * 0.035, s * 0.035, s * 0.035, [255, 250, 200]);
+  for (let y = Math.floor(yb); y < yb + s * 0.05; y++) for (let x = Math.floor(cx - rx * 0.95); x <= cx + rx * 0.95; x++) { const u = (x - cx) / (rx * 0.95); g.set(x, y, g.tono(R('#000000', '#10101a', '#1c1c28'), 0.4 + (y - yb) / (s * 0.05) * 0.3 - u * u * 0.2, x, y)); }
+};
+
 export const bigoteEpoca = (g, cx, cy, s, {alto = 1, color = [30, 20, 12]} = {}) => {
   const ry = s * 0.64 * alto, y = cy + ry * 0.22;
   for (const k of [-1, 1]) for (let i = 0; i < s * 0.2; i++) { const u = i / (s * 0.2); g.rect(cx + k * (1 + i), y + u * u * s * 0.045 - (1 - u) * 1, 1, Math.max(1, 5 - u * 4), color); }
+};
+
+
+// ---- reloj de estacion / pared: x,y centro, r radio. Las agujas corren rapido (el tiempo apremia).
+export const reloj = (g, t, x, y, r = 50) => {
+  g.disco(x, y, r + 7, r + 7, [18, 14, 10]); g.disco(x, y, r + 3, r + 3, ORO[2]); g.disco(x, y, r, r, [244, 238, 220]);
+  for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; g.linea(x + Math.cos(a) * r * 0.8, y + Math.sin(a) * r * 0.8, x + Math.cos(a) * r * 0.94, y + Math.sin(a) * r * 0.94, [20, 16, 12], k % 3 === 0 ? 3 : 1); }
+  const h = t * 0.6, m = t * 7;
+  g.linea(x, y, x + Math.cos(h) * r * 0.5, y + Math.sin(h) * r * 0.5, [16, 12, 10], 4); g.linea(x, y, x + Math.cos(m) * r * 0.78, y + Math.sin(m) * r * 0.78, [16, 12, 10], 2); g.disco(x, y, 4, 4, [200, 40, 40]);
+};
+
+// ---- estacion de tren de 1925: techo de hierro en arcos, anden, reloj grande, farolas, vapor
+export const estacionTren = (g, t) => {
+  g.degradado(0, H, R('#080a1c', '#141a3a', '#242c58', '#3a3a68'));
+  for (let k = -1; k < 7; k++) { const cx = k * 100 + 40; for (let a = Math.PI; a < Math.PI * 2; a += 0.02) { g.set(cx + Math.cos(a) * 130, 330 + Math.sin(a) * 260, HIERRO[3]); g.set(cx + Math.cos(a) * 126, 332 + Math.sin(a) * 256, HIERRO[2]); } g.rect(cx - 130, 330, 5, 330, HIERRO[2]); }
+  for (let y = 70; y < 330; y += 26) g.rect(0, y, W, 2, HIERRO[1]);
+  reloj(g, t, 270, 150, 56);
+  for (let y = 600; y < H; y++) for (let x = 0; x < W; x++) g.set(x, y, g.tono(R('#14141a', '#26262e', '#3a3a44'), 0.2 + (y - 600) / 360 * 0.7, x, y));
+  g.rect(0, 690, W, 5, [220, 190, 60]);
+  for (const lx of [90, 450]) { g.rect(lx - 2, 380, 4, 230, [10, 10, 14]); g.rect(lx - 14, 366, 28, 18, [255, 224, 150]); g.luz(lx, 374, 140 + Math.sin(t * 5 + lx) * 6, [255, 200, 110], 0.55); }
+  for (let k = 0; k < 16; k++) { const q = (t * 0.45 + k / 16) % 1; g.disco(380 + Math.sin(q * 6 + k) * 30 + q * 20, 620 - q * 380, 12 + q * 46, 10 + q * 30, [214, 214, 226], (1 - q) * 0.4); }
+};
+
+// ---- terraza de cafe parisino de noche: toldo a rayas, mesas redondas, sillas, farol
+export const cafeParis = (g, t) => {
+  g.degradado(0, 560, R('#0a0e26', '#1a2250', '#3a3a78', '#7a5a86'));
+  for (let yy = 220; yy < 600; yy++) for (let xx = 0; xx < W; xx++) g.set(xx, yy, g.tono(PIEDRA, 0.15 + (xx % 90) / 90 * 0.08 + (yy - 220) / 380 * 0.1, xx, yy));
+  for (let k = 0; k < 5; k++) { const wx = 20 + k * 106; g.rect(wx, 250, 70, 150, [255, 206, 120]); g.luz(wx + 35, 320, 80, [255, 190, 90], 0.3); g.rect(wx + 33, 250, 4, 150, [40, 28, 18]); g.rect(wx, 322, 70, 3, [40, 28, 18]); }
+  for (let xx = 0; xx < W; xx += 40) { g.rect(xx, 400, 40, 70, (xx / 40) % 2 === 0 ? [200, 36, 44] : [240, 232, 214]); g.rect(xx, 466, 40, 6, (xx / 40) % 2 === 0 ? [140, 20, 28] : [200, 192, 176]); }
+  g.rect(0, 472, W, 6, [10, 8, 8], 0.6);
+  for (let y = 600; y < H; y += 4) { const f = (y - 600) / 360; for (let x = 0; x < W; x += 5 + f * 14) { const c = hs(x * 3 + y, 9); g.rect(x, y, 3 + f * 12, 2 + f * 2, c > 0.5 ? [52, 50, 56] : [40, 38, 44]); } }
+  for (const [mx, my, k] of [[110, 700, 1], [400, 690, 0.9], [270, 800, 1.25]]) {
+    g.disco(mx, my + 56 * k, 36 * k, 9 * k, [0, 0, 0], 0.35); g.rect(mx - 3 * k, my, 6 * k, 56 * k, [20, 16, 14]);
+    g.disco(mx, my, 42 * k, 12 * k, [236, 232, 220]); g.disco(mx, my - 2 * k, 38 * k, 9 * k, [250, 248, 240]);
+    g.rect(mx - 6 * k, my - 14 * k, 5 * k, 12 * k, [200, 220, 240]); g.rect(mx + 10 * k, my - 10 * k, 12 * k, 8 * k, [70, 40, 24]);
+  }
+  g.rect(498, 420, 5, 300, [10, 10, 14]); g.rect(488, 404, 26, 22, [255, 224, 150]); g.luz(500, 414, 160 + Math.sin(t * 6) * 8, [255, 200, 110], 0.6);
+};
+
+// ---- oficina de un ministerio: muro, ventana con luz, bandera tricolor, retrato oval y escritorio con lampara
+export const oficinaMinisterio = (g, t) => {
+  g.degradado(0, H, R('#2a1e14', '#4a3624', '#6a4e34', '#4a3624'));
+  for (let y = 0; y < 600; y++) for (let x = 0; x < W; x++) if (ruido(x / 20, y / 9) > 0.78) g.set(x, y, [96, 76, 52], 0.25);
+  g.rect(0, 420, W, 180, MADERA[2]); g.rect(0, 416, W, 6, ORO[2]);
+  g.rect(300, 110, 170, 260, [10, 14, 26]); g.rect(306, 116, 158, 248, [124, 150, 196]);
+  for (let k = 0; k < 6; k++) g.rect(306 + k * 30, 270 + (k % 2) * 20, 30, 94, [56, 66, 96]);
+  g.rect(384, 116, 4, 248, [10, 14, 26]); g.rect(306, 236, 158, 4, [10, 14, 26]);
+  poli(g, [[306, 116], [464, 116], [380, 640], [190, 640]], [255, 240, 200]);
+  g.rect(60, 90, 6, 330, [30, 20, 12]);
+  for (let i = 0; i < 70; i++) { const ola = Math.sin(i * 0.12 - t * 2) * 3; g.rect(66 + i, 110 + ola, 1, 150, i < 23 ? [30, 56, 170] : i < 46 ? [244, 244, 244] : [210, 36, 44]); }
+  g.disco(190, 200, 40, 52, ORO[3]); g.disco(190, 200, 34, 46, [40, 30, 24]); g.disco(190, 192, 14, 16, [190, 160, 130]); g.rect(172, 214, 36, 28, [60, 60, 70]);
+  for (let yy = 600; yy < H; yy++) for (let xx = 0; xx < W; xx++) g.set(xx, yy, g.tono(MADERA, 0.55 - (yy - 600) / 360 * 0.4, xx, yy));
+  g.rect(0, 600, W, 8, MADERA[4]);
+  g.rect(70, 560, 14, 40, ORO[2]); g.disco(77, 556, 30, 18, [20, 90, 60]); g.luz(77, 560, 120, [255, 230, 150], 0.5);
+  for (const [px, ang] of [[220, -0.1], [320, 0.08]]) poli(g, [[px - 36, 610], [px + 36 + ang * 30, 610], [px + 30, 590], [px - 30 + ang * 30, 590]], [238, 232, 214]);
+};
+
+// ---- sobre con lacre rojo (carta oficial). x,y esquina, w,h
+export const sobreCarta = (g, t, x, y, w = 260, h = 170) => {
+  g.rect(x + 8, y + 10, w, h, [0, 0, 0], 0.4);
+  g.rect(x, y, w, h, [232, 222, 190]); g.rect(x, y, w, 3, [250, 244, 220]);
+  poli(g, [[x, y], [x + w, y], [x + w / 2, y + h * 0.62]], (px, py) => g.tono(R('#a89c76', '#c8bc94', '#e0d4ac', '#efe4bc'), 0.35 + (py - y) / (h * 0.62) * 0.4, px, py));
+  g.disco(x + w / 2, y + h * 0.6, 20, 20, [150, 18, 28]); g.disco(x + w / 2 - 4, y + h * 0.6 - 4, 8, 8, [214, 70, 70]); g.disco(x + w / 2, y + h * 0.6, 11, 11, [112, 12, 20]);
 };
 
 // ---- guardia de espacio: lluvia suave opcional para dar atmosfera
@@ -203,4 +275,9 @@ export const PIEZAS_PARIS = {
   trenNoche: {tipo: 'prop', ayuda: 'tren de vapor nocturno pasando (y = linea de rieles)'},
   periodico: {tipo: 'prop', ayuda: 'periodico de epoca con titular y foto'},
   lluviaFina: {tipo: 'efecto', ayuda: 'lluvia fina de atmosfera'},
+  estacionTren: {tipo: 'fondo', ayuda: 'estacion de tren de 1925 con techo de hierro, reloj grande y vapor'},
+  cafeParis: {tipo: 'fondo', ayuda: 'terraza de cafe parisino de noche con toldo rojo y mesas'},
+  oficinaMinisterio: {tipo: 'fondo', ayuda: 'oficina de un ministerio del gobierno frances con bandera, ventana y escritorio'},
+  reloj: {tipo: 'prop', ayuda: 'reloj grande con agujas rapidas (x,y centro,s radio)'},
+  sobreCarta: {tipo: 'prop', ayuda: 'sobre oficial con lacre rojo (x,y,w,h)'},
 };

@@ -1,0 +1,50 @@
+{
+ "slug": "comerciante-ebano-1925",
+ "descripcion": "comerciante de piel oscura, elegante, cejas negras, sombrero negro y traje azul oscuro",
+ "base": "OTRO",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "sombrero": true,
+ "bigote": false,
+ "busto": {
+  "piel": "oscura",
+  "pelo": "corto",
+  "barba": "sombra",
+  "traje": true,
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": true,
+  "liso": true,
+  "cara": {
+   "ancho": 1.0,
+   "alto": 1.08,
+   "mandibula": 0.55,
+   "ojo": 1.0,
+   "sep": 1.0,
+   "nariz": 1.2,
+   "ceja": 1.1
+  },
+  "peloColor": [
+   "#050403",
+   "#0c0a08",
+   "#16120e",
+   "#221c16"
+  ],
+  "uniforme": [
+   "#04060e",
+   "#0a1226",
+   "#121c3e",
+   "#1c2a58",
+   "#2a3c78"
+  ],
+  "cejaColor": [
+   10,
+   6,
+   4
+  ]
+ }
+}

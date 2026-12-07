@@ -1,7 +1,8 @@
 // ESCENOGRAFO: convierte las 5 escenas del guion en escenas declarativas (JSON) que dibuja el intérprete (escenas14.mjs).
-// Un solo LLM gratuito por video (1 llamada, con caché), lista cerrada de piezas. Si el LLM no responde o devuelve basura,
-// entra un respaldo determinista por palabras clave: SIEMPRE sale una escena válida. Jamás se rechaza un video por esto.
-// Uso: node agentes/escenografo.mjs <slug>   (lee mexico/guiones.json o mexico/guion-auto/<slug>.json; escribe mexico/auto/<slug>.json)
+// Una llamada pequeña a un LLM gratuito por escena (con caché). Si el LLM no responde o devuelve basura, entra un respaldo
+// determinista por palabras clave: SIEMPRE sale una escena válida y VARIADA (muchos personajes, fondos distintos, grupos).
+// Jamás se rechaza un video por esto. Uso: node agentes/escenografo.mjs <slug> [--sin-llm]
+//   lee mexico/guion-auto/<slug>.json (o mexico/guiones.json) y escribe mexico/auto/<slug>.json (con "origen" por escena).
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {chatAlternativo} from './llm.mjs';
@@ -13,81 +14,101 @@ export const cargarFichas = (dir = 'personajes') => {
   return f;
 };
 
-// ---- respaldo determinista: palabras clave del texto de la escena -> tomas con piezas reales del catálogo
+// ---- respaldo determinista -------------------------------------------------------------------------------------------
+// fondo + props por palabras clave de la frase
 const REGLAS = [
   [/eiffel|torre/i, {fondo: 'parisNoche', props: [{tipo: 'torreEiffel', x: 270, y: 800, s: 640, capa: 'atras'}]}],
-  [/par[ií]s|francia|franc[eé]s/i, {fondo: 'parisNoche'}],
-  [/hotel|reuni[oó]n|comerciante|chatarra|funcionario|gobierno/i, {fondo: 'hotelLujo', props: [{tipo: 'mesaReunion', y: 670}]}],
-  [/contrato|documento|firm|papel/i, {fondo: 'hotelLujo', props: [{tipo: 'documento', x: 130, y: 250, w: 280, h: 340}, {tipo: 'selloRojo', x: 100, y: 420, w: 340, h: 100, desde: 0.5}]}],
-  [/dinero|pago|soborno|millon|franco|d[oó]lar|cobr/i, {fondo: 'hotelLujo', props: [{tipo: 'maletin', x: 270, y: 470, s: 200}]}],
-  [/tren|hu[iy]|escap|austria|viaj/i, {fondo: 'liso', color: [8, 10, 24], props: [{tipo: 'trenNoche', y: 640}]}],
-  [/peri[oó]dico|denunci|noticia|prensa|vergüenza|verguenza/i, {fondo: 'liso', color: [34, 30, 28], props: [{tipo: 'periodico', x: 100, y: 190, w: 340, h: 440}]}],
-  [/c[aá]rcel|preso|prisi[oó]n|celda/i, {fondo: 'celda'}],
-  [/polic[ií]a|arrest|detenid|patrulla/i, {fondo: 'ciudadNoche', props: [{tipo: 'patrulla', x: 270, y: 640, s: 170}], efectos: ['sirena']}],
-  [/avi[oó]n|vuelo|aeropuerto/i, {fondo: 'ciudadNoche', props: [{tipo: 'avion', x: 270, y: 380, s: 220}]}],
-  [/tel[eé]fono|celular|mensaje|llamada/i, {fondo: 'liso', props: [{tipo: 'celular', x: 170, y: 220, w: 200, h: 380}]}],
-  [/concierto|esc[eé]nario|canci[oó]n|disco|artista|m[uú]sica/i, {fondo: 'escenario'}],
-  [/dinero|d[oó]lares|millones|\$/i, {fondo: 'liso', props: [{tipo: 'billetes'}]}],
+  [/oficial|funcionario|gobierno|ministerio|falsific|papel/i, {fondo: 'oficinaMinisterio', props: [{tipo: 'sobreCarta', x: 140, y: 560, w: 260, h: 170}]}],
+  [/hotel|reuni[oó]n|lujo|secreto|cit[oó]/i, {fondo: 'hotelLujo', props: [{tipo: 'mesaReunion', y: 670}]}],
+  [/contrato|documento|firm/i, {fondo: 'oficinaMinisterio', props: [{tipo: 'documento', x: 130, y: 250, w: 280, h: 340}, {tipo: 'selloRojo', x: 100, y: 420, w: 340, h: 100, desde: 0.5}]}],
+  [/dinero|pag[oó]|soborno|cobr/i, {fondo: 'cafeParis', props: [{tipo: 'maletin', x: 270, y: 470, s: 200}]}],
+  [/tren|hu[iy][oó]|escap|austria|viaj|volvi/i, {fondo: 'estacionTren'}],
+  [/peri[oó]dico|noticia|prensa/i, {fondo: 'cafeParis', props: [{tipo: 'periodico', x: 100, y: 190, w: 340, h: 440}]}],
+  [/polic[ií]a|arrest|sospech|avis[oó]/i, {fondo: 'parisNoche', efectos: ['sirena']}],
+  [/v[ií]ctima|verg[uü]enza|denunci/i, {fondo: 'cafeParis'}],
+  [/c[aá]rcel|preso|prisi[oó]n/i, {fondo: 'celda'}],
+  [/concierto|esc[eé]nario|canci[oó]n|artista/i, {fondo: 'escenario'}],
   [/pasaporte|visa/i, {fondo: 'consulado', props: [{tipo: 'pasaporte', x: 150, y: 300, w: 240, h: 330}]}],
-  [/pregunta|crees|opinas|s[ií] o no|estafador o genio/i, {fondo: 'liso', props: [{tipo: 'encuesta', y: 540, si: 0.5, no: 0.5}]}],
+  [/estafador o genio|opinas|crees/i, {fondo: 'hotelLujo', props: [{tipo: 'encuesta', y: 540, si: 0.5, no: 0.5}]}],
 ];
-const fraseSuelta = (texto) => texto.split(/(?<=[.!?¿])\s+/).map((s) => s.trim()).filter((s) => s.length > 3);
+// quien sale en pantalla, por palabras clave (se usan las fichas que existan)
+const REPARTO = [
+  [/policía|policia|avis[oó]/i, ['policia-1925', 'comerciante-ebano-1925']],
+  [/comerciantes|chatarra|varios|hotel|lujo/i, ['comerciante-1925', 'comerciante-gordo-1925', 'comerciante-ebano-1925']],
+  [/v[ií]ctima|ansioso|ascender|poderosos|pag[oó]|soborno/i, ['victima-1925', 'comerciante-gordo-1925']],
+  [/peri[oó]dico|noticia/i, ['periodista-1925', 'estafador-1925']],
+  [/estafador|funcionario|falsific|mand[oó]|hombre|vend[ií]|volvi|hu[iy][oó]/i, ['estafador-1925']],
+  [/genio|opinas|abajo/i, ['dama-1925', 'portero-hotel-1925', 'periodista-1925']],
+];
+const POSICIONES = {1: [{x: 270, s: 190}], 2: [{x: 150, s: 140}, {x: 390, s: 140}], 3: [{x: 100, s: 110}, {x: 270, s: 110}, {x: 440, s: 110}]};
+const FONDOS_ROTA = ['parisNoche', 'cafeParis', 'hotelLujo', 'oficinaMinisterio', 'estacionTren'];
+const frases = (texto) => texto.split(/(?<=[.!?¿…])\s+/).map((s) => s.trim()).filter((s) => s.length > 3);
 
-export const respaldoEscena = (texto, fichas, primera) => {
-  const frases = fraseSuelta(texto);
-  const clave = (re) => Object.keys(fichas).find((k) => re.test(k));
-  const sujeto = (/v[ií]ctima|comerciante|chatarra|poisson/i.test(texto) && clave(/comerciante/)) || clave(/estafador|protag/) || Object.keys(fichas)[0];
+export const respaldoEscena = (texto, fichas, primera, idxEscena = 0) => {
+  const ids = Object.keys(fichas);
+  const fr = frases(texto);
+  const n = Math.max(6, Math.min(8, fr.length * 2));
   const tomas = [];
-  const usadas = new Set();
-  let ultimoFondo = null;
-  for (let i = 0; i < Math.max(4, Math.min(8, frases.length * 2)); i++) {
-    const f = frases[i % Math.max(1, frases.length)] ?? texto;
+  let prevFondo = null;
+  for (let i = 0; i < n; i++) {
+    const f = fr[i % Math.max(1, fr.length)] ?? texto;
     const reglas = REGLAS.filter(([re]) => re.test(f));
-    const r = reglas.find(([, v]) => !usadas.has(JSON.stringify(v))) ?? reglas[0] ?? [null, {fondo: ultimoFondo ?? 'liso', color: [20 + (i * 9) % 30, 22, 44]}];
-    usadas.add(JSON.stringify(r[1]));
-    const toma = JSON.parse(JSON.stringify(r[1]));
-    if (toma.fondo !== 'liso') ultimoFondo = toma.fondo; else if (ultimoFondo && !toma.props?.length) toma.fondo = ultimoFondo;
-    if (sujeto && (i % 2 === 1 || !toma.props?.length) && !toma.props?.some((p) => ['torreEiffel', 'trenNoche', 'periodico'].includes(p.tipo))) toma.sujetos = [{ficha: sujeto, x: 270, y: 400, s: 190, mira: (i % 3 - 1) * 0.4}];
+    const r = reglas[(Math.floor(i / Math.max(1, fr.length))) % Math.max(1, reglas.length)];
+    const toma = r ? JSON.parse(JSON.stringify(r[1])) : {fondo: FONDOS_ROTA[(i + idxEscena) % FONDOS_ROTA.length]};
+    if (toma.fondo === prevFondo && !toma.props?.length) toma.fondo = FONDOS_ROTA[(i + idxEscena + 1) % FONDOS_ROTA.length]; // nunca dos fondos iguales seguidos
+    prevFondo = toma.fondo;
+    // reparto: 1 sujeto grande, o grupos de 2-3 en las tomas pares; si nada coincide, se rota por todo el elenco
+    const decor = toma.props?.some((p) => ['periodico', 'documento'].includes(p.tipo)) || (toma.props?.some((p) => p.tipo === 'torreEiffel') && i % 2 === 0); // la torre sola en tomas pares, con gente delante en las impares
+    if (ids.length && !decor) {
+      const regla = REPARTO.find(([re]) => re.test(f));
+      let pool = (regla?.[1] ?? []).filter((k) => fichas[k]);
+      if (!pool.length) pool = ids;
+      const cuantos = i % 3 === 2 ? Math.min(3, pool.length > 1 ? 3 : 1) : i % 3 === 1 ? Math.min(2, pool.length) : 1;
+      const elegidos = []; for (let k = 0; elegidos.length < cuantos && k < ids.length * 2; k++) { const id = (k < pool.length ? pool : ids)[(i + idxEscena + k) % (k < pool.length ? pool.length : ids.length)]; if (!elegidos.includes(id)) elegidos.push(id); }
+      toma.sujetos = elegidos.map((id, k) => ({ficha: id, ...POSICIONES[elegidos.length][k], y: 400, mira: (k - (elegidos.length - 1) / 2) * -0.5, ...(i % 4 === 3 && k === 0 ? {gesto: 'sorpresa'} : {})}));
+    }
     if (i === 0 && !primera) { const num = /\d[\d.,]*/.exec(f); if (num) toma.textos = [{s: num[0].slice(0, 12), y: 120, size: 40, color: '#ffd84a', desde: 0.3}]; }
     tomas.push(toma);
   }
   return {tomas};
 };
 
-// ---- LLM: una llamada pequena por escena (JSON corto = no se trunca). Si una falla, solo esa escena usa el respaldo.
-const PROMPT = (titulo, escenas, i, fichas) => [
+// ---- LLM: una llamada pequeña por escena ---------------------------------------------------------------------------------
+const PROMPT = (titulo, escenas, i, fichas, usado) => [
   {role: 'system', content: 'Eres escenografo de videos verticales en pixel art. Conviertes UNA escena de un guion en tomas dibujables usando SOLO el catalogo dado. Respondes UNICAMENTE con JSON valido y corto.'},
-  {role: 'user', content: `${catalogoParaLLM(fichas)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 5 a 7 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Sin texto fuera del JSON.`},
+  {role: 'user', content: `${catalogoParaLLM(fichas)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n${usado.fondos.length ? `YA USADO EN ESCENAS ANTERIORES (varia, no repitas igual): fondos ${usado.fondos.join(', ')}; personajes ${usado.fichas.join(', ')}.\n` : ''}\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 6 a 8 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Usa muchos personajes distintos (grupos de 2-3 en varias tomas) y un fondo distinto en cada toma seguida. Sin texto fuera del JSON.`},
 ];
+const resumen = (tomas) => ({fondos: [...new Set(tomas.map((t) => t.fondo?.tipo ?? t.fondo).filter(Boolean))], fichas: [...new Set(tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha)))]});
 
 export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true}) => {
   const fichas = cargarFichas();
-  const clave = crypto.createHash('sha1').update(JSON.stringify([titulo, escenas, Object.keys(fichas)])).digest('hex').slice(0, 16);
+  const clave = crypto.createHash('sha1').update(JSON.stringify([titulo, escenas, Object.keys(fichas), 'v3'])).digest('hex').slice(0, 16);
   const cache = `mexico/auto/.cache/${clave}.json`;
-  let crudo = null, origen = 'respaldo';
-  if (fs.existsSync(cache)) { crudo = JSON.parse(fs.readFileSync(cache, 'utf8')); origen = 'cache'; }
-  else if (usarLLM) {
-    crudo = {escenas: []};
-    for (let i = 0; i < escenas.length; i++) {
-      const r = await chatAlternativo(PROMPT(titulo, escenas, i, fichas), {maxTokens: 1400, temperatura: 0.5, json: true}).catch(() => null);
-      let esc = null;
-      if (r) { try { const t = r.texto; esc = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); origen = `${r.proveedor}/${r.modelo}`; } catch { esc = null; } }
-      crudo.escenas.push(esc);
-      if (!r) break; // sin LLM disponible: no se insiste, el resto va con el respaldo
-    }
-    if (!crudo.escenas.some(Boolean)) crudo = null;
-  }
   const spec = {slug, nombre: nombre ?? 'uf' + slug.replace(/[^a-z0-9]/g, '').slice(0, 14), escenas: []};
-  const avisos = [];
-  escenas.forEach((texto, i) => {
-    let esc = crudo?.escenas?.[i];
-    const validas = (esc?.tomas ?? []).filter((t) => validarToma(t, {fichas}).toma && t && typeof t === 'object');
-    if (!esc || validas.length < 2) { if (crudo) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo por palabras clave`); esc = respaldoEscena(texto, fichas, i === 0); }
-    spec.escenas.push({tomas: esc.tomas.slice(0, 8)});
-  });
-  if (origen !== 'cache' && crudo) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
+  const avisos = [], origenes = [];
+  const crudo = fs.existsSync(cache) ? JSON.parse(fs.readFileSync(cache, 'utf8')) : {escenas: []};
+  let sinLLM = !usarLLM;
+  const usado = {fondos: [], fichas: []};
+  for (let i = 0; i < escenas.length; i++) {
+    let esc = crudo.escenas[i] ?? null, origen = esc ? 'cache' : null;
+    if (!esc && !sinLLM) {
+      const r = await chatAlternativo(PROMPT(titulo, escenas, i, fichas, usado), {maxTokens: 1500, temperatura: 0.6, json: true}).catch(() => null);
+      if (!r) sinLLM = true; // sin LLM disponible: no se insiste, el resto va con el respaldo
+      else { try { const t = r.texto; esc = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); origen = `${r.proveedor}/${r.modelo}`; } catch { esc = null; } }
+    }
+    const utiles = (esc?.tomas ?? []).filter((t) => t && typeof t === 'object' && (validarToma(t, {fichas}).toma.sujetos.length || validarToma(t, {fichas}).toma.props.length));
+    if (utiles.length >= 4) { crudo.escenas[i] = esc; esc = {tomas: utiles}; }
+    else { if (esc) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo`); esc = respaldoEscena(escenas[i], fichas, i === 0, i); origen = 'respaldo'; }
+    origenes.push(origen);
+    const r2 = resumen(esc.tomas); usado.fondos.push(...r2.fondos); usado.fichas.push(...r2.fichas);
+    spec.escenas.push({tomas: esc.tomas.slice(0, 8), origen});
+  }
+  if (crudo.escenas.some(Boolean)) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
+  spec.origenes = origenes;
   const c = compilarTema(spec, fichas); // comprobación: debe compilar siempre
-  return {spec, avisos: [...avisos, ...c.avisos], origen, piezas: Object.keys(PIEZAS).length};
+  const fichasUsadas = new Set(spec.escenas.flatMap((e) => e.tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha))));
+  const fondosUsados = new Set(spec.escenas.flatMap((e) => e.tomas.map((t) => t.fondo?.tipo ?? t.fondo)));
+  return {spec, avisos: [...avisos, ...c.avisos], origenes, personajes: fichasUsadas.size, fondos: fondosUsados.size, piezas: Object.keys(PIEZAS).length};
 };
 
 if (process.argv[1]?.endsWith('escenografo.mjs')) {
@@ -97,6 +118,6 @@ if (process.argv[1]?.endsWith('escenografo.mjs')) {
   const r = await escenografo({slug, titulo: origenGuion.titulo, escenas: origenGuion.escenas, usarLLM: !process.argv.includes('--sin-llm')});
   fs.mkdirSync('mexico/auto', {recursive: true});
   fs.writeFileSync(`mexico/auto/${slug}.json`, JSON.stringify(r.spec, null, 1));
-  console.log(`escenas de ${slug} listas (origen: ${r.origen}, ${r.spec.escenas.map((e) => e.tomas.length).join('+')} tomas)`);
-  if (r.avisos.length) console.log('avisos:\n - ' + r.avisos.join('\n - '));
+  console.log(`escenas de ${slug} listas · origen por escena: ${r.origenes.join(' | ')} · ${r.spec.escenas.map((e) => e.tomas.length).join('+')} tomas · ${r.personajes} personajes distintos · ${r.fondos} fondos distintos`);
+  if (r.avisos.length) console.log('avisos:\n - ' + [...new Set(r.avisos)].join('\n - '));
 }

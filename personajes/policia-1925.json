@@ -1,0 +1,32 @@
+{
+ "slug": "policia-1925",
+ "descripcion": "agente de policia frances de 1925: uniforme azul oscuro, gorra de policia, gesto severo",
+ "base": "SGT",
+ "epoca": "Paris 1925",
+ "fotos": [],
+ "notas": "personaje generico de epoca (no es una persona real)",
+ "aprobado": true,
+ "bigote": true,
+ "busto": {
+  "piel": "clara",
+  "barba": "sombra",
+  "cadena": false,
+  "aretes": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "serio": true,
+  "liso": true,
+  "policia": true,
+  "cara": {
+   "ancho": 1.02,
+   "alto": 1.04,
+   "mandibula": 0.46,
+   "ojo": 0.95,
+   "sep": 1.0,
+   "nariz": 1.0,
+   "ceja": 1.0
+  },
+  "policiaTexto": "POLICE"
+ },
+ "kepi": true
+}
