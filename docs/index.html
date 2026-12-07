@@ -88,7 +88,7 @@ function pintarCuentas(c,ind){
   +'<div style="margin-top:8px"><button onclick="guardarCuenta(&quot;'+id+'&quot;)">Guardar cambios</button><button class="s" onclick="alternarCuenta(&quot;'+id+'&quot;,'+(!x.activa)+')">'+(x.activa?'Apagar cuenta':'Activar cuenta')+'</button>'+(con?'':'<button class="s" onclick="quitarCuenta(&quot;'+id+'&quot;)">Quitar</button>')+'</div>'
   +'<div class="sub" style="margin-top:6px">Estado: <b>'+(x.activa?'recibe videos':'apagada')+'</b></div>'
   +'<details style="margin-top:8px"><summary class="sub" style="cursor:pointer">Cómo conectar</summary><div class="sub" style="margin-top:4px">'+esc(COMO[x.red]||'')+'</div></details>'
-  +'<details style="margin-top:6px"><summary class="sub" style="cursor:pointer">Últimos videos del canal</summary><div style="margin-top:4px">'+videos+'</div></details></div>';
+  +'<details style="margin-top:6px"><summary class="sub" style="cursor:pointer">Últimos videos del canal</summary><div style="margin-top:4px">'+videos+'</div></details>'+chatHtml(id)+'</div>';
  }).join('')||'<div class="card"><span class="sub">Sin cuentas configuradas.</span></div>';
  $('nueva').innerHTML='<h2>Añadir una cuenta nueva</h2><div class="f2"><div><label>Nombre</label><input id="nn" placeholder="Ejemplo: Misterios Brasil"></div>'
   +'<div><label>Red</label><select id="nr" style="font:inherit;padding:9px;border:1px solid var(--l);border-radius:10px;width:100%">'+Object.keys(RED).map(r=>'<option value="'+r+'">'+RED[r]+'</option>').join('')+'</select></div>'
@@ -100,6 +100,30 @@ function guardarCuenta(id){const o={accion:'cuenta',id:id,idioma:$('i-'+id).valu
 function alternarCuenta(id,activa){cmd({accion:'cuenta',id:id,activa:activa},(activa?'activar ':'apagar ')+id)}
 function quitarCuenta(id){if(confirm('¿Quitar esta cuenta de la lista?'))cmd({accion:'cuenta-quitar',id:id},'quitar '+id)}
 function nuevaCuenta(){const n=$('nn').value.trim();if(!n)return alert('Escribe el nombre de la cuenta');cmd({accion:'cuenta-nueva',nombre:n,red:$('nr').value,idioma:$('ni').value,nicho:$('nt').value.trim()},'Añadir la cuenta '+n)}
+function chatHtml(id){return '<div style="margin-top:12px;border-top:1px solid var(--l);padding-top:10px"><b style="font-size:14px">Chat de esta cuenta</b><div class="sub">Pregunta, pide temas o pega el link de un video para que copie y mejore su fórmula y su tema.</div><div id="h-'+id+'" class="sub" style="margin:8px 0">Cargando conversación…</div><textarea id="m-'+id+'" rows="3" maxlength="1500" placeholder="Ejemplo: copia y mejora la fórmula de este video https://www.youtube.com/watch?v=..."></textarea><button onclick="chatCuenta(&quot;'+id+'&quot;)">Enviar mensaje</button><button class="s" onclick="cargarChats()">Actualizar respuestas</button></div>'}
+function chatCuenta(id){const m=$('m-'+id).value.trim();if(!m)return alert('Escribe un mensaje');issue('Chat '+id+': '+m.slice(0,50),'CHAT-CUENTA '+id+'\n\n'+m)}
+async function cargarChats(){
+ const vacio='Aún no hay conversación. Escribe tu primer mensaje abajo.';
+ try{
+  const r=await fetch('https://api.github.com/repos/'+REPO+'/issues?state=all&per_page=40');
+  if(!r.ok)throw new Error('api');
+  const is=(await r.json()).filter(x=>!x.pull_request&&/CHAT-CUENTA\s+[a-z0-9-]+/.test(x.body||''));
+  const por={};
+  for(const i of is){const id=(/CHAT-CUENTA\s+([a-z0-9-]+)/.exec(i.body)||[])[1];(por[id]=por[id]||[]).push(i)}
+  let pedidos=0;
+  for(const id in por){
+   const el=$('h-'+id);if(!el)continue;
+   let h='';
+   for(const i of por[id].slice(0,2).reverse()){
+    let cs=[];if(i.comments>0&&pedidos<8){pedidos++;try{cs=await(await fetch(i.comments_url)).json()}catch(e){}}
+    const msg=(i.body||'').replace(/CHAT-CUENTA\s+\S+/,'').trim();
+    h+='<div class="j"><b>Tú:</b> '+esc(msg.slice(0,400))+cs.map(c=>'<br><b>'+(c.user&&c.user.type==='Bot'?'Asistente':'Tú')+':</b> '+esc(String(c.body).slice(0,1500)).split('\n').join('<br>')).join('')+(i.comments===0?'<br><span class="sub">⏳ Esperando respuesta (tarda de 1 a 3 minutos). Pulsa «Actualizar respuestas».</span>':'')+'</div>';
+   }
+   el.innerHTML=h||vacio;
+  }
+  document.querySelectorAll('[id^="h-"]').forEach(e=>{if(e.textContent==='Cargando conversación…')e.textContent=vacio});
+ }catch(e){document.querySelectorAll('[id^="h-"]').forEach(x=>{x.textContent='La conversación no cargó ahora. Tus mensajes igual se envían con el botón.'})}
+}
 const E={pendiente:['En espera','#667089'],dibujando:['Produciendo','#e8890c'],revisado:['Listo para aprobar','#12a150'],publicado:['Publicado','#2f5bea'],fallido:['Falló · se saltó','#d92d3a'],reemplazado:['Descartado','#9aa3b8']};
 const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div class="ruta"><div class="f"><span>${n}</span><b>${num(a)} / ${num(t)}${u||''}</b></div><div class="bar"><i style="width:${p.toFixed(1)}%"></i></div><div class="sub">${p.toFixed(1)} %</div></div>`};
 (async()=>{
@@ -114,7 +138,7 @@ const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div clas
   const pv=me.porVideo||[];if(pv.length){const mx=Math.max.apply(null,pv.map(x=>x.vistas||0))||1;$('cc').innerHTML=pv.map(x=>`<i title="${num(x.vistas)} vistas" style="height:${Math.max(4,(x.vistas||0)/mx*100)}%"></i>`).join('');$('ccn').textContent='Tus '+pv.length+' videos con más vistas; el más visto tiene '+num(mx)+'.'}
   if(me.error)$('ban').innerHTML='<div class="ban e">YouTube no entregó datos nuevos la última vez ('+esc(me.error)+'). Se muestra el último dato bueno del '+fecha(me.datoDe)+'.</div>';
  }else{$('ban').innerHTML='<div class="ban i">Todavía no hay cifras reales del canal. Se leen solas de YouTube cada 6 horas'+(me&&me.error?' · '+esc(me.error):'')+'.</div>'}}catch(e){}
- try{pintarCuentas(c,ind)}catch(e){}
+ try{pintarCuentas(c,ind);cargarChats()}catch(e){}
  try{const vs=(ind||[]).slice().sort((a,b)=>String(b.actualizado||'').localeCompare(String(a.actualizado||'')));
   $('videos').innerHTML=vs.length?vs.map(v=>{const e=E[v.estado]||[v.estado,'#667089'];const l=(v.estado==='revisado'||v.estado==='publicado')?` <a href="https://github.com/${REPO}/blob/${RAMA}/mexico/dibujados/${esc(v.slug)}/${esc(v.slug)}.mp4" target="_blank" rel="noopener">ver</a>`:'';return `<div class="v"><div><b>${esc(v.titulo||v.slug)}</b><span class="sub">${esc(v.motivo?v.motivo+' · ':'')}${fecha(v.actualizado)}</span></div><div style="flex:0 0 auto"><span class="tag" style="background:${e[1]}">${e[0]}</span>${l}</div></div>`}).join(''):'<span class="sub">Todavía no hay videos en la cola.</span>'}catch(e){$('videos').textContent='No pude leer la lista ahora. Recarga en un minuto.'}
  try{const u=(cu&&cu.usadas)||{};$('cuotas').textContent=(Object.keys(u).map(n=>n+': '+u[n]).join(' · ')||'Aún sin uso hoy.')+(cu&&cu.agotados&&Object.keys(cu.agotados).length?' · Descansando hasta mañana: '+Object.keys(cu.agotados).join(', '):'')}catch(e){}

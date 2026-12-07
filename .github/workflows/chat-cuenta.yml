@@ -1,0 +1,64 @@
+name: Chat por cuenta
+# Cada cuenta del panel tiene su chat. El panel abre un issue cuyo cuerpo empieza con "CHAT-CUENTA <id de la cuenta>" y el mensaje del dueño.
+# Aqui se contesta en el mismo hilo con el contexto REAL de esa cuenta; si el dueño pega un link y pide "copia y mejora", se leen el titulo, canal,
+# vistas y descripcion del video y se aplican cambios validados (nicho, formula, temas en cola). Solo el dueño del repositorio puede escribir.
+# Tambien se puede seguir la conversacion comentando en el mismo issue. Solo funciona si este archivo esta en la rama principal.
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: chat-cuenta
+  cancel-in-progress: false
+jobs:
+  responder:
+    if: github.actor == github.repository_owner && github.event.sender.type == 'User' && contains(github.event.issue.body, 'CHAT-CUENTA')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pensar la respuesta
+        id: c
+        shell: bash
+        env:
+          ISSUE_CUERPO: ${{ github.event.issue.body }}
+          MENSAJE: ${{ github.event.comment.body || github.event.issue.body }}
+          ISSUE_NUMERO: ${{ github.event.issue.number }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+          LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+          REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: node agentes/chat-cuenta.mjs
+      - name: Guardar los cambios de la cuenta
+        if: steps.c.outputs.cambio == '1'
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add config/cuentas.json estado/temas-pedidos.json
+          git commit -m "Chat de cuenta: cambios pedidos por el dueño" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && break; sleep 15; done
+      - name: Responder en el mismo hilo
+        if: always()
+        run: |
+          if [ ! -s jules-respuesta.md ]; then echo "No pude contestar ahora mismo por un error interno. Vuelve a escribirme en unos minutos; no cambié nada." > jules-respuesta.md; fi
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file jules-respuesta.md
