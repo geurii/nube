@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxd2rbf0mycf",
+    "fecha": "2026-12-07T09:35:21.228Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 197 errores. Próximo ciclo en 16 h."
+  },
+  {
     "id": "mxczhsx93rdf",
     "fecha": "2026-12-07T08:03:58.509Z",
     "canal": "lqns",
@@ -690,13 +699,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: ⚡ La ola de 524 metros: El megatsunami que escaló una montaña en Alaska (1958)",
     "texto": "Se renderizó \"⚡ La ola de 524 metros: El megatsunami que escaló una montaña en Alaska (1958)\" para Lo Que No Sabías (220 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwv67odwtpwa",
-    "fecha": "2026-11-24T20:52:12.212Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"🍺 1 470 000 Litros: La Inundación que Cambió Londres para Siempre\" quedó PÚBLICO ahora mismo: https://youtu.be/xTBSFcp84Qs"
   }
 ]
