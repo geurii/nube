@@ -107,24 +107,35 @@ const PROMPT_VISION = `Mira la foto de esta persona publica y describe SOLO lo q
 {"genero":"hombre|mujer","piel":"#rrggbb (color medio de la piel de la cara a plena luz)","pelo_estilo":"${VOCAB.pelo.join('|')}","pelo_color":"#rrggbb","barba":"${VOCAB.barba.join('|')}","gafas":"${VOCAB.gafas.join('|')}","gorra":"${VOCAB.gorra.join('|')}","gorra_color":"#rrggbb","capucha":true|false,"aretes":"${VOCAB.aretes.join('|')}","aros":true|false,"tatuajes_cuello":true|false,"tatuajes_cara":true|false,"tatuajes_brazos":true|false,"cadena":"${VOCAB.cadena.join('|')}","cadena_metal":"oro|plata","colgante":true|false,"ropa_color":"#rrggbb (color de la prenda de arriba)","cara":"ancha|normal|alargada","mandibula":"fuerte|normal|suave","confianza":0.0-1.0}
 Si algo no se ve, pon el valor mas neutro ("no", false). No inventes accesorios que no se vean.`;
 const PROVEEDORES_VISION = [
-  {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', modelos: ['meta-llama/llama-4-scout-17b-16e-instruct']},
-  {nombre: 'Gemini', base: 'https://generativelanguage.googleapis.com/v1beta/openai', clave: 'GEMINI_API_KEY', modelos: ['gemini-flash-latest', 'gemini-2.0-flash']},
-  {nombre: 'NVIDIA', base: 'https://integrate.api.nvidia.com/v1', clave: 'NVIDIA_API_KEY', modelos: ['meta/llama-3.2-90b-vision-instruct']},
-  {nombre: 'OpenRouter', base: 'https://openrouter.ai/api/v1', clave: 'OPENROUTER_API_KEY', modelos: ['meta-llama/llama-3.2-11b-vision-instruct:free', 'google/gemini-2.0-flash-exp:free']},
+  {nombre: 'Groq', base: 'https://api.groq.com/openai/v1', clave: 'GROQ_API_KEY', modelos: []},
+  {nombre: 'Gemini', base: 'https://generativelanguage.googleapis.com/v1beta/openai', clave: 'GEMINI_API_KEY', modelos: ['gemini-flash-latest']},
+  {nombre: 'NVIDIA', base: 'https://integrate.api.nvidia.com/v1', clave: 'NVIDIA_API_KEY', modelos: []},
+  {nombre: 'OpenRouter', base: 'https://openrouter.ai/api/v1', clave: 'OPENROUTER_API_KEY', modelos: [], soloGratis: true},
 ];
+// los nombres de modelos cambian y los viejos se apagan: cada vez se le pregunta al proveedor que modelos con vision tiene hoy
+const ES_VISION = /vision|scout|maverick|pixtral|[-_]vl|llava|gemini.*flash|gemma-3|llama-4|gpt-4o|mistral-small-3|mistral-medium-3|phi-4-multimodal|kimi.*vl/i, NO_VISION = /embed|whisper|tts|guard|imagen|veo|live|audio|rerank|image-generation|preview-tts|lite-preview/i;
+const modelosVision = async (p, llave) => {
+  const lista = [...p.modelos];
+  try {
+    const r = await fetch(p.base + '/models', {headers: {Authorization: 'Bearer ' + llave}, signal: AbortSignal.timeout(20000)});
+    if (r.ok) { const j = await r.json(); const ids = (j.data ?? j.models ?? []).map((m) => String(m.id ?? m.name ?? '').replace(/^models\//, '')).filter((id) => id && ES_VISION.test(id) && !NO_VISION.test(id) && (!p.soloGratis || /:free$/.test(id))); for (const id of ids) if (!lista.includes(id)) lista.push(id); }
+  } catch { /* se usan los fijos */ }
+  return lista.slice(0, 5);
+};
 export const describirFoto = async (buf, nota = console.log) => {
   const url = 'data:image/jpeg;base64,' + buf.toString('base64');
   for (const p of PROVEEDORES_VISION) {
     const llave = (process.env[p.clave] ?? '').trim(); if (!llave) continue;
-    for (const modelo of p.modelos) for (let intento = 1; intento <= 2; intento++) {
+    const modelos = await modelosVision(p, llave); nota('  visión ' + p.nombre + ': modelos ' + (modelos.join(', ') || 'ninguno'));
+    for (const modelo of modelos) for (let intento = 1; intento <= 3; intento++) {
       try {
-        const r = await fetch(`${p.base}/chat/completions`, {method: 'POST', headers: {Authorization: `Bearer ${llave}`, 'Content-Type': 'application/json'}, signal: AbortSignal.timeout(60000),
-          body: JSON.stringify({model: modelo, temperature: 0.1, max_tokens: 700, messages: [{role: 'user', content: [{type: 'text', text: PROMPT_VISION}, {type: 'image_url', image_url: {url}}]}]})});
-        if (!r.ok) { const c = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 120); nota(`  visión ${p.nombre}/${modelo}: ${r.status} ${c}`); if (r.status === 429 && intento === 1) { await new Promise((x) => setTimeout(x, 20000)); continue; } break; }
+        const r = await fetch(p.base + '/chat/completions', {method: 'POST', headers: {Authorization: 'Bearer ' + llave, 'Content-Type': 'application/json'}, signal: AbortSignal.timeout(60000),
+          body: JSON.stringify({model: modelo, temperature: 0.1, max_tokens: 900, messages: [{role: 'user', content: [{type: 'text', text: PROMPT_VISION}, {type: 'image_url', image_url: {url}}]}]})});
+        if (!r.ok) { const c = (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 120); nota('  visión ' + p.nombre + '/' + modelo + ': ' + r.status + ' ' + c); if ((r.status === 429 || r.status === 503) && intento < 3) { await new Promise((x) => setTimeout(x, 20000)); continue; } break; }
         const t = (await r.json()).choices?.[0]?.message?.content ?? '';
         const j = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
-        if (j && typeof j === 'object') { nota(`  visión: ${p.nombre}/${modelo} describió la foto`); return {rasgos: j, fuente: `${p.nombre}/${modelo}`}; }
-      } catch (e) { nota(`  visión ${p.nombre}/${modelo}: ${String(e.message ?? e).slice(0, 80)}`); break; }
+        if (j && typeof j === 'object') { nota('  visión: ' + p.nombre + '/' + modelo + ' describió la foto'); return {rasgos: j, fuente: p.nombre + '/' + modelo}; }
+      } catch (e) { nota('  visión ' + p.nombre + '/' + modelo + ': ' + String(e.message ?? e).slice(0, 80)); if (intento < 3) { await new Promise((x) => setTimeout(x, 10000)); continue; } break; }
     }
   }
   return null;
@@ -167,6 +178,7 @@ export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console
   const v = await vistaPrevia(ficha, `estado/artistas/${slug}.png`).catch((e) => ({ok: false, error: String(e.message ?? e)}));
   if (!v.ok) fallos.push('el dibujo no se pudo pintar: ' + (v.error ?? ''));
   else { const dp = dist(v.pielDibujada, rgb(pielFinal)); informe.pielDibujadaDistancia = Math.round(dp); if (dp > 95) informe.avisos.push(`el color medido en la zona de las mejillas del dibujo difiere (${Math.round(dp)}): normal con barba, gafas o tatuajes en esa zona`); }
+  if (informe.origenRasgos === 'neutro') fallos.push('sin descripcion de la foto: dibujo generico, hay que reintentar');
   if (ficha.busto.cadena && ficha.busto.cadena !== false && rasgos.cadena === 'no') fallos.push('cadena puesta sin que el artista la lleve');
   informe.rasgos = rasgos; informe.pielFinal = pielFinal; informe.confianza = rasgos.confianza; informe.fallos = fallos; informe.ok = fallos.length === 0;
   fs.writeFileSync(`personajes-artistas/${slug}.json`, JSON.stringify(ficha, null, 1) + '\n');
