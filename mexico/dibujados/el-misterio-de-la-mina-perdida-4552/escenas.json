@@ -1,0 +1,1076 @@
+{
+ "slug": "el-misterio-de-la-mina-perdida-4552",
+ "nombre": "ufelmisteriodela",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "pasaporte",
+       "x": 80,
+       "y": 600,
+       "w": 80,
+       "h": 50
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 210,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 330,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "1892"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 100,
+       "y": 620,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MINA"
+     ]
+    },
+    {
+     "fondo": "excavacion",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 200,
+       "y": 650,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 210,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 330,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "ORO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 600,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "JURAMENTO"
+     ]
+    },
+    {
+     "fondo": "tribunal",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 260,
+       "y": 500,
+       "w": 120,
+       "h": 120,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 210,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 330,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      "SECRETO"
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 200,
+       "y": 620,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "TESORO"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 180,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 360,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      "FIN"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "corcho",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 100,
+       "y": 200,
+       "w": 340,
+       "h": 240
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 180,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 360,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MILLONES",
+       "x": 270,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 250,
+       "w": 140,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "NUEVE MIL",
+       "x": 270,
+       "y": 170
+      }
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 260,
+       "y": 260,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 400,
+       "s": 120
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 120
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 390,
+       "y": 400,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SÍMBOLOS",
+       "x": 270,
+       "y": 180
+      }
+     ]
+    },
+    {
+     "fondo": "paredFicha",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 200,
+       "y": 420,
+       "s": 150
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 340,
+       "y": 420,
+       "s": 150
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "glitch"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "DUDAS",
+       "x": 270,
+       "y": 190
+      }
+     ]
+    },
+    {
+     "fondo": "escenario",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 260,
+       "y": 260,
+       "s": 80,
+       "radio": 40
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 430,
+       "s": 190
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 100,
+       "y": 200,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "pensativo"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ORO APACHES",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "celda",
+     "props": [
+      {
+       "tipo": "vela",
+       "x": 250,
+       "y": 500,
+       "base": 20,
+       "h": 80
+      },
+      {
+       "tipo": "lapida",
+       "x": 340,
+       "y": 520,
+       "w": 80,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 430,
+       "s": 170,
+       "mira": "adelante",
+       "gesto": "sorprendido"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 380,
+       "y": 430,
+       "s": 170,
+       "mira": "adelante",
+       "gesto": "curiosa"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "MEDICO CIEGO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 250,
+       "y": 410,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "emocionado"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 390,
+       "y": 410,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "seria"
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 320,
+       "y": 480,
+       "s": 140,
+       "mira": "adelante",
+       "gesto": "alerta"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "VETA SOLDADOS",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 200,
+       "y": 250,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 280,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "analitico"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MAPA ANTIGUO",
+       "y": 670
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 300,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "mira": "adelante",
+       "gesto": "determinado"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 190,
+       "mira": "izquierda",
+       "gesto": "interesado"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      {
+       "texto": "BUSCAR TESORO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 250,
+       "y": 300,
+       "w": 140,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 320,
+       "y": 440,
+       "s": 180,
+       "mira": "adelante",
+       "gesto": "reflexiva"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "MISTERIO",
+       "y": 680
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 150,
+       "w": 80,
+       "h": 60
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 300,
+       "y": 200,
+       "w": 50,
+       "h": 50,
+       "desde": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 380,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "sorprendido"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 340,
+       "y": 380,
+       "s": 200,
+       "mira": "izquierda",
+       "gesto": "seria"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "DOCUMENTOS FALSOS"
+     ]
+    },
+    {
+     "fondo": "tribunal",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 120,
+       "y": 180,
+       "w": 80,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 210,
+       "mira": "centro",
+       "gesto": "enojado"
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 380,
+       "y": 400,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "confundido"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ESTA EN JUICIO"
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 200,
+       "y": 250,
+       "w": 140,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 380,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "analitico"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "FRAUDE REVELADO"
+     ]
+    },
+    {
+     "fondo": "corcho",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 150,
+       "y": 200,
+       "w": 120,
+       "h": 120
+      },
+      {
+       "tipo": "lupaGrande",
+       "x": 320,
+       "y": 210,
+       "w": 100,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 380,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "pensativo"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 380,
+       "y": 380,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "interesado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MAPA ENMASCARADO"
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 300,
+       "y": 380,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "sonrisa"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      "DINERO FÁCIL"
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 750
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 210,
+       "mira": "centro",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 380,
+       "y": 400,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "asombrado"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      "ESTA ES LA VERDAD"
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 250,
+       "w": 100,
+       "h": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 270,
+       "y": 380,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "satisfecho"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FIN DEL FRAUDE"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 250,
+       "y": 600,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "sonriente"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 340,
+       "y": 420,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "pensativa"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "MINA MITO",
+       "x": 200,
+       "y": 100,
+       "tamaño": 100
+      }
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 300,
+       "y": 650,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 270,
+       "y": 410,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 350,
+       "y": 410,
+       "s": 200,
+       "mira": "izquierda",
+       "gesto": "curioso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿MITO?",
+       "x": 210,
+       "y": 120,
+       "tamaño": 100
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 280,
+       "y": 700,
+       "s": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 430,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "neutral"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 340,
+       "y": 430,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "decidida"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "x": 220,
+       "y": 110,
+       "tamaño": 100
+      }
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "candado",
+       "x": 310,
+       "y": 680,
+       "s": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 280,
+       "y": 420,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "analitico"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "TRAPAS",
+       "x": 230,
+       "y": 130,
+       "tamaño": 100
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 320,
+       "y": 660,
+       "w": 100,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 300,
+       "y": 410,
+       "s": 210,
+       "mira": "centro",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SIGUEME",
+       "x": 240,
+       "y": 100,
+       "tamaño": 100
+      }
+     ]
+    },
+    {
+     "fondo": "escenario",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 260,
+       "y": 720,
+       "s": 90
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 430,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "severo"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 350,
+       "y": 430,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "sonriente"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "FIN",
+       "x": 260,
+       "y": 120,
+       "tamaño": 120
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
