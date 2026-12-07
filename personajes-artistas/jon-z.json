@@ -1,0 +1,61 @@
+{
+ "slug": "jon-z",
+ "descripcion": "Jon Z en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": true,
+  "colgante": "hoja",
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": true,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#372a1e",
+   "#624b35",
+   "#947251",
+   "#c7996c",
+   "#ddb289",
+   "#e5c29f"
+  ],
+  "pelo": "rizos",
+  "barba": "sombra",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#121212",
+   "#171717"
+  ],
+  "peloColor": [
+   "#3b2e15",
+   "#7a5f2b",
+   "#c49a45",
+   "#d5b679"
+  ],
+  "cara": {
+   "ancho": 0.9,
+   "alto": 1.1,
+   "mandibula": 0.48,
+   "ojo": 0.95,
+   "sep": 1,
+   "nariz": 1,
+   "ceja": 1
+  },
+  "cejaColor": [
+   122,
+   95,
+   43
+  ]
+ }
+}

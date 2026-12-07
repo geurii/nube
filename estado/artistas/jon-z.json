@@ -1,0 +1,40 @@
+{
+  "nombre": "Jon Z",
+  "slug": "jon-z",
+  "fecha": "2026-12-07T20:20:47.681Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Jon_Z"
+  ],
+  "avisos": [],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 198,
+  "pielDibujadaDistancia": 23,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#d4a373",
+    "pelo": "rizos",
+    "peloColor": "#c49a45",
+    "barba": "sombra",
+    "gafas": "no",
+    "gorra": "no",
+    "gorraColor": "#000000",
+    "capucha": false,
+    "aretes": "plata",
+    "aros": true,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": true,
+    "cadena": "tenis",
+    "metal": "plata",
+    "colgante": true,
+    "simbolo": "hoja",
+    "ropa": "#121212",
+    "cara": "alargada",
+    "mandibula": "normal",
+    "confianza": 0.9
+  },
+  "pielFinal": "#d4a373",
+  "confianza": 0.9,
+  "fallos": [],
+  "ok": true
+}

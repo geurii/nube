@@ -7,9 +7,9 @@
  "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
  "aprobado": true,
  "busto": {
-  "cadena": false,
+  "cadena": true,
   "plata": true,
-  "colgante": true,
+  "colgante": "calavera",
   "aretes": true,
   "aretesPlata": true,
   "aros": false,
@@ -19,43 +19,43 @@
   "liso": true,
   "serio": false,
   "piel": [
-   "#2d1e16",
-   "#503627",
-   "#79523b",
-   "#a36e50",
-   "#bd8e71",
-   "#cea68d"
+   "#2a1d15",
+   "#4a3325",
+   "#704d38",
+   "#96674b",
+   "#b3886d",
+   "#c6a28a"
   ],
-  "pelo": "rizoLineup",
+  "pelo": "rizoCorto",
   "barba": "fina",
   "gafas": false,
   "capucha": true,
   "uniforme": [
-   "#030304",
-   "#050708",
-   "#090b0d",
-   "#0c0f12",
-   "#0f1317"
+   "#020202",
+   "#050505",
+   "#070707",
+   "#0a0a0a",
+   "#0d0d0d"
   ],
   "peloColor": [
-   "#0f0c08",
-   "#201911",
-   "#33281c",
-   "#6c645c"
+   "#0d0b09",
+   "#1b1612",
+   "#2c241d",
+   "#67615c"
   ],
   "cara": {
    "ancho": 1,
    "alto": 1.02,
-   "mandibula": 0.38,
+   "mandibula": 0.48,
    "ojo": 0.95,
    "sep": 1,
    "nariz": 1,
    "ceja": 1
   },
   "cejaColor": [
-   32,
-   25,
-   17
+   27,
+   22,
+   18
   ]
  }
 }

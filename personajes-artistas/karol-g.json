@@ -8,10 +8,10 @@
  "aprobado": true,
  "busto": {
   "cadena": false,
-  "plata": false,
+  "plata": true,
   "colgante": false,
-  "aretes": true,
-  "aretesPlata": true,
+  "aretes": false,
+  "aretesPlata": false,
   "aros": false,
   "tatuajes": true,
   "tatuCuello": false,
@@ -19,29 +19,29 @@
   "liso": true,
   "serio": false,
   "piel": [
-   "#372820",
-   "#624639",
-   "#946b57",
-   "#c79075",
-   "#ddaa90",
-   "#e5bca4"
+   "#3a2c24",
+   "#674e40",
+   "#9c7761",
+   "#d2a083",
+   "#e5b89c",
+   "#ecc6ad"
   ],
   "pelo": "corto",
   "barba": "nada",
   "gafas": false,
   "capucha": false,
   "uniforme": [
-   "#2b0b0a",
-   "#591715",
-   "#8e2522",
-   "#c5332f",
-   "#fc413c"
+   "#2b120e",
+   "#58261d",
+   "#8d3c2e",
+   "#c45440",
+   "#fb6c52"
   ],
   "peloColor": [
-   "#493837",
-   "#967372",
-   "#f2b9b8",
-   "#f6cdcc"
+   "#433235",
+   "#8b676d",
+   "#e0a6af",
+   "#e9bfc5"
   ],
   "cara": {
    "ancho": 1,
@@ -53,16 +53,16 @@
    "ceja": 1
   },
   "cejaColor": [
-   150,
-   115,
-   114
+   139,
+   103,
+   109
   ],
   "mujer": true,
   "peloMujer": [
-   "#493837",
-   "#967372",
-   "#f2b9b8",
-   "#f6cdcc"
+   "#433235",
+   "#8b676d",
+   "#e0a6af",
+   "#e9bfc5"
   ],
   "labios": true,
   "pestanas": true

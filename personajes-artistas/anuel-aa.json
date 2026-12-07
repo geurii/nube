@@ -7,48 +7,41 @@
  "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
  "aprobado": true,
  "busto": {
-  "cadena": false,
+  "cadena": "cubana",
   "plata": false,
-  "colgante": false,
+  "colgante": "diablo",
   "aretes": false,
   "aretesPlata": false,
   "aros": false,
   "tatuajes": true,
-  "tatuCuello": false,
+  "tatuCuello": true,
   "tatuCara": false,
   "liso": true,
   "serio": false,
   "piel": [
-   "#33251c",
-   "#5b4132",
-   "#8b634c",
-   "#ba8566",
-   "#d1a184",
-   "#ddb59b"
+   "#302318",
+   "#553e2b",
+   "#815e41",
+   "#ad7e57",
+   "#c69b77",
+   "#d4b091"
   ],
   "pelo": "corto",
-  "barba": "fina",
+  "barba": "sombra",
   "gafas": false,
   "capucha": false,
-  "gorro": "gorraBandana",
-  "capColor": [
-   "#040404",
-   "#080808",
-   "#0d0d0d",
-   "#515151"
-  ],
   "uniforme": [
-   "#313131",
-   "#656565",
-   "#a1a1a1",
-   "#e0e0e0",
+   "#353536",
+   "#6c6d6e",
+   "#adaeb0",
+   "#f0f2f5",
    "#ffffff"
   ],
   "peloColor": [
-   "#080707",
-   "#110f0e",
-   "#1c1817",
-   "#5c5958"
+   "#080605",
+   "#100d0a",
+   "#1a1510",
+   "#5a5753"
   ],
   "cara": {
    "ancho": 1,
@@ -60,9 +53,9 @@
    "ceja": 1
   },
   "cejaColor": [
-   17,
-   15,
-   14
+   16,
+   13,
+   10
   ]
  }
 }
