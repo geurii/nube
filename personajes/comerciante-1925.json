@@ -1,0 +1,15 @@
+{
+  "slug": "comerciante-1925",
+  "descripcion": "comerciante de chatarra de 1925: abrigo marron, sombrero gris, bigote grueso, expresion tensa",
+  "base": "OTRO",
+  "epoca": "Paris 1925",
+  "fotos": [],
+  "notas": "personaje generico de epoca",
+  "aprobado": true,
+  "sombrero": true,
+  "bigote": true,
+  "busto": {"piel": "morena", "pelo": "corto", "barba": "sombra", "traje": true, "cadena": false, "aretes": false, "tatuajes": false, "tatuCuello": false, "viejo": true, "serio": true, "liso": true,
+    "cara": {"ancho": 1.08, "alto": 0.98, "mandibula": 0.4, "ojo": 0.9, "sep": 1.04, "nariz": 1.25, "ceja": 1.1},
+    "peloColor": ["#2a2622", "#4a443c", "#6e665a", "#948a78"],
+    "uniforme": ["#1a0e06", "#3a2412", "#5a3a20", "#7a5230", "#9a6c42"]}
+}

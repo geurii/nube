@@ -4,12 +4,13 @@ import {AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConf
 import {loadFont} from '@remotion/google-fonts/PressStart2P';
 import {lienzo, B, W, H} from './olmecas.mjs';
 import {TEMAS14} from './lote14.mjs';
+import {TEMAS_AUTO} from './temas-auto.mjs';
 import type {PropsEscena} from './Escenas';
 
 const {fontFamily: FUENTE_PIXEL} = loadFont();
 type Texto = {s: string; y: number; size: number; desde: number; color: string};
 type Tema = {planos: ((g: unknown, t: number) => void)[]; textos: Record<number, Texto[]>};
-const TEMAS = {...TEMAS14} as unknown as Record<string, Tema>;
+const TEMAS = {...TEMAS14, ...TEMAS_AUTO} as unknown as Record<string, Tema>;
 
 const dibujar = (datos: Uint8ClampedArray, tema: Tema, plano: number, t: number) => {
   const g = (lienzo as (d: Uint8ClampedArray) => {rect: (x: number, y: number, w: number, h: number, c: number[], a: number) => void})(datos);

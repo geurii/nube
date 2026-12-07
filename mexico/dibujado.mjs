@@ -36,15 +36,21 @@ const SERIE = {
   'bebes-del-milagro-1985': {nombre: 'sismo', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5, 6], [7, 8, 9, 10], [11, 12, 13, 14], [15, 16, 17]]},
   'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
 };
-const tema = SERIE[slug];
-const texto = EN ?? JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
+let tema = SERIE[slug];
+// PINTOR AUTOMATICO: si no hay dibujo escrito a mano, se compila el JSON de escenas (mexico/auto/<slug>.json) con las piezas del catalogo
+const rutaAuto = `mexico/auto/${slug}.json`;
+if (!tema && fs.existsSync(rutaAuto)) {
+  const {compilarTema} = await import('../src/components/fondos/escenas14.mjs');
+  const fichas = {};
+  for (const f of fs.existsSync('personajes') ? fs.readdirSync('personajes').filter((n) => n.endsWith('.json') && n !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`personajes/${f}`, 'utf8')); if (j.aprobado) fichas[j.slug] = j; }
+  const c = compilarTema(JSON.parse(fs.readFileSync(rutaAuto, 'utf8')), fichas);
+  if (c.avisos.length) console.log('avisos del pintor:\n - ' + c.avisos.join('\n - '));
+  tema = {nombre: c.nombre, registro: 'REGISTRO_LOTE14', archivo: 'PixelLote14', planos: c.series};
+}
+const rutaGuionAuto = `mexico/guion-auto/${slug}.json`;
+const texto = EN ?? (fs.existsSync(rutaGuionAuto) ? JSON.parse(fs.readFileSync(rutaGuionAuto, 'utf8')) : JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug));
 if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
-// el guion ya paso la evaluacion (minimo 70 %): se comprueba el registro antes de gastar voz y render
-const propio = `mexico/resultados/${pedido}/estado.json`; // un guion en ingles con su propia evaluacion manda sobre la del tema base
-const previo = JSON.parse(fs.readFileSync(fs.existsSync(propio) ? propio : slug === 'paricutin-volcan-maizal' ? 'mexico/panel-resultado.json' : `mexico/resultados/${slug}/estado.json`, 'utf8'));
-const pct = previo.retencion ?? Number(/Retención estimada: (d+)%/.exec(previo.resumen ?? '')?.[1]);
-const excepcion = fs.existsSync('mexico/excepciones.json') && JSON.parse(fs.readFileSync('mexico/excepciones.json', 'utf8'))[pedido]; // el usuario aprobo por escrito renderizar este guion por debajo de 70 %
-if (!excepcion && (previo.fase === 'guion_rechazado' || previo.aprobado === false || !(pct >= 70))) throw new Error('el guion no tiene 70 % de retencion estimada');
+// DECISION DEL USUARIO (7 dic 2026): ya no hay panel de gusto ni umbral de retencion. El unico freno es el revisor tecnico DESPUES del render.
 const id = 'lqns-' + pedido;
 const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
 const guion = {

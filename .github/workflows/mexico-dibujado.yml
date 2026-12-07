@@ -45,7 +45,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p mexico/dibujados/$TEMA
-          { node mexico/dibujado.mjs $TEMA && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
+          { node scripts/auto-indice.mjs && node mexico/dibujado.mjs $TEMA && node scripts/auto-indice.mjs && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
       - name: Copia, hoja de revision y registro
         if: always()
         run: |
