@@ -1,140 +1,97 @@
+indices listos
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+escenas de el-misterio-del-fosil-9641 listas · origen por escena: Groq (caché)/openai/gpt-oss-120b | Groq (caché)/openai/gpt-oss-120b | Cerebras (caché)/gpt-oss-120b | Cerebras (caché)/gpt-oss-120b | Cerebras (caché)/gpt-oss-120b · 7+7+7+6+7 tomas · 8 personajes distintos · 15 fondos distintos
+avisos:
+ - escena 1: "documento" se baja y achica para no tapar la cara
+ - escena 2: "documento" se baja y achica para no tapar la cara
+ - escena 2: "maletin" se baja y achica para no tapar la cara
+ - escena 4: "selloRojo" se baja y achica para no tapar la cara
+ - escena 5: "sobreCarta" se baja y achica para no tapar la cara
+ - escena 5: "celular" se baja y achica para no tapar la cara
+ - escena 5: "documento" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 1: "documento" se baja y achica para no tapar la cara
+ - escena 2: "documento" se baja y achica para no tapar la cara
+ - escena 2: "maletin" se baja y achica para no tapar la cara
+ - escena 4: "selloRojo" se baja y achica para no tapar la cara
+ - escena 5: "sobreCarta" se baja y achica para no tapar la cara
+ - escena 5: "celular" se baja y achica para no tapar la cara
+ - escena 5: "documento" se baja y achica para no tapar la cara
+guion dibujado listo: 7 7 7 6 7 planos animados
+indices listos
 
-SymbolicateableError [TypeError]: Cannot read properties of null (reading 'mira')
-    at busto (http://localhost:3000/bundle.js:6235:34)
-    at retrato (http://localhost:3000/bundle.js:6652:183)
-    at pasaporte (http://localhost:3000/bundle.js:6857:326)
-    at Object.f (http://localhost:3000/bundle.js:7074:80)
-    at pintarToma (http://localhost:3000/bundle.js:7519:80)
-    at http://localhost:3000/bundle.js:7537:29
-    at PixelLote14_dibujar (http://localhost:3000/bundle.js:7590:3)
-    at http://localhost:3000/bundle.js:7620:7
-    at Qj (http://localhost:3000/bundle.js:9776:332)
-    at kk (http://localhost:3000/bundle.js:9793:147) {
-  stackFrame: [
-    {
-      columnNumber: 33,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'busto',
-      lineNumber: 6234
-    },
-    {
-      columnNumber: 182,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'retrato',
-      lineNumber: 6651
-    },
-    {
-      columnNumber: 325,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'pasaporte',
-      lineNumber: 6856
-    },
-    {
-      columnNumber: 79,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'f',
-      lineNumber: 7073
-    },
-    {
-      columnNumber: 79,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'pintarToma',
-      lineNumber: 7518
-    },
-    {
-      columnNumber: 28,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: '',
-      lineNumber: 7536
-    },
-    {
-      columnNumber: 2,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'PixelLote14_dibujar',
-      lineNumber: 7589
-    },
-    {
-      columnNumber: 6,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: '',
-      lineNumber: 7619
-    },
-    {
-      columnNumber: 331,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'Qj',
-      lineNumber: 9775
-    },
-    {
-      columnNumber: 146,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'kk',
-      lineNumber: 9792
-    },
-    {
-      columnNumber: 445,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'ik',
-      lineNumber: 9791
-    },
-    {
-      columnNumber: 342,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'ik',
-      lineNumber: 9791
-    },
-    {
-      columnNumber: 430,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'hk',
-      lineNumber: 9790
-    },
-    {
-      columnNumber: 95,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'Wk',
-      lineNumber: 9814
-    },
-    {
-      columnNumber: 397,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'Pk',
-      lineNumber: 9812
-    },
-    {
-      columnNumber: 268,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'Gk',
-      lineNumber: 9801
-    },
-    {
-      columnNumber: 202,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'J',
-      lineNumber: 10032
-    },
-    {
-      columnNumber: 127,
-      fileName: 'http://localhost:3000/bundle.js',
-      functionName: 'R',
-      lineNumber: 10033
-    }
-  ],
-  delayRenderCall: null,
-  frame: 1783,
-  chunk: null
-}
+===== lqns-el-misterio-del-fosil-9641 =====
+Voz: es-MX-JorgeNeural · velocidad -2% · tono -6 Hz
+  escena 1/5 (edge)... 4.9 s, 10 palabras
+  escena 2/5 (edge)... 15.9 s, 40 palabras
+  escena 3/5 (edge)... 19.4 s, 41 palabras
+  escena 4/5 (edge)... 9.6 s, 18 palabras
+  escena 5/5 (edge)... 13.7 s, 30 palabras
 
-Node.js v22.23.5
-file:///home/runner/work/nube/nube/scripts/lote.mjs:24
-  if (r.error || r.status !== 0) throw new Error(`${script} falló: ${r.error?.message ?? r.signal ?? r.status}`);
-                                       ^
+Audio: public/audio/lqns-el-misterio-del-fosil-9641.wav (65.8 s)
+Tiempos: guion/palabras.json (139 palabras alineadas)
+Aviso: es un Short y la narración dura 65.8 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 65.8 s fuera de rango -> regrabo a velocidad 7%
+Voz: es-MX-JorgeNeural · velocidad 7% · tono -6 Hz
+  escena 1/5 (edge)... 4.5 s, 10 palabras
+  escena 2/5 (edge)... 14.6 s, 40 palabras
+  escena 3/5 (edge)... 17.8 s, 41 palabras
+  escena 4/5 (edge)... 8.8 s, 18 palabras
+  escena 5/5 (edge)... 12.6 s, 30 palabras
 
-Error: render.mjs falló: 1
-    at correr (file:///home/runner/work/nube/nube/scripts/lote.mjs:24:40)
-    at file:///home/runner/work/nube/nube/scripts/lote.mjs:79:38
-    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
-    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+Audio: public/audio/lqns-el-misterio-del-fosil-9641.wav (60.5 s)
+Tiempos: guion/palabras.json (139 palabras alineadas)
+Aviso: es un Short y la narración dura 60.5 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.5 s (dentro de 59.7-61.2)
 
-Node.js v22.23.5
+Lo Que No Sabías · "El misterio del fósil" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.1 s  (3668 frames a 60 fps)
+Escenas:
+    0.0s →   4.3s    0%  hook       7 fondos               ¿Sabías que en 1912 se anunció un supuesto fósil…
+    4.3s →  19.2s    7%  historia   7 fondos               Un estafador presentó fragmentos de cráneo y man…
+   19.2s →  37.6s   31%  historia   7 fondos               Los científicos de la época aceptaron la evidenc…
+   37.6s →  47.2s   61%  revelacion 6 fondos               En 1953 se descubrió que todo era una falsificac…
+   47.2s →  61.1s   77%  veredicto  7 fondos               piensa en las consecuencias para la ciencia actu…
+
+Avisos:
+  ⚠ La revelación empieza al 61% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-el-misterio-del-fosil-9641.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-el-misterio-del-fosil-9641.mp4
+  compresión 1189 kbps → 9.44 MB
+  ✔ out/serie/lqns-el-misterio-del-fosil-9641-subida.mp4 (9.44 MB)
+
+Lote terminado.

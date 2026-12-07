@@ -209,7 +209,7 @@
      ]
     }
    ],
-   "origen": "Groq/openai/gpt-oss-120b"
+   "origen": "Groq (caché)/openai/gpt-oss-120b"
   },
   {
    "tomas": [
@@ -404,7 +404,7 @@
      ]
     }
    ],
-   "origen": "Groq/openai/gpt-oss-120b"
+   "origen": "Groq (caché)/openai/gpt-oss-120b"
   },
   {
    "tomas": [
@@ -679,7 +679,7 @@
      ]
     }
    ],
-   "origen": "Cerebras/gpt-oss-120b"
+   "origen": "Cerebras (caché)/gpt-oss-120b"
   },
   {
    "tomas": [
@@ -872,7 +872,7 @@
      ]
     }
    ],
-   "origen": "Cerebras/gpt-oss-120b"
+   "origen": "Cerebras (caché)/gpt-oss-120b"
   },
   {
    "tomas": [
@@ -1112,14 +1112,14 @@
      ]
     }
    ],
-   "origen": "Cerebras/gpt-oss-120b"
+   "origen": "Cerebras (caché)/gpt-oss-120b"
   }
  ],
  "origenes": [
-  "Groq/openai/gpt-oss-120b",
-  "Groq/openai/gpt-oss-120b",
-  "Cerebras/gpt-oss-120b",
-  "Cerebras/gpt-oss-120b",
-  "Cerebras/gpt-oss-120b"
+  "Groq (caché)/openai/gpt-oss-120b",
+  "Groq (caché)/openai/gpt-oss-120b",
+  "Cerebras (caché)/gpt-oss-120b",
+  "Cerebras (caché)/gpt-oss-120b",
+  "Cerebras (caché)/gpt-oss-120b"
  ]
 }
