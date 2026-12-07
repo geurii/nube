@@ -11,5 +11,167 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: el cierre tiene 57 palabras (deben ser entre 65 y 95)
-[ntfy] Aviso aceptado por ntfy (intento 1).
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Guion: 1256 palabras, 29 escenas, revelación en la escena 20
+  secreto 1 "Ferdinand Waldo Demara": 4 fotos libres
+  secreto 2 "D. B. Cooper": 8 fotos libres
+  secreto 3 "Emu War": 3 fotos libres
+  secreto 4 "Dancing plague of 1518": 5 fotos libres
+  secreto 5 "Operation Mincemeat": 7 fotos libres
+Fotos libres pixeladas: 27 en 29 de 29 escenas (0 escenas toman fotos vecinas o fondo animado)
+slug=largo-2026-12-07
+titulo=Los 5 secretos que cambiaron la historia y aún sorprenden
+Voz: es-MX-JorgeNeural · velocidad 0% · tono -6 Hz
+  escena 1/29 (edge)... 29.2 s, 74 palabras
+  escena 2/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+15.9 s, 38 palabras
+  escena 3/29 (edge)... 17.5 s, 40 palabras
+  escena 4/29 (edge)... 21.8 s, 61 palabras
+  escena 5/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+13.0 s, 37 palabras
+  escena 6/29 (edge)... 19.3 s, 50 palabras
+  escena 7/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+19.2 s, 41 palabras
+  escena 8/29 (edge)... 16.3 s, 44 palabras
+  escena 9/29 (edge)... 17.6 s, 49 palabras
+  escena 10/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+14.2 s, 34 palabras
+  escena 11/29 (edge)... 16.0 s, 42 palabras
+  escena 12/29 (edge)... 6.0 s, 15 palabras
+  escena 13/29 (edge)... 17.4 s, 40 palabras
+  escena 14/29 (edge)... 16.9 s, 44 palabras
+  escena 15/29 (edge)... 10.7 s, 32 palabras
+  escena 16/29 (edge)... 17.7 s, 48 palabras
+  escena 17/29 (edge)... 19.8 s, 48 palabras
+  escena 18/29 (edge)... 17.1 s, 39 palabras
+  escena 19/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+10.8 s, 31 palabras
+  escena 20/29 (edge)... 19.8 s, 47 palabras
+  escena 21/29 (edge)... 20.4 s, 54 palabras
+  escena 22/29 (edge)... 22.7 s, 59 palabras
+  escena 23/29 (edge)... 24.8 s, 60 palabras
+  escena 24/29 (edge)... 12.7 s, 34 palabras
+  escena 25/29 (edge)... 14.7 s, 39 palabras
+  escena 26/29 (edge)... 16.6 s, 41 palabras
+  escena 27/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+14.9 s, 41 palabras
+  escena 28/29 (edge)... 12.6 s, 33 palabras
+  escena 29/29 (edge)... 12.9 s, 33 palabras
+
+Audio: public/audio/lqns-largo-2026-12-07.wav (499.1 s)
+Tiempos: guion/palabras.json (1248 palabras alineadas)
+  voz: 499.1 s fuera de rango -> regrabo a velocidad -8%
+Voz: es-MX-JorgeNeural · velocidad -8% · tono -6 Hz
+  escena 1/29 (edge)... 31.8 s, 74 palabras
+  escena 2/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+17.3 s, 38 palabras
+  escena 3/29 (edge)... 19.0 s, 40 palabras
+  escena 4/29 (edge)... 23.7 s, 61 palabras
+  escena 5/29 (edge)... 14.1 s, 37 palabras
+  escena 6/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+20.9 s, 50 palabras
+  escena 7/29 (edge)... 20.9 s, 41 palabras
+  escena 8/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+  reintentando (2/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+17.8 s, 44 palabras
+  escena 9/29 (edge)... 19.1 s, 49 palabras
+  escena 10/29 (edge)... 15.4 s, 34 palabras
+  escena 11/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+17.4 s, 42 palabras
+  escena 12/29 (edge)... 6.5 s, 15 palabras
+  escena 13/29 (edge)... 18.8 s, 40 palabras
+  escena 14/29 (edge)... 18.4 s, 44 palabras
+  escena 15/29 (edge)... 11.6 s, 32 palabras
+  escena 16/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+19.3 s, 48 palabras
+  escena 17/29 (edge)... 21.5 s, 48 palabras
+  escena 18/29 (edge)... 18.6 s, 39 palabras
+  escena 19/29 (edge)... 11.8 s, 31 palabras
+  escena 20/29 (edge)... 21.6 s, 47 palabras
+  escena 21/29 (edge)... 22.1 s, 54 palabras
+  escena 22/29 (edge)... 24.6 s, 59 palabras
+  escena 23/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+26.9 s, 60 palabras
+  escena 24/29 (edge)... 13.8 s, 34 palabras
+  escena 25/29 (edge)... 16.0 s, 39 palabras
+  escena 26/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
+18.0 s, 41 palabras
+  escena 27/29 (edge)... 16.2 s, 41 palabras
+  escena 28/29 (edge)... 13.7 s, 33 palabras
+  escena 29/29 (edge)... 14.0 s, 33 palabras
+
+Audio: public/audio/lqns-largo-2026-12-07.wav (541.6 s)
+Tiempos: guion/palabras.json (1248 palabras alineadas)
+  voz: 541.6 s (dentro de 500-585)
+
+Lo Que No Sabías · "Los 5 secretos que cambiaron la historia y aún sorprenden" · largo · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 542.2 s  (16267 frames a 30 fps)
+Escenas:
+    0.0s →  31.5s    0%  hook       2 fondos               ¿Sabías que en 1971 un hombre se lanzó con parac…
+   31.5s →  49.2s    6%  historia   2 fondos               Secreto número uno. Un impostor logró infiltrars…
+   49.2s →  68.5s    9%  historia   2 fondos               Tras ser expulsado, pasó por varios hogares de c…
+   68.5s →  92.6s   13%  historia   2 fondos               Más tarde se alistó en la Marina, se entrenó com…
+   92.6s → 107.0s   17%  historia   2 fondos               Su mayor hazaña ocurrió cuando, bajo el nombre d…
+  107.0s → 128.3s   20%  historia   2 fondos               Tras tres días encerrado, la verdad salió a la l…
+  128.3s → 149.5s   24%  historia   2 fondos               Secreto número dos. ¿Alguna vez has escuchado la…
+  149.5s → 167.6s   28%  historia   2 fondos               La tripulación y los pasajeros permanecieron en …
+  167.6s → 187.1s   31%  historia   2 fondos               El avión se detuvo en Seattle, donde Cooper libe…
+  187.1s → 202.9s   35%  historia   2 fondos               Se encontró una pequeña cantidad de dinero en el…
+  202.9s → 220.6s   37%  historia   2 fondos               Este episodio impulsó la instalación de detector…
+  220.6s → 227.4s   41%  historia   2 fondos               La pregunta que sigue sin respuesta es: ¿qué ocu…
+  227.4s → 246.6s   42%  historia   2 fondos               Secreto número tres. Una operación militar que s…
+  246.6s → 265.3s   45%  historia   2 fondos               Los soldados, bajo el mando de un oficial de la …
+  265.3s → 277.3s   49%  historia   2 fondos               En un intento, los soldados esperaron cerca de u…
+  277.3s → 296.9s   51%  historia   2 fondos               Se montó una ametralladora sobre un camión, pero…
+  296.9s → 318.7s   55%  historia   2 fondos               Finalmente, la prensa ridiculizó la campaña y el…
+  318.7s → 337.7s   59%  historia   2 fondos               Secreto número cuatro. ¿Qué hizo que una ciudad …
+  337.7s → 349.8s   62%  historia   2 fondos               Su ritmo era tan contagioso que dentro de días s…
+  349.8s → 371.9s   65%  historia   2 fondos               Los movimientos eran spasmodicos, las manos y pi…
+  371.9s → 394.7s   69%  revelacion 2 fondos               Los vecinos y la ciudad intentaron frenar el fen…
+  394.7s → 419.7s   73%  historia   2 fondos               Finalmente, en septiembre, la mayoría de los que…
+  419.7s → 447.0s   77%  historia   2 fondos               Secreto número cinco. Un plan audaz que cambió e…
+  447.0s → 461.1s   82%  historia   2 fondos               Así, un hombre sin hogar que había fallecido por…
+  461.1s → 477.5s   85%  historia   2 fondos               El cadáver fue depositado en la costa sur de un …
+  477.5s → 495.9s   88%  historia   2 fondos               Como consecuencia, los refuerzos alemanes se des…
+  495.9s → 512.4s   91%  historia   2 fondos               El detalle más sorprendente es que el mismo docu…
+  512.4s → 526.7s   95%  historia   2 fondos               Los cinco relatos comparten la convicción de que…
+  526.7s → 542.2s   97%  veredicto  2 fondos               Este patrón demuestra que, incluso en los moment…
+
+Avisos:
+  ⚠ El hook termina en 30.8 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ El veredicto dura 15.5 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-largo-2026-12-07.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-largo-2026-12-07.mp4
+REVISIÓN DEL LARGO OK (542.3 s, 211 MB)
+ok=1
