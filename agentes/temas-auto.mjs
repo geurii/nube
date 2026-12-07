@@ -122,20 +122,28 @@ export const escribirGuion = async (art) => {
 export const sembrar = async ({usarLLM = true, intentos = 8} = {}) => {
   const ya = usados();
   let probados = 0;
-  for (const titulo of await candidatos(usarLLM)) {
+  // MEMORIA DE FALLOS: un tema que acaba de fallar no se vuelve a probar en cada ciclo (antes se repetian siempre los mismos 4 y el ciclo nunca avanzaba).
+  // Los que fallaron hace poco pasan al final de la fila (no se descartan: si no hay otros, se reintentan los mas antiguos).
+  const RF = 'estado/temas-fallidos.json', fallidos = leer(RF, {});
+  const edad = (t) => { const x = fallidos[norm(t)]; return x ? Date.now() - Date.parse(x.ultimo) : Infinity; };
+  const espera = (t) => ((fallidos[norm(t)]?.n ?? 0) >= 3 ? 48 : 8) * 3600_000;
+  const todos = await candidatos(usarLLM);
+  const frescos = todos.filter((t) => edad(t) >= espera(t)), recientes = todos.filter((t) => edad(t) < espera(t)).sort((a, b) => edad(b) - edad(a));
+  const anotarFallo = (titulo, motivo) => { const k = norm(titulo); fallidos[k] = {n: (fallidos[k]?.n ?? 0) + 1, ultimo: new Date().toISOString(), motivo: String(motivo).slice(0, 120)}; fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RF, JSON.stringify(fallidos, null, 1)); };
+  for (const titulo of [...frescos, ...recientes]) {
     if (probados >= intentos) break;
     if (ya.has(norm(titulo))) continue;
     let art = await articulo(titulo);
     if (art) art = sumarFuentes(art, await paginasWeb(art.titulo));
     else art = await articuloSoloWeb(titulo);
-    if (!art) { console.log(`  sin fuentes utilizables (ni Wikipedia ni web): ${titulo}`); fallaPedido(titulo); continue; }
+    if (!art) { console.log(`  sin fuentes utilizables (ni Wikipedia ni web): ${titulo}`); anotarFallo(titulo, 'sin fuentes'); fallaPedido(titulo); continue; }
     console.log(`  fuentes: ${art.soloWeb ? '' : 'wikipedia + '}${art.extra.length ? art.extra.join(', ') : 'sin otras páginas'}`);
     if (ya.has(norm(art.titulo))) continue;
     { const apto = temaApto(art.titulo, art.texto); if (!apto.ok) { console.log(`  tema descartado (${art.titulo}): ${apto.motivo}`); consumirPedido(titulo); continue; } }
     probados++;
     console.log(`Probando tema: ${art.titulo}`);
     const r = await escribirGuion(art);
-    if (r.error) { console.log('  descartado: ' + r.error); if (/ningún proveedor/.test(r.error)) break; fallaPedido(titulo); continue; }
+    if (r.error) { console.log('  descartado: ' + r.error); if (/ningún proveedor/.test(r.error)) break; anotarFallo(titulo, r.error); fallaPedido(titulo); continue; }
     const g = r.guion;
     const slug = slugDe(g.titulo) + '-' + crypto.createHash('sha1').update(art.titulo).digest('hex').slice(0, 4);
     fs.mkdirSync('mexico/guion-auto', {recursive: true}); fs.mkdirSync('cola', {recursive: true});
