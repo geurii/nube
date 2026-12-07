@@ -1,5 +1,5 @@
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
@@ -7,37 +7,58 @@ SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
 NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema del largo: misterios históricos que se resolvieron décadas después (41 candidatos)
-  sin artículo utilizable: The resolution of the Mary Celeste mystery
-  sin artículo utilizable: The uncovering of the true cause of the 1908 Tunguska event
-  sin artículo utilizable: The identification of the remains of the Romanov family
-  sin artículo utilizable: The discovery of the location of the lost city of Ubar
-  sin artículo utilizable: The solving of the mystery of the 1918 Spanish flu’s origin
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Tema del largo: misterios históricos que se resolvieron décadas después (38 candidatos)
+  sin artículo utilizable: The origin of the Antikythera mechanism
 Secreto 1: probando "Victor Lustig" (fuentes: wikipedia)
-  descartado: no pasó las reglas ni la verificación: las cifras 1920, no aparecen en las fuentes: quítalas
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: no pasó las reglas ni la verificación: las cifras 1920 no aparecen en las fuentes: quítalas
 Secreto 1: probando "Great Train Robbery (1963)" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 2: probando "Ferdinand Waldo Demara" (fuentes: wikipedia)
-Secreto 3: probando "Gregor MacGregor" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 4: probando "Isabella Stewart Gardner Museum theft" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 5: probando "D. B. Cooper" (fuentes: wikipedia)
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+Secreto 1: probando "Ferdinand Waldo Demara" (fuentes: wikipedia)
+Secreto 2: probando "Gregor MacGregor" (fuentes: wikipedia)
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"b102ef14c6bc3824e04eda2ae0bebe54" }
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 37s, 
-Pollinations: bloqueado 6 horas por HTTP 402.
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+Secreto 2: probando "Isabella Stewart Gardner Museum theft" (fuentes: wikipedia)
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"934797525bf9b471ee0a7b15b7860e5b" }
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 3s, o
+Pollinations: limite gratis por IP; descansa 1 minuto.
   IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
 NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
   descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-Secreto 5: probando "Emu War" (fuentes: wikipedia)
+Secreto 2: probando "D. B. Cooper" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: las cifras 13 no aparecen en los secretos: quítalas
+Secreto 3: probando "Emu War" (fuentes: wikipedia)
+Secreto 4: probando "Dancing plague of 1518" (fuentes: wikipedia)
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"3537ed413647635decd01f38f0da8b21" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"113cce7e1e0872143d458902502d4a48" }
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 37s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Secreto 5: probando "Operation Mincemeat" (fuentes: wikipedia)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: la primera frase tiene 20 palabras (máximo 16)
 [ntfy] Aviso aceptado por ntfy (intento 1).
