@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
+import {nichoDe} from './cuentas.mjs';
 const pedirIAcorto = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 120_000}); // los Shorts esperan poco: el plan de fabrica.yml dura 20 min como maximo
 import {investigarEnLaWeb} from './investigar-web.mjs';
 
@@ -54,7 +55,7 @@ const usados = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').filt
 const candidatos = async (usarLLM) => {
   const cfg = leer('config/temas-semilla.json', {temas: [], semilla: []});
   const dia = Math.floor(Date.now() / 86400_000);
-  const tema = cfg.temas[dia % Math.max(1, cfg.temas.length)] ?? 'historias reales con giro sorprendente';
+  const tema = nichoDe('lqns') || (cfg.temas[dia % Math.max(1, cfg.temas.length)] ?? 'historias reales con giro sorprendente'); // nicho elegido en el panel > temas por defecto
   let lista = [];
   if (usarLLM) {
     const r = await pedirIAcorto([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 12 titulos EXACTOS de articulos de Wikipedia en ingles sobre: ${tema}. Deben ser historias reales, con un giro o revelacion, que se cuenten en 60 segundos. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias con muchas victimas recientes. Formato: {"titulos":["..."]}`}], {maxTokens: 500, temperatura: 0.8, json: true}).catch(() => null);

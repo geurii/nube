@@ -25,20 +25,41 @@ if (orden) {
   } else if (c.accion === 'monetizacion') {
     if (!entero(c.suscriptores, 0, 1e9) || !entero(c.horasVistas, 0, 1e9)) respuesta = 'Los números deben ser enteros positivos. No cambié nada.';
     else { const m = leer('config/monetizacion.json', {}); m.actual = {suscriptores: c.suscriptores, horasVistas: c.horasVistas}; m.actualizado = new Date().toISOString(); guardar('config/monetizacion.json', m); cambio = true; respuesta = `Marcador actualizado: ${c.suscriptores} suscriptores y ${c.horasVistas} horas vistas (números que tú diste).`; }
-  } else if (c.accion === 'cuenta') {
-    // idioma y encendido/apagado de UNA cuenta (config/cuentas.json). Cada cuenta recibe solo videos en su idioma.
-    const k = leer('config/cuentas.json', {cuentas: []});
-    const posibles = k.idiomasPosibles ?? ['es', 'en'];
-    const x = (k.cuentas ?? []).find((q) => q.id === c.id);
-    if (!x) respuesta = 'No encuentro esa cuenta. No cambié nada.';
-    else if (c.idioma !== undefined && !posibles.includes(c.idioma)) respuesta = `Idioma no válido. Opciones: ${posibles.join(', ')}. No cambié nada.`;
-    else {
-      if (c.idioma !== undefined) x.idioma = c.idioma;
-      if (c.activa !== undefined) x.activa = !!c.activa;
-      guardar('config/cuentas.json', k); cambio = true;
-      respuesta = `Cuenta "${x.nombre}": idioma ${x.idioma}, ${x.activa ? 'activa' : 'apagada'}. Se aplica desde el próximo video.`;
+  } else if (c.accion === 'cuenta' || c.accion === 'cuenta-nueva' || c.accion === 'cuenta-quitar') {
+    // Cada cuenta tiene su apartado en el panel: idioma, nicho, formatos (Shorts / largo) y encendido. Se guarda en config/cuentas.json.
+    const k = leer('config/cuentas.json', {cuentas: []}); k.cuentas ??= [];
+    const posibles = k.idiomasPosibles ?? ['es', 'en'], redes = ['youtube', 'instagram', 'facebook', 'tiktok'];
+    const limpio = (s, n) => String(s ?? '').replace(/\s+/g, ' ').replace(/[<>]/g, '').trim().slice(0, n);
+    const slug = (s) => limpio(s, 40).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    if (c.accion === 'cuenta-nueva') {
+      const nombre = limpio(c.nombre, 60), id = slug(nombre);
+      if (!nombre || !id) respuesta = 'Escribe un nombre para la cuenta. No cambié nada.';
+      else if (!redes.includes(c.red)) respuesta = 'Red no válida (youtube, instagram, facebook o tiktok). No cambié nada.';
+      else if (!posibles.includes(c.idioma)) respuesta = `Idioma no válido. Opciones: ${posibles.join(', ')}. No cambié nada.`;
+      else if (k.cuentas.some((q) => q.id === id)) respuesta = 'Ya existe una cuenta con ese nombre. No cambié nada.';
+      else if (k.cuentas.length >= 20) respuesta = 'Máximo 20 cuentas. No cambié nada.';
+      else {
+        k.cuentas.push({id, nombre, red: c.red, canal: id, idioma: c.idioma, activa: false, nicho: limpio(c.nicho, 200), formatos: {shorts: true, largo: true}, estado: 'pendiente: falta conectar la cuenta'});
+        guardar('config/cuentas.json', k); cambio = true;
+        respuesta = `Cuenta "${nombre}" añadida (${c.red}, ${c.idioma}). Está APAGADA hasta que la conectes (mira "Cómo conectar" en su apartado) y la actives.`;
+      }
+    } else {
+      const x = k.cuentas.find((q) => q.id === c.id);
+      if (!x) respuesta = 'No encuentro esa cuenta. No cambié nada.';
+      else if (c.accion === 'cuenta-quitar') {
+        if (x.estado === 'conectada') respuesta = 'Esa cuenta está conectada y publicando: apágala en vez de quitarla. No cambié nada.';
+        else { k.cuentas = k.cuentas.filter((q) => q.id !== x.id); guardar('config/cuentas.json', k); cambio = true; respuesta = `Cuenta "${x.nombre}" quitada de la lista.`; }
+      } else if (c.idioma !== undefined && !posibles.includes(c.idioma)) respuesta = `Idioma no válido. Opciones: ${posibles.join(', ')}. No cambié nada.`;
+      else {
+        if (c.idioma !== undefined) x.idioma = c.idioma;
+        if (c.activa !== undefined) x.activa = !!c.activa;
+        if (c.nicho !== undefined) x.nicho = limpio(c.nicho, 200);
+        if (c.formatos && typeof c.formatos === 'object') x.formatos = {shorts: c.formatos.shorts !== false, largo: c.formatos.largo !== false};
+        guardar('config/cuentas.json', k); cambio = true;
+        respuesta = `Cuenta "${x.nombre}": idioma ${x.idioma}, ${x.activa ? 'activa' : 'apagada'}, nicho ${x.nicho ? '"' + x.nicho + '"' : 'por defecto'}, Shorts ${x.formatos?.shorts === false ? 'no' : 'sí'}, largo ${x.formatos?.largo === false ? 'no' : 'sí'}. Se aplica desde el próximo video.`;
+      }
     }
-  } else respuesta = 'Esa orden no existe. Puedo: horario, pausa, publicar, monetizacion, cuenta.';
+  } else respuesta = 'Esa orden no existe. Puedo: horario, pausa, publicar, monetizacion, cuenta, cuenta-nueva, cuenta-quitar.';
 } else respuesta = 'Esto no es una orden del panel; Jules lo contestará en su propio hilo.';
 fs.writeFileSync('jules-respuesta.md', respuesta + '\n');
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `cambio=${cambio ? 1 : 0}\n`);

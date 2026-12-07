@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {sembrar} from './temas-auto.mjs';
 import {avisarTelefono} from './aviso.mjs';
+import {formatoActivo} from './cuentas.mjs';
 
 const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
 const cfg = () => ({activo: true, horasUTC: [14], maxPorDia: 1, maxFallosSeguidos: 3, publicarAuto: false, ...leer('config/fabrica.json', {})});
@@ -74,6 +75,7 @@ if (cmd === 'plan') {
   let motivo = '';
   if (!c.activo && !forzado) motivo = 'fábrica apagada en config/fabrica.json';
   else if (!forzado && !c.horasUTC.some((x) => x <= hora)) motivo = `todavía no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
+  else if (!forzado && !formatoActivo('shorts')) motivo = 'ninguna cuenta activa tiene los Shorts encendidos (apartado de cuentas del panel)';
   // separación mínima entre videos (config minHorasEntre): evita dos publicaciones seguidas cuando la fábrica "se pone al día"
   else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día

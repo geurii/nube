@@ -13,6 +13,7 @@ import {pedirIA} from './ia-paciente.mjs';
 import {CTA, slugDe, articulo, paginasWeb} from './temas-auto.mjs';
 import {reunirFotos, creditosDe} from './fotos.mjs';
 import {avisarTelefono} from './aviso.mjs';
+import {nichoDe, formatoActivo, idiomasActivos} from './cuentas.mjs';
 
 const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
 const norm = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -76,7 +77,7 @@ const usadosCola = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').
 const candidatos = async () => {
   const c = leer('config/temas-semilla.json', {temas: [], semilla: []});
   const dia = Math.floor(Date.now() / 86400_000);
-  const tema = c.temas[dia % Math.max(1, c.temas.length)] ?? 'historias reales con giro sorprendente';
+  const tema = nichoDe('lqns') || (c.temas[dia % Math.max(1, c.temas.length)] ?? 'historias reales con giro sorprendente'); // nicho elegido en el panel > temas por defecto
   let lista = [];
   const r = await llamarJSON([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 14 titulos EXACTOS de articulos de Wikipedia en ingles, TODOS distintos entre si, sobre: ${tema}. Deben ser historias reales, bien documentadas, con un giro o revelacion. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias recientes con muchas victimas. Formato: {"titulos":["..."]}`}], 600);
   if (Array.isArray(r?.titulos)) lista = r.titulos.filter((x) => typeof x === 'string' && x.length < 60 && !/ - | – |:/.test(x));
@@ -151,6 +152,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
   const forzado = process.env.FORZAR === '1';
   let motivo = '';
   if (!forzado && (!c.activo || !l.activo)) motivo = 'el largo está apagado en config/fabrica.json';
+  else if (!forzado && !formatoActivo('largo')) motivo = 'ninguna cuenta activa tiene el largo encendido (apartado de cuentas del panel)';
   else if (!forzado && hora < l.horaUTC) motivo = `todavía no es hora del largo (ahora ${hora} UTC; empieza a las ${l.horaUTC} UTC)`;
   else if (!forzado && marca && ['revisado', 'publicado'].includes(marca.estado)) motivo = `el largo de hoy ya está hecho (${marca.estado})`;
   else if (!forzado && marca?.estado === 'produciendo' && Date.now() - Date.parse(marca.actualizado) < 4 * 3600_000) motivo = 'el largo de hoy se está produciendo ahora';
