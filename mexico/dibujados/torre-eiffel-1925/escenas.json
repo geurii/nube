@@ -1,0 +1,1085 @@
+{
+ "slug": "torre-eiffel-1925",
+ "nombre": "uftorreeiffel192",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "parisNoche",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 730,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "sorprendido"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿SABÍAS QUE",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "parisNoche",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 730,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "pensativo"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "UN HOMBRE",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "cafeParis",
+     "props": [
+      {
+       "tipo": "periodico",
+       "x": 250,
+       "y": 500,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 180,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "leyendo"
+      },
+      {
+       "ficha": "periodista-1925",
+       "x": 360,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "curioso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "LEYÓ EL PERIÓDICO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "cafeParis",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 730,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 170,
+       "mira": "arriba",
+       "gesto": "entusiasmado"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "VIO UNA OPORTUNIDAD",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "sonriente"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "DINERO",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 730,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "arriba",
+       "gesto": "triunfante"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "DOS VECES",
+       "y": 660
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "hotelLujo",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 120,
+       "y": 350,
+       "w": 80,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 260,
+       "y": 380,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "periodista-1925",
+       "x": 380,
+       "y": 380,
+       "s": 140,
+       "mira": "izquierda",
+       "gesto": "curioso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FALSIFICAR PAPEL",
+       "x": 200,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 340,
+       "w": 120,
+       "h": 80
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 300,
+       "y": 300,
+       "w": 50,
+       "h": 50,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "confiado"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "FUNCIONARIO",
+       "x": 250,
+       "y": 620
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 720,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-1925",
+       "x": 220,
+       "y": 380,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "sorprendido"
+      },
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "incrédulo"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "TORRE SE DESMONTARÁ",
+       "x": 150,
+       "y": 180
+      }
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "maletin",
+       "x": 260,
+       "y": 350,
+       "abierto": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "persuasivo"
+      },
+      {
+       "ficha": "comerciante-ebano-1925",
+       "x": 420,
+       "y": 380,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "interesado"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "REUNIÓN SECRETA",
+       "x": 200,
+       "y": 620
+      }
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 250,
+       "y": 340,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodista-1925",
+       "x": 260,
+       "y": 380,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "anotando"
+      },
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "asintiendo"
+      }
+     ],
+     "efectos": [
+      "luces"
+     ],
+     "textos": [
+      {
+       "texto": "ACUERDO",
+       "x": 300,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": "consulado",
+     "props": [
+      {
+       "tipo": "bandera",
+       "x": 100,
+       "y": 200,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 280,
+       "y": 380,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "sonriente"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "FALSO DOCUMENTO",
+       "x": 180,
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 340,
+       "w": 140,
+       "h": 90
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "triunfante"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FIN",
+       "x": 260,
+       "y": 620
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "paredFicha",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 120,
+       "y": 350,
+       "w": 80,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "victima-1925",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "ansioso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EL ANSIOSO"
+     ]
+    },
+    {
+     "fondo": "celda",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 360,
+       "w": 90,
+       "h": 110
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "victima-1925",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "arriba",
+       "gesto": "pensativo"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CONTRATO"
+     ]
+    },
+    {
+     "fondo": "escenario",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 600,
+       "s": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 180,
+       "y": 400,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "sonriente"
+      },
+      {
+       "ficha": "dama-1925",
+       "x": 360,
+       "y": 400,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "asombrada"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "TORRE PAGADA"
+     ]
+    },
+    {
+     "fondo": "estacionTren",
+     "props": [
+      {
+       "tipo": "maletin",
+       "x": 250,
+       "y": 610,
+       "s": 120,
+       "abierto": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "apresurado"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      "HUYE A AUSTRIA"
+     ]
+    },
+    {
+     "fondo": "paredFicha",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 270,
+       "y": 300,
+       "w": 80,
+       "h": 80,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "policia-1925",
+       "x": 200,
+       "y": 420,
+       "s": 170,
+       "mira": "centro",
+       "gesto": "alerta"
+      },
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 340,
+       "y": 420,
+       "s": 170,
+       "mira": "centro",
+       "gesto": "sorprendido"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      "ALARMA"
+     ]
+    },
+    {
+     "fondo": "celda",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 210,
+       "y": 350,
+       "w": 80,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "victima-1925",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "abajo",
+       "gesto": "desesperado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CONTRATO NULO"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "residencial",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 420,
+       "s": 180
+      },
+      {
+       "ficha": "victima-1925",
+       "x": 340,
+       "y": 420,
+       "s": 180
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VERGÜENZA",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 100,
+       "w": 140,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 300,
+       "y": 430,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "NUNCA DENUNCIO",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "cafeParis",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 260,
+       "y": 120,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 260,
+       "y": 420,
+       "s": 170
+      },
+      {
+       "ficha": "dama-1925",
+       "x": 380,
+       "y": 420,
+       "s": 170
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VUELVE A VENDER",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 200,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 430,
+       "s": 180
+      },
+      {
+       "ficha": "comerciante-1925",
+       "x": 380,
+       "y": 430,
+       "s": 180
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "TODA LA TORRE",
+       "y": 620
+      }
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 300,
+       "y": 420,
+       "s": 190
+      },
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 420,
+       "y": 420,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "SEGUNDA VENTA",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "parisNoche",
+     "props": [
+      {
+       "tipo": "candle",
+       "x": 250,
+       "y": 500,
+       "s": 30
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 260,
+       "y": 440,
+       "s": 190
+      },
+      {
+       "ficha": "comerciante-ebano-1925",
+       "x": 380,
+       "y": 440,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "TORRE EN MANOS",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "hotelLujo",
+     "props": [
+      {
+       "tipo": "maletin",
+       "x": 300,
+       "y": 150,
+       "abierto": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 200,
+       "y": 420,
+       "s": 170
+      },
+      {
+       "ficha": "estafador-1925",
+       "x": 340,
+       "y": 420,
+       "s": 170
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "FIN",
+       "y": 680
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 120,
+       "y": 150,
+       "w": 80,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-1925",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "sorprendido"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SOSPECHA",
+       "x": 200,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 120,
+       "w": 70,
+       "h": 90
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 210,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "hablando"
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 340,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "alerta"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "AVISO",
+       "x": 250,
+       "y": 180
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 0,
+       "y": 0,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 280,
+       "y": 380,
+       "s": 170,
+       "mira": "arriba",
+       "gesto": "corriendo"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "HUYE",
+       "x": 260,
+       "y": 130
+      }
+     ]
+    },
+    {
+     "fondo": "parisNoche",
+     "props": [
+      {
+       "tipo": "torreEiffel",
+       "x": 270,
+       "y": 800,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 200,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "pensativo"
+      },
+      {
+       "ficha": "comerciante-ebano-1925",
+       "x": 350,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "interrogante"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "GENIO?",
+       "x": 250,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 250,
+       "y": 200,
+       "w": 80,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 260,
+       "y": 420,
+       "s": 160,
+       "mira": "frente",
+       "gesto": "sonriendo"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "x": 240,
+       "y": 620
+      }
+     ]
+    },
+    {
+     "fondo": "cafeParis",
+     "props": [
+      {
+       "tipo": "cafeParis",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "dama-1925",
+       "x": 270,
+       "y": 400,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "guiñando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "x": 260,
+       "y": 150
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ]
+}
