@@ -244,5 +244,65 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1796666174129
+ },
+ "4d38be1b09c4e692a781": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"1. ¿Sabías que en 1941 un joven escapó de su familia y se alistó? Ese mismo chico, sin saberlo, comenzaría una vida de mil identidades falsas sin límites.\",\n    \"3. Durante la Guerra de Corea, se infiltró como cirujano naval en un destructor canadiense, atendiendo a soldados heridos bajo fuego y ganándose una medalla por valentía, sin saber que su verdadera identidad estaba a punto de ser descubierta.\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796669393106
+ },
+ "16c4a5e3484a296ee965": {
+  "texto": "{\n  \"titulo\":\"El Gran Impostor\",\n  \"ganchoTexto\":\"¿IDENTIDADES?\\n¿CUÁNTAS VIVISTE?\",\n  \"descripcion\":\"Descubre la increíble vida de un estafador que cambió de rol una y otra vez. Un relato lleno de misterio y astucia. #Impostor #HistoriaReal #Misterio #Engaño #Curiosidades\",\n  \"escenas\":[\n    \"¿Sabías que en 1921 nació un estafador que viviría mil vidas?\",\n    \"De niño, su familia cayó en la pobreza y a los 16 años escapó, ingresó a un monasterio trapista, fue expulsado y pasó por varios conventos antes de alistarse en el ejército estadounidense.\",\n    \"Durante años, asumió roles de ingeniero civil, sheriff, abogado y profesor, pero su mayor hazaña fue fingir ser un cirujano naval en la Guerra de Corea, atendiendo a soldados bajo fuego sin que descubrieran su fraude ni una señal de alarma visible.\",\n    \"Finalmente fue capturado, pasó dieciocho meses en un cuartel naval y, tras su liberación, desapareció sin dejar rastro alguna pista sobre su.\",\n    \"La historia de este impostor sigue desconcertando a historiadores y curiosos por igual. ¿Genio ingenioso o criminal sin límites? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796669396646
+ },
+ "bf22dd3e89c5f6836e70": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"fingir ser cirujano naval en la Guerra de Corea, atendiendo a soldados bajo fuego sin que descubrieran su fraude ni una señal de alarma visible\",\n    \"después de su liberación desapareció sin dejar rastro alguna pista sobre su\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796669398425
+ },
+ "e2032c741ff2ef93da05": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"MacGregor fabricaba mapas y cartas que mostraban una floreciente civilización\",\n    \"El 4 de diciembre de 1845, su historia terminó en Caracas con mil dólares y un sueño\",\n    \"promesas de tierras fértiles para 1823\"\n  ],\n  \"nombres_de_personas\": [\n    \"MacGregor\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796669399294
+ },
+ "5065b5fcf1a5831c1d78": {
+  "texto": "{\n  \"titulo\": \"El misterio del secuestrador que desapareció en el aire\",\n  \"ganchoTexto\": \"¿QUIÉN ES EL VOLO?\\n¿FUE UN GENIO?\",\n  \"descripcion\": \"El caso del secuestrador aéreo sigue sin resolverse tras décadas de investigación. Descubre los detalles que aún desconciertan a expertos. #Cooper #SecuestroAéreo #Misterio #HistoriaReal #Enigma\",\n  \"escenas\": [\n    \"¿Sabías que en 1971 un hombre secuestró un avión y desapareció? El caso, conocido erróneamente como D. B. Cooper, sigue sin resolverse tras décadas de investigación misteriosa.\",\n    \"Exigió 200 000 dólares en una maleta y cuatro paracaídas, alegando que llevaba una bomba. Tras liberar a los pasajeros en Seattle, ordenó sin duda reabastecer el avión antes de volar nuevamente.\",\n    \"Al abrir la puerta trasera en pleno vuelo, desplegó la escalera y saltó al bosque del suroeste de Washington. Años después, sólo 6 000 dólares fueron hallados a la orilla del río Columbia, sin pistas adicionales y ninguna respuesta.\",\n    \"Investigadores descubrieron que la maleta contenía no una bomba, sino un dispositivo de humo, lo que sugiere un engaño elaborado.\",\n    \"¿Maestro del engaño o simple fugitivo? La historia sigue abierta, alimentando teorías sin fin. ¿Qué piensas del misterio realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796669400700
+ },
+ "acd8f05db80e980d9c32": {
+  "texto": "{\"no_respaldadas\":[\"La maleta contenía no una bomba, sino un dispositivo de humo\"],\"nombres_de_personas\":[\"D. B. Cooper\",\"Cooper\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796669401455
+ },
+ "05aeb98e81d56b80500a": {
+  "texto": "{\"titulo\":\"¿Quién era el hombre del vuelo 305?\",\"ganchoTexto\":\"¿Sabías que\\nen 1971 un misterioso hombre secuestró un avión con un bombazo y\",\"descripcion\":\"Un relato de intriga y audacia que cambió la aviación. Descubre los hechos y sus consecuencias.\\n#Aviación #Intriga #Historia #Misterio #Cooper\",\"escenas\":[\"¿Sabías que en 1971 un misterioso hombre secuestró un avión con un bombazo y\",\"Compró un billete a Seattle, se presentó como un viajero tranquilo, pero llevaba un maletín que al abrirse reveló una bomba para su propio beneficio y terror.\",\"El piloto y la tripulación se vieron obligados a cumplir sus demandas: $200,000, cuatro paracaídas y un vuelo de retorno a México. Mientras circundaban Seattle, el hombre mantenía la calma, mostrando un extraño dominio sobre la situación de la tensión.\",\"Al aterrizar, abrió la puerta trasera, desplegó la escalera y saltó, desapareciendo en la densa selva sin dejar rastro invisible.\",\"Nunca se supo su destino ni identidad. ¿Un escape perfecto o un misterio sin resolver? Comparte este video con un amigo que haría lo mismo, sígueme y descubre el secreto.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796669402945
+ },
+ "96259ed022822b70f45d": {
+  "texto": "{\n  \"titulo\": \"EMUS EN GUERRA?\\n¿QUIÉN GANÓ?\",\n  \"ganchoTexto\": \"EMUS EN GUERRA?\\n¿QUIÉN GANÓ?\",\n  \"descripcion\": \"Una curiosa batalla entre humanos y aves en la Australia de los años 30. Descubre cómo un ejército se rindió ante los emús. #EmuWar #HistoriaAustraliana #GuerraExtraña #AvesGigantes #Curiosidades\",\n  \"escenas\": [\n    \"¿Sabías que en 1932 el ejército australiano enfrentó a emús? Una extraña operación militar surgió para proteger los cultivos de trigo en Campion bajo presión extrema.\",\n    \"Los granjeros, desesperados, pidieron ametralladoras. El mayor Meredith envió a la artillería con dos Lewis y diez mil balas, creyendo que los pájaros serían fáciles de abatir en el campo.\",\n    \"Sin embargo, los emús se dispersaron en pequeños grupos ágiles. El primer fusilamiento mató pocos, la máquina se atascó tras doce disparos y los aves huyeron, dejando al ejército sin resultados en una derrota que sorprendió a todos.\",\n    \"Lo sorprendente: los emús, comparados con tanques, evitaron la muerte y obligaron al gobierno a retirar las armas de forma.\",\n    \"¿Fue una estrategia militar fallida o la victoria de la naturaleza? Sin duda, el relato nos invita a reflexionar. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796669406369
+ },
+ "59981661d5afe95b004a": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"El mayor Meredith envió a la artillería con dos Lewis y diez mil balas, creyendo que los pájaros serían fáciles de abatir en el campo.\",\n    \"dejando al ejército sin resultados en una derrota que sorprendió a todos.\"\n  ],\n  \"nombres_de_personas\": [\n    \"Meredith\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796669406895
+ },
+ "343a5ae8d3dc235fd54c": {
+  "texto": "{\"titulo\":\"EMU WAR\",\"ganchoTexto\":\"¿Sabías que en 1932…\\n…se armó una guerra contra aves?\",\"descripcion\":\"Descubre la historia oculta de la Guerra de los Emús y su impactante desenlace. #EmuWar #HistoriaAustralia #Aves #CazaMilitar #Curiosidades\",\"escenas\":[\"¿Sabías que en 1932 la gente de Western Australia armó una guerra contra las aves?\",\"Los veteranos solicitaron fusiles y el ejército respondió con Lewis guns y 10,000 balas.\",\"Los emús, rápidos y escurridizos, se dispersaron en grupos, haciendo inútil la munición.\",\"La operación falló; los soldados no lograron matar más de 500 aves y el ejército se retiró.\",\"¿Era una estrategia fallida o un acto de resistencia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796669407452
  }
 }
