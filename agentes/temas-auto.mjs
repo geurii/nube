@@ -18,10 +18,10 @@ const wiki = async (url) => { const r = await fetch(url, {headers: {'User-Agent'
 /** Texto del artículo (máx. 7000 caracteres) o null si no existe / es muy corto. */
 export const articulo = async (titulo) => {
   try {
-    const j = await wiki(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=7000&redirects=1&format=json&titles=${encodeURIComponent(titulo)}`);
+    const j = await wiki(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(titulo)}`);
     const p = Object.values(j.query?.pages ?? {})[0];
     if (!p || p.missing !== undefined || (p.extract ?? '').length < 1500) return null;
-    return {titulo: p.title, texto: p.extract.replace(/\n{2,}/g, '\n'), url: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))};
+    return {titulo: p.title, texto: p.extract.split(/\n==+ *(?:See also|References|Notes|Further reading|External links|Bibliography|Sources) *==+/i)[0].replace(/\n{2,}/g, '\n').slice(0, 7000), url: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))};
   } catch { return null; }
 };
 
@@ -98,7 +98,8 @@ export const sembrar = async ({usarLLM = true, intentos = 4} = {}) => {
     if (probados >= intentos) break;
     if (ya.has(norm(titulo))) continue;
     const art = await articulo(titulo);
-    if (!art || ya.has(norm(art.titulo))) continue;
+    if (!art) { console.log(`  sin artículo utilizable: ${titulo}`); continue; }
+    if (ya.has(norm(art.titulo))) continue;
     probados++;
     console.log(`Probando tema: ${art.titulo}`);
     const r = await escribirGuion(art);
