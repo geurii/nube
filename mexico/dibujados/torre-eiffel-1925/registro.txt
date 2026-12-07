@@ -1,0 +1,60 @@
+Voz: es-MX-JorgeNeural · velocidad 12% · tono -6 Hz
+  escena 1/5 (edge)... 12.7 s, 31 palabras
+  escena 2/5 (edge)... 11.2 s, 36 palabras
+  escena 3/5 (edge)... 9.1 s, 26 palabras
+  escena 4/5 (edge)... 12.3 s, 32 palabras
+  escena 5/5 (edge)... 13.2 s, 34 palabras
+
+Audio: public/audio/lqns-torre-eiffel-1925.wav (60.9 s)
+Tiempos: guion/palabras.json (159 palabras alineadas)
+Aviso: es un Short y la narración dura 60.9 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.9 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "El hombre que vendió la Torre Eiffel (dos veces)" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.5 s  (3688 frames a 60 fps)
+Escenas:
+    0.0s →  12.6s    0%  hook       6 fondos               ¿Sabías que un hombre vendió la Torre Eiffel… y …
+   12.6s →  24.1s   20%  historia   4 fondos               Se hizo pasar por un alto funcionario del gobier…
+   24.1s →  33.8s   39%  historia   4 fondos               Entre todos eligió al más ansioso por ascender e…
+   33.8s →  46.9s   55%  revelacion 6 fondos               Con el dinero, huyó a Austria. Y entonces pasó l…
+   46.9s →  61.5s   76%  veredicto  8 fondos               Esta vez un comerciante sospechó y avisó a la po…
+
+Avisos:
+  ⚠ El hook termina en 12.0 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 55% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-torre-eiffel-1925.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-torre-eiffel-1925.mp4
+  compresión 1182 kbps → 9.37 MB
+  ✔ out/serie/lqns-torre-eiffel-1925-subida.mp4 (9.37 MB)
+
+Lote terminado.
