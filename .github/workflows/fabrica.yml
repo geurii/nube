@@ -4,6 +4,10 @@ name: Fabrica - produccion automatica
 on:
   schedule:
     - cron: '7,37 * * * *'
+  # GitHub retrasa o salta los cron de repositorios con muchos horarios: ademas se despierta al terminar los workflows que SI corren a menudo.
+  workflow_run:
+    workflows: ['Lote 30 - publicar cada dos horas', 'Rondas', 'Redes pendientes', 'Vigilante', 'Oficina', 'Mexico - publicar cada 6 horas', 'Metricas del canal (panel)']
+    types: [completed]
   push:
     branches: [mexico-prueba]
     paths: ['mexico/fabrica.txt']
