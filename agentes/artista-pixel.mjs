@@ -177,7 +177,7 @@ export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console
 
 if (process.argv[1]?.endsWith('artista-pixel.mjs')) {
   const args = process.argv.slice(2), i = args.indexOf('--rasgos'), archivo = i >= 0 ? args[i + 1] : null;
-  const nombres = args.filter((a, k) => !a.startsWith('--') && k !== i + 1);
+  const nombres = args.filter((a, k) => !a.startsWith('--') && (i < 0 || k !== i + 1));
   for (const n of nombres) {
     const {informe} = await crearArtista(n, {rasgosArchivo: archivo});
     console.log(`${informe.ok ? 'OK ' : 'REVISAR'} ${n}: origen ${informe.origenRasgos} · confianza ${informe.confianza} · accesorios: cadena ${informe.rasgos.cadena}${informe.rasgos.colgante ? '+colgante' : ''}, aretes ${informe.rasgos.aretes}, gafas ${informe.rasgos.gafas}, gorra ${informe.rasgos.gorra}, tatuajes ${[informe.rasgos.tatuajesCuello && 'cuello', informe.rasgos.tatuajesCara && 'cara', informe.rasgos.tatuajesBrazos && 'brazos'].filter(Boolean).join('/') || 'no'}${informe.fallos.length ? ' · FALLOS: ' + informe.fallos.join('; ') : ''}${informe.avisos.length ? ' · avisos: ' + informe.avisos.join('; ') : ''}`);

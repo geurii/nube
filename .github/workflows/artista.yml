@@ -37,7 +37,7 @@ jobs:
           while IFS= read -r nombre; do
             nombre="$(echo "$nombre" | tr -d '\r')"
             [ -z "$nombre" ] && continue
-            node agentes/artista-pixel.mjs "$nombre" 2>&1 | tee -a estado/ultimo-artista.log
+            node agentes/artista-pixel.mjs "$nombre" < /dev/null 2>&1 | tee -a estado/ultimo-artista.log
           done < agentes/artista.pedido
       - name: Guardar los resultados
         if: always()
