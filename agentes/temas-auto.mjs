@@ -37,7 +37,8 @@ const candidatos = async (usarLLM) => {
     const r = await chatAlternativo([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 12 titulos EXACTOS de articulos de Wikipedia en ingles sobre: ${tema}. Deben ser historias reales, con un giro o revelacion, que se cuenten en 60 segundos. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias con muchas victimas recientes. Formato: {"titulos":["..."]}`}], {maxTokens: 500, temperatura: 0.8, json: true}).catch(() => null);
     try { if (r) lista = JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)).titulos ?? []; } catch { lista = []; }
   }
-  const base = [...lista.filter((x) => typeof x === 'string'), ...cfg.semilla];
+  const limpio = lista.filter((x) => typeof x === 'string').map((x) => { try { return decodeURIComponent(x); } catch { return x; } }).filter((x) => x.length < 55 && !/ - | – |:/.test(x));
+  const base = [...limpio, ...cfg.semilla];
   const rot = dia % Math.max(1, base.length);
   return [...base.slice(rot), ...base.slice(0, rot)];
 };
