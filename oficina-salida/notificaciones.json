@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxczhsx93rdf",
+    "fecha": "2026-12-07T08:03:58.509Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "3 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47729457884"
+  },
+  {
     "id": "mxcanwndxqwe",
     "fecha": "2026-12-06T20:28:52.873Z",
     "canal": "lqns",
@@ -689,12 +698,5 @@
     "tipo": "reporte",
     "titulo": "Video subido a YouTube",
     "texto": "\"🍺 1 470 000 Litros: La Inundación que Cambió Londres para Siempre\" quedó PÚBLICO ahora mismo: https://youtu.be/xTBSFcp84Qs"
-  },
-  {
-    "fecha": "2026-11-24T20:51:43.603Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Revision aprobada: 🍺 1 470 000 Litros: La Inundación que Cambió Londres para Siempre",
-    "texto": "Sin defectos graves detectados."
   }
 ]
