@@ -1,10 +1,13 @@
 {
  "usadas": {
-  "Cerebras": 19,
-  "Groq": 8,
+  "Cerebras": 21,
+  "Groq": 14,
   "Pollinations": 1
  },
- "limites": {},
+ "limites": {
+  "Cohere": 3,
+  "Groq": 2
+ },
  "agotados": {},
  "fecha": "2026-12-07"
 }
