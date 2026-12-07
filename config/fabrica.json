@@ -9,7 +9,7 @@
   "maxPorDia": 4,
   "minHorasEntre": 5,
   "maxFallosSeguidos": 3,
-  "publicarAuto": false,
+  "publicarAuto": true,
   "canal": "lqns",
   "nota": "SHORTS: 4 al dia, uno cada 6 h. horasUTC = horas UTC a las que toca producir (Republica Dominicana = UTC-4: 4->00:00, 10->06:00, 16->12:00, 22->18:00). minHorasEntre = separacion minima entre dos videos. publicarAuto=true publica solo los videos que pasen la revision tecnica (YouTube, Facebook, Instagram, TikTok). Para parar todo: activo=false o publicarAuto=false. LARGO horizontal 16:9 diario: config largo (horaUTC 8 = 04:00 RD; se publica en cuanto pasa la revision, antes de las 12:00 RD).",
   "largo": {
