@@ -1,0 +1,121 @@
+// TEMAS AUTOMATICOS: elige un tema, lo investiga en Wikipedia y escribe un guion de Lo Que No Sabías SIN inventar nada.
+//   1. Elige un artículo de Wikipedia (lista semilla en config/temas-semilla.json + sugerencias del LLM), que no se haya usado.
+//   2. Descarga el texto del artículo (fuente primaria que cita fuentes). Solo se pueden usar hechos de ese texto.
+//   3. Un LLM escribe el guion de 5 escenas; reglas deterministas lo validan (palabras, gancho, cifras, CTA, revelación al 62-78 %).
+//   4. Una SEGUNDA llamada verifica cada afirmación contra el texto. Si algo no está respaldado se reescribe una vez; si sigue mal, se descarta el tema.
+// Salida: mexico/guion-auto/<slug>.json + cola/<slug>.json (estado "pendiente"). Uso: node agentes/temas-auto.mjs [--sin-llm]
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {chatAlternativo} from './llm.mjs';
+
+export const CTA = 'Comparte este video con un amigo que haría lo mismo, sígueme';
+const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const palabras = (t) => String(t).trim().split(/\s+/).filter(Boolean).length;
+export const slugDe = (t) => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
+const wiki = async (url) => { const r = await fetch(url, {headers: {'User-Agent': 'LoQueNoSabiasBot/1.0 (canal educativo)'}, signal: AbortSignal.timeout(20000)}); if (!r.ok) throw new Error('wikipedia ' + r.status); return r.json(); };
+
+/** Texto del artículo (máx. 7000 caracteres) o null si no existe / es muy corto. */
+export const articulo = async (titulo) => {
+  try {
+    const j = await wiki(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=7000&redirects=1&format=json&titles=${encodeURIComponent(titulo)}`);
+    const p = Object.values(j.query?.pages ?? {})[0];
+    if (!p || p.missing !== undefined || (p.extract ?? '').length < 1500) return null;
+    return {titulo: p.title, texto: p.extract.replace(/\n{2,}/g, '\n'), url: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))};
+  } catch { return null; }
+};
+
+const usados = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json').map((f) => norm(leer(`cola/${f}`, {}).fuenteTitulo ?? '')) : []);
+
+/** Candidatos: sugerencias del LLM (si responde) + lista semilla. Se barajan por día para variar. */
+const candidatos = async (usarLLM) => {
+  const cfg = leer('config/temas-semilla.json', {temas: [], semilla: []});
+  const dia = Math.floor(Date.now() / 86400_000);
+  const tema = cfg.temas[dia % Math.max(1, cfg.temas.length)] ?? 'historias reales con giro sorprendente';
+  let lista = [];
+  if (usarLLM) {
+    const r = await chatAlternativo([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 12 titulos EXACTOS de articulos de Wikipedia en ingles sobre: ${tema}. Deben ser historias reales, con un giro o revelacion, que se cuenten en 60 segundos. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias con muchas victimas recientes. Formato: {"titulos":["..."]}`}], {maxTokens: 500, temperatura: 0.8, json: true}).catch(() => null);
+    try { if (r) lista = JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)).titulos ?? []; } catch { lista = []; }
+  }
+  const base = [...lista.filter((x) => typeof x === 'string'), ...cfg.semilla];
+  const rot = dia % Math.max(1, base.length);
+  return [...base.slice(rot), ...base.slice(0, rot)];
+};
+
+// ---- validación determinista del guion
+export const validarGuion = (g, texto) => {
+  const fallos = [];
+  const e = g?.escenas;
+  if (!Array.isArray(e) || e.length !== 5 || e.some((x) => typeof x !== 'string' || !x.trim())) return ['faltan las 5 escenas'];
+  const total = e.reduce((a, x) => a + palabras(x), 0);
+  if (total < 125 || total > 160) fallos.push(`total de palabras ${total} (debe estar entre 125 y 160)`);
+  const primera = e[0].split(/(?<=[?!.…])\s/)[0];
+  if (!/^¿Sab[ií]as que/i.test(primera)) fallos.push('la primera frase debe empezar con "¿Sabías que"');
+  if (palabras(primera) > 14) fallos.push(`la primera frase tiene ${palabras(primera)} palabras (máximo 14)`);
+  if (!norm(e[4]).includes(norm(CTA))) fallos.push('la última escena debe terminar con el llamado fijo: ' + CTA);
+  if (/mand[aá]selo/i.test(e.join(' '))) fallos.push('no se dice "Mándaselo"');
+  const antes = e.slice(0, 3).reduce((a, x) => a + palabras(x), 0) / Math.max(1, total);
+  if (antes < 0.62 || antes > 0.78) fallos.push(`la revelación empieza al ${Math.round(antes * 100)} % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)`);
+  const base = norm(texto).replace(/[.,\s]/g, '');
+  for (const n of (e.join(' ').replace(CTA, '').match(/\d[\d.,]*/g) ?? [])) if (!base.includes(n.replace(/[.,]/g, ''))) fallos.push(`la cifra "${n}" no aparece en la fuente: bórrala`);
+  return fallos;
+};
+
+const PROMPT = (art, correcciones) => [
+  {role: 'system', content: 'Eres guionista de videos verticales de 58 segundos del canal "Lo Que No Sabías". Escribes en español con tono de misterio (no de miedo). Respondes solo JSON valido.'},
+  {role: 'user', content: `TEXTO FUENTE (Wikipedia, "${art.titulo}"):\n"""\n${art.texto}\n"""\n\nREGLAS:\n- Usa SOLO hechos que esten en el TEXTO FUENTE. No inventes cifras, fechas, lugares ni citas. Si una cifra no esta en el texto, no la uses.\n- NO nombres de personas reales (di "un estafador", "un conde falso", "un cientifico"); lugares y años si.\n- 5 escenas en espanol, 140-155 palabras en total, reparto aproximado 28/32/40/20/30 palabras.\n- Escena 1: la PRIMERA frase empieza con "¿Sabias que" y tiene MAXIMO 14 palabras, con una cifra o año del texto.\n- Escenas 1-3: planteamiento y desarrollo. Escena 4: la REVELACION (giro sorprendente). Escena 5: desenlace + pregunta final (por ejemplo "¿Estafador o genio?" u otra pregunta de dos opciones) y termina EXACTAMENTE con: "${CTA}".\n- Titular de gancho en 2 lineas de maximo 18 letras cada una, en MAYUSCULAS, formulado como pregunta (campo ganchoTexto, lineas separadas por \\n).\n- descripcion: 2 frases + 5 hashtags especificos del tema (nunca #viral ni #fyp).\n${correcciones ? `\nCORRIGE ESTOS PROBLEMAS DE TU INTENTO ANTERIOR:\n${correcciones}\n` : ''}\nFormato: {"titulo":"...","ganchoTexto":"...","descripcion":"...","escenas":["...","...","...","...","..."]}`},
+];
+const VERIFICA = (art, g) => [
+  {role: 'system', content: 'Eres verificador de datos. Respondes solo JSON valido.'},
+  {role: 'user', content: `TEXTO FUENTE:\n"""\n${art.texto}\n"""\n\nGUION:\n${g.escenas.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nLista cada afirmacion factica del guion (hechos, cifras, fechas, causas) que NO este respaldada por el TEXTO FUENTE o lo contradiga. Si todo esta respaldado devuelve lista vacia. Formato: {"no_respaldadas":["..."]}`},
+];
+const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { return null; } };
+
+/** Escribe y verifica el guion de un artículo. Devuelve {guion} o {error}. */
+export const escribirGuion = async (art) => {
+  let correcciones = '';
+  for (let intento = 0; intento < 2; intento++) {
+    const r = await chatAlternativo(PROMPT(art, correcciones), {maxTokens: 1800, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
+    if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)'};
+    const g = json(r);
+    if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
+    const fallos = validarGuion(g, art.texto);
+    if (fallos.length) { correcciones = fallos.join('\n'); continue; }
+    const v = await chatAlternativo(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
+    const vj = v && json(v);
+    if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar el guion contra la fuente: no se produce sin verificar'};
+    if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
+    return {guion: g, verificadoPor: v.proveedor};
+  }
+  return {error: 'el guion no pasó las reglas ni la verificación: ' + correcciones.split('\n')[0].slice(0, 160)};
+};
+
+/** Siembra UN tema nuevo en la cola. Devuelve el slug o null (con el motivo en consola). */
+export const sembrar = async ({usarLLM = true, intentos = 4} = {}) => {
+  const ya = usados();
+  let probados = 0;
+  for (const titulo of await candidatos(usarLLM)) {
+    if (probados >= intentos) break;
+    if (ya.has(norm(titulo))) continue;
+    const art = await articulo(titulo);
+    if (!art || ya.has(norm(art.titulo))) continue;
+    probados++;
+    console.log(`Probando tema: ${art.titulo}`);
+    const r = await escribirGuion(art);
+    if (r.error) { console.log('  descartado: ' + r.error); if (/ningún proveedor/.test(r.error)) break; continue; }
+    const g = r.guion;
+    const slug = slugDe(g.titulo) + '-' + crypto.createHash('sha1').update(art.titulo).digest('hex').slice(0, 4);
+    fs.mkdirSync('mexico/guion-auto', {recursive: true}); fs.mkdirSync('cola', {recursive: true});
+    fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'lqns', titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, fuentes: [art.url], notas_verificacion: `Escrito solo con el texto de Wikipedia "${art.titulo}" y verificado contra él (${r.verificadoPor}).`, escenas: g.escenas}, null, 2));
+    fs.writeFileSync(`cola/${slug}.json`, JSON.stringify({slug, titulo: g.titulo, estado: 'pendiente', motivo: '', intentos: 0, fuenteTitulo: art.titulo, fuentes: [art.url], creado: new Date().toISOString(), actualizado: new Date().toISOString()}, null, 2));
+    console.log(`Tema listo: ${slug}`);
+    return slug;
+  }
+  console.log('No se pudo sembrar ningún tema esta vez.');
+  return null;
+};
+
+if (process.argv[1]?.endsWith('temas-auto.mjs')) {
+  const s = await sembrar({usarLLM: !process.argv.includes('--sin-llm')});
+  if (process.env.GITHUB_OUTPUT && s) fs.appendFileSync(process.env.GITHUB_OUTPUT, `slug=${s}\n`);
+}

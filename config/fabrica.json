@@ -1,0 +1,9 @@
+{
+  "activo": true,
+  "horasUTC": [14],
+  "maxPorDia": 1,
+  "maxFallosSeguidos": 3,
+  "publicarAuto": false,
+  "canal": "lqns",
+  "nota": "horasUTC = horas (UTC) a las que la fábrica produce 1 video. República Dominicana = UTC-4 (14 UTC = 10:00 am). publicarAuto=true publica solo los videos que pasen la revisión técnica. Cambia estos valores y listo; no hay que tocar código."
+}

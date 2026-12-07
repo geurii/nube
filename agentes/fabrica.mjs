@@ -1,0 +1,87 @@
+// MOTOR SIN PARADAS. Subcomandos (los llama .github/workflows/fabrica.yml):
+//   plan            decide si toca producir (hora en config/fabrica.json), siembra temas y escribe temas=[slug] en GITHUB_OUTPUT
+//   revisar <slug>  revisión técnica del MP4 (ffprobe/ffmpeg). Marca la cola: revisado | fallido
+//   marcar <slug> <estado> [motivo]
+//   cierre          resumen en cola/resumen.json + aviso al teléfono
+// Regla: un video que falla se SALTA; la cola sigue. Nada se publica salvo publicarAuto=true Y revisión aprobada.
+import fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {sembrar} from './temas-auto.mjs';
+import {avisarTelefono} from './aviso.mjs';
+
+const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
+const cfg = () => ({activo: true, horasUTC: [14], maxPorDia: 1, maxFallosSeguidos: 3, publicarAuto: false, ...leer('config/fabrica.json', {})});
+const ahora = () => new Date().toISOString();
+const salida = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); console.log(`${k}=${v}`); };
+const cola = () => (fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && f !== 'resumen.json').map((f) => leer(`cola/${f}`, null)).filter(Boolean) : []);
+const guardar = (c) => { fs.mkdirSync('cola', {recursive: true}); fs.writeFileSync(`cola/${c.slug}.json`, JSON.stringify({...c, actualizado: ahora()}, null, 2)); };
+export const marcar = (slug, estado, motivo = '') => { const c = leer(`cola/${slug}.json`, {slug}); c.estado = estado; c.motivo = motivo; if (estado === 'dibujando') c.intentos = (c.intentos ?? 0) + 1; guardar(c); };
+
+/** Revisión técnica del MP4. Devuelve {ok, fallos[], datos}. Los problemas de GUSTO no rechazan; solo imagen/sonido rotos. */
+export const revisarVideo = (mp4, registro = '') => {
+  const fallos = [];
+  if (!fs.existsSync(mp4) || fs.statSync(mp4).size < 300_000) return {ok: false, fallos: ['no existe el MP4 o está vacío'], datos: {}};
+  const p = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_type,width,height', '-of', 'json', mp4], {encoding: 'utf8'});
+  let m = {}; try { m = JSON.parse(p.stdout); } catch { return {ok: false, fallos: ['ffprobe no pudo leer el video'], datos: {}}; }
+  const dur = Number(m.format?.duration ?? 0), v = (m.streams ?? []).find((s) => s.codec_type === 'video'), a = (m.streams ?? []).find((s) => s.codec_type === 'audio');
+  if (!v) fallos.push('no tiene imagen'); else if (v.width !== 1080 || v.height !== 1920) fallos.push(`resolución ${v.width}x${v.height} (debe ser 1080x1920)`);
+  if (!a) fallos.push('no tiene audio');
+  if (dur < 40 || dur > 75) fallos.push(`duración ${dur.toFixed(1)} s (debe estar entre 40 y 75 s)`);
+  const datos = {duracion: +dur.toFixed(1)};
+  if (a) {
+    const f = spawnSync('ffmpeg', ['-hide_banner', '-i', mp4, '-vn', '-af', 'volumedetect', '-f', 'null', '-'], {encoding: 'utf8'}).stderr ?? '';
+    const media = Number((f.match(/mean_volume:\s*(-?[\d.]+)/) ?? [])[1]), max = Number((f.match(/max_volume:\s*(-?[\d.]+)/) ?? [])[1]);
+    datos.volumenMedio = media; datos.volumenMax = max;
+    if (!Number.isFinite(media) || media < -35) fallos.push(`audio casi mudo (media ${media} dB)`);
+    if (max >= 0.5) fallos.push(`audio saturado (pico ${max} dB)`);
+  }
+  const n = spawnSync('ffmpeg', ['-hide_banner', '-i', mp4, '-vf', 'blackdetect=d=0.8:pix_th=0.06', '-an', '-f', 'null', '-'], {encoding: 'utf8'}).stderr ?? '';
+  const negros = [...n.matchAll(/black_duration:([\d.]+)/g)].map((x) => Number(x[1]));
+  if (negros.length) fallos.push(`pantalla negra ${negros.reduce((s, x) => s + x, 0).toFixed(1)} s`);
+  // fotogramas casi idénticos entre sí = imagen congelada / fondo vacío
+  const c = spawnSync('ffmpeg', ['-hide_banner', '-i', mp4, '-vf', 'freezedetect=n=0.003:d=3', '-an', '-f', 'null', '-'], {encoding: 'utf8'}).stderr ?? '';
+  const congelado = [...c.matchAll(/freeze_duration:\s*([\d.]+)/g)].map((x) => Number(x[1]));
+  if (congelado.some((x) => x >= 4)) fallos.push(`imagen congelada ${Math.max(...congelado).toFixed(1)} s`);
+  if (/ERROR|Unhandled|Error:/i.test(registro) && /subtitulos? tapad|fondo vac/i.test(registro)) fallos.push('el registro de render reporta subtítulos tapados o fondos vacíos');
+  return {ok: fallos.length === 0, fallos, datos};
+};
+
+const [, , cmd, a1, a2, ...resto] = process.argv;
+if (cmd === 'plan') {
+  const c = cfg();
+  const h = new Date();
+  const hoy = h.toISOString().slice(0, 10), hora = h.getUTCHours();
+  const todos = cola();
+  const hechos = [...todos].filter((x) => x.estado !== 'pendiente').sort((x, y) => (y.actualizado ?? '').localeCompare(x.actualizado ?? ''));
+  let fallosSeguidos = 0; for (const x of hechos) { if (x.estado === 'fallido') fallosSeguidos++; else break; }
+  const forzado = process.env.FORZAR === '1';
+  let motivo = '';
+  if (!c.activo && !forzado) motivo = 'fábrica apagada en config/fabrica.json';
+  else if (!forzado && !c.horasUTC.includes(hora)) motivo = `no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
+  else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= c.maxPorDia) motivo = 'ya se produjo el máximo de hoy';
+  else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa hasta que se revise`;
+  if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
+  else {
+    let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);
+    if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; }
+    if (!pendiente) { avisarTelefono('alerta', 'Fábrica sin tema', 'No se pudo escribir un guion verificado hoy (cuotas de IA o Wikipedia). Reintenta a la próxima hora configurada.'); salida('temas', '[]'); salida('motivo', 'sin tema'); }
+    else { pendiente.slotDia = hoy; guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
+  }
+} else if (cmd === 'revisar') {
+  const slug = a1, mp4 = `out/serie/lqns-${slug}-subida.mp4`;
+  const reg = fs.existsSync(`mexico/dibujados/${slug}/registro.txt`) ? fs.readFileSync(`mexico/dibujados/${slug}/registro.txt`, 'utf8') : '';
+  const r = revisarVideo(mp4, reg);
+  const dir = `mexico/dibujados/${slug}`; fs.mkdirSync(dir, {recursive: true});
+  fs.writeFileSync(`${dir}/revision.json`, JSON.stringify({fecha: ahora(), ...r}, null, 2));
+  marcar(slug, r.ok ? 'revisado' : 'fallido', r.ok ? '' : 'revisión técnica: ' + r.fallos.join('; '));
+  console.log(r.ok ? 'REVISIÓN OK' : 'REVISIÓN FALLÓ: ' + r.fallos.join('; '));
+  salida('ok', r.ok ? '1' : '0');
+} else if (cmd === 'marcar') marcar(a1, a2, resto.join(' '));
+else if (cmd === 'cierre') {
+  const todos = cola();
+  const cuenta = (e) => todos.filter((x) => x.estado === e).length;
+  const res = {fecha: ahora(), pendiente: cuenta('pendiente'), dibujando: cuenta('dibujando'), revisado: cuenta('revisado'), publicado: cuenta('publicado'), fallido: cuenta('fallido'), ultimos: todos.sort((x, y) => (y.actualizado ?? '').localeCompare(x.actualizado ?? '')).slice(0, 10).map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo}))};
+  fs.writeFileSync('cola/resumen.json', JSON.stringify(res, null, 2));
+  const u = res.ultimos[0];
+  if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : 'listo', u.estado === 'fallido' ? 'Un video falló y se saltó' : 'Video listo para revisar', `${u.titulo}\nEstado: ${u.estado}${u.motivo ? '\n' + u.motivo : ''}\nRevisados: ${res.revisado} · Publicados: ${res.publicado} · Fallidos: ${res.fallido}`);
+}

@@ -1,0 +1,5 @@
+{
+  "_ayuda": "Topes diarios de llamadas por proveedor de IA. Cambia el numero si un proveedor te da mas o menos. Se reinicia solo cada dia.",
+  "Gemini": 200, "Groq": 400, "Cerebras": 400, "OpenRouter": 40, "Mistral": 250, "SambaNova": 250,
+  "NVIDIA NIM": 250, "Cohere": 60, "Z.ai (GLM)": 150, "Ollama Cloud": 80, "LLM7": 150, "Requesty": 80, "Pollinations": 60, "OVHcloud": 60
+}

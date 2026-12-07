@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {hayCupo, fraccion, registrar, registrarLimite, cacheGet, cachePut} from './cuotas.mjs';
 // Respaldo de modelos: si Groq se queda sin cuota, la oficina pasa sola a otros proveedores GRATIS (los que tengan llave en los secretos).
 // Todos usan el formato "compatible con OpenAI". El modelo se elige solo: se pregunta a cada proveedor qué modelos tiene y se toma el mejor
 // de una lista de preferencias. Si ningún proveedor tiene llave, devuelve null y todo sigue como antes. Nunca imprime llaves.
@@ -75,8 +76,10 @@ const elegirModelos = async (p, key) => {
 let ultimoBueno = null;
 const ordenados = () => {
   const ahora = Date.now();
-  const libres = PROVEEDORES.filter((p) => (bloqueadoHasta.get(p.nombre) ?? 0) <= ahora);
-  const orden = [...libres.filter((p) => p.nombre === ultimoBueno), ...libres.filter((p) => p.nombre !== ultimoBueno)];
+  const libres = PROVEEDORES.filter((p) => (bloqueadoHasta.get(p.nombre) ?? 0) <= ahora && hayCupo(p.nombre)); // sin cooldown y con presupuesto diario
+  // primero los que tienen llave propia, y entre ellos el que más cupo le queda hoy: así las llamadas se reparten y ninguno se agota antes
+  const conLlave = (p) => ((process.env[p.clave] || '').trim() ? 0 : 1);
+  const orden = [...libres].sort((a, b) => conLlave(a) - conLlave(b) || fraccion(b.nombre) - fraccion(a.nombre) || (a.nombre === ultimoBueno ? -1 : b.nombre === ultimoBueno ? 1 : 0));
   return orden; // si todos están en cooldown, NO se consulta ninguno: proteger las cuotas agotadas
 };
 const descansar = (nombre, r, minimo = 900) => {
@@ -85,7 +88,9 @@ const descansar = (nombre, r, minimo = 900) => {
   const espera = Number.isFinite(segundos) && segundos > 0 ? segundos + 5 : minimo;
   bloquearProveedor(nombre, Math.max(5, espera));
 };
+const opciones_cache = (mensajes) => Array.isArray(mensajes) && mensajes.length > 0;
 export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura = 0.4, json = false} = {}) => {
+  if (opciones_cache(mensajes)) { const c = cacheGet(mensajes, {json}); if (c) { nota('Respuesta tomada de la caché (cero gasto de cuota).'); return c; } }
   const limite = Date.now() + 180_000; // no permitir que el respaldo consuma toda la ventana de producción
   const disponibles = ordenados();
   if (!disponibles.length) { nota('Todos los respaldos están en cooldown; no se gastan más solicitudes.'); return null; }
@@ -105,7 +110,7 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         });
         if (!r.ok) {
           nota(p.nombre + '/' + modelo + ': ' + r.status);
-          if (r.status === 429) { descansar(p.nombre, r, 900); break; }
+          if (r.status === 429) { registrarLimite(p.nombre); descansar(p.nombre, r, 900); break; }
           if (r.status === 402) { descansar(p.nombre, r, 21600); nota(p.nombre + ': bloqueado 6 horas por HTTP 402.'); break; }
           if (r.status === 401 || r.status === 403) { descansar(p.nombre, r, 3600); nota(p.nombre + ': bloqueado 1 hora por HTTP ' + r.status + '.'); break; }
           if (r.status >= 500) { descansar(p.nombre, r, 900); nota(p.nombre + ': bloqueado 15 minutos por error del servidor.'); break; }
@@ -114,7 +119,7 @@ export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura =
         }
         let texto = ((await r.json()).choices?.[0]?.message?.content ?? '').replace(/<think>[\s\S]*?<\/think>/gi, '');
         if (json) { const a = texto.indexOf('{'), b = texto.lastIndexOf('}'); try { JSON.parse(texto.slice(a, b + 1)); } catch { nota(`${p.nombre}/${modelo}: JSON roto (${texto.trim() ? texto.trim().length + ' letras' : 'vacío'})`); fallos++; continue; } }
-        if (texto.trim()) { ultimoBueno = p.nombre; return {texto, proveedor: p.nombre, modelo}; }
+        if (texto.trim()) { ultimoBueno = p.nombre; registrar(p.nombre); const res = {texto, proveedor: p.nombre, modelo}; cachePut(mensajes, {json}, res); return res; }
         nota(`${p.nombre}/${modelo}: vacío`);
       } catch (e) {
         fallos++;
