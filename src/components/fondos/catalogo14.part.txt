@@ -1,0 +1,55 @@
+
+// ======================================================================================================
+// CATALOGO CERRADO para el pintor automatico (escenas14.mjs). Cada pieza: (g, t, p) con p = {x, y, s, w, h, ...}.
+// Un LLM solo puede pedir piezas de esta lista; el validador descarta lo demas. Nada de aqui cambia los videos ya hechos.
+// ======================================================================================================
+export const PIELES14 = {clara: PIEL_T, canela: PIEL_C, morena: PIEL_M, oscura: PIEL_O, bronceada: PIEL_N};
+export const LOOKS14 = {ANUEL, ANUEL21, ARCANGEL, CDOB, OZUNA, FRET, FARRUKO, ALMIGHTY, ROCHY, ROCHY_GORRA, KAROL, ROJA, MIRE, ELLA, NAAY, HUAN, YANKEE, YA, HERMANA, SGT, TRUMP, BENITO, OTRO};
+export const busto14 = busto;
+export const rampa14 = R;
+const n_ = (v, d) => (Number.isFinite(Number(v)) ? Number(v) : d);
+export const PIEZAS14 = {
+  // ---- fondos (ocupan toda la pantalla)
+  paredFicha: {tipo: 'fondo', ayuda: 'pared de estaturas de ficha policial', f: (g, t) => paredFicha(g, t)},
+  celda: {tipo: 'fondo', ayuda: 'celda de carcel oscura con luz por la ventana', f: (g, t) => celda(g, t)},
+  escenario: {tipo: 'fondo', ayuda: 'escenario de concierto con luces', f: (g, t) => escenario(g, t)},
+  discoteca: {tipo: 'fondo', ayuda: 'discoteca con luces moviles', f: (g, t) => discoteca(g, t)},
+  ciudadNoche: {tipo: 'fondo', ayuda: 'ciudad de noche con edificios', f: (g, t) => ciudadNoche(g, t)},
+  residencial: {tipo: 'fondo', ayuda: 'zona residencial de noche', f: (g, t) => residencial(g, t)},
+  barrioNoche: {tipo: 'fondo', ayuda: 'barrio caribeno de noche', f: (g, t) => barrioNoche(g, t)},
+  consulado: {tipo: 'fondo', ayuda: 'fachada de consulado de dia', f: (g, t) => consulado(g, t)},
+  corcho: {tipo: 'fondo', ayuda: 'tablero de corcho de investigacion', f: (g) => corcho(g)},
+  liso: {tipo: 'fondo', ayuda: 'fondo de un solo color con degradado (color opcional)', f: (g, t, p) => { const c = p.color ?? [24, 26, 40]; g.degradado(0, H, [c.map((v) => Math.max(0, v - 14)), c, c.map((v) => Math.min(255, v + 26))]); }},
+  // ---- props (se colocan con x, y, s o w, h)
+  documento: {tipo: 'prop', ayuda: 'hoja/contrato con cabecera azul (x,y esquina, w,h)', f: (g, t, p) => documento(g, n_(p.x, 130), n_(p.y, 300), n_(p.w, 280), n_(p.h, 360))},
+  pasaporte: {tipo: 'prop', ayuda: 'pasaporte azul (x,y,w,h)', f: (g, t, p) => pasaporte(g, t, n_(p.x, 150), n_(p.y, 280), n_(p.w, 240), n_(p.h, 330), null)},
+  tele: {tipo: 'prop', ayuda: 'television con noticiero (x,y,w,h)', f: (g, t, p) => tele(g, t, n_(p.x, 70), n_(p.y, 240), n_(p.w, 400), n_(p.h, 300))},
+  celular: {tipo: 'prop', ayuda: 'telefono celular con pantalla (x,y,w,h)', f: (g, t, p) => celular(g, t, n_(p.x, 170), n_(p.y, 250), n_(p.w, 200), n_(p.h, 360))},
+  selloRojo: {tipo: 'prop', ayuda: 'sello rojo grande que cae (x,y,w,h, desde=segundo)', f: (g, t, p) => selloRojo(g, t, n_(p.x, 90), n_(p.y, 420), n_(p.w, 360), n_(p.h, 110), p.color ?? [210, 30, 40], n_(p.desde, 0.4))},
+  cinta: {tipo: 'prop', ayuda: 'cinta policial cruzada (y)', f: (g, t, p) => cinta(g, t, n_(p.y, 450))},
+  patrulla: {tipo: 'prop', ayuda: 'patrulla con sirena (x,y suelo,s)', f: (g, t, p) => patrulla(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150))},
+  carro: {tipo: 'prop', ayuda: 'carro sedan de noche (x,y suelo,s)', f: (g, t, p) => carro(g, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150))},
+  avion: {tipo: 'prop', ayuda: 'avion de pasajeros (x,y,s)', f: (g, t, p) => avion(g, t, n_(p.x, 270), n_(p.y, 400), n_(p.s, 200))},
+  billetes: {tipo: 'prop', ayuda: 'lluvia de billetes', f: (g, t) => lluviaBilletes(g, t, 14, 0.9)},
+  lapida: {tipo: 'prop', ayuda: 'lapida de cementerio (x,y,w,h)', f: (g, t, p) => lapida(g, t, n_(p.x, 170), n_(p.y, 300), n_(p.w, 200), n_(p.h, 280))},
+  vela: {tipo: 'prop', ayuda: 'vela encendida (x,y base,h)', f: (g, t, p) => vela(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.h, 80))},
+  corazon: {tipo: 'prop', ayuda: 'corazon (x,y,s radio)', f: (g, t, p) => corazon(g, n_(p.x, 270), n_(p.y, 400), n_(p.s, 60), p.color ?? [230, 40, 70])},
+  microfono: {tipo: 'prop', ayuda: 'microfono de estudio (x,y,s)', f: (g, t, p) => microfono(g, t, n_(p.x, 270), n_(p.y, 600), n_(p.s, 120))},
+  candado: {tipo: 'prop', ayuda: 'candado (x,y,s)', f: (g, t, p) => candado(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 160))},
+  boveda: {tipo: 'prop', ayuda: 'boveda de banco (x,y,s radio, abierta true/false)', f: (g, t, p) => boveda(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 150), !!p.abierta)},
+  pistola: {tipo: 'prop', ayuda: 'pistola de evidencia (x,y,s)', f: (g, t, p) => pistola(g, n_(p.x, 150), n_(p.y, 420), n_(p.s, 240))},
+  moto: {tipo: 'prop', ayuda: 'motocicleta (x,y suelo,s)', f: (g, t, p) => motoHD(g, t, n_(p.x, 270), n_(p.y, 640), n_(p.s, 150), 1, true)},
+  vinilo: {tipo: 'prop', ayuda: 'disco de vinilo (x,y,s radio)', f: (g, t, p) => vinilo(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 120))},
+  firma: {tipo: 'prop', ayuda: 'firma que se escribe (x,y,w)', f: (g, t, p) => firma(g, t, n_(p.x, 150), n_(p.y, 560), n_(p.w, 240), n_(p.desde, 0))},
+  bandera: {tipo: 'prop', ayuda: 'bandera de EE.UU. ondeando (x,y,w,h)', f: (g, t, p) => banderaUSA(g, t, n_(p.x, 90), n_(p.y, 200), n_(p.w, 360), n_(p.h, 220))},
+  contador: {tipo: 'prop', ayuda: 'contador de dinero que sube (x centro,y,s grosor 3-8, hasta numero)', f: (g, t, p) => contador(g, t, n_(p.x, 270), n_(p.y, 420), n_(p.s, 6), n_(p.hasta, 1000000), 2, p.color ?? [90, 255, 130])},
+  encuesta: {tipo: 'prop', ayuda: 'barras SI/NO (y, si, no en 0-1)', f: (g, t, p) => encuesta(g, t, n_(p.y, 540), n_(p.si, 0.55), n_(p.no, 0.45))},
+  // ---- efectos de pantalla
+  flash: {tipo: 'efecto', ayuda: 'flash de camara', f: (g, t) => flash(g, t)},
+  sirena: {tipo: 'efecto', ayuda: 'luces de sirena roja y azul', f: (g, t) => sirenaCD(g, t)},
+  lluvia: {tipo: 'efecto', ayuda: 'lluvia', f: (g, t) => lluvia2(g, t)},
+  nieve: {tipo: 'efecto', ayuda: 'nieve', f: (g, t) => nieve(g, t)},
+  rayos: {tipo: 'efecto', ayuda: 'rayos de luz girando', f: (g, t, p) => rayos(g, t, n_(p.x, 270), n_(p.y, 400), p.color ?? [255, 70, 70], 10)},
+  glitch: {tipo: 'efecto', ayuda: 'glitch digital', f: (g, t) => glitch(g, t, 1)},
+  confeti: {tipo: 'efecto', ayuda: 'confeti', f: (g, t, p) => confeti(g, t, n_(p.desde, 0), 70)},
+};

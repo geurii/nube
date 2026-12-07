@@ -36,9 +36,18 @@ const SERIE = {
   'bebes-del-milagro-1985': {nombre: 'sismo', registro: 'REGISTRO_LOTE3', archivo: 'PixelLote3', planos: [[0, 1, 2], [3, 4, 5, 6], [7, 8, 9, 10], [11, 12, 13, 14], [15, 16, 17]]},
   'cabezas-olmecas-gigantes': {nombre: 'olmeca', registro: 'REGISTRO_OLMECAS', archivo: 'PixelOlmecas', planos: [[0, 1, 2, 3], [4, 6, 5, 7], [8, 9, 10, 11], [12, 13, 14, 15, 16], [17, 18, 19, 20]]},
 };
+// el catalogo cerrado del pintor se anexa a lote14.mjs al construir (idempotente): asi lote14.mjs no se reescribe a mano
+{
+  const f = 'src/components/fondos/lote14.mjs', parte = fs.readFileSync('src/components/fondos/catalogo14.part.txt', 'utf8');
+  if (!fs.readFileSync(f, 'utf8').includes('export const PIEZAS14')) fs.appendFileSync(f, parte);
+}
 let tema = SERIE[slug];
 // PINTOR AUTOMATICO: si no hay dibujo escrito a mano, se compila el JSON de escenas (mexico/auto/<slug>.json) con las piezas del catalogo
 const rutaAuto = `mexico/auto/${slug}.json`;
+if (!tema && !fs.existsSync(rutaAuto) && fs.existsSync(`mexico/guion-auto/${slug}.json`)) {
+  const {execFileSync} = await import('node:child_process');
+  execFileSync('node', ['agentes/escenografo.mjs', slug], {stdio: 'inherit'}); // el LLM (con respaldo) escribe las escenas; ningun humano interviene
+}
 if (!tema && fs.existsSync(rutaAuto)) {
   const {compilarTema} = await import('../src/components/fondos/escenas14.mjs');
   const fichas = {};
