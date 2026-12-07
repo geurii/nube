@@ -1,21 +1,26 @@
 {
   "canal": "lqns",
-  "comprobado": "2026-12-07T11:05:58.343Z",
-  "datoDe": "2026-11-25T21:49:44.278Z",
+  "comprobado": "2026-12-07T11:06:37.996Z",
+  "datoDe": "2026-12-07T11:06:37.971Z",
   "error": null,
-  "suscriptores": 43,
-  "horas12Meses": 17.1,
-  "vistasShorts90": 5555,
-  "vistas28": 5582,
-  "minutos28": 1010,
-  "retencionPct28": 46.4,
-  "suscriptoresGanados28": 19,
-  "suscriptoresPerdidos28": 4,
+  "suscriptores": 52,
+  "horas12Meses": 53.7,
+  "vistasShorts90": 9874,
+  "vistas28": 9911,
+  "minutos28": 3201,
+  "retencionPct28": 75.52,
+  "suscriptoresGanados28": 29,
+  "suscriptoresPerdidos28": 5,
   "porVideo": [
     {
+      "id": "8010BTiBCO8",
+      "vistas": 1285,
+      "retencionPct": 96.4
+    },
+    {
       "id": "VONOZ4NKXNI",
-      "vistas": 1075,
-      "retencionPct": 48.4
+      "vistas": 1077,
+      "retencionPct": 48.3
     },
     {
       "id": "AbkKfz6Rucc",
@@ -23,8 +28,13 @@
       "retencionPct": 29.6
     },
     {
+      "id": "ERL-GCARL8I",
+      "vistas": 1018,
+      "retencionPct": 33.6
+    },
+    {
       "id": "ujvVWAyrSUg",
-      "vistas": 631,
+      "vistas": 625,
       "retencionPct": 21.2
     },
     {
@@ -39,18 +49,8 @@
     },
     {
       "id": "TB3xH9A5N2Y",
-      "vistas": 436,
+      "vistas": 437,
       "retencionPct": 80.9
-    },
-    {
-      "id": "MGLP0D1jggY",
-      "vistas": 383,
-      "retencionPct": 75.3
-    },
-    {
-      "id": "PAv0IIjgsUk",
-      "vistas": 285,
-      "retencionPct": 29.9
     }
   ]
 }
