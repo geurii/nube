@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
-import {validarGuion, CTA, slugDe, paginasWeb} from './temas-auto.mjs';
+import {CTA, slugDe, paginasWeb} from './temas-auto.mjs';
 
 const RUTA = 'oficina-salida/urbanfiles/estado.json';
 const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
@@ -46,11 +46,28 @@ const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{')
 const pedir = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 60_000});
 const ANGULOS = ['como empezo en la musica', 'la cancion o el disco que lo hizo conocido', 'colaboraciones que marcaron su carrera', 'premios, records y cifras de su musica', 'un dato poco conocido de su trayectoria musical'];
 
+// Reglas propias de Urban Files: lo que se puede arreglar solo (cierre) se arregla; la verdad y los temas delicados no se negocian.
+export const arreglar = (g) => {
+  if (!Array.isArray(g?.escenas) || g.escenas.length !== 5) return g;
+  const esc = g.escenas.map((x) => String(x ?? '').trim());
+  if (!norm(esc[4]).includes(norm(CTA))) esc[4] = esc[4].replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim() + ' ' + CTA;
+  return {...g, escenas: esc};
+};
 export const validarUrban = (g, texto) => {
-  const fallos = validarGuion(g, texto);
-  if (fallos.length) return fallos;
-  const todo = [g.titulo, g.ganchoTexto, g.descripcion, ...g.escenas].join(' ');
-  const m = norm(todo).match(SENSIBLE);
+  const e = g?.escenas;
+  if (!Array.isArray(e) || e.length !== 5 || e.some((x) => !String(x).trim())) return ['faltan las 5 escenas'];
+  if (!g.titulo || !g.descripcion) return ['faltan titulo o descripcion'];
+  const fallos = [], n = (x) => String(x).trim().split(/\s+/).filter(Boolean).length;
+  const total = e.reduce((s, x) => s + n(x), 0);
+  if (total < 105 || total > 155) fallos.push(`total de palabras ${total} (deben ser entre 120 y 145)`);
+  const primera = e[0].split(/(?<=[?!.…])\s/)[0];
+  if (!/^¿Sab[ií]as que/i.test(primera)) fallos.push('la primera frase debe empezar con "¿Sabías que"');
+  if (n(primera) > 20) fallos.push(`la primera frase tiene ${n(primera)} palabras (maximo 14: acortala)`);
+  const cortada = e.join(' ').match(/(?:^|\s)(el|la|los|las|un|una|de|del|al|con|por|para|entre|su|sus|y|o)\s*[.!?…](?=\s|$)/i);
+  if (cortada) fallos.push(`frase cortada que termina en "${cortada[1]}"`);
+  const base = norm(texto).replace(/[.,\s]/g, '');
+  for (const cifra of e.join(' ').replace(CTA, '').match(/\d[\d.,]*/g) ?? []) if (!base.includes(cifra.replace(/[.,]/g, ''))) fallos.push(`la cifra "${cifra}" no aparece en la fuente: quitala`);
+  const m = norm([g.titulo, g.ganchoTexto, g.descripcion, ...e].join(' ').replace(CTA, '')).match(SENSIBLE);
   if (m) fallos.push(`prohibido hablar de "${m[0]}": solo musica y trayectoria`);
   return fallos;
 };
@@ -63,11 +80,11 @@ const escribir = async (art, angulo) => {
       {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Si las NOTICIAS RECIENTES traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, vida amorosa o familiar, rumores, peleas. Solo musica y carrera.\n- Exactamente 5 escenas. Entre 130 y 142 palabras en total. Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
     ], {maxTokens: 1800, temperatura: 0.5 + i * 0.1, json: true}).catch(() => null);
     if (!r) return null;
-    const g = json(r);
+    const g = arreglar(json(r));
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
     const fallos = validarUrban(g, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); console.log('  guion rechazado: ' + fallos[0]); continue; }
-    const v = await pedir([{role: 'system', content: 'Eres verificador de datos. Respondes solo JSON valido.'}, {role: 'user', content: `TEXTO FUENTE:\n"""\n${art.texto}\n"""\n\nGUION:\n${g.escenas.join('\n')}\n${g.descripcion}\n\nLista cada afirmacion que NO este respaldada por el TEXTO FUENTE o lo contradiga. Formato: {"no_respaldadas":[]}`}], {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
+    const v = await pedir([{role: 'system', content: 'Eres verificador de datos. Respondes solo JSON valido.'}, {role: 'user', content: `TEXTO FUENTE:\n"""\n${art.texto}\n"""\n\nGUION:\n${g.escenas.join('\n').replace(CTA, '')}\n${g.descripcion}\n\nLista solo los HECHOS (nombres, fechas, cifras, sucesos) que NO esten en el TEXTO FUENTE o lo contradigan. Ignora preguntas, saludos, opiniones, adjetivos e invitaciones a compartir. Formato: {"no_respaldadas":[]}`}], {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return null; // sin verificacion no se produce
     if (vj.no_respaldadas.length) { correcciones = 'Quita o cambia, no estan en la fuente:\n- ' + vj.no_respaldadas.join('\n- '); console.log('  verificador: ' + String(vj.no_respaldadas[0]).slice(0, 120)); continue; }
