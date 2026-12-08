@@ -34,6 +34,7 @@ jobs:
             gh workflow run fabrica.yml --repo "$REPO" --ref main -f forzar=false || echo "no se pudo despertar la fabrica de Shorts"
             gh workflow run largo.yml --repo "$REPO" --ref main -f forzar=false -f solo_guion=false || echo "no se pudo despertar el largo"
             gh workflow run urban.yml --repo "$REPO" --ref main || echo "no se pudo despertar Urban Files"
+            gh workflow run urban-video.yml --repo "$REPO" --ref main || echo "no se pudo despertar los videos de Urban Files"
             sleep 900
           done
           gh workflow run pulso.yml --repo "$REPO" --ref main || echo "no se pudo relevar el latido (lo reiniciara el cron de respaldo)"
