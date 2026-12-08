@@ -1,5 +1,15 @@
 publicar=1
 Respuesta tomada de la caché (cero gasto de cuota).
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Frank Abagnale
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
   sin fuentes utilizables (ni Wikipedia ni web): The $1,200,000 Bet (NASCAR)
   sin fuentes utilizables (ni Wikipedia ni web): The $800,000 Bet (Formula One)
   sin fuentes utilizables (ni Wikipedia ni web): The $150,000 Bet (Major League Baseball)
@@ -50,14 +60,7 @@ Respuesta tomada de la caché (cero gasto de cuota).
 Respuesta tomada de la caché (cero gasto de cuota).
 Respuesta tomada de la caché (cero gasto de cuota).
   descartado: el guion no pasó las reglas ni la verificación: total de palabras 234 (debe estar entre 125 y 148, para que la voz dure menos de 60 s)
-  fuentes: wikipedia + sin otras páginas
-Probando tema: Dancing plague of 1518
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-  descartado: el guion no pasó las reglas ni la verificación: la última escena debe terminar con el llamado fijo: Comparte este video con un amigo que haría lo mismo, sígueme
+  sin fuentes utilizables (ni Wikipedia ni web): Dancing plague of 1518
   sin fuentes utilizables (ni Wikipedia ni web): Operation Mincemeat
   sin fuentes utilizables (ni Wikipedia ni web): Tulip mania
   sin fuentes utilizables (ni Wikipedia ni web): Lasseter's Reef
@@ -67,13 +70,9 @@ Respuesta tomada de la caché (cero gasto de cuota).
   sin fuentes utilizables (ni Wikipedia ni web): Harry Houdini
   sin fuentes utilizables (ni Wikipedia ni web): Antonio Meucci
   sin fuentes utilizables (ni Wikipedia ni web): Tunguska event
-  sin fuentes utilizables (ni Wikipedia ni web): Great Molasses Flood
-  sin fuentes utilizables (ni Wikipedia ni web): Operation Paperclip
-  sin fuentes utilizables (ni Wikipedia ni web): Mary Celeste
-  sin fuentes utilizables (ni Wikipedia ni web): Voynich manuscript
-  sin fuentes utilizables (ni Wikipedia ni web): Antikythera mechanism
   fuentes: wikipedia + sin otras páginas
-Probando tema: Shroud of Turin
+Probando tema: Great Molasses Flood
+Respuesta tomada de la caché (cero gasto de cuota).
 Gemini/gemini-flash-latest: The operation was aborted due to timeout
 Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
@@ -86,23 +85,7 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Secondo Pia, Walter McCrone
-  sin fuentes utilizables (ni Wikipedia ni web): The $100,000,000 Bet (American football)
-  sin fuentes utilizables (ni Wikipedia ni web): The $1,000,000 Bet (NBA)
-  sin fuentes utilizables (ni Wikipedia ni web): The $10,000 Bet (World Series of Poker)
-  sin fuentes utilizables (ni Wikipedia ni web): The $5,000,000 Bet (British horse racing)
-  sin fuentes utilizables (ni Wikipedia ni web): The $250,000 Bet (Las Vegas roulette)
-  sin fuentes utilizables (ni Wikipedia ni web): The $2 Million Bet (English Premier League)
-  sin fuentes utilizables (ni Wikipedia ni web): The $500,000 Bet (Australian cricket)
-  sin fuentes utilizables (ni Wikipedia ni web): The $300,000 Bet (Canadian curling)
-  fuentes: wikipedia + sin otras páginas
-Probando tema: Han van Meegeren
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-Respuesta tomada de la caché (cero gasto de cuota).
-  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Han van Meegeren, Bartus Korteling, Hermann Göring
-No se pudo sembrar ningún tema esta vez.
-temas=[]
-motivo=sin tema
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Tema listo: que-paso-en-1919-f38b
+temas=["que-paso-en-1919-f38b"]
+motivo=ok

@@ -796,5 +796,41 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796754772072
+ },
+ "4a24ae9a6ae6e1a57260": {
+  "texto": "{\"no_respaldadas\":[\"A las 12:30 p.m., el frío se encontró con el calor del nuevo cargamento y la presión hizo estallar la estructura.\",\"Quince metros de calle quedaron cubiertos de un moco pegajoso que no dejaba respirar en el.\",\"Lo sorprendente es que la melaza, al enfriarse, se volvió casi sólida, atrapando cuerpos durante semanas.\"],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796755623555
+ },
+ "a029c2ac06f5e418b59f": {
+  "texto": "{\"titulo\":\"El desastre de melaza de Boston\",\"ganchoTexto\":\"¿MELAZA MORTAL?\\n¿BOSTON EN VELAS?\",\"descripcion\":\"Una ola de 8 metros arrasó Boston en 1919. La tragedia impulsó la primera demanda colectiva del estado. #Boston1919 #MolassesFlood #HistoriaOscura #DesastreIndustrial #Curiosidades\",\"escenas\":[\"¿Sabías que en 1919 una torre de melaza explotó en Boston?\",\"El tanque contenía 2.3 millones de galones, 13 000 toneladas, y medía 15 metros de alto por 27 de diámetro. El calor del día hizo que contenido se expandiera y la estructura cediera.\",\"A las 12:30 la pared de melaza alcanzó ocho metros de altura, avanzando a 56 km/h. Arrasó calles, derribó paneles de acero y dejó a transeúntes atrapados en una masa pegajosa que se volvía de forma más espesa al enfriarse.\",\"El desastre provocó la primera demanda colectiva en Massachusetts, obligando a la empresa a pagar millones civiles por los daños.\",\"Durante años la ciudad recordó el olor dulce que persistía en el verano. ¿Fue la ambición industrial o la negligencia la verdadera causa? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796755627163
+ },
+ "a8d855ce69105b14fd19": {
+  "texto": "{\n  \"titulo\": \"¿MELAZA MORTAL?\\n¿BOSTON ENLOQUECIDO?\",\n  \"ganchoTexto\": \"¿MELAZA MORTAL?\\n¿BOSTON ENLOQUECIDO?\",\n  \"descripcion\": \"Una ola de melaza arrasó Boston en 1919, dejando 21 muertos. La tragedia originó una histórica demanda colectiva. #GreatMolassesFlood #BostonHistory #1919Disaster #CorporateLaw #NonNewtonian\",\n  \"escenas\": [\n    \"¿Sabías que en 1919 una torre de melaza explotó en Boston? El tanque tenía 2.3 millones de galones y la masa se calentó.\",\n    \"Cuando el tanque cedió, una ola de melaza de 8 metros de altura avanzó a 35 mph, arrastrando tranvías, coches y a gente que quedó atrapada en el dulce caos.\",\n    \"La melaza, al ser no newtoniana, se volvió más fluida bajo la presión, pero al enfriarse se volvió gelatinosa, atrapando a víctimas. Cadetes del USS Nantucket se lanzaron al rescate, arrastrando sobrevivientes entre la masa pegajosa del desastre.\",\n    \"Lo inesperado: la catástrofe impulsó una de las primeras demandas colectivas en Massachusetts, cambiando la regulación corporativa siempre.\",\n    \"La historia aún resuena en las calles, con aroma veraniego persistente. ¿Fue un accidente inevitable o una negligencia corporativa? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796755628584
+ },
+ "3462913721f5b1803c6f": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"torre de melaza explotó en Boston\",\n    \"la masa se calentó\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796755628923
+ },
+ "4707897bedd09b690504": {
+  "texto": "{\"titulo\":\"¿Qué pasó en 1919?\",\"ganchoTexto\":\"¿SABÍAS QUE?\\n¿EXPLODÓ LA MELAZA?\",\"descripcion\":\"El desastre de Boston en 1919 cambió la historia de la ciudad. Descubre cómo una cisterna de melaza se convirtió en una ola de terror.\\n#Boston #Historia #Melaza #Desastre #1920\",\"escenas\":[\"¿Sabías que en 1919 una enorme cisterna de melaza explotó en Boston?\",\"La cisterna contenía 2,3 millones de galones y, al romperse, lanzó una ola de melaza a 56 km/h, inundando calles y atrapando a 150 personas en la zona industrial de Boston\",\"El líquido, 40% más denso que el agua, se comportó como un tsunami de azúcar, arrastrando edificios y a caballos, mientras la ciudad se sumía en un manto y olía a melaza sobre el río, mientras los transeúntes gritaban\",\"Pero la sorpresa fue que el vapor de melaza creó una ola de aire que lanzó un camión al puerto\",\"Los héroes del día, sin saberlo, salvaron vidas entre la. ¿Es la melaza un desastre o un misterio resolver? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796755631061
+ },
+ "e9b47d4a68ee9473e9d0": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796755631605
  }
 }
