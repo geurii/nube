@@ -63,7 +63,7 @@ if (!tema || !texto) throw new Error('tema sin dibujos: ' + slug);
 const id = 'lqns-' + pedido;
 const TIPOS = ['hook', 'historia', 'historia', 'revelacion', 'veredicto'];
 const guion = {
-  titulo: texto.titulo, formato: 'short', plataforma: 'youtube', canal: 'lqns', voz: EN ? 'en-US-BrianNeural' : 'es-MX-JorgeNeural', velocidad: EN ? 0 : -2, tono: -6,
+  titulo: texto.titulo, formato: 'short', plataforma: 'youtube', canal: 'lqns', voz: EN ? 'en-US-BrianNeural' : 'es-MX-JorgeNeural', velocidad: EN ? 0 : texto.serie === 'urban-files' ? 15 : -2, tono: -6,
   audio: `audio/${id}.wav`, musica: texto.serie === 'urban-files' ? null : 'musica/firma-canal.mp3', // Urban Files: solo voz (la musica se pone en la app) orientacion: 'vertical', personaje: {visible: false},
   creado: new Date().toISOString(), estilo: 'gancho', ganchoTexto: texto.ganchoTexto, serie: texto.serie,
   publicacion: {titulo: texto.titulo, descripcion: texto.descripcion}, estado: 'pendiente_revision_del_usuario',

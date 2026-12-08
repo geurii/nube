@@ -70,7 +70,7 @@ export const validarUrban = (g) => {
   if (!g.titulo || !g.descripcion) return ['faltan titulo o descripcion'];
   const fallos = [];
   const total = e.reduce((s, x) => s + palabrasDe(x), 0);
-  if (total < 100 || total > 165) fallos.push(`el guion tiene ${total} palabras: deben ser unas 140 (cada escena unas 28)`);
+  if (total < 118 || total > 170) fallos.push(`el guion tiene ${total} palabras: deben ser unas 140 (cada escena unas 28)`);
   const cortada = e.join(' ').match(/(?:^|\s)(el|la|los|las|un|una|de|del|al|con|por|para|entre|su|sus|y|o)\s*[.!?…](?=\s|$)/i);
   if (cortada) fallos.push(`frase cortada que termina en "${cortada[1]}"`);
   const m = norm([g.titulo, g.ganchoTexto, g.descripcion, ...e].join(' ').replace(CTA, '')).match(SENSIBLE);
@@ -123,7 +123,7 @@ export const escenasUrban = (g) => {
     const lista = [...new Set([...hallados, base[i % 5], base[(i + 2) % 5]])];
     const invitado = otros.find((o) => t.includes(norm(o.nombre)));
     const fans = /fans|publico|seguidores|gente/.test(t);
-    const tomas = Array.from({length: 4}, (_, k) => {
+    const tomas = Array.from({length: 6}, (_, k) => {
       let fondo = lista[k % lista.length];
       if (fondo === ultimoFondo) fondo = lista[(k + 1) % lista.length];
       ultimoFondo = fondo;
@@ -131,7 +131,7 @@ export const escenasUrban = (g) => {
       if (invitado && (k === 1 || k === 3)) sujetos = [{ficha: g.ficha, x: 150, s: 110}, {ficha: invitado.ficha, x: 390, s: 110}];
       else if (k === 0 || (k === 2 && i % 2 === 0)) sujetos = [{ficha: g.ficha, x: 270, s: 140}];
       else if (fans && k === 3) sujetos = RELLENO.slice(0, 2).map((f, j) => ({ficha: f, x: 160 + j * 220, s: 100}));
-      return {fondo, props: [], sujetos, efectos: i === 4 && k % 2 ? ['confeti'] : i === 0 && k === 0 ? ['flash'] : [], textos: i === 0 && k === 0 ? [String(g.artista).toUpperCase().slice(0, 18)] : []};
+      return {fondo, props: [], sujetos, efectos: k === 0 ? ['flash'] : i === 4 && k % 2 ? ['confeti'] : k === 3 ? ['rayos'] : [], textos: i === 0 && k === 0 ? [String(g.artista).toUpperCase().slice(0, 18)] : []};
     });
     return {tomas};
   });
