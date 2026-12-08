@@ -26,15 +26,8 @@ if (Date.now() - ultimo < HORAS_ENTRE * 3600_000) { console.log(`Urban Files: el
 const apiKey = (process.env.WINDSOR_API_KEY ?? '').trim();
 if (!apiKey) { console.log('Urban Files: falta WINDSOR_API_KEY.'); process.exit(1); }
 
-// los textos se leen una sola vez de Instagram y se guardan (el plan de prueba de Windsor solo da los ultimos 30 dias)
-if (VIEJOS.some(([s]) => !reg.textos[s])) {
-  const r = await fetch(`https://connectors.windsor.ai/instagram?api_key=${encodeURIComponent(apiKey)}&date_preset=last_29dT&fields=account_id,media_caption,media_permalink`, {signal: AbortSignal.timeout(180000)});
-  const j = await r.json().catch(() => ({}));
-  const filas = (j.data ?? j.result ?? []).filter((x) => !x.account_id || String(x.account_id) === IG);
-  for (const [s, codigo] of VIEJOS) { const f = filas.find((x) => String(x.media_permalink ?? '').includes(codigo)); if (f?.media_caption) reg.textos[s] = f.media_caption; }
-  console.log(`Urban Files: textos leidos de Instagram: ${Object.keys(reg.textos).length} de ${VIEJOS.length}.`);
-  guardar(reg);
-}
+// textos: copia exacta de los que tienen los Reels en Instagram (config/urbanfiles-textos.json)
+Object.assign(reg.textos, leer('config/urbanfiles-textos.json', {}));
 
 const [slug] = pendientes.find(([s]) => reg.textos[s]) ?? [];
 if (!slug) { console.log('Urban Files: no pude leer los textos de Instagram; no se publica nada sin su texto.'); process.exit(1); }
