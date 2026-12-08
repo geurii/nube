@@ -1,0 +1,66 @@
+{
+ "slug": "bad-bunny",
+ "descripcion": "Bad Bunny en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": true,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#352620",
+   "#5d4439",
+   "#8e6856",
+   "#bf8b74",
+   "#d5a68f",
+   "#e0b9a3"
+  ],
+  "pelo": "corto",
+  "barba": "fina",
+  "gafas": "oscuras",
+  "capucha": false,
+  "uniforme": [
+   "#180508",
+   "#320b11",
+   "#50111b",
+   "#6f1826",
+   "#8e1f31"
+  ],
+  "peloColor": [
+   "#0a0807",
+   "#14100f",
+   "#211a18",
+   "#5f5a59"
+  ],
+  "cara": {
+   "ancho": 1.1015529411764706,
+   "alto": 1.0094,
+   "mandibula": 0.38393411764705887,
+   "ojo": 0.9695588235294117,
+   "sep": 0.9709411764705882,
+   "nariz": 1.0529411764705883,
+   "ceja": 1.228186274509804
+  },
+  "ojoColor": [
+   45,
+   33,
+   28
+  ],
+  "cejaColor": [
+   20,
+   16,
+   15
+  ]
+ }
+}

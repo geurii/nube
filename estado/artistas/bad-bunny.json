@@ -1,0 +1,47 @@
+{
+  "nombre": "Bad Bunny",
+  "slug": "bad-bunny",
+  "fecha": "2026-12-08T22:49:57.530Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Bad_Bunny"
+  ],
+  "avisos": [
+    "el color medido en la zona de las mejillas del dibujo difiere (124): normal con barba, gafas o tatuajes en esa zona"
+  ],
+  "origenRasgos": "Gemini/gemini-flash-latest",
+  "pielDistanciaModeloFoto": 87,
+  "pielDibujadaDistancia": 124,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#cb947b",
+    "pelo": "corto",
+    "peloColor": "#211a18",
+    "barba": "fina",
+    "gafas": "oscuras",
+    "gorra": "no",
+    "gorraColor": "#000000",
+    "capucha": false,
+    "aretes": "plata",
+    "aros": true,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": false,
+    "cadena": "cubana",
+    "metal": "plata",
+    "colgante": false,
+    "simbolo": "ninguno",
+    "nariz": "normal",
+    "cejas": "gruesas",
+    "ojos": "normales",
+    "separacionOjos": "normal",
+    "ojosColor": "#2d211c",
+    "ropa": "#6f1826",
+    "cara": "ancha",
+    "mandibula": "fuerte",
+    "confianza": 0.95
+  },
+  "pielFinal": "#cb947b",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}

@@ -1,0 +1,47 @@
+{
+  "nombre": "Daddy Yankee",
+  "slug": "daddy-yankee",
+  "fecha": "2026-12-08T22:46:50.128Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Daddy_Yankee"
+  ],
+  "avisos": [
+    "el color medido en la zona de las mejillas del dibujo difiere (132): normal con barba, gafas o tatuajes en esa zona"
+  ],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 145,
+  "pielDibujadaDistancia": 132,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#d39c80",
+    "pelo": "fade",
+    "peloColor": "#211c18",
+    "barba": "nada",
+    "gafas": "oscuras",
+    "gorra": "no",
+    "gorraColor": "#000000",
+    "capucha": false,
+    "aretes": "no",
+    "aros": false,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": false,
+    "cadena": "tenis",
+    "metal": "plata",
+    "colgante": false,
+    "simbolo": "ninguno",
+    "nariz": "normal",
+    "cejas": "normales",
+    "ojos": "normales",
+    "separacionOjos": "normal",
+    "ojosColor": "#4a3319",
+    "ropa": "#111111",
+    "cara": "normal",
+    "mandibula": "fuerte",
+    "confianza": 0.95
+  },
+  "pielFinal": "#d39c80",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}

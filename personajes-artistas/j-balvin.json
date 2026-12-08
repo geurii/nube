@@ -1,0 +1,66 @@
+{
+ "slug": "j-balvin",
+ "descripcion": "J Balvin en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": true,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#332820",
+   "#5a4738",
+   "#896c55",
+   "#b89173",
+   "#d0ab8e",
+   "#dcbca3"
+  ],
+  "pelo": "rapado",
+  "barba": "sombra",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#1f0708",
+   "#3f0e10",
+   "#64161a",
+   "#8b1e24",
+   "#b2262e"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0064313725490195,
+   "alto": 0.99348,
+   "mandibula": 0.5003294117647059,
+   "ojo": 0.9837156862745097,
+   "sep": 0.9834117647058823,
+   "nariz": 0.9654117647058823,
+   "ceja": 1.0154901960784313
+  },
+  "ojoColor": [
+   89,
+   80,
+   61
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
