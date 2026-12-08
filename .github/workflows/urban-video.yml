@@ -59,19 +59,11 @@ jobs:
           cp out/serie/lqns-$TEMA-subida.mp4 $d/$TEMA.mp4
           dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $d/$TEMA.mp4)
           ffmpeg -v error -y -i $d/$TEMA.mp4 -vf "fps=32/$dur,scale=270:480,tile=8x4" -frames:v 1 $d/hoja.jpg || true
-      - name: Publicar en Instagram y Facebook de Urban Files
+      - name: Entregar al dueno (aviso al telefono y pagina de descargas; NO se publica)
         if: steps.p.outputs.tema != '' && steps.r.outcome == 'success'
         env:
           TEMA: ${{ steps.p.outputs.tema }}
-          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
-          CANAL: urbanfiles
-          FB_PAGE_ACCOUNT: '1457255264142834'
-          IG_ACCOUNT: '17841423936753278'
-        run: |
-          if [ "$(node -p "require('./config/urbanfiles.json').publicar === true")" != "true" ]; then echo "publicar=false: video listo, NO se publica" | tee -a estado/ultimo-urban-video.log; node agentes/urban.mjs uhecho $TEMA listo; exit 0; fi
-          ID=lqns-$TEMA node agentes/facebook.mjs 2>&1 | tee /tmp/pub.log
-          cat /tmp/pub.log >> estado/ultimo-urban-video.log
-          if grep -q "Instagram: publicado" /tmp/pub.log; then node agentes/urban.mjs uhecho $TEMA publicado; else node agentes/urban.mjs uhecho $TEMA fallido; exit 1; fi
+        run: node agentes/urban.mjs uentregar $TEMA 2>&1 | tee -a estado/ultimo-urban-video.log
       - name: Guardar
         if: always()
         run: |

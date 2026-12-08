@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Files · videos listos</title>
+<style>
+ body{margin:0;background:#0d0b14;color:#f4f2fa;font-family:system-ui,sans-serif;padding:16px;max-width:520px;margin:auto}
+ h1{font-size:22px} .v{background:#1b1728;border-radius:14px;padding:14px;margin:0 0 18px}
+ video{width:100%;border-radius:10px;background:#000} textarea{width:100%;box-sizing:border-box;height:130px;background:#0d0b14;color:#ddd;border:1px solid #3a3352;border-radius:8px;padding:8px}
+ button{width:100%;padding:14px;margin-top:8px;border:0;border-radius:10px;font-size:16px;font-weight:700;background:#e0306f;color:#fff}
+ button.dos{background:#3b5bd6} small{color:#a49ec0} a{color:#8fb4ff}
+</style>
+</head>
+<body>
+<h1>Urban Files · videos listos</h1>
+<p><small>Aquí no se publica nada solo. Descarga, ponle tu música y súbelo tú.</small></p>
+<div id="lista">Cargando…</div>
+<script>
+const BASE = 'https://raw.githubusercontent.com/geurii/nube/mexico-prueba/';
+const lista = document.getElementById('lista');
+const el = (t, p = {}) => Object.assign(document.createElement(t), p);
+const descargar = async (boton, url, nombre) => {
+  boton.textContent = 'Descargando…'; boton.disabled = true;
+  try {
+    const r = await fetch(url); if (!r.ok) throw new Error(r.status);
+    const a = el('a', {href: URL.createObjectURL(new Blob([await r.arrayBuffer()], {type: 'video/mp4'})), download: nombre});
+    document.body.append(a); a.click(); a.remove(); boton.textContent = 'Descargado ✓';
+  } catch { boton.textContent = 'No se pudo. Toca otra vez'; }
+  boton.disabled = false;
+};
+fetch(BASE + 'oficina-salida/urbanfiles/entregas.json?x=' + Date.now()).then((r) => (r.ok ? r.json() : {videos: []})).then(({videos}) => {
+  lista.textContent = videos.length ? '' : 'Todavía no hay videos listos. Salen a las 9:00, 15:00 y 21:00.';
+  for (const v of videos) {
+    const url = BASE + 'mexico/dibujados/' + encodeURIComponent(v.slug) + '/' + encodeURIComponent(v.slug) + '.mp4';
+    const caja = el('div', {className: 'v'});
+    const video = el('video', {controls: true, preload: 'none', playsInline: true, poster: ''});
+    video.append(el('source', {src: url, type: 'video/mp4'}));
+    const texto = el('textarea', {value: v.descripcion || '', readOnly: true});
+    const bajar = el('button', {textContent: 'Descargar video'});
+    bajar.onclick = () => descargar(bajar, url, v.slug + '.mp4');
+    const copiar = el('button', {textContent: 'Copiar descripción', className: 'dos'});
+    copiar.onclick = async () => { try { await navigator.clipboard.writeText(texto.value); } catch { texto.select(); document.execCommand('copy'); } copiar.textContent = 'Copiada ✓'; };
+    caja.append(el('h3', {textContent: v.titulo}), el('small', {textContent: v.artista + ' · ' + new Date(v.fecha).toLocaleString('es-DO')}), video, bajar, texto, copiar);
+    for (const f of (v.fuentes || []).slice(0, 3)) if (/^https?:\/\//.test(f)) { const p = el('p'); p.append(el('a', {href: f, textContent: 'Fuente: ' + new URL(f).hostname, target: '_blank', rel: 'noopener'})); caja.append(p); }
+    lista.append(caja);
+  }
+}).catch(() => { lista.textContent = 'No se pudo cargar. Recarga la página.'; });
+</script>
+</body>
+</html>
