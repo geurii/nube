@@ -1,0 +1,66 @@
+{
+ "slug": "romeo-santos",
+ "descripcion": "Romeo Santos en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": true,
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#30221a",
+   "#553c2e",
+   "#815b47",
+   "#ad7a5f",
+   "#c6987e",
+   "#d4ae96"
+  ],
+  "pelo": "fade",
+  "barba": "perfilada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#0f0909",
+   "#1f1313",
+   "#321e1e",
+   "#452a2a",
+   "#583636"
+  ],
+  "peloColor": [
+   "#090808",
+   "#131111",
+   "#1f1c1b",
+   "#5e5c5b"
+  ],
+  "cara": {
+   "ancho": 1.036549019607843,
+   "alto": 1.04028,
+   "mandibula": 0.46238117647058824,
+   "ojo": 0.9084607843137253,
+   "sep": 0.9848235294117647,
+   "nariz": 1.028,
+   "ceja": 0.9617647058823529
+  },
+  "ojoColor": [
+   92,
+   61,
+   46
+  ],
+  "cejaColor": [
+   19,
+   17,
+   17
+  ]
+ }
+}
