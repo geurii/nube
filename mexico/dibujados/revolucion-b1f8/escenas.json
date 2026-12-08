@@ -1,0 +1,1137 @@
+{
+ "slug": "revolucion-b1f8",
+ "nombre": "ufrevolucionb1f8",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 650,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿SABÍAS QUE",
+       "y": 120
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 420,
+       "y": 660,
+       "w": 80,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "seria",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "EN 2003",
+       "y": 130
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "laboratorio"
+     },
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 680,
+       "w": 140,
+       "h": 90
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 250,
+       "y": 300,
+       "w": 100,
+       "h": 100,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 320,
+       "y": 430,
+       "s": 170,
+       "mira": "frente",
+       "gesto": "entusiasmado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FUNDÓ",
+       "y": 140
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "micropfono",
+       "x": 380,
+       "y": 720,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "explicativo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ANÁLISIS",
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "laboratorio"
+     },
+     "props": [
+      {
+       "tipo": "vial",
+       "x": 300,
+       "y": 700,
+       "w": 80,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": "arriba",
+       "gesto": "asustado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "REVOLUCIÓN",
+       "y": 160
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "luces",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 440,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "pensativo",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 380,
+       "y": 440,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "sigiloso",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "EL FUTURO",
+       "y": 170
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 200,
+       "y": 300,
+       "w": 140,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 440,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "investigador",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "glitch"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "¿CAMBIO?",
+       "y": 180
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 300,
+       "y": 420,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "700 MILLONES"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 320,
+       "y": 440,
+       "s": 190,
+       "mira": "center",
+       "gesto": "pensando",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VALORACIÓN 9B"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 200,
+       "y": 410,
+       "s": 150,
+       "mira": "right",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 410,
+       "s": 150,
+       "mira": "left",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "9 MIL MILLONES"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 320,
+       "y": 440,
+       "s": 130,
+       "mira": "center",
+       "gesto": "asustado",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "DISPOSITIVO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "huellaDactilar",
+       "x": 300,
+       "y": 350,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 260,
+       "y": 440,
+       "s": 160,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EXTRAER RESULTADO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "tele",
+       "x": 30,
+       "y": 340,
+       "w": 200,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 340,
+       "y": 420,
+       "s": 180,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NOTICIAS"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 380,
+       "y": 360,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 200,
+       "y": 440,
+       "s": 170,
+       "mira": "center",
+       "gesto": "idea",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GOTA DE SANGRE"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 720,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "medico-b-gen",
+       "x": 150,
+       "y": 400,
+       "s": 200,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 390,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "curioso",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CUERPO EXPERTO",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 420,
+       "y": 720,
+       "w": 80,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "medico-c-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "determinado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "INVESTIGA",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 260,
+       "y": 500,
+       "w": 80,
+       "h": 80,
+       "desde": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "medico-gen",
+       "x": 150,
+       "y": 400,
+       "s": 180,
+       "mira": 0,
+       "gesto": "preocupada",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 390,
+       "y": 400,
+       "s": 180,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "PÉRDIDA DE CONFIANZA",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "excavacion"
+     },
+     "props": [
+      {
+       "tipo": "balanza",
+       "x": 270,
+       "y": 560,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      {
+       "texto": "REGULADORES",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "excavacion",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 100,
+       "y": 720,
+       "w": 140,
+       "h": 180
+      },
+      {
+       "tipo": "lupaGrande",
+       "x": 380,
+       "y": 720,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 200,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "analitico",
+       "accion": "idea"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 340,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "concentrado",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ANÁLISIS",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "excavacion"
+     },
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 270,
+       "y": 720,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "decidida",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "CAMBIO",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "biblioteca"
+     },
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      },
+      {
+       "tipo": "billetes",
+       "x": 300,
+       "y": 650,
+       "w": 150,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "DEMANDAS"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 120,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 200,
+       "y": 400,
+       "s": 150,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      "VALOR"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      },
+      {
+       "tipo": "lupaGrande",
+       "x": 350,
+       "y": 500,
+       "w": 100,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 400,
+       "s": 180
+      }
+     ],
+     "efectos": [
+      "lluvia"
+     ],
+     "textos": [
+      "COLAPSO"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 400,
+       "s": 140,
+       "accion": "esposado"
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 320,
+       "y": 400,
+       "s": 140
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      "SIN"
+     ],
+     "props": []
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 150,
+       "y": 650,
+       "w": 200,
+       "h": 80
+      },
+      {
+       "tipo": "carta",
+       "x": 400,
+       "y": 600,
+       "w": 150,
+       "h": 90
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "FONDOS"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 200,
+       "y": 500,
+       "s": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 400,
+       "s": 180
+      }
+     ],
+     "efectos": [
+      "nieve"
+     ],
+     "textos": [
+      "INMEDIATA"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 80,
+       "y": 500,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 420,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "HISTORIA ADVERTENCIA",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 300,
+       "y": 520,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 200,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "INNOVACIÓN BASADA EN PRUEBAS",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 350,
+       "y": 540,
+       "s": 120,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "sorprendido",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "¿ESTAFADOR O GENIO?",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "encuesta",
+       "y": 540,
+       "si": 0.5,
+       "no": 0.5
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 80,
+       "y": 420,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "amigable",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 420,
+       "s": 140,
+       "mira": "izquierda",
+       "gesto": "sonriente",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE ESTE VIDEO",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "encuesta",
+       "y": 540,
+       "si": 0.5,
+       "no": 0.5
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AMIGO QUE HACE LO MISMO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 350,
+       "y": 560,
+       "s": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 260,
+       "y": 420,
+       "s": 170,
+       "mira": "centro",
+       "gesto": "seguro",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": [
+      {
+       "texto": "SIGUEME DE CIENCIA REAL",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 320,
+       "y": 560,
+       "s": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 150,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "determinado",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      {
+       "texto": "CIENCIA EN ACCIÓN",
+       "y": 680
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 33,
+  "sinRepresentacion": 0,
+  "noCumplian": 11,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 23,
+  "fallos": [],
+  "oficios": 18,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}

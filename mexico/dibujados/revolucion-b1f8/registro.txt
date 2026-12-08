@@ -1,0 +1,119 @@
+indices listos
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+escenas de revolucion-b1f8 listas · origen por escena: Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b · 7+7+6+6+7 tomas · 12 personajes distintos · 7 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 23/33 · irreparables 0
+avisos:
+ - escena 1: 4 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 4 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 4 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 4 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 4 de 7 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 23 de 33 tomas reparadas (sin objeto/acción 0, no cumplían su frase 11, repetidas 0, rotas 0)
+ - escena 1: "selloRojo" se baja y achica para no tapar la cara
+ - escena 1: pieza "micropfono" no existe: se omite
+ - escena 1: pieza "vial" no existe: se omite
+ - escena 1: efecto "[object Object]" no existe
+ - escena 1: pieza "luces" no existe: se omite
+ - escena 2: "tele" se baja y achica para no tapar la cara
+ - escena 3: "selloRojo" se baja y achica para no tapar la cara
+ - escena 4: "lupaGrande" se baja y achica para no tapar la cara
+ - escena 4: pieza "carta" no existe: se omite
+ - escena 5: "lupaGrande" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 1: "selloRojo" se baja y achica para no tapar la cara
+ - escena 1: pieza "micropfono" no existe: se omite
+ - escena 1: pieza "vial" no existe: se omite
+ - escena 1: efecto "[object Object]" no existe
+ - escena 1: pieza "luces" no existe: se omite
+ - escena 1: efecto "[object Object]" no existe
+ - escena 2: "tele" se baja y achica para no tapar la cara
+ - escena 3: "selloRojo" se baja y achica para no tapar la cara
+ - escena 4: "lupaGrande" se baja y achica para no tapar la cara
+ - escena 4: pieza "carta" no existe: se omite
+ - escena 5: "lupaGrande" se baja y achica para no tapar la cara
+guion dibujado listo: 7 7 6 6 7 planos animados
+indices listos
+
+===== lqns-revolucion-b1f8 =====
+Voz: es-MX-JorgeNeural · velocidad -2% · tono -6 Hz
+  escena 1/5 (edge)... 6.4 s, 14 palabras
+  escena 2/5 (edge)... 14.5 s, 30 palabras
+  escena 3/5 (edge)... 19.3 s, 39 palabras
+  escena 4/5 (edge)... 8.4 s, 20 palabras
+  escena 5/5 (edge)... 13.5 s, 30 palabras
+
+Audio: public/audio/lqns-revolucion-b1f8.wav (64.4 s)
+Tiempos: guion/palabras.json (133 palabras alineadas)
+Aviso: es un Short y la narración dura 64.4 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 64.4 s fuera de rango -> regrabo a velocidad 5%
+Voz: es-MX-JorgeNeural · velocidad 5% · tono -6 Hz
+  escena 1/5 (edge)... 6.0 s, 14 palabras
+  escena 2/5 (edge)... 13.5 s, 30 palabras
+  escena 3/5 (edge)... 18.0 s, 39 palabras
+  escena 4/5 (edge)... 7.8 s, 20 palabras
+  escena 5/5 (edge)... 12.7 s, 30 palabras
+
+Audio: public/audio/lqns-revolucion-b1f8.wav (60.3 s)
+Tiempos: guion/palabras.json (133 palabras alineadas)
+Aviso: es un Short y la narración dura 60.3 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.3 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "¿Revolución?" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 60.9 s  (3653 frames a 60 fps)
+Escenas:
+    0.0s →   5.8s    0%  hook       7 fondos               ¿Sabías que en 2003 joven fundó una empresa que …
+    5.8s →  19.6s    9%  historia   7 fondos               La compañía atrajo 700 millones de dólares en in…
+   19.6s →  38.2s   32%  historia   6 fondos               Sin embargo, en 2015 expertos médicos comenzaron…
+   38.2s →  46.8s   63%  revelacion 6 fondos               La empresa se vio envuelta en demandas, y su val…
+   46.8s →  60.9s   77%  veredicto  7 fondos               Hoy la historia sirve como advertencia: la innov…
+
+Avisos:
+  ⚠ El hook termina en 5.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 63% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-revolucion-b1f8.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-revolucion-b1f8.mp4
+  compresión 1195 kbps → 9.33 MB
+  ✔ out/serie/lqns-revolucion-b1f8-subida.mp4 (9.33 MB)
+
+Lote terminado.
