@@ -1,9 +1,15 @@
 {
-  "fecha": "2026-12-08T18:58:38.168Z",
+  "fecha": "2026-12-08T22:10:56.282Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 637,
-  "ganadasDesdeElUltimoCiclo": 12,
+  "total": 628,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "7S9Wflx5_UU",
+      "titulo": "¿Qué pasó en 1919?",
+      "publicado": "2026-12-08T19:01:20+00:00",
+      "vistas": 1
+    },
     {
       "id": "Bc6Q5DWsiVQ",
       "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
@@ -87,19 +93,9 @@
       "titulo": "Los barcos atrapados en el hielo que desaparecieron en el Ártico",
       "publicado": "2026-11-29T06:17:55+00:00",
       "vistas": 2
-    },
-    {
-      "id": "AxOSCuRr2pM",
-      "titulo": "El dirigible que aterrizó vacío y sin su tripulación",
-      "publicado": "2026-11-29T04:17:07+00:00",
-      "vistas": 10
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T05:58:28.654Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T06:01:11.780Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-08T18:58:38.168Z",
       "total": 637
+    },
+    {
+      "fecha": "2026-12-08T22:10:56.282Z",
+      "total": 628
     }
   ]
 }

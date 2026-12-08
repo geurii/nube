@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxf99gkdbd2b",
+    "fecha": "2026-12-08T22:12:57.757Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 202 errores. Próximo ciclo en 3 h."
+  },
+  {
     "id": "mxf2drtc1okd",
     "fecha": "2026-12-08T19:00:21.648Z",
     "canal": "lqns",
@@ -684,14 +693,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: Great Frost of 1709",
     "texto": "El Verificador no aprobó \"Great Frost of 1709\" tras 4 intentos: El video largo necesita entre 1200 y 1350 palabras narradas para durar 8–10 minutos. Ahora tiene 278. Amplía o recorta con hechos del MATERIAL; no rellenes ni i Aprobados: 16. Rechazados: 95. Con error: 20. No se publica. Próximo ciclo en 2 h."
-  },
-  {
-    "id": "mwvba2270jsu",
-    "fecha": "2026-11-24T23:14:01.327Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Year Without a Summer",
-    "texto": "El Verificador no aprobó \"Year Without a Summer\" tras 4 intentos: El video largo necesita entre 1200 y 1350 palabras narradas para durar 8–10 minutos. Ahora tiene 280. Amplía o recorta con hechos del MATERIAL; no rellenes ni i Aprobados: 16. Rechazados: 94. Con error: 20. No se publica. Próximo ciclo en 2 h."
   }
 ]

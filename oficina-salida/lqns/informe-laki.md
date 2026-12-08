@@ -2,6 +2,7 @@
 
 Modelo usado en Groq: openai/gpt-oss-20b
 
+Referencia viral descartada: el tema no pudo verificarse independientemente (Legajo 404: ¿Por qué huyó del aeropuerto y nunca volvió? #desapariciones  #misterio  #shorts).
 SHORT DE CONTINUIDAD: no se encontró una transcripción pública utilizable para desmontar un Short concreto. Se produce con la fórmula editorial de retención ya validada del canal (gancho inmediato, contexto mínimo, escalada visual, giro/revelación, recompensa y cierre), sin afirmar que se copió o adaptó una referencia específica. La investigación factual sigue siendo independiente y obligatoria.
 Tema elegido del catálogo editorial verificado; se excluyen los temas ya tratados.
 Tema elegido por la oficina.
@@ -11,17 +12,14 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (7/10): Hook is too generic; story is dense but lacks pacing; revelation is too late and weakly tied to hook.
-- "The volcanic winter triggered European crop failures and worsened droughts in Africa and India. Share this video with a friend who would do so, follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
-- "The volcanic winter triggered European crop failures and worsened droughts in Africa and India. Share this video with a friend who would do so, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
-- "What happened when Iceland spewed a 25‑kilometer fissure that turned the sky red?" → La afirmación de que la erupción "turnó el cielo rojo" no está respaldada por el material proporcionado.
-- "But here's what you didn't know: the eruption cooled global temperatures by up to 1 °C." → El material menciona una caída de temperaturas globales, pero no especifica una magnitud de "hasta 1 °C"; por lo tanto, la cifra no está verificada.
+Editor (5/10): El gancho promete una neblina roja que el guion no explica, y varias afirmaciones climáticas suenan más concluyentes de lo que el propio texto demuestra. La revelación llega demasiado pronto: aproximadamente al 59 % de las palabras, no entre el 65 % y el 72 %. El cierre impone una conexión con los c
+- "The haze lowered global temperatures by up to 0.5 degrees Celsius, and the eruption remains the millennium’s most climatically significant." → The source material does not provide a specific temperature drop figure of 0.5°C; it only states a drop in global temperatures without quantification.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## Intento 2: RECHAZADO
-Editor (6/10): El gancho es débil y la conclusión no cierra con fuerza. Falta ritmo constante y la pregunta final no sigue la fórmula requerida.
-- "Did this volcanic winter reshape agriculture across continents? Share this video with a friend who would do the same, today follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
-- "But here's what you didn't know: the ash plume turned European skies orange for months." → No supporting evidence in the provided material that the ash plume turned European skies orange; the material only mentions a haze, not color.
+Editor (5/10): La historia es demasiado densa y supera el límite de palabras por escena; la revelación debe situarse más cerca del 70 % del guion; el cierre carece de una pregunta previa obligatoria.
+- "What happened when Iceland’s volcano erupted for eight months, turning the sky red?" → El material menciona que la erupción duró ocho meses y que hubo una niebla (Laki haze) en Europa, pero no indica que el cielo se volvió rojo.
+- "Weeks later, a strange red haze blanketed the European sky." → El material habla de la 'Laki haze' en Europa, pero no describe la niebla como roja.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR
