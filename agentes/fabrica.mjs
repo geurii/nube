@@ -106,10 +106,10 @@ else if (cmd === 'cierre') {
   const cuenta = (e) => todos.filter((x) => x.estado === e).length;
   const res = {fecha: ahora(), pendiente: cuenta('pendiente'), dibujando: cuenta('dibujando'), revisado: cuenta('revisado'), publicado: cuenta('publicado'), fallido: cuenta('fallido'), ultimos: todos.sort((x, y) => (y.actualizado ?? '').localeCompare(x.actualizado ?? '')).slice(0, 10).map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo}))};
   fs.writeFileSync('cola/resumen.json', JSON.stringify(res, null, 2));
-  // LIMPIEZA para que el repositorio no crezca sin fin: los MP4 publicados o fallidos hace mas de 3 dias salen (siguen en las redes; la hoja.jpg se conserva)
+  // LIMPIEZA para que el repositorio no crezca sin fin: los MP4 publicados o fallidos hace mas de 14 dias salen (siguen en las redes; la hoja.jpg se conserva)
   for (const x of todos) {
     const mp4 = `mexico/dibujados/${x.slug}/${x.slug}.mp4`;
-    if (['publicado', 'fallido'].includes(x.estado) && Date.now() - (Date.parse(x.actualizado ?? '') || Date.now()) > 3 * 86400_000 && fs.existsSync(mp4)) spawnSync('git', ['rm', '-q', '--ignore-unmatch', mp4]);
+    if (['publicado', 'fallido'].includes(x.estado) && Date.now() - (Date.parse(x.actualizado ?? '') || Date.now()) > 14 * 86400_000 && fs.existsSync(mp4)) spawnSync('git', ['rm', '-q', '--ignore-unmatch', mp4]);
   }
   fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado})), null, 1));
   const u = res.ultimos[0];

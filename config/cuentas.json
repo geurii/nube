@@ -6,7 +6,7 @@
     {"id": "fb-lqns", "nombre": "Facebook - Lo Que No Sabías", "red": "facebook", "canal": "lqns", "idioma": "es", "activa": true, "nicho": "", "formatos": {"shorts": true, "largo": false}, "estado": "conectada"},
     {"id": "ig-lqns", "nombre": "Instagram - loquenosabias.do", "red": "instagram", "canal": "lqns", "idioma": "es", "activa": true, "nicho": "", "formatos": {"shorts": true, "largo": false}, "estado": "conectada"},
     {"id": "tt-lqns", "nombre": "TikTok - Lo Que No Sabías", "red": "tiktok", "canal": "lqns", "idioma": "es", "activa": true, "nicho": "", "formatos": {"shorts": true, "largo": true}, "estado": "conectada"},
-    {"id": "ig-urbanfiles", "nombre": "Instagram - urbanfiles._", "red": "instagram", "canal": "urbanfiles", "idioma": "es", "activa": false, "nicho": "", "formatos": {"shorts": true, "largo": false}, "estado": "pendiente: camino automático de Urban Files sin construir"},
+    {"id": "ig-urbanfiles", "nombre": "Instagram - urbanfiles._", "red": "instagram", "canal": "urbanfiles", "idioma": "es", "activa": false, "nicho": "", "formatos": {"shorts": true, "largo": false}, "horariosRD": ["09:00", "15:00", "21:00"], "videosPorDia": 3, "estado": "pendiente: camino automático de Urban Files sin construir"},
     {"id": "yt-lqns-en", "nombre": "YouTube - Lo Que No Sabías (inglés)", "red": "youtube", "canal": "lqns-en", "idioma": "en", "activa": false, "nicho": "", "formatos": {"shorts": true, "largo": true}, "estado": "pendiente: falta crear y conectar la cuenta"}
   ],
   "nota": "Cada cuenta tiene su apartado en el panel: idioma, nicho, formatos y encendido. nicho vacío = temas por defecto del canal. produccionIdiomas = idiomas en los que la fabrica ya sabe producir hoy. Lo Que No Sabías se queda en español."
