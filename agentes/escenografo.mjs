@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {chatAlternativo} from './llm.mjs';
 import {controlYReparo} from './qa-escenas.mjs';
+import {aplicarSucesos} from './sucesos.mjs';
 import {compilarTema, catalogoParaLLM, validarToma, PIEZAS, esParis, sanear} from '../src/components/fondos/escenas14.mjs';
 
 export const cargarFichas = (dir = 'personajes', contexto = 'paris') => {
@@ -215,6 +216,7 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
   // CONTROL DE CALIDAD VISUAL (agentes/qa-escenas.mjs): cada toma debe mostrar lo que dice la frase, sin tomas iguales seguidas ni rotas. Repara solo.
   spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: contexto === 'paris' ? REGLAS : REGLAS_GEN, reparto: contexto === 'paris' ? [] : REPARTO_GEN, frases});
   if (spec.qa.reparadas) avisos.push(`control de calidad: ${spec.qa.reparadas} de ${spec.qa.total} tomas reparadas (sin objeto/acción ${spec.qa.sinRepresentacion}, no cumplían su frase ${spec.qa.noCumplian}, repetidas ${spec.qa.repetidas}, rotas ${spec.qa.rotas})`);
+  { const su = aplicarSucesos({spec, textos: escenas}); if (su.cambiadas) avisos.push(`sucesos a pantalla completa: ${su.cambiadas} tomas (${su.detalle.join(' | ')})`); }
   spec.origenes = origenes; spec.contexto = contexto;
   const c = compilarTema(spec, fichas); // comprobación: debe compilar siempre
   const fichasUsadas = new Set(spec.escenas.flatMap((e) => e.tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha))));

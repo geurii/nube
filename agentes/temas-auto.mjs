@@ -82,6 +82,8 @@ export const validarGuion = (g, texto) => {
   if (/mand[aá]selo/i.test(e.join(' '))) fallos.push('no se dice "Mándaselo"');
   const antes = e.slice(0, 3).reduce((a, x) => a + palabras(x), 0) / Math.max(1, total);
   if (antes < 0.62 || antes > 0.78) fallos.push(`la revelación empieza al ${Math.round(antes * 100)} % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)`);
+  const cortada = e.join(' ').match(/(?:^|\s)(el|la|los|las|un|una|de|del|al|con|por|para|entre|su|sus|y|o)\s*[.!?…](?=\s|$)/i);
+  if (cortada) fallos.push(`hay una frase cortada que termina en "${cortada[1]}": complétala`);
   const base = norm(texto).replace(/[.,\s]/g, '');
   for (const n of (e.join(' ').replace(CTA, '').match(/\d[\d.,]*/g) ?? [])) if (!base.includes(n.replace(/[.,]/g, ''))) fallos.push(`la cifra "${n}" no aparece en la fuente: bórrala`);
   return fallos;
