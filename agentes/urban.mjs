@@ -31,12 +31,13 @@ const articulo = async (titulo) => {
 };
 // NOTICIAS: titulares recientes (Google Noticias, gratis y sin llave). Miden quien esta viral y dan datos frescos; los delicados se descartan.
 const desescapar = (s) => String(s).replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
-export const noticias = async (nombre) => {
+const parecido = (a, b) => { const p = (s) => new Set(norm(s).split(/[^a-z0-9]+/).filter((w) => w.length > 3)); const A = p(a), B = p(b); let n = 0; for (const w of A) if (B.has(w)) n++; return A.size && B.size ? n / Math.min(A.size, B.size) : 0; };
+export const noticias = async (nombre, usadas = []) => {
   try {
     const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`"${nombre}" música when:7d`)}&hl=es-419&gl=US&ceid=US:es-419`, {headers: {'User-Agent': 'Mozilla/5.0 UrbanFilesBot'}, signal: AbortSignal.timeout(20000)});
     const items = (await r.text()).split('<item>').slice(1).map((x) => ({titulo: desescapar((x.match(/<title>([\s\S]*?)<\/title>/) ?? [])[1] ?? ''), medio: desescapar((x.match(/<source[^>]*>([\s\S]*?)<\/source>/) ?? [])[1] ?? ''), fecha: (x.match(/<pubDate>([\s\S]*?)<\/pubDate>/) ?? [])[1] ?? ''}));
     const sobre = items.filter((x) => norm(x.titulo).includes(norm(nombre)));
-    return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo)).slice(0, 12)};
+    return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo) && !usadas.some((u) => parecido(u, x.titulo) > 0.6)).slice(0, 12)};
   } catch { return {viral: 0, limpias: []}; }
 };
 const sinDelicados = (texto) => String(texto).split(/(?<=[.!?])\s+|\n+/).filter((o) => o.trim() && !esSensible(o)).join(' ');
@@ -134,15 +135,20 @@ const planear = async () => {
   const recientes = new Set(e.videos.slice(-6).map((v) => v.artista));
   const libres = (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
   const conNoticias = [];
-  for (const a of libres) conNoticias.push({...a, n: await noticias(a.nombre)});
-  const artistas = conNoticias.sort((a, b) => b.n.viral - a.n.viral || ultimo(a.nombre) - ultimo(b.nombre));
+  for (const a of libres) conNoticias.push({...a, n: await noticias(a.nombre, e.noticiasUsadas ?? [])});
+  const nocturno = turnoId.endsWith('-21');
+  const grupo = (a) => (a.n.limpias.length ? 0 : 2) + ((a.pais === 'rd') === !nocturno ? 0 : 1); // primero los que tienen noticia nueva; dentro de eso, el grupo del turno
+  const artistas = conNoticias.sort((a, b) => grupo(a) - grupo(b) || b.n.viral - a.n.viral || ultimo(a.nombre) - ultimo(b.nombre));
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
   for (const a of artistas.slice(0, 3)) {
     console.log('Urban Files: probando con ' + a.nombre);
-    const art = await articulo(a.wikipedia).catch(() => null);
-    if (!art) { console.log('  sin articulo utilizable'); continue; }
-    const web = await paginasWeb(a.nombre + ' música', 2);
-    const urls = [art.url, ...web.map((x) => x.url)];
+    let art = await articulo(a.wikipedia).catch(() => null);
+    const web = await paginasWeb(a.nombre + ' música', art ? 2 : 4);
+    const urls = [...(art ? [art.url] : []), ...web.map((x) => x.url)];
+    if (!art) {
+      if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) { console.log('  sin fuentes suficientes'); continue; }
+      art = {titulo: a.nombre, texto: 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: web[0].url};
+    }
     if (a.n.limpias.length) art.texto += '\n\nNOTICIAS RECIENTES (titulares y su medio):\n' + a.n.limpias.map((x) => `- ${x.titulo} (medio: ${x.medio}; ${x.fecha.slice(0, 16)})`).join('\n');
     for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, 1500); if (limpio.length > 300) art.texto += `\n\n[OTRA FUENTE: ${p.dominio}]\n${limpio}`; }
     // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
@@ -150,8 +156,12 @@ const planear = async () => {
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
     if (!ficha || !informe?.ok) { const r = await crearArtista(a.nombre).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
     if (!ficha || !informe?.ok) { console.log('  no se pudo dibujar al artista; se pasa a otro'); continue; }
+    const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
+    art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
     const g = await escribir(art, ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
     if (!g) { console.log('  no salio un guion verificado'); continue; }
+    if (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6)) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
+    e.noticiasUsadas = [...(e.noticiasUsadas ?? []), ...a.n.limpias.slice(0, 4).map((x) => x.titulo)].slice(-300);
     // quien mas se nombra en el guion tambien sale con SU cara (nunca una inventada)
     const otros = [];
     for (const o of cfg.artistas ?? []) {
@@ -169,7 +179,7 @@ const planear = async () => {
     fs.writeFileSync(`personajes/uf-${as}.json`, JSON.stringify({...ficha, slug: `uf-${as}`, epoca: 'artista', aprobado: true}, null, 1) + '\n');
     fs.mkdirSync('mexico/guion-auto', {recursive: true});
     fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, ficha: `uf-${as}`, titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
-    e.videos.push({slug, artista: a.nombre, turno: turnoId, estado: 'pendiente', fecha: new Date().toISOString()}); guardar(e);
+    e.videos.push({slug, titulo: g.titulo, texto: g.escenas.join(' '), artista: a.nombre, turno: turnoId, estado: 'pendiente', fecha: new Date().toISOString()}); guardar(e);
     return salida('tema', slug);
   }
   nada('no se logro preparar ningun video en este turno; se reintenta');

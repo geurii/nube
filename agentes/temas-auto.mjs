@@ -9,6 +9,7 @@ import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
 import {nichoDe, formulaDe, temasPedidos, consumirPedido, fallaPedido} from './cuentas.mjs';
 import {temaApto} from './seguridad-tema.mjs';
+import {temasHechos} from './hechos.mjs';
 const pedirIAcorto = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 120_000}); // los Shorts esperan poco: el plan de fabrica.yml dura 20 min como maximo
 import {investigarEnLaWeb} from './investigar-web.mjs';
 
@@ -122,7 +123,7 @@ export const escribirGuion = async (art) => {
 
 /** Siembra UN tema nuevo en la cola. Devuelve el slug o null (con el motivo en consola). */
 export const sembrar = async ({usarLLM = true, intentos = 8} = {}) => {
-  const ya = usados();
+  const ya = new Set([...usados(), ...temasHechos()]);
   let probados = 0;
   // MEMORIA DE FALLOS: un tema que acaba de fallar no se vuelve a probar en cada ciclo (antes se repetian siempre los mismos 4 y el ciclo nunca avanzaba).
   // Los que fallaron hace poco pasan al final de la fila (no se descartan: si no hay otros, se reintentan los mas antiguos).

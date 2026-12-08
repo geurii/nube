@@ -220,7 +220,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
   const {tema, titulos} = usarCache ? {tema: cacheSec.tema, titulos: []} : await candidatos();
   if (usarCache) console.log('Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).');
   console.log(`Tema del largo: ${tema} (${titulos.length} candidatos)`);
-  const ya = new Set([...usadosLargos(), ...usadosCola()]);
+  const ya = new Set([...usadosLargos(), ...usadosCola(), ...(await import('./hechos.mjs')).temasHechos()]);
   const secciones = usarCache ? cacheSec.secciones : []; const probados = []; let sinIA = false;
   for (const t of titulos) {
     if (secciones.length >= 5 || probados.length >= 16 || sinIA) break;

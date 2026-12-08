@@ -1,107 +1,227 @@
 {
  "activo": true,
  "publicar": false,
- "nota": "3 videos al dia: 9:00, 15:00 y 21:00 RD. publicar=true publica en Instagram urbanfiles._ y en la pagina de Facebook Urban Files. Solo musica y trayectoria. Para apagar: activo=false.",
+ "nota": "3 videos al dia: 9:00 y 15:00 RD (prioridad artistas dominicanos), 21:00 (otros paises y USA). Solo musica y trayectoria, sin repetir temas. publicar=true publica en Instagram urbanfiles._ y Facebook Urban Files. Para apagar: activo=false.",
  "artistas": [
   {
    "nombre": "Ozuna",
-   "wikipedia": "Ozuna"
+   "wikipedia": "Ozuna",
+   "pais": "otro"
   },
   {
    "nombre": "Karol G",
-   "wikipedia": "Karol G"
+   "wikipedia": "Karol G",
+   "pais": "otro"
   },
   {
    "nombre": "Daddy Yankee",
-   "wikipedia": "Daddy Yankee"
+   "wikipedia": "Daddy Yankee",
+   "pais": "otro"
   },
   {
    "nombre": "Bad Bunny",
-   "wikipedia": "Bad Bunny"
+   "wikipedia": "Bad Bunny",
+   "pais": "otro"
   },
   {
    "nombre": "J Balvin",
-   "wikipedia": "J Balvin"
+   "wikipedia": "J Balvin",
+   "pais": "otro"
   },
   {
    "nombre": "Anuel AA",
-   "wikipedia": "Anuel AA"
+   "wikipedia": "Anuel AA",
+   "pais": "otro"
   },
   {
    "nombre": "Arcángel",
-   "wikipedia": "Arcángel (cantante)"
+   "wikipedia": "Arcángel (cantante)",
+   "pais": "otro"
   },
   {
    "nombre": "Farruko",
-   "wikipedia": "Farruko"
+   "wikipedia": "Farruko",
+   "pais": "otro"
   },
   {
    "nombre": "Nicky Jam",
-   "wikipedia": "Nicky Jam"
+   "wikipedia": "Nicky Jam",
+   "pais": "otro"
   },
   {
    "nombre": "Rauw Alejandro",
-   "wikipedia": "Rauw Alejandro"
+   "wikipedia": "Rauw Alejandro",
+   "pais": "otro"
   },
   {
    "nombre": "Myke Towers",
-   "wikipedia": "Myke Towers"
+   "wikipedia": "Myke Towers",
+   "pais": "otro"
   },
   {
    "nombre": "Natti Natasha",
-   "wikipedia": "Natti Natasha"
+   "wikipedia": "Natti Natasha",
+   "pais": "rd"
   },
   {
    "nombre": "Wisin",
-   "wikipedia": "Wisin"
+   "wikipedia": "Wisin",
+   "pais": "otro"
   },
   {
    "nombre": "Don Omar",
-   "wikipedia": "Don Omar"
+   "wikipedia": "Don Omar",
+   "pais": "otro"
   },
   {
    "nombre": "Feid",
-   "wikipedia": "Feid"
+   "wikipedia": "Feid",
+   "pais": "otro"
   },
   {
    "nombre": "Romeo Santos",
-   "wikipedia": "Romeo Santos"
+   "wikipedia": "Romeo Santos",
+   "pais": "rd"
   },
   {
    "nombre": "Rochy RD",
-   "wikipedia": "Rochy RD"
+   "wikipedia": "Rochy RD",
+   "pais": "rd"
   },
   {
    "nombre": "El Alfa",
-   "wikipedia": "El Alfa"
+   "wikipedia": "El Alfa",
+   "pais": "rd"
   },
   {
    "nombre": "Maluma",
-   "wikipedia": "Maluma"
+   "wikipedia": "Maluma",
+   "pais": "otro"
   },
   {
    "nombre": "Eladio Carrión",
-   "wikipedia": "Eladio Carrión"
+   "wikipedia": "Eladio Carrión",
+   "pais": "otro"
   },
   {
    "nombre": "Quevedo",
-   "wikipedia": "Quevedo (cantante)"
+   "wikipedia": "Quevedo (cantante)",
+   "pais": "otro"
   },
   {
    "nombre": "Young Miko",
-   "wikipedia": "Young Miko"
+   "wikipedia": "Young Miko",
+   "pais": "otro"
   },
   {
    "nombre": "Peso Pluma",
-   "wikipedia": "Peso Pluma"
+   "wikipedia": "Peso Pluma",
+   "pais": "otro"
   },
   {
    "nombre": "Shakira",
-   "wikipedia": "Shakira"
+   "wikipedia": "Shakira",
+   "pais": "otro"
   },
   {
    "nombre": "Jhayco",
-   "wikipedia": "Jhayco"
+   "wikipedia": "Jhayco",
+   "pais": "otro"
+  },
+  {
+   "nombre": "Tokischa",
+   "wikipedia": "Tokischa",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Chimbala",
+   "wikipedia": "Chimbala",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Lápiz Conciente",
+   "wikipedia": "Lápiz Conciente",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Ángel Dior",
+   "wikipedia": "Ángel Dior",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Mozart La Para",
+   "wikipedia": "Mozart La Para",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Juan Luis Guerra",
+   "wikipedia": "Juan Luis Guerra",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Prince Royce",
+   "wikipedia": "Prince Royce",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Yailin La Más Viral",
+   "wikipedia": "Yailin La Más Viral",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Shelow Shaq",
+   "wikipedia": "Shelow Shaq",
+   "pais": "rd"
+  },
+  {
+   "nombre": "El Mayor Clásico",
+   "wikipedia": "El Mayor Clásico",
+   "pais": "rd"
+  },
+  {
+   "nombre": "La Perversa",
+   "wikipedia": "La Perversa",
+   "pais": "rd"
+  },
+  {
+   "nombre": "Drake",
+   "wikipedia": "Drake (músico)",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Travis Scott",
+   "wikipedia": "Travis Scott",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Cardi B",
+   "wikipedia": "Cardi B",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Kendrick Lamar",
+   "wikipedia": "Kendrick Lamar",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Taylor Swift",
+   "wikipedia": "Taylor Swift",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Bruno Mars",
+   "wikipedia": "Bruno Mars",
+   "pais": "usa"
+  },
+  {
+   "nombre": "The Weeknd",
+   "wikipedia": "The Weeknd",
+   "pais": "usa"
+  },
+  {
+   "nombre": "Billie Eilish",
+   "wikipedia": "Billie Eilish",
+   "pais": "usa"
   }
  ]
 }
