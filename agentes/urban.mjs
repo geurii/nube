@@ -14,7 +14,7 @@ const guardar = (e) => { fs.mkdirSync('oficina-salida/urbanfiles', {recursive: t
 const salida = (k, v) => { console.log(`${k}=${v}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
 const norm = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-export const SENSIBLE = /\b(arrest\w*|detenid\w*|detencion|carcel|prision|preso|condena\w*|juicio|demand\w*|denunci\w*|acus\w*|delito\w*|crimen\w*|criminal\w*|fiscal\w*|tribunal|juez|policia\w*|fbi|drog\w*|cocaina|marihuana|narco\w*|arma\w*|pistola|disparo\w*|tiroteo|balacera|asesin\w*|homicid\w*|muert\w*|murio|falleci\w*|suicid\w*|violen\w*|agresi\w*|golpe\w*|abus\w*|sexual\w*|acoso|pareja|novi[oa]\w*|romance|matrimonio|casad\w*|divorc\w*|infidel\w*|embaraz\w*|hij[oa]s?|rumor\w*|polemic\w*|controversi\w*|tiraera|enemist\w*|rivalidad|escandalo\w*|menor(es)? de edad|enfermedad|depresion|adiccion\w*|pandilla\w*|extorsi\w*|fraude|estafa\w*|evasion|impuestos)\b/;
+export const SENSIBLE = /\b(arrest\w*|detenid\w*|detencion|carcel|prision|preso|condena\w*|juicio|demand\w*|denunci\w*|acus\w*|delito\w*|crimen\w*|criminal\w*|fiscal\w*|tribunal|juez|policia\w*|fbi|drog\w*|cocaina|marihuana|narco\w*|arma\w*|pistola|disparo\w*|tiroteo|balacera|asesin\w*|homicid\w*|muert\w*|murio|falleci\w*|suicid\w*|violen\w*|agresi\w*|golpe\w*|abus\w*|sexual\w*|acoso|embaraz\w*|hij[oa]s?|menor(es)? de edad|enfermedad|depresion|adiccion\w*|pandilla\w*|extorsi\w*|fraude|estafa\w*|evasion|impuestos)\b/;
 export const esSensible = (t) => SENSIBLE.test(norm(t));
 
 const HORAS_RD = [9, 15, 21];
@@ -34,7 +34,7 @@ const desescapar = (s) => String(s).replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&
 const parecido = (a, b) => { const p = (s) => new Set(norm(s).split(/[^a-z0-9]+/).filter((w) => w.length > 3)); const A = p(a), B = p(b); let n = 0; for (const w of A) if (B.has(w)) n++; return A.size && B.size ? n / Math.min(A.size, B.size) : 0; };
 export const noticias = async (nombre, usadas = []) => {
   try {
-    const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`"${nombre}" música when:7d`)}&hl=es-419&gl=US&ceid=US:es-419`, {headers: {'User-Agent': 'Mozilla/5.0 UrbanFilesBot'}, signal: AbortSignal.timeout(20000)});
+    const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`"${nombre}" when:7d`)}&hl=es-419&gl=US&ceid=US:es-419`, {headers: {'User-Agent': 'Mozilla/5.0 UrbanFilesBot'}, signal: AbortSignal.timeout(20000)});
     const items = (await r.text()).split('<item>').slice(1).map((x) => ({titulo: desescapar((x.match(/<title>([\s\S]*?)<\/title>/) ?? [])[1] ?? ''), medio: desescapar((x.match(/<source[^>]*>([\s\S]*?)<\/source>/) ?? [])[1] ?? ''), fecha: (x.match(/<pubDate>([\s\S]*?)<\/pubDate>/) ?? [])[1] ?? ''}));
     const sobre = items.filter((x) => norm(x.titulo).includes(norm(nombre)));
     return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo) && !usadas.some((u) => parecido(u, x.titulo) > 0.6)).sort((p, q) => (Date.parse(q.fecha) || 0) - (Date.parse(p.fecha) || 0)).slice(0, 12)};
@@ -73,7 +73,7 @@ export const validarUrban = (g) => {
   if (!g.titulo || !g.descripcion) return ['faltan titulo o descripcion'];
   const fallos = [];
   const total = e.reduce((s, x) => s + palabrasDe(x), 0);
-  if (total < 118 || total > 170) fallos.push(`el guion tiene ${total} palabras: deben ser unas 140 (cada escena unas 28)`);
+  if (total < 80 || total > 150) fallos.push(`el guion tiene ${total} palabras: deben ser unas 105 (cada escena unas 21)`);
   const cortada = e.join(' ').match(/(?:^|\s)(el|la|los|las|un|una|de|del|al|con|por|para|entre|su|sus|y|o)\s*[.!?…](?=\s|$)/i);
   if (cortada) fallos.push(`frase cortada que termina en "${cortada[1]}"`);
   const m = norm([g.titulo, g.ganchoTexto, g.descripcion, ...e].join(' ').replace(CTA, '')).match(SENSIBLE);
@@ -86,7 +86,7 @@ const escribir = async (art, angulo) => {
   for (let i = 0; i < 4; i++) {
     const r = await pedir([
       {role: 'system', content: 'Eres guionista de videos verticales de 58 segundos del canal Urban Files (musica urbana). Escribes en español dominicano neutro. Respondes solo JSON valido.'},
-      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, vida amorosa o familiar, rumores, peleas. Solo musica y carrera.\n- Exactamente 5 escenas. Cada escena debe tener entre 26 y 30 palabras (unas 140 en total). Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
+      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, violencia, abuso, menores, hijos y salud. Se PUEDEN contar polemicas recientes (parejas, ex, tiraeras, rumores) SOLO citando el medio ("segun ..."), sin afirmar como cierto lo que no este confirmado y sin insultos.\n- Exactamente 5 escenas. Video corto: cada escena entre 18 y 23 palabras (unas 105 en total). Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
     ], {maxTokens: 1800, temperatura: 0.5 + i * 0.1, json: true}).catch(() => null);
     if (!r) return null;
     const g = arreglar(json(r), art.titulo.replace(/\s*\(.*\)$/, ''), art.texto);
@@ -131,8 +131,8 @@ export const escenasUrban = (g) => {
       if (fondo === ultimoFondo) fondo = lista[(k + 1) % lista.length];
       ultimoFondo = fondo;
       let sujetos = [];
-      if (invitado && (k === 1 || k === 3)) sujetos = [{ficha: g.ficha, x: 150, s: 110}, {ficha: invitado.ficha, x: 390, s: 110}];
-      else if (k === 0 || (k === 2 && i % 2 === 0)) sujetos = [{ficha: g.ficha, x: 270, s: 140}];
+      if (g.ficha && invitado && (k === 1 || k === 3)) sujetos = [{ficha: g.ficha, x: 150, s: 110}, {ficha: invitado.ficha, x: 390, s: 110}];
+      else if (g.ficha && (k === 0 || (k === 2 && i % 2 === 0))) sujetos = [{ficha: g.ficha, x: 270, s: 140}];
       else if (fans && k === 3) sujetos = RELLENO.slice(0, 2).map((f, j) => ({ficha: f, x: 160 + j * 220, s: 100}));
       return {fondo, props: [], sujetos, efectos: k === 0 ? ['flash'] : i === 4 && k % 2 ? ['confeti'] : k === 3 ? ['rayos'] : [], textos: i === 0 && k === 0 ? [String(g.artista).toUpperCase().slice(0, 18)] : []};
     });
@@ -183,10 +183,10 @@ const planear = async () => {
     const as = slugDe(a.nombre);
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
     if (!ficha || !informe?.ok) { const r = await crearArtista(a.nombre).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
-    if (!ficha || !informe?.ok) { console.log('  no se pudo dibujar al artista; se pasa a otro'); continue; }
+    if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
-    const g = await escribir(art, ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
+    const g = await escribir(art, a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
     if (!g) { console.log('  no salio un guion verificado'); continue; }
     if (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6)) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
     e.noticiasUsadas = [...(e.noticiasUsadas ?? []), ...a.n.limpias.slice(0, 4).map((x) => x.titulo)].slice(-300);
@@ -204,9 +204,9 @@ const planear = async () => {
     }
     const slug = `uf-${as}-${crypto.createHash('sha1').update(g.escenas.join('')).digest('hex').slice(0, 5)}`;
     fs.mkdirSync('personajes', {recursive: true});
-    fs.writeFileSync(`personajes/uf-${as}.json`, JSON.stringify({...ficha, slug: `uf-${as}`, epoca: 'artista', aprobado: true}, null, 1) + '\n');
+    if (ficha) fs.writeFileSync(`personajes/uf-${as}.json`, JSON.stringify({...ficha, slug: `uf-${as}`, epoca: 'artista', aprobado: true}, null, 1) + '\n');
     fs.mkdirSync('mexico/guion-auto', {recursive: true});
-    fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, ficha: `uf-${as}`, titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
+    fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, ficha: ficha ? `uf-${as}` : '', polemica: /polemic|rumor|\bex\b|pareja|tiraera|romance|novi|infidel|divorc/.test(norm(g.titulo + ' ' + g.escenas.join(' '))), titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
     e.videos.push({slug, titulo: g.titulo, texto: g.escenas.join(' '), artista: a.nombre, turno: turnoId, estado: 'pendiente', fecha: new Date().toISOString()}); guardar(e);
     return salida('tema', slug);
   }
@@ -219,8 +219,9 @@ if (process.argv[1]?.endsWith('urban.mjs')) {
   else if (cmd === 'urevisar') {
     const {revisarVideo} = await import('./fabrica.mjs');
     const r = revisarVideo(`out/serie/lqns-${a1}-subida.mp4`, fs.existsSync('registro.txt') ? fs.readFileSync('registro.txt', 'utf8') : '');
-    console.log('revision: ' + (r.ok ? 'APROBADO' : r.fallos.join('; ')));
-    if (!r.ok) process.exitCode = 1;
+    const fallos = r.fallos.filter((f) => !(f.startsWith('duración') && r.datos.duracion >= 20 && r.datos.duracion <= 75));
+    console.log('revision: ' + (fallos.length ? fallos.join('; ') : 'APROBADO (' + r.datos.duracion + ' s)'));
+    if (fallos.length) process.exitCode = 1;
   } else if (cmd === 'uentregar') {
     // ENTREGA: el video queda en la pagina de descargas y llega un aviso al telefono. NO se publica en ninguna red.
     const {avisarTelefono} = await import('./aviso.mjs');
@@ -229,7 +230,7 @@ if (process.argv[1]?.endsWith('urban.mjs')) {
     if (!g || !fs.existsSync(`mexico/dibujados/${a1}/${a1}.mp4`)) { console.log('entrega: falta el video o el guion'); process.exit(1); }
     const RE = 'oficina-salida/urbanfiles/entregas.json';
     const lista = leer(RE, {videos: []}).videos.filter((v) => v.slug !== a1);
-    lista.unshift({slug: a1, artista: g.artista, titulo: g.titulo, descripcion: g.descripcion, fuentes: g.fuentes, fecha: new Date().toISOString()});
+    lista.unshift({slug: a1, artista: g.artista, titulo: g.titulo, descripcion: g.descripcion, fuentes: g.fuentes, fecha: new Date().toISOString(), polemica: g.polemica === true});
     // los videos de mas de 14 dias salen de la lista y del repositorio
     for (const v of lista.splice(30).concat(lista.filter((v) => Date.now() - Date.parse(v.fecha) > 14 * 86400_000))) { spawnSync('git', ['rm', '-q', '--ignore-unmatch', `mexico/dibujados/${v.slug}/${v.slug}.mp4`]); const k = lista.indexOf(v); if (k >= 0) lista.splice(k, 1); }
     fs.mkdirSync('oficina-salida/urbanfiles', {recursive: true});

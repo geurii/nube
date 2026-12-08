@@ -228,7 +228,7 @@ if (process.argv[1]?.endsWith('escenografo.mjs')) {
   const slug = process.argv[2];
   const origenGuion = fs.existsSync(`mexico/guion-auto/${slug}.json`) ? JSON.parse(fs.readFileSync(`mexico/guion-auto/${slug}.json`, 'utf8')) : JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
   if (!origenGuion) throw new Error('guion no encontrado: ' + slug);
-  if (origenGuion.serie === 'urban-files' && origenGuion.ficha) { const {escenasUrban} = await import('./urban.mjs'); fs.mkdirSync('mexico/auto', {recursive: true}); fs.writeFileSync('mexico/auto/' + slug + '.json', JSON.stringify(escenasUrban(origenGuion), null, 1)); console.log('escenas de Urban Files listas: ' + slug); process.exit(0); }
+  if (origenGuion.serie === 'urban-files') { const {escenasUrban} = await import('./urban.mjs'); fs.mkdirSync('mexico/auto', {recursive: true}); fs.writeFileSync('mexico/auto/' + slug + '.json', JSON.stringify(escenasUrban(origenGuion), null, 1)); console.log('escenas de Urban Files listas: ' + slug); process.exit(0); }
   const r = await escenografo({slug, titulo: origenGuion.titulo, escenas: origenGuion.escenas, usarLLM: !process.argv.includes('--sin-llm')});
   fs.mkdirSync('mexico/auto', {recursive: true});
   fs.writeFileSync(`mexico/auto/${slug}.json`, JSON.stringify(r.spec, null, 1));
