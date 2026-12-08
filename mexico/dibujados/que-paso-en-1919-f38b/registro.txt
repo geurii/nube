@@ -1,0 +1,118 @@
+indices listos
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+escenas de que-paso-en-1919-f38b listas · origen por escena: Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b · 7+6+7+6+6 tomas · 13 personajes distintos · 7 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 14/32 · irreparables 0
+avisos:
+ - escena 1: 7 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 2 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 7 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 5 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 14 de 32 tomas reparadas (sin objeto/acción 0, no cumplían su frase 14, repetidas 1, rotas 0)
+ - escena 1: pieza "explosion" no existe: se omite
+ - escena 1: efecto "[object Object]" no existe
+ - escena 1: "tele" se baja y achica para no tapar la cara
+ - escena 3: pieza "explosion" no existe: se omite
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 5: "documento" se baja y achica para no tapar la cara
+ - escena 5: "celular" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 1: pieza "explosion" no existe: se omite
+ - escena 1: efecto "[object Object]" no existe
+ - escena 1: "tele" se baja y achica para no tapar la cara
+ - escena 1: efecto "[object Object]" no existe
+ - escena 3: pieza "explosion" no existe: se omite
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 4: "mapa" se baja y achica para no tapar la cara
+ - escena 5: "documento" se baja y achica para no tapar la cara
+ - escena 5: "celular" se baja y achica para no tapar la cara
+guion dibujado listo: 7 6 7 6 6 planos animados
+indices listos
+
+===== lqns-que-paso-en-1919-f38b =====
+Voz: es-MX-JorgeNeural · velocidad -2% · tono -6 Hz
+  escena 1/5 (edge)... 6.0 s, 12 palabras
+  escena 2/5 (edge)... 14.2 s, 28 palabras
+  escena 3/5 (edge)... 14.9 s, 39 palabras
+  escena 4/5 (edge)... 6.0 s, 20 palabras
+  escena 5/5 (edge)... 12.9 s, 30 palabras
+
+Audio: public/audio/lqns-que-paso-en-1919-f38b.wav (56.4 s)
+Tiempos: guion/palabras.json (129 palabras alineadas)
+  voz: 56.4 s fuera de rango -> regrabo a velocidad -9%
+Voz: es-MX-JorgeNeural · velocidad -9% · tono -6 Hz
+  escena 1/5 (edge)... 6.5 s, 12 palabras
+  escena 2/5 (edge)... 15.3 s, 28 palabras
+  escena 3/5 (edge)... 16.1 s, 39 palabras
+  escena 4/5 (edge)... 6.5 s, 20 palabras
+  escena 5/5 (edge)... 13.9 s, 30 palabras
+
+Audio: public/audio/lqns-que-paso-en-1919-f38b.wav (60.6 s)
+Tiempos: guion/palabras.json (129 palabras alineadas)
+Aviso: es un Short y la narración dura 60.6 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.6 s (dentro de 59.7-61.2)
+
+Lo Que No Sabías · "¿Qué pasó en 1919?" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 61.2 s  (3671 frames a 60 fps)
+Escenas:
+    0.0s →   6.2s    0%  hook       7 fondos               ¿Sabías que en 1919 una enorme cisterna de melaz…
+    6.2s →  21.8s   10%  historia   6 fondos               La cisterna contenía 2,3 millones de galones y, …
+   21.8s →  38.5s   36%  historia   7 fondos               El líquido, 40% más denso que el agua, se compor…
+   38.5s →  45.8s   63%  revelacion 6 fondos               Pero la sorpresa fue que el vapor de melaza creó…
+   45.8s →  61.2s   75%  veredicto  6 fondos               Los héroes del día, sin saberlo, salvaron vidas …
+
+Avisos:
+  ⚠ El hook termina en 5.5 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 63% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 15.4 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-que-paso-en-1919-f38b.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-que-paso-en-1919-f38b.mp4
+  compresión 1188 kbps → 9.27 MB
+  ✔ out/serie/lqns-que-paso-en-1919-f38b-subida.mp4 (9.27 MB)
+
+Lote terminado.
