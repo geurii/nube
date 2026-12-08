@@ -1,8 +1,6 @@
 {
-  "alertas": {
-    "corrida-Oficina": "2026-12-07T08:03:58.508Z"
-  },
-  "fecha": "2026-12-08T01:57:55.479Z",
+  "alertas": {},
+  "fecha": "2026-12-08T18:20:25.247Z",
   "ok": [
     "YouTube conectado",
     "analítica autorizada",
@@ -10,10 +8,9 @@
     "Gemini responde",
     "Windsor responde",
     "Buffer responde",
+    "sin corridas fallidas en 24 h",
     "hay publicaciones recientes"
   ],
-  "problemas": [
-    "Falló \"Oficina\" en GitHub"
-  ],
-  "resumenDia": "2026-12-07"
+  "problemas": [],
+  "resumenDia": "2026-12-08"
 }
