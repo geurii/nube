@@ -72,7 +72,21 @@ Respuesta tomada de la caché (cero gasto de cuota).
   sin fuentes utilizables (ni Wikipedia ni web): Mary Celeste
   sin fuentes utilizables (ni Wikipedia ni web): Voynich manuscript
   sin fuentes utilizables (ni Wikipedia ni web): Antikythera mechanism
-  sin fuentes utilizables (ni Wikipedia ni web): Shroud of Turin
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Shroud of Turin
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Secondo Pia, Walter McCrone
   sin fuentes utilizables (ni Wikipedia ni web): The $100,000,000 Bet (American football)
   sin fuentes utilizables (ni Wikipedia ni web): The $1,000,000 Bet (NBA)
   sin fuentes utilizables (ni Wikipedia ni web): The $10,000 Bet (World Series of Poker)
@@ -81,8 +95,14 @@ Respuesta tomada de la caché (cero gasto de cuota).
   sin fuentes utilizables (ni Wikipedia ni web): The $2 Million Bet (English Premier League)
   sin fuentes utilizables (ni Wikipedia ni web): The $500,000 Bet (Australian cricket)
   sin fuentes utilizables (ni Wikipedia ni web): The $300,000 Bet (Canadian curling)
-  sin fuentes utilizables (ni Wikipedia ni web): Han van Meegeren
-  sin fuentes utilizables (ni Wikipedia ni web): Frank Abagnale
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Han van Meegeren
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Han van Meegeren, Bartus Korteling, Hermann Göring
 No se pudo sembrar ningún tema esta vez.
 temas=[]
 motivo=sin tema
