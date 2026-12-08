@@ -1,23 +1,2 @@
-Urban Files: mas virales: Juan Luis Guerra (13), Romeo Santos (11), Yailin La Más Viral (5), Natti Natasha (3), Lápiz Conciente (2)
-Urban Files: probando con Juan Luis Guerra
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
-OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-  guion rechazado: la cifra "80" no aparece en la fuente: quitala
-  guion rechazado: la primera frase tiene 22 palabras (maximo 14: acortala)
-  guion rechazado: la primera frase debe empezar con "¿Sabías que"
-  no salio un guion verificado
-Urban Files: probando con Romeo Santos
-  guion rechazado: la primera frase debe empezar con "¿Sabías que"
-  guion rechazado: la primera frase debe empezar con "¿Sabías que"
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: total de palabras 68 (deben ser entre 120 y 145)
-  no salio un guion verificado
-Urban Files: probando con Yailin La Más Viral
-  sin fuentes suficientes
-Urban Files: no se logro preparar ningun video en este turno; se reintenta
+Urban Files: publicar=false: no se producen videos (cambialo a true en config/urbanfiles.json)
 tema=
