@@ -1,5 +1,3 @@
-Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
-Tema del largo: misterios históricos que se resolvieron décadas después (0 candidatos)
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
 Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
@@ -11,101 +9,133 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Tema del largo: apuestas y negocios absurdos que terminaron funcionando (43 candidatos)
+Secreto 1: probando "Han van Meegeren" (fuentes: wikipedia)
+Secreto 2: probando "Frank Abagnale" (fuentes: wikipedia)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  descartado: no pasó las reglas ni la verificación: tiene 281 palabras (deben ser entre 205 y 245)
+Secreto 2: probando "Lasseter's Reef" (fuentes: wikipedia)
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  descartado: no pasó las reglas ni la verificación: tiene 265 palabras (deben ser entre 205 y 245)
+Secreto 2: probando "Dreadnought hoax" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Guion: 1256 palabras, 29 escenas, revelación en la escena 20
-  secreto 1 "Ferdinand Waldo Demara": 4 fotos libres
-  secreto 2 "D. B. Cooper": 8 fotos libres
-  secreto 3 "Emu War": 3 fotos libres
-  secreto 4 "Dancing plague of 1518": 5 fotos libres
-  secreto 5 "Operation Mincemeat": 7 fotos libres
-Fotos libres pixeladas: 27 en 29 de 29 escenas (0 escenas toman fotos vecinas o fondo animado)
-slug=largo-2026-12-07
-titulo=Los 5 secretos que cambiaron la historia y aún sorprenden
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"02b5436b20b81b3c5f8ad53354773827" }
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 11s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  descartado: no pasó las reglas ni la verificación: tiene 185 palabras (deben ser entre 205 y 245)
+Secreto 2: probando "Antonio Meucci" (fuentes: wikipedia)
+Secreto 3: probando "Tunguska event" (fuentes: wikipedia)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Secreto 4: probando "Great Molasses Flood" (fuentes: wikipedia)
+Secreto 5: probando "Operation Paperclip" (fuentes: wikipedia)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  descartado: no pasó las reglas ni la verificación: las cifras 600 no aparecen en las fuentes: quítalas
+Secreto 5: probando "Mary Celeste" (fuentes: wikipedia)
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"3ff39e4b9570d253b4e35c56ba018a48" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"1c4564394bcb8c43d7d3c82f3ac3b902" }
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 39s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Guion: 1167 palabras, 28 escenas, revelación en la escena 19
+  secreto 1 "Han van Meegeren": 8 fotos libres
+  secreto 2 "Antonio Meucci": 8 fotos libres
+  (foto "Moscow State University Tunguska event 2": descarga 424)
+  (foto "Moscow State University Tunguska event 2": descarga 424)
+  (foto "Moscow State University Tunguska event 2": descarga 424)
+  (foto "Moscow State University Tunguska event 2": descarga 424)
+  secreto 3 "Tunguska event": 6 fotos libres
+  secreto 4 "Great Molasses Flood": 1 fotos libres
+  secreto 5 "Mary Celeste": 8 fotos libres
+Fotos libres pixeladas: 31 en 28 de 28 escenas (0 escenas toman fotos vecinas o fondo animado)
+slug=largo-2026-12-08
+titulo=5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia
 Voz: es-MX-JorgeNeural · velocidad 0% · tono -6 Hz
-  escena 1/29 (edge)... 29.2 s, 74 palabras
-  escena 2/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-15.9 s, 38 palabras
-  escena 3/29 (edge)... 17.5 s, 40 palabras
-  escena 4/29 (edge)... 21.8 s, 61 palabras
-  escena 5/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-13.0 s, 37 palabras
-  escena 6/29 (edge)... 19.3 s, 50 palabras
-  escena 7/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-19.2 s, 41 palabras
-  escena 8/29 (edge)... 16.3 s, 44 palabras
-  escena 9/29 (edge)... 17.6 s, 49 palabras
-  escena 10/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-14.2 s, 34 palabras
-  escena 11/29 (edge)... 16.0 s, 42 palabras
-  escena 12/29 (edge)... 6.0 s, 15 palabras
-  escena 13/29 (edge)... 17.4 s, 40 palabras
-  escena 14/29 (edge)... 16.9 s, 44 palabras
-  escena 15/29 (edge)... 10.7 s, 32 palabras
-  escena 16/29 (edge)... 17.7 s, 48 palabras
-  escena 17/29 (edge)... 19.8 s, 48 palabras
-  escena 18/29 (edge)... 17.1 s, 39 palabras
-  escena 19/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-10.8 s, 31 palabras
-  escena 20/29 (edge)... 19.8 s, 47 palabras
-  escena 21/29 (edge)... 20.4 s, 54 palabras
-  escena 22/29 (edge)... 22.7 s, 59 palabras
-  escena 23/29 (edge)... 24.8 s, 60 palabras
-  escena 24/29 (edge)... 12.7 s, 34 palabras
-  escena 25/29 (edge)... 14.7 s, 39 palabras
-  escena 26/29 (edge)... 16.6 s, 41 palabras
-  escena 27/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-14.9 s, 41 palabras
-  escena 28/29 (edge)... 12.6 s, 33 palabras
-  escena 29/29 (edge)... 12.9 s, 33 palabras
+  escena 1/28 (edge)... 19.7 s, 45 palabras
+  escena 2/28 (edge)... 21.7 s, 57 palabras
+  escena 3/28 (edge)... 11.3 s, 30 palabras
+  escena 4/28 (edge)... 22.8 s, 49 palabras
+  escena 5/28 (edge)... 10.7 s, 30 palabras
+  escena 6/28 (edge)... 20.3 s, 54 palabras
+  escena 7/28 (edge)... 15.1 s, 33 palabras
+  escena 8/28 (edge)... 15.8 s, 37 palabras
+  escena 9/28 (edge)... 22.3 s, 48 palabras
+  escena 10/28 (edge)... 17.5 s, 35 palabras
+  escena 11/28 (edge)... 17.8 s, 52 palabras
+  escena 12/28 (edge)... 20.6 s, 52 palabras
+  escena 13/28 (edge)... 15.5 s, 40 palabras
+  escena 14/28 (edge)... 20.6 s, 52 palabras
+  escena 15/28 (edge)... 12.9 s, 32 palabras
+  escena 16/28 (edge)... 15.3 s, 44 palabras
+  escena 17/28 (edge)... 14.6 s, 38 palabras
+  escena 18/28 (edge)... 18.0 s, 50 palabras
+  escena 19/28 (edge)... 15.1 s, 40 palabras
+  escena 20/28 (edge)... 15.9 s, 38 palabras
+  escena 21/28 (edge)... 16.0 s, 41 palabras
+  escena 22/28 (edge)... 15.0 s, 32 palabras
+  escena 23/28 (edge)... 16.7 s, 38 palabras
+  escena 24/28 (edge)... 19.4 s, 48 palabras
+  escena 25/28 (edge)... 15.8 s, 34 palabras
+  escena 26/28 (edge)... 23.6 s, 60 palabras
+  escena 27/28 (edge)... 12.4 s, 34 palabras
+  escena 28/28 (edge)... 7.8 s, 19 palabras
 
-Audio: public/audio/lqns-largo-2026-12-07.wav (499.1 s)
-Tiempos: guion/palabras.json (1248 palabras alineadas)
-  voz: 499.1 s fuera de rango -> regrabo a velocidad -8%
-Voz: es-MX-JorgeNeural · velocidad -8% · tono -6 Hz
-  escena 1/29 (edge)... 31.8 s, 74 palabras
-  escena 2/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-17.3 s, 38 palabras
-  escena 3/29 (edge)... 19.0 s, 40 palabras
-  escena 4/29 (edge)... 23.7 s, 61 palabras
-  escena 5/29 (edge)... 14.1 s, 37 palabras
-  escena 6/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-20.9 s, 50 palabras
-  escena 7/29 (edge)... 20.9 s, 41 palabras
-  escena 8/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-  reintentando (2/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-17.8 s, 44 palabras
-  escena 9/29 (edge)... 19.1 s, 49 palabras
-  escena 10/29 (edge)... 15.4 s, 34 palabras
-  escena 11/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-17.4 s, 42 palabras
-  escena 12/29 (edge)... 6.5 s, 15 palabras
-  escena 13/29 (edge)... 18.8 s, 40 palabras
-  escena 14/29 (edge)... 18.4 s, 44 palabras
-  escena 15/29 (edge)... 11.6 s, 32 palabras
-  escena 16/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-19.3 s, 48 palabras
-  escena 17/29 (edge)... 21.5 s, 48 palabras
-  escena 18/29 (edge)... 18.6 s, 39 palabras
-  escena 19/29 (edge)... 11.8 s, 31 palabras
-  escena 20/29 (edge)... 21.6 s, 47 palabras
-  escena 21/29 (edge)... 22.1 s, 54 palabras
-  escena 22/29 (edge)... 24.6 s, 59 palabras
-  escena 23/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-26.9 s, 60 palabras
-  escena 24/29 (edge)... 13.8 s, 34 palabras
-  escena 25/29 (edge)... 16.0 s, 39 palabras
-  escena 26/29 (edge)...   reintentando (1/3): Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated.
-18.0 s, 41 palabras
-  escena 27/29 (edge)... 16.2 s, 41 palabras
-  escena 28/29 (edge)... 13.7 s, 33 palabras
-  escena 29/29 (edge)... 14.0 s, 33 palabras
+Audio: public/audio/lqns-largo-2026-12-08.wav (480.6 s)
+Tiempos: guion/palabras.json (1162 palabras alineadas)
+  voz: 480.6 s fuera de rango -> regrabo a velocidad -11%
+Voz: es-MX-JorgeNeural · velocidad -11% · tono -6 Hz
+  escena 1/28 (edge)... 22.1 s, 45 palabras
+  escena 2/28 (edge)... 24.4 s, 57 palabras
+  escena 3/28 (edge)... 12.8 s, 30 palabras
+  escena 4/28 (edge)... 25.6 s, 49 palabras
+  escena 5/28 (edge)... 11.9 s, 30 palabras
+  escena 6/28 (edge)... 22.8 s, 54 palabras
+  escena 7/28 (edge)... 17.0 s, 33 palabras
+  escena 8/28 (edge)... 17.7 s, 37 palabras
+  escena 9/28 (edge)... 25.1 s, 48 palabras
+  escena 10/28 (edge)... 19.7 s, 35 palabras
+  escena 11/28 (edge)... 20.0 s, 52 palabras
+  escena 12/28 (edge)... 23.2 s, 52 palabras
+  escena 13/28 (edge)... 17.4 s, 40 palabras
+  escena 14/28 (edge)... 23.1 s, 52 palabras
+  escena 15/28 (edge)... 14.4 s, 32 palabras
+  escena 16/28 (edge)... 17.2 s, 44 palabras
+  escena 17/28 (edge)... 16.4 s, 38 palabras
+  escena 18/28 (edge)... 20.2 s, 50 palabras
+  escena 19/28 (edge)... 17.0 s, 40 palabras
+  escena 20/28 (edge)... 17.8 s, 38 palabras
+  escena 21/28 (edge)... 18.0 s, 41 palabras
+  escena 22/28 (edge)... 16.9 s, 32 palabras
+  escena 23/28 (edge)... 18.8 s, 38 palabras
+  escena 24/28 (edge)... 21.8 s, 48 palabras
+  escena 25/28 (edge)... 17.8 s, 34 palabras
+  escena 26/28 (edge)... 26.5 s, 60 palabras
+  escena 27/28 (edge)... 13.9 s, 34 palabras
+  escena 28/28 (edge)... 8.7 s, 19 palabras
 
-Audio: public/audio/lqns-largo-2026-12-07.wav (541.6 s)
-Tiempos: guion/palabras.json (1248 palabras alineadas)
-  voz: 541.6 s (dentro de 500-585)
+Audio: public/audio/lqns-largo-2026-12-08.wav (538.6 s)
+Tiempos: guion/palabras.json (1162 palabras alineadas)
+  voz: 538.6 s (dentro de 500-585)
 
-Lo Que No Sabías · "Los 5 secretos que cambiaron la historia y aún sorprenden" · largo · youtube
+Lo Que No Sabías · "5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia" · largo · youtube
 Empaquetando...
 Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
 Customize this behavior by adding a onBrowserDownload function to selectComposition().
@@ -122,43 +152,41 @@ Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
 Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
 Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
 
-Duración: 542.2 s  (16267 frames a 30 fps)
+Duración: 539.2 s  (16176 frames a 30 fps)
 Escenas:
-    0.0s →  31.5s    0%  hook       2 fondos               ¿Sabías que en 1971 un hombre se lanzó con parac…
-   31.5s →  49.2s    6%  historia   2 fondos               Secreto número uno. Un impostor logró infiltrars…
-   49.2s →  68.5s    9%  historia   2 fondos               Tras ser expulsado, pasó por varios hogares de c…
-   68.5s →  92.6s   13%  historia   2 fondos               Más tarde se alistó en la Marina, se entrenó com…
-   92.6s → 107.0s   17%  historia   2 fondos               Su mayor hazaña ocurrió cuando, bajo el nombre d…
-  107.0s → 128.3s   20%  historia   2 fondos               Tras tres días encerrado, la verdad salió a la l…
-  128.3s → 149.5s   24%  historia   2 fondos               Secreto número dos. ¿Alguna vez has escuchado la…
-  149.5s → 167.6s   28%  historia   2 fondos               La tripulación y los pasajeros permanecieron en …
-  167.6s → 187.1s   31%  historia   2 fondos               El avión se detuvo en Seattle, donde Cooper libe…
-  187.1s → 202.9s   35%  historia   2 fondos               Se encontró una pequeña cantidad de dinero en el…
-  202.9s → 220.6s   37%  historia   2 fondos               Este episodio impulsó la instalación de detector…
-  220.6s → 227.4s   41%  historia   2 fondos               La pregunta que sigue sin respuesta es: ¿qué ocu…
-  227.4s → 246.6s   42%  historia   2 fondos               Secreto número tres. Una operación militar que s…
-  246.6s → 265.3s   45%  historia   2 fondos               Los soldados, bajo el mando de un oficial de la …
-  265.3s → 277.3s   49%  historia   2 fondos               En un intento, los soldados esperaron cerca de u…
-  277.3s → 296.9s   51%  historia   2 fondos               Se montó una ametralladora sobre un camión, pero…
-  296.9s → 318.7s   55%  historia   2 fondos               Finalmente, la prensa ridiculizó la campaña y el…
-  318.7s → 337.7s   59%  historia   2 fondos               Secreto número cuatro. ¿Qué hizo que una ciudad …
-  337.7s → 349.8s   62%  historia   2 fondos               Su ritmo era tan contagioso que dentro de días s…
-  349.8s → 371.9s   65%  historia   2 fondos               Los movimientos eran spasmodicos, las manos y pi…
-  371.9s → 394.7s   69%  revelacion 2 fondos               Los vecinos y la ciudad intentaron frenar el fen…
-  394.7s → 419.7s   73%  historia   2 fondos               Finalmente, en septiembre, la mayoría de los que…
-  419.7s → 447.0s   77%  historia   2 fondos               Secreto número cinco. Un plan audaz que cambió e…
-  447.0s → 461.1s   82%  historia   2 fondos               Así, un hombre sin hogar que había fallecido por…
-  461.1s → 477.5s   85%  historia   2 fondos               El cadáver fue depositado en la costa sur de un …
-  477.5s → 495.9s   88%  historia   2 fondos               Como consecuencia, los refuerzos alemanes se des…
-  495.9s → 512.4s   91%  historia   2 fondos               El detalle más sorprendente es que el mismo docu…
-  512.4s → 526.7s   95%  historia   2 fondos               Los cinco relatos comparten la convicción de que…
-  526.7s → 542.2s   97%  veredicto  2 fondos               Este patrón demuestra que, incluso en los moment…
+    0.0s →  21.8s    0%  hook       2 fondos               ¿Sabías que en 1908 una explosión en Siberia lib…
+   21.8s →  46.6s    4%  historia   2 fondos               Secreto número uno. Un pintor holandés logró eng…
+   46.6s →  59.7s    9%  historia   2 fondos               A pesar de estudiar arquitectura, abandonó los p…
+   59.7s →  85.6s   11%  historia   2 fondos               Sus primeras exposiciones le trajeron reconocimi…
+   85.6s →  97.9s   16%  historia   2 fondos               Su mayor audacia llegó durante la ocupación nazi…
+   97.9s → 121.0s   18%  historia   2 fondos               Tras la guerra, fue arrestado por vender patrimo…
+  121.0s → 138.4s   22%  historia   2 fondos               Secreto número dos. Un ingenioso experimento cam…
+  138.4s → 156.5s   26%  historia   2 fondos               Allí, motivado por la enfermedad de su esposa, c…
+  156.5s → 181.9s   29%  historia   2 fondos               Cada vibración del diafragma alteraba la corrien…
+  181.9s → 201.9s   34%  historia   2 fondos               Presentó una solicitud preliminar en 1871, pero …
+  201.9s → 222.3s   37%  historia   2 fondos               Lo más sorprendente es que, pese a la innovación…
+  222.3s → 245.8s   41%  historia   2 fondos               Secreto número tres. Un rugido silencioso cambió…
+  245.8s → 263.6s   46%  historia   2 fondos               A las siete y catorce de la mañana, una explosió…
+  263.6s → 287.1s   49%  historia   2 fondos               El impacto arrasó más de dos mil ciento cincuent…
+  287.1s → 301.9s   53%  historia   2 fondos               La zona, ubicada en los antiguos trapios siberia…
+  301.9s → 319.4s   56%  historia   2 fondos               Lo más sorprendente es que, pese a la magnitud d…
+  319.4s → 336.2s   59%  historia   1 fondos               Secreto número cuatro. Un desastre dulce que cam…
+  336.2s → 356.8s   62%  historia   1 fondos               La ola, de hasta ocho metros de altura, avanzó a…
+  356.8s → 374.3s   66%  historia   1 fondos               Los testigos escucharon un estruendo parecido al…
+  374.3s → 392.7s   69%  revelacion 1 fondos               Al final, veinte y un residentes y varios caball…
+  392.7s → 411.1s   73%  historia   1 fondos               Lo más sorprendente es que, décadas después, los…
+  411.1s → 428.3s   76%  historia   2 fondos               Secreto número cinco. Un misterio que flotó en e…
+  428.3s → 447.4s   79%  historia   2 fondos               La nave, originalmente construida en Nova Scotia…
+  447.4s → 469.6s   83%  historia   2 fondos               Cuando la encontró otro barco, la embarcación es…
+  469.6s → 487.7s   87%  historia   2 fondos               Las investigaciones en Gibraltar consideraron mu…
+  487.7s → 514.6s   90%  historia   2 fondos               Lo más sorprendente es que, tras la recuperación…
+  514.6s → 529.0s   95%  historia   2 fondos               Los cinco relatos comparten la sorprendente capa…
+  529.0s → 539.2s   98%  veredicto  2 fondos               ¿Cuál de los cinco secretos te sorprendió más? C…
 
 Avisos:
-  ⚠ El hook termina en 30.8 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
-  ⚠ El veredicto dura 15.5 s (ideal 10-15 s finales).
+  ⚠ El hook termina en 21.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
 
-Renderizando → out/serie/lqns-largo-2026-12-07.mp4  (RAM 15 GB, hilos: auto)
+Renderizando → out/serie/lqns-largo-2026-12-08.mp4  (RAM 16 GB, hilos: auto)
   0%
   10%
   20%
@@ -172,6 +200,6 @@ Renderizando → out/serie/lqns-largo-2026-12-07.mp4  (RAM 15 GB, hilos: auto)
   100%
 Ampliando a 1080x1920 en pixel real...
 
-✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-largo-2026-12-07.mp4
-REVISIÓN DEL LARGO OK (542.3 s, 211 MB)
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-largo-2026-12-08.mp4
+REVISIÓN DEL LARGO OK (539.2 s, 163.3 MB)
 ok=1
