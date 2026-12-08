@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-08T11:42:50.134Z",
+  "fecha": "2026-12-08T18:58:38.168Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 625,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 637,
+  "ganadasDesdeElUltimoCiclo": 12,
   "videos": [
     {
       "id": "Bc6Q5DWsiVQ",
       "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
       "publicado": "2026-12-08T10:32:39+00:00",
-      "vistas": 1
+      "vistas": 8
     },
     {
       "id": "8b7PZGh1NZk",
       "titulo": "5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia",
       "publicado": "2026-12-08T08:42:29+00:00",
-      "vistas": 2
+      "vistas": 6
     },
     {
       "id": "XqsoJd6cKAc",
@@ -26,7 +26,7 @@
       "id": "m5qpwzRz8N8",
       "titulo": "¿Quién fue D. B. Cooper?",
       "publicado": "2026-12-07T23:43:10+00:00",
-      "vistas": 143
+      "vistas": 144
     },
     {
       "id": "lDyvJ_O0RmE",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T05:44:28.930Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T05:58:28.654Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-08T11:42:50.134Z",
       "total": 625
+    },
+    {
+      "fecha": "2026-12-08T18:58:38.168Z",
+      "total": 637
     }
   ]
 }
