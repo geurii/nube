@@ -41,6 +41,7 @@ fetch(BASE + 'oficina-salida/urbanfiles/entregas.json?x=' + Date.now()).then((r)
     bajar.onclick = () => descargar(bajar, url, v.slug + '.mp4');
     const copiar = el('button', {textContent: 'Copiar descripción', className: 'dos'});
     copiar.onclick = async () => { try { await navigator.clipboard.writeText(texto.value); } catch { texto.select(); document.execCommand('copy'); } copiar.textContent = 'Copiada ✓'; };
+    if (v.polemica) caja.append(el('p', {textContent: '⚠ Es una polémica: abre las fuentes y compruébala antes de subirla.', style: 'color:#ffd25a;font-weight:700'}));
     caja.append(el('h3', {textContent: v.titulo}), el('small', {textContent: v.artista + ' · ' + new Date(v.fecha).toLocaleString('es-DO')}), video, bajar, texto, copiar);
     for (const f of (v.fuentes || []).slice(0, 3)) if (/^https?:\/\//.test(f)) { const p = el('p'); p.append(el('a', {href: f, textContent: 'Fuente: ' + new URL(f).hostname, target: '_blank', rel: 'noopener'})); caja.append(p); }
     lista.append(caja);
