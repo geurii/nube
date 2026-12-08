@@ -1,0 +1,40 @@
+name: Urban Files - publicar
+# Sube a la pagina de Facebook de Urban Files los videos viejos (uno cada 4 h). Lo despierta el latido (pulso.yml).
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  push:
+    branches: [mexico-prueba]
+    paths: ['agentes/urban.disparo']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: urban
+  cancel-in-progress: false
+jobs:
+  resubir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Subir un video viejo a Facebook
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node agentes/urban-resubir.mjs 2>&1 | tee /tmp/urban.log; exit ${PIPESTATUS[0]}
+      - name: Guardar el registro
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p estado; cp /tmp/urban.log estado/ultimo-urban.log 2>/dev/null || true
+          for p in oficina-salida/urbanfiles estado/ultimo-urban.log; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Urban Files: registro"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -X theirs origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
+          exit 1
