@@ -147,7 +147,7 @@ const planear = async () => {
   const turnoId = t ?? `forzado-${new Date().toISOString().slice(0, 13)}`;
   const s = e.slots[turnoId] ?? {intentos: 0};
   if (s.hecho && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya se hizo`);
-  if (s.intentos >= 3) return nada(`el turno ${turnoId} ya fallo 3 veces; se espera al siguiente`);
+  if (s.intentos >= 3 && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya fallo 3 veces; se espera al siguiente`);
   e.slots[turnoId] = {...s, intentos: s.intentos + 1}; guardar(e);
   const {crearArtista} = await import('./artista-pixel.mjs');
   const veces = (a) => e.videos.filter((v) => v.artista === a).length;

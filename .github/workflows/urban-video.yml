@@ -40,6 +40,8 @@ jobs:
           sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
       - name: Elegir artista y escribir el guion
         id: p
+        env:
+          FORZAR: ${{ github.event_name == 'push' && '1' || '0' }}
         run: |
           set -o pipefail
           mkdir -p estado
