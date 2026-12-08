@@ -1,0 +1,75 @@
+{
+ "slug": "uf-cardi-b",
+ "descripcion": "Cardi B en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#2b1f1a",
+   "#4c362e",
+   "#735347",
+   "#9b6f5f",
+   "#b78e7e",
+   "#c9a796"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#1a261b",
+   "#354e37",
+   "#557d58",
+   "#76ad7a",
+   "#97dd9c"
+  ],
+  "peloColor": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "cara": {
+   "ancho": 1.004549019607843,
+   "alto": 1.00548,
+   "mandibula": 0.5078588235294118,
+   "ojo": 0.9844607843137253,
+   "sep": 0.9989411764705882,
+   "nariz": 1.0449411764705883,
+   "ceja": 0.7707352941176471
+  },
+  "ojoColor": [
+   74,
+   45,
+   29
+  ],
+  "cejaColor": [
+   11,
+   11,
+   11
+  ],
+  "mujer": true,
+  "peloMujer": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}

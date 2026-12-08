@@ -1,8 +1,25 @@
 {
-  "videos": [],
+  "videos": [
+    {
+      "slug": "uf-bad-bunny-a6872",
+      "titulo": "Los inicios de Bad Bunny",
+      "texto": "¿Sabías que Bad Bunny encendió The Tonight Show con homenaje a Puerto Rico? Según TVN Panamá, artista presentó un medley que celebró la cultura isleña, resaltando su raíz y estilo Comenzó a subir canciones a SoundCloud en 2013 mientras estudiaba comunicación audiovisual; su tema “Diles” llamó la atención del productor DJ Luian, quien lo firmó en Hear This Music En 2016 lanzó “Soy peor”, ganando popularidad; el siguiente año colaboró con Cardi B y Drake en “I Like It” y “Mía”, alcanzando los primeros puestos del Billboard Hot 100 Su álbum debut X 100pre (2018) ganó Grammy Latino y quedó en el puesto 447 de los 500 mejores álbumes según Rolling Stone, consolidando su estatus internacional Según Bloomberg Línea, Bad Bunny fue nombrado Ícono del Año 2026, con una gira que generó US$467,5 millones Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Bad Bunny",
+      "turno": "2026-12-08-15",
+      "estado": "listo",
+      "fecha": "2026-12-08T23:42:58.134Z"
+    }
+  ],
   "slots": {
     "2026-12-08-15": {
-      "intentos": 3
+      "intentos": 4,
+      "hecho": true
     }
-  }
+  },
+  "noticiasUsadas": [
+    "Bad Bunny vuelve a encender 'The Tonight Show' con su homenaje musical a Puerto Rico - TVN Panamá",
+    "Bad Bunny Acaba de Recibir Uno de los Mayores Honores de la Música - 92.5 maxima",
+    "Nombran a Bad Bunny como ícono del año 2026 - El Porvenir",
+    "Bad Bunny cierra 2026 con un reconocimiento de la revista Time - El Comercio Ecuador"
+  ]
 }
