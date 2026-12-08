@@ -1,0 +1,1124 @@
+{
+ "slug": "autobiografia-falsa-quien-la-escribio-fd03",
+ "nombre": "ufautobiografiaf",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 500,
+       "w": 140,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "1972",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 520,
+       "w": 130,
+       "h": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "astuto",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "sorprendido",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ESTAFADOR",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "mira": "arriba",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "$765,000",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 80,
+       "y": 420,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "cauteloso",
+       "accion": ""
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 460,
+       "y": 420,
+       "s": 120,
+       "mira": "izquierda",
+       "gesto": "confundido",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "RECLUSO",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "mira": "delante",
+       "gesto": "vigilante",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      {
+       "texto": "FALSO",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "NUNCA EXISTIÓ",
+       "x": 260,
+       "y": 650,
+       "tamaño": 60
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NOVELISTA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 180,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 360,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "sospechoso",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FALSIFICADOR"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "interesado",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "cauteloso",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "IBIZA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 250,
+       "y": 420,
+       "s": 140,
+       "mira": "frente",
+       "gesto": "tenso",
+       "accion": "asustado"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 340,
+       "y": 420,
+       "s": 140,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUERTAS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 180,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "alerta",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 360,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "cauteloso",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ENGAÑO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 300,
+       "y": 420,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MAESTRO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "llorando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FALSA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FALSIFICAR CARTAS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 150,
+       "y": 440,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 390,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AMIGO ESCRITOR"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ENGAÑAR EXPERTOS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SELLAR CONTRATO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 440,
+       "s": 130,
+       "accion": "amarrado"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 390,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ANTICIPO CIENTE"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 440,
+       "s": 130
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 390,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FIRMA EDITORIAL"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 440,
+       "s": 130
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 340,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CIENTOS MIL"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CONFERENCIA",
+       "x": 200,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 480,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "DESMINTIÓ",
+       "x": 180,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "NUNCA",
+       "x": 200,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 480,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FIRMADO",
+       "x": 200,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando",
+       "mira": 0
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 60,
+       "y": 400,
+       "s": 110,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "REVELANDO",
+       "x": 180,
+       "y": 50
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ESTAFADOR",
+       "x": 200,
+       "y": 50
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 350,
+       "y": 250,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 180,
+       "y": 400,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ENGAÑO",
+       "x": 260,
+       "y": 650,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 340,
+       "y": 260,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 420,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "pensativo",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MARCA",
+       "x": 260,
+       "y": 660,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "encuesta",
+       "y": 540,
+       "si": 0.5,
+       "no": 0.5
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 150,
+       "y": 420,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "asustado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FRAUDE",
+       "x": 260,
+       "y": 640,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "encuesta",
+       "y": 540,
+       "si": 0.5,
+       "no": 0.5
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 210,
+       "y": 380,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "tenso",
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "sirena"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "GENIO?",
+       "x": 260,
+       "y": 660,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "callejon",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 360,
+       "y": 300,
+       "w": 80,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "sonriente",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "x": 260,
+       "y": 660,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 340,
+       "y": 310,
+       "w": 80,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 230,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "determinada",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "x": 260,
+       "y": 660,
+       "size": 100
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 32,
+  "sinRepresentacion": 0,
+  "noCumplian": 27,
+  "repetidas": 1,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 28,
+  "fallos": [],
+  "oficios": 2,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
