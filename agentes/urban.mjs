@@ -37,7 +37,7 @@ export const noticias = async (nombre, usadas = []) => {
     const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`"${nombre}" música when:7d`)}&hl=es-419&gl=US&ceid=US:es-419`, {headers: {'User-Agent': 'Mozilla/5.0 UrbanFilesBot'}, signal: AbortSignal.timeout(20000)});
     const items = (await r.text()).split('<item>').slice(1).map((x) => ({titulo: desescapar((x.match(/<title>([\s\S]*?)<\/title>/) ?? [])[1] ?? ''), medio: desescapar((x.match(/<source[^>]*>([\s\S]*?)<\/source>/) ?? [])[1] ?? ''), fecha: (x.match(/<pubDate>([\s\S]*?)<\/pubDate>/) ?? [])[1] ?? ''}));
     const sobre = items.filter((x) => norm(x.titulo).includes(norm(nombre)));
-    return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo) && !usadas.some((u) => parecido(u, x.titulo) > 0.6)).slice(0, 12)};
+    return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo) && !usadas.some((u) => parecido(u, x.titulo) > 0.6)).sort((p, q) => (Date.parse(q.fecha) || 0) - (Date.parse(p.fecha) || 0)).slice(0, 12)};
   } catch { return {viral: 0, limpias: []}; }
 };
 const sinDelicados = (texto) => String(texto).split(/(?<=[.!?])\s+|\n+/).filter((o) => o.trim() && !esSensible(o)).join(' ');
@@ -77,7 +77,7 @@ const escribir = async (art, angulo) => {
   for (let i = 0; i < 3; i++) {
     const r = await pedir([
       {role: 'system', content: 'Eres guionista de videos verticales de 58 segundos del canal Urban Files (musica urbana). Escribes en español dominicano neutro. Respondes solo JSON valido.'},
-      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Si las NOTICIAS RECIENTES traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, vida amorosa o familiar, rumores, peleas. Solo musica y carrera.\n- Exactamente 5 escenas. Entre 130 y 142 palabras en total. Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
+      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, vida amorosa o familiar, rumores, peleas. Solo musica y carrera.\n- Exactamente 5 escenas. Entre 130 y 142 palabras en total. Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
     ], {maxTokens: 1800, temperatura: 0.5 + i * 0.1, json: true}).catch(() => null);
     if (!r) return null;
     const g = arreglar(json(r));
@@ -157,7 +157,8 @@ const planear = async () => {
   const turnos = {'-9': ['rd', 'pr', 'latam'], '-15': ['pr', 'rd', 'latam'], '-21': ['rd', 'latam', 'pr']};
   const orden = Object.entries(turnos).find(([k]) => turnoId.endsWith(k))?.[1] ?? ['rd', 'pr', 'latam'];
   const puesto = (a) => (orden.includes(a.pais) ? orden.indexOf(a.pais) : 3);
-  const grupo = (a) => (a.n.limpias.length ? 0 : 10) + puesto(a);
+  const horas = (a) => (a.n.limpias.length ? (Date.now() - (Date.parse(a.n.limpias[0].fecha) || 0)) / 3600_000 : Infinity);
+  const grupo = (a) => (horas(a) <= 48 ? 0 : horas(a) < Infinity ? 10 : 20) + puesto(a);
   const artistas = conNoticias.sort((a, b) => grupo(a) - grupo(b) || b.n.viral - a.n.viral || ultimo(a.nombre) - ultimo(b.nombre));
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
   for (const a of artistas.slice(0, 4)) {
