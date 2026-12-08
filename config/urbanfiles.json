@@ -1,62 +1,62 @@
 {
  "activo": true,
  "publicar": false,
- "nota": "3 videos al dia: 9:00 y 15:00 RD (prioridad artistas dominicanos), 21:00 (otros paises y USA). Solo musica y trayectoria, sin repetir temas. publicar=true publica en Instagram urbanfiles._ y Facebook Urban Files. Para apagar: activo=false.",
+ "nota": "3 videos al dia (9:00, 15:00, 21:00 RD). Prioridad: Republica Dominicana, Puerto Rico y Latinoamerica; USA y otros solo si hay noticia y los primeros no. Solo musica y trayectoria, sin repetir temas. publicar=true publica en Instagram urbanfiles._ y Facebook Urban Files. Para apagar: activo=false.",
  "artistas": [
   {
    "nombre": "Ozuna",
    "wikipedia": "Ozuna",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Karol G",
    "wikipedia": "Karol G",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Daddy Yankee",
    "wikipedia": "Daddy Yankee",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Bad Bunny",
    "wikipedia": "Bad Bunny",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "J Balvin",
    "wikipedia": "J Balvin",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Anuel AA",
    "wikipedia": "Anuel AA",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Arcángel",
    "wikipedia": "Arcángel (cantante)",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Farruko",
    "wikipedia": "Farruko",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Nicky Jam",
    "wikipedia": "Nicky Jam",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Rauw Alejandro",
    "wikipedia": "Rauw Alejandro",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Myke Towers",
    "wikipedia": "Myke Towers",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Natti Natasha",
@@ -66,17 +66,17 @@
   {
    "nombre": "Wisin",
    "wikipedia": "Wisin",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Don Omar",
    "wikipedia": "Don Omar",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Feid",
    "wikipedia": "Feid",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Romeo Santos",
@@ -96,12 +96,12 @@
   {
    "nombre": "Maluma",
    "wikipedia": "Maluma",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Eladio Carrión",
    "wikipedia": "Eladio Carrión",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Quevedo",
@@ -111,22 +111,22 @@
   {
    "nombre": "Young Miko",
    "wikipedia": "Young Miko",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Peso Pluma",
    "wikipedia": "Peso Pluma",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Shakira",
    "wikipedia": "Shakira",
-   "pais": "otro"
+   "pais": "latam"
   },
   {
    "nombre": "Jhayco",
    "wikipedia": "Jhayco",
-   "pais": "otro"
+   "pais": "pr"
   },
   {
    "nombre": "Tokischa",

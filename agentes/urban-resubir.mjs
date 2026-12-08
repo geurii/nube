@@ -1,11 +1,11 @@
-// URBAN FILES: sube a la pagina de Facebook los Reels que ya estan en Instagram (urbanfiles._), uno cada 4 horas,
+// URBAN FILES: sube a la pagina de Facebook los Reels que ya estan en Instagram (urbanfiles._), uno cada 2 horas,
 // con el MISMO texto que tienen en Instagram. Nunca repite; un video que falla 3 veces se salta.
 // Uso: WINDSOR_API_KEY=... node agentes/urban-resubir.mjs
 import fs from 'node:fs';
 import {subirATemporal, publicarConWindsor} from './facebook.mjs';
 import {avisarTelefono} from './aviso.mjs';
 
-const FB = '1457255264142834', IG = '17841423936753278', HORAS_ENTRE = 4;
+const FB = '1457255264142834', IG = '17841423936753278', HORAS_ENTRE = 2;
 const RUTA = 'oficina-salida/urbanfiles/facebook.json';
 // video en el repositorio -> codigo del Reel ya publicado en Instagram
 const VIEJOS = [

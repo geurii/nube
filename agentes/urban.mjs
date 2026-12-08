@@ -153,11 +153,14 @@ const planear = async () => {
   const libres = (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
   const conNoticias = [];
   for (const a of libres) conNoticias.push({...a, n: await noticias(a.nombre, e.noticiasUsadas ?? [])});
-  const nocturno = turnoId.endsWith('-21');
-  const grupo = (a) => (a.n.limpias.length ? 0 : 2) + ((a.pais === 'rd') === !nocturno ? 0 : 1); // primero los que tienen noticia nueva; dentro de eso, el grupo del turno
+  // PRIORIDAD: Republica Dominicana, Puerto Rico y Latinoamerica (cada turno empieza por uno distinto). USA y otros solo si ellos no traen noticia.
+  const turnos = {'-9': ['rd', 'pr', 'latam'], '-15': ['pr', 'rd', 'latam'], '-21': ['rd', 'latam', 'pr']};
+  const orden = Object.entries(turnos).find(([k]) => turnoId.endsWith(k))?.[1] ?? ['rd', 'pr', 'latam'];
+  const puesto = (a) => (orden.includes(a.pais) ? orden.indexOf(a.pais) : 3);
+  const grupo = (a) => (a.n.limpias.length ? 0 : 10) + puesto(a);
   const artistas = conNoticias.sort((a, b) => grupo(a) - grupo(b) || b.n.viral - a.n.viral || ultimo(a.nombre) - ultimo(b.nombre));
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
-  for (const a of artistas.slice(0, 3)) {
+  for (const a of artistas.slice(0, 4)) {
     console.log('Urban Files: probando con ' + a.nombre);
     let art = await articulo(a.wikipedia).catch(() => null);
     const web = await paginasWeb(a.nombre + ' música', art ? 2 : 4);
