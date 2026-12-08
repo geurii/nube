@@ -7,6 +7,7 @@ import {W, H, R} from './olmecas.mjs';
 import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
 import {ACCIONES, ACCIONES_LISTA, dibujarAccion, PIEZAS15} from './acciones15.mjs';
 import {EVENTOS16} from './eventos16.mjs';
+import {URBANAS17} from './urbanas17.mjs';
 import {PIEZAS_GENERICAS, FONDOS_PARIS, PROPS_PARIS, FONDOS_GENERICOS} from './generico14.mjs';
 import {PIEZAS_PARIS, estacionTren, cafeParis, oficinaMinisterio, reloj, sobreCarta, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca, kepiEpoca} from './paris1925.mjs';
 
@@ -17,6 +18,7 @@ export const PIEZAS = {
   ...PIEZAS_GENERICAS,
   ...PIEZAS15,
   ...EVENTOS16,
+  ...URBANAS17,
   parisNoche: {tipo: 'fondo', ayuda: PIEZAS_PARIS.parisNoche.ayuda, f: (g, t) => parisNoche(g, t)},
   hotelLujo: {tipo: 'fondo', ayuda: PIEZAS_PARIS.hotelLujo.ayuda, f: (g, t) => hotelLujo(g, t)},
   torreEiffel: {tipo: 'prop', ayuda: PIEZAS_PARIS.torreEiffel.ayuda, f: (g, t, p) => torreEiffel(g, t, n_(p.x, 270), n_(p.y, 800), n_(p.s, 640))},
