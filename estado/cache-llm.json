@@ -862,5 +862,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796755829022
+ },
+ "7020e611d177d6be003a": {
+  "texto": "{\n  \"titulo\": \"Operation Paperclip: El secreto que cambió la historia\",\n  \"ganchoTexto\": \"¿CÓMO RECUERDA EE.UU?\\nA LOS NÁVIES?\",\n  \"descripcion\": \"La Operación Paperclip trasladó a cientos de científicos alemanes a EE.UU. tras la Segunda Guerra Mundial. Un pacto que cambió la carrera espacial y la ética. #OperationPaperclip #HistoriaSecreta #Ciencia #GuerraFría #NASA\",\n  \"escenas\": [\n    \"¿Sabías que en 1945 comenzó la Operación Paperclip, reclutando científicos alemanes?\",\n    \"Este programa secreto del Ejército EE.UU. trasladó a más de mil quinientos expertos, incluyendo ingenieros de cohetes y médicos aeroespaciales, para evitar que cayeran en manos soviéticas y fortalecer nuestra ventaja tecnológica durante la Guerra Fría.\",\n    \"Entre los reclutados estuvo el equipo que desarrolló el misil Redstone, base del futuro programa espacial. Sus conocimientos en aerodinámica y medicina de vuelo impulsaron los primeros vuelos tripulados y la carrera lunar y sentaron las bases para los cohetes Saturn V que llevaron al hombre a la Luna.\",\n    \"Lo sorprendente es que varios de esos científicos habían sido miembros del Partido Nazi, incluido el SS, pero fueron protegidos por EE.UU.\",\n    \"¿Heroe o cómplice? La historia deja la duda sobre la moral de este pacto científico. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796773742171
+ },
+ "e120ebc0b73981bfc518": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796773742998
  }
 }
