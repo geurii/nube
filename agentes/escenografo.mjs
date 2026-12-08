@@ -12,7 +12,7 @@ import {compilarTema, catalogoParaLLM, validarToma, PIEZAS, esParis, sanear} fro
 
 export const cargarFichas = (dir = 'personajes', contexto = 'paris') => {
   const f = {};
-  for (const n of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`${dir}/${n}`, 'utf8')); if (j.aprobado && ((contexto === 'paris') === (j.epoca !== 'generico'))) f[j.slug] = j; }
+  for (const n of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json') : []) { const j = JSON.parse(fs.readFileSync(`${dir}/${n}`, 'utf8')); if (j.aprobado && j.epoca !== 'artista' && ((contexto === 'paris') === (j.epoca !== 'generico'))) f[j.slug] = j; }
   // canal de artistas (Urban Files): ademas de los oficios, los artistas dibujados por agentes/artista-pixel.mjs
   if (contexto === 'artistas' && fs.existsSync('personajes-artistas')) for (const n of fs.readdirSync('personajes-artistas').filter((x) => x.endsWith('.json'))) { const j = JSON.parse(fs.readFileSync(`personajes-artistas/${n}`, 'utf8')); if (j.aprobado && j.slug) f[j.slug] = j; }
   return f;
@@ -228,6 +228,7 @@ if (process.argv[1]?.endsWith('escenografo.mjs')) {
   const slug = process.argv[2];
   const origenGuion = fs.existsSync(`mexico/guion-auto/${slug}.json`) ? JSON.parse(fs.readFileSync(`mexico/guion-auto/${slug}.json`, 'utf8')) : JSON.parse(fs.readFileSync('mexico/guiones.json', 'utf8')).temas.find((t) => t.slug === slug);
   if (!origenGuion) throw new Error('guion no encontrado: ' + slug);
+  if (origenGuion.serie === 'urban-files' && origenGuion.ficha) { const {escenasUrban} = await import('./urban.mjs'); fs.mkdirSync('mexico/auto', {recursive: true}); fs.writeFileSync('mexico/auto/' + slug + '.json', JSON.stringify(escenasUrban(origenGuion), null, 1)); console.log('escenas de Urban Files listas: ' + slug); process.exit(0); }
   const r = await escenografo({slug, titulo: origenGuion.titulo, escenas: origenGuion.escenas, usarLLM: !process.argv.includes('--sin-llm')});
   fs.mkdirSync('mexico/auto', {recursive: true});
   fs.writeFileSync(`mexico/auto/${slug}.json`, JSON.stringify(r.spec, null, 1));

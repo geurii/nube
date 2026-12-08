@@ -1,0 +1,85 @@
+name: Urban Files - videos nuevos
+# 3 videos al dia (9:00, 15:00, 21:00 RD). Lo despierta el latido; si no toca, termina en segundos.
+on:
+  schedule:
+    - cron: '9 13,19,1 * * *'
+  push:
+    branches: [mexico-prueba]
+    paths: ['agentes/urban-video.disparo']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: urban-video
+  cancel-in-progress: false
+env:
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+  MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+  OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+  LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+  NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+  NODE_OPTIONS: --max-old-space-size=7168
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+      - name: Elegir artista y escribir el guion
+        id: p
+        run: |
+          set -o pipefail
+          mkdir -p estado
+          node agentes/urban.mjs uplan 2>&1 | tee estado/ultimo-urban-video.log
+      - name: Dibujar, renderizar y revisar
+        id: r
+        if: steps.p.outputs.tema != ''
+        env:
+          TEMA: ${{ steps.p.outputs.tema }}
+        run: |
+          set -o pipefail
+          timeout 15m npm install --no-audit --no-fund
+          timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1
+          { node scripts/auto-indice.mjs && node mexico/dibujado.mjs $TEMA && node scripts/auto-indice.mjs && node scripts/lote.mjs lqns-$TEMA --forzar; } 2>&1 | tee registro.txt
+          node agentes/urban.mjs urevisar $TEMA 2>&1 | tee -a estado/ultimo-urban-video.log
+          d=mexico/dibujados/$TEMA; mkdir -p $d
+          cp out/serie/lqns-$TEMA-subida.mp4 $d/$TEMA.mp4
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $d/$TEMA.mp4)
+          ffmpeg -v error -y -i $d/$TEMA.mp4 -vf "fps=32/$dur,scale=270:480,tile=8x4" -frames:v 1 $d/hoja.jpg || true
+      - name: Publicar en Instagram y Facebook de Urban Files
+        if: steps.p.outputs.tema != '' && steps.r.outcome == 'success'
+        env:
+          TEMA: ${{ steps.p.outputs.tema }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          CANAL: urbanfiles
+          FB_PAGE_ACCOUNT: '1457255264142834'
+          IG_ACCOUNT: '17841423936753278'
+        run: |
+          if [ "$(node -p "require('./config/urbanfiles.json').publicar === true")" != "true" ]; then echo "publicar=false: video listo, NO se publica" | tee -a estado/ultimo-urban-video.log; node agentes/urban.mjs uhecho $TEMA listo; exit 0; fi
+          ID=lqns-$TEMA node agentes/facebook.mjs 2>&1 | tee /tmp/pub.log
+          cat /tmp/pub.log >> estado/ultimo-urban-video.log
+          if grep -q "Instagram: publicado" /tmp/pub.log; then node agentes/urban.mjs uhecho $TEMA publicado; else node agentes/urban.mjs uhecho $TEMA fallido; exit 1; fi
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          # los cambios temporales del dibujado (Video.tsx, Fondo.tsx...) NO se guardan
+          for p in oficina-salida/urbanfiles personajes personajes-artistas estado/artistas estado/ultimo-urban-video.log mexico/guion-auto mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          git reset -q personajes/index.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Urban Files: video ${{ steps.p.outputs.tema }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash -X theirs origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
+          exit 1
