@@ -61,6 +61,9 @@ export const arreglar = (g, artista = '', fuente = null) => {
     const primera = esc[0].split(/(?<=[?!.…])\s/)[0] ?? '';
     if (!/^¿Sab[ií]as que/i.test(primera) || palabrasDe(primera) > 20) esc[0] = `¿Sabías que esto es lo nuevo que se cuenta de ${artista}? ${esc[0]}`.trim();
   }
+  // cada escena termina en punto, y antes del cierre fijo tambien
+  const punto = (x) => (x && !/[.!?…]$/.test(x) ? x + '.' : x);
+  esc = esc.map((x) => { const k = x.indexOf(CTA); return k < 0 ? punto(x) : `${punto(x.slice(0, k).trim())} ${x.slice(k)}`.trim(); });
   if (!norm(esc[4]).includes(norm(CTA))) esc[4] = (esc[4].replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim() + ' ' + CTA).trim();
   return {...g, escenas: esc};
 };
