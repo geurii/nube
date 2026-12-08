@@ -1,20 +1,26 @@
 {
-  "fecha": "2026-12-08T02:30:42.808Z",
+  "fecha": "2026-12-08T06:35:31.395Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1996,
-  "ganadasDesdeElUltimoCiclo": 89,
+  "total": 2004,
+  "ganadasDesdeElUltimoCiclo": 8,
   "videos": [
+    {
+      "id": "XqsoJd6cKAc",
+      "titulo": "¿Revolución?",
+      "publicado": "2026-12-08T05:10:11+00:00",
+      "vistas": 0
+    },
     {
       "id": "m5qpwzRz8N8",
       "titulo": "¿Quién fue D. B. Cooper?",
       "publicado": "2026-12-07T23:43:10+00:00",
-      "vistas": 105
+      "vistas": 114
     },
     {
       "id": "lDyvJ_O0RmE",
       "titulo": "Los 5 secretos que cambiaron la historia y aún sorprenden",
       "publicado": "2026-12-07T18:38:21+00:00",
-      "vistas": 1
+      "vistas": 4
     },
     {
       "id": "Kzi0wc1QXiI",
@@ -87,19 +93,9 @@
       "titulo": "El piloto que informó de un objeto y desapareció sobre el mar",
       "publicado": "2026-11-29T00:16:10+00:00",
       "vistas": 1289
-    },
-    {
-      "id": "KHNPVeGd4is",
-      "titulo": "El periódico que inventó criaturas viviendo en la Luna",
-      "publicado": "2026-11-28T22:16:15+00:00",
-      "vistas": 4
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T04:42:54.479Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T05:05:38.552Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-08T02:30:42.808Z",
       "total": 1996
+    },
+    {
+      "fecha": "2026-12-08T06:35:31.395Z",
+      "total": 2004
     }
   ]
 }
