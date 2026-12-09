@@ -1,0 +1,110 @@
+indices listos
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+escenas de oro-fantasma-engano-total-ca93 listas · origen por escena: Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b · 6+7+6+7+6 tomas · 11 personajes distintos · 8 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 19/32 · irreparables 0
+avisos:
+ - escena 1: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 6 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 3 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 19 de 32 tomas reparadas (sin objeto/acción 0, no cumplían su frase 17, repetidas 0, rotas 0)
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 4: fondo "cajaFuerte" no existe: se usa fondo liso
+ - escena 5: efecto "[object Object]" no existe
+avisos del pintor:
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "mapa" se baja y achica para no tapar la cara
+ - escena 4: fondo "cajaFuerte" no existe: se usa fondo liso
+ - escena 4: fondo "cajaFuerte" no existe: se usa fondo liso
+ - escena 4: fondo "cajaFuerte" no existe: se usa fondo liso
+ - escena 5: efecto "[object Object]" no existe
+ - escena 5: efecto "[object Object]" no existe
+guion dibujado listo: 6 7 6 7 6 planos animados
+indices listos
+
+===== lqns-oro-fantasma-engano-total-ca93 =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 5.5 s, 10 palabras
+  escena 2/5 (edge)... 13.8 s, 27 palabras
+  escena 3/5 (edge)... 14.5 s, 40 palabras
+  escena 4/5 (edge)... 7.9 s, 20 palabras
+  escena 5/5 (edge)... 12.8 s, 28 palabras
+
+Audio: public/audio/lqns-oro-fantasma-engano-total-ca93.wav (56.9 s)
+Tiempos: guion/palabras.json (125 palabras alineadas)
+  voz: 56.9 s fuera de rango -> regrabo a velocidad 17%
+Voz: es-MX-JorgeNeural · velocidad 17% · tono -6 Hz
+  escena 1/5 (edge)... 5.1 s, 10 palabras
+  escena 2/5 (edge)... 13.0 s, 27 palabras
+  escena 3/5 (edge)... 13.6 s, 40 palabras
+  escena 4/5 (edge)... 7.5 s, 20 palabras
+  escena 5/5 (edge)... 12.0 s, 28 palabras
+
+Audio: public/audio/lqns-oro-fantasma-engano-total-ca93.wav (53.6 s)
+Tiempos: guion/palabras.json (125 palabras alineadas)
+  voz: 53.6 s (dentro de 50-55.5)
+
+Lo Que No Sabías · "¿ORO FANTASMA?
+¿ENGAÑO TOTAL?" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 54.2 s  (3250 frames a 60 fps)
+Escenas:
+    0.0s →   5.0s    0%  hook       6 fondos               ¿Sabías que en 1997 una mina prometía 70 millone…
+    5.0s →  18.3s    9%  historia   7 fondos               Una pequeña empresa canadiense compró el sitio e…
+   18.3s →  32.5s   34%  historia   6 fondos               Los muestreos resultaron estar “salados” con pol…
+   32.5s →  40.8s   60%  revelacion 7 fondos               Resultó que los agujeros contenían joyería raspa…
+   40.8s →  54.2s   75%  veredicto  6 fondos               Así, la fortuna desapareció entre mentiras y sos…
+
+Avisos:
+  ⚠ La revelación empieza al 60% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-oro-fantasma-engano-total-ca93.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-oro-fantasma-engano-total-ca93.mp4
+  compresión 1355 kbps → 9.14 MB
+  ✔ out/serie/lqns-oro-fantasma-engano-total-ca93-subida.mp4 (9.14 MB)
+
+Lote terminado.

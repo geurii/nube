@@ -1,0 +1,1001 @@
+{
+ "slug": "oro-fantasma-engano-total-ca93",
+ "nombre": "uforofantasmaeng",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "1997"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 440,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MINA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "alerta",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "70 MILLONES"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 380,
+       "y": 520,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "sorprendido",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ONZAS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 120,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROMESA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "determinado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MINA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 350,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "1993 COMPRA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 430,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SITIO 1993"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ANUNCIO ORO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 430,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 380,
+       "y": 430,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ACCION SUBE"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 430,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VALOR 286"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 260,
+       "y": 500,
+       "s": 120,
+       "centro": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 430,
+       "s": 160,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "6 MIL MILM"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 340,
+       "y": 420,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "sonriente",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "GIANTE"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "y": 650,
+       "texto": "MUESTREO SALADO"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 260,
+       "y": 380,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "asustado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "explosion",
+      "fuego"
+     ],
+     "textos": [
+      {
+       "y": 660,
+       "texto": "HELICÓPTERO"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 380,
+       "y": 400,
+       "s": 120,
+       "mira": "centro",
+       "gesto": "triste",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "y": 640,
+       "texto": "NOTAS Y RELOJ"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 200,
+       "y": 410,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      {
+       "y": 660,
+       "texto": "JUNGLA OCULTA"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 400,
+       "s": 120,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      {
+       "y": 660,
+       "texto": "SIN TESTIGOS"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "puerto"
+     },
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "alerta",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "y": 650,
+       "texto": "VERDAD FUGAZ"
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 200,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 100,
+       "y": 400,
+       "s": 120
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 400,
+       "y": 400,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      },
+      {
+       "tipo": "firma",
+       "x": 250,
+       "y": 650,
+       "w": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 100,
+       "y": 400,
+       "s": 120
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 400,
+       "y": 400,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "mar",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 200,
+       "y": 600,
+       "s": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cajaFuerte",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 200,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 100,
+       "y": 400,
+       "s": 120
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 400,
+       "y": 400,
+       "s": 120
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cajaFuerte",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 320,
+       "y": 520,
+       "w": 80,
+       "h": 80,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "cajaFuerte",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "huellaDactilar",
+       "x": 320,
+       "y": 520,
+       "s": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "bosque"
+     },
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 380,
+       "y": 500,
+       "s": 120,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 150,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "FORTUNA DESAPARECIÓ",
+       "x": 270,
+       "y": 150,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "bosque",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 420,
+       "y": 80,
+       "w": 80,
+       "h": 100
+      },
+      {
+       "tipo": "lupaGrande",
+       "x": 80,
+       "y": 120,
+       "w": 100,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 420,
+       "s": 180,
+       "mira": "izquierda",
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MENTIRAS Y SOSPECHAS",
+       "x": 270,
+       "y": 140,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 350,
+       "y": 300,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 120,
+       "y": 410,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "NADIE SABE",
+       "x": 270,
+       "y": 130,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "tribunal",
+     "props": [
+      {
+       "tipo": "balanza",
+       "x": 380,
+       "y": 460,
+       "s": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "juez-gen",
+       "x": 200,
+       "y": 420,
+       "s": 170,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 440,
+       "y": 420,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿ESTAFADOR O VÍCTIMA?",
+       "x": 270,
+       "y": 150,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "ufRedes",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 380,
+       "y": 80,
+       "w": 70,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 250,
+       "y": 420,
+       "s": 160,
+       "mira": "derecha",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "confeti"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "x": 270,
+       "y": 140,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "ufGira",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 340,
+       "y": 100,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 200,
+       "y": 420,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "saludando"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "x": 270,
+       "y": 150,
+       "size": 100
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 32,
+  "sinRepresentacion": 0,
+  "noCumplian": 17,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 19,
+  "fallos": [],
+  "oficios": 8,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
