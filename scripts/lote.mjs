@@ -61,14 +61,15 @@ for (const id of ids) {
     // LAZO DE DURACION: la voz no tarda lo mismo en dos guiones con las mismas palabras (las pausas
     // dependen de cuantas frases y cuantas cifras lleve). En vez de adivinar contando palabras, se mide
     // el WAV y se vuelve a grabar con la velocidad justa. Grabar la voz cuesta segundos; renderizar, minutos.
-    if (datos.formato === 'short') {
-      const OBJETIVO = 60.4;          // segundos de narracion: con la cola de 0,6 s el video queda en 61,0
-      const MIN = 59.7, MAX = 61.2;   // ventana aceptable de la narracion
+    // Urban Files: video corto a su propia velocidad, sin estirarlo a 60 s. Los demas: unos 54 s (voz mas agil, pedido del dueno).
+    if (datos.formato === 'short' && datos.serie !== 'urban-files') {
+      const OBJETIVO = 53.4;          // segundos de narracion: el video queda en unos 54 s
+      const MIN = 50, MAX = 55.5;     // ventana aceptable de la narracion
       let vel = Number(datos.velocidad ?? 0);
       for (let intento = 1; intento <= 3; intento++) {
         const d = duracion(audio);
         if (d >= MIN && d <= MAX) { console.log(`  voz: ${d.toFixed(1)} s (dentro de ${MIN}-${MAX})`); break; }
-        const nueva = Math.max(-25, Math.min(25, Math.round(((1 + vel / 100) * (d / OBJETIVO) - 1) * 100)));
+        const nueva = Math.max(-10, Math.min(35, Math.round(((1 + vel / 100) * (d / OBJETIVO) - 1) * 100)));
         if (nueva === vel) { console.log(`  voz: ${d.toFixed(1)} s; la velocidad ya esta al limite (${vel}%)`); break; }
         vel = nueva;
         console.log(`  voz: ${d.toFixed(1)} s fuera de rango -> regrabo a velocidad ${vel}%`);
