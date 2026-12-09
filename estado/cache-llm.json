@@ -1264,5 +1264,71 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1796842024121
+ },
+ "d427ffdabb11058b2e34": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Se exhibió en la iglesia de Lirey, pero el obispo de Troyes la denunció como falsificación en 1389, acusando a un artista desconocido de crearla para atraer peregrinos y financiar sus arcas del monasterio.\"\n  ],\n  \"nombres_de_personas\": [\n    \"McCrone\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796859837932
+ },
+ "fa51a64c10595d0a49d9": {
+  "texto": "{\"titulo\":\"El enigma de la Sábana Santa\",\"ganchoTexto\":\"¿MISTERIO\\nSAGRADO?\",\"descripcion\":\"Descubre los hechos que rodean la famosa tela de Turín. Entre ciencia y fe, el debate sigue abierto. #SábanaDeTurín #HistoriaMisteriosa #Radiocarbono #FotografíaNegativa #ArteMedieval\",\"escenas\":[\"¿Sabías que en 1354 la tela empezó a mostrarse en Lirey?\",\"En 1898, el fotógrafo Secondo Pia reveló un negativo en blanco y negro que mostraba la figura con mayor claridad, un hallazgo que despertó una devoción católica al rostro sagrado de Jesús.\",\"En 1988, pruebas de datación por radiocarbono indicaron que la tela data entre 1260 y 1390, situándola en la Edad Media; sin embargo, defensores alegan contaminación o reparaciones posteriores, manteniendo viva la disputa sobre el origen del enigmático reliquia sagrado.\",\"Un estudio microscópico reveló que la imagen estaba compuesta de óxido rojo y vermellón, sugiriendo una posible pintura medieval intencional.\",\"¿Obra divina o ingenio artístico? La respuesta sigue oculta entre hilos y mitos. ¿Estafador o genio? Muy pronto, Comparte este video con un amigo que haría lo mismo, sígueme en tu red\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796859851479
+ },
+ "fce44b42e32c6d8a0e9b": {
+  "texto": "{\n  \"titulo\":\"El engaño del impostor\",\n  \"ganchoTexto\":\"¿MISTERIOSO ESTAFADOR?\\n¿REAL O FICCIÓN?\",\n  \"descripcion\":\"Descubre la verdadera historia detrás de un famoso estafador que se hizo pasar por piloto y médico. Analizamos los hechos reales y las mentiras que alimentaron su leyenda. #FrankAbagnale #Estafas #HistoriaReal #Crimen #SeguridadFinanciera\",\n  \"escenas\":[\n    \"¿Sabías que en 1969 fue arrestado en Francia por robo?\",\n    \"Un estafador juvenil, tras varias detenciones, fingió ser piloto de una aerolínea y médico, usando cheques falsos para financiar sus viajes por EE. UU. y Europa sin dudar, y sin remordimientos en cada paso.\",\n    \"Durante su fuga, cruzó el Atlántico y se infiltró en universidades, donde se hacía pasar por profesor y reclutaba a estudiantes para supuestos programas de azafatas, mientras cobraba cheques que imitaban nóminas de una gran aerolínea, internacionales y lucrativas, en total al riesgo.\",\n    \"Lo sorprendente es que, pese a su historial criminal, hoy dirige una firma de consultoría en seguridad para bancos.\",\n    \"¿Genio del engaño o simple impostor? Decide tú. Comparte este video con un amigo que haría lo mismo, sígueme y aprende de sus trucos para protegerte de futuros fraudes hoy.\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796859863516
+ },
+ "2c1c6115363db23dea93": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"cobraba cheques que imitaban nóminas de una gran aerolínea, internacionales y lucrativas, en total al riesgo\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796859867404
+ },
+ "293114900beb7832d309": {
+  "texto": "{\n  \"titulo\": \"El engaño de Frank\",\n  \"ganchoTexto\": \"¿ENGAÑO REAL?\\n¿MITO O VERDAD?\",\n  \"descripcion\": \"Descubre la verdadera historia detrás de un famoso estafador. Su vida pasó de la cárcel a la consultoría de seguridad. #fraude #historia #consultoria #seguridad #misterio\",\n  \"escenas\": [\n    \"¿Sabías que en 1965 Frank fue arrestado por robar un Mustang?\",\n    \"A los dieciséis se alistó en la Marina, pero fue expulsado en meses. Luego se hizo pasar por oficial de policía y fue detenido con una pistola de juguete, iniciando fraudes y siguió engañando a todos.\",\n    \"Durante 1965 y 1966 viajó por EE. UU. con cheques en blanco robados, llegando a afirmar que era piloto de Pan Am. Fue capturado en Nueva York tras intentar cobrar diez cheques falsos en diferentes estados del país.\",\n    \"Años después, en lugar de seguir escapando, fundó una firma de consultoría que enseña a bancos a detectar fraudes activos.\",\n    \"Su vida pasó de la cárcel a la consultoría, convirtiéndose en figura polémica para seguridad financiera. ¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796859879120
+ },
+ "c863bc292d6fc404a70e": {
+  "texto": "{\n  \"titulo\":\"EL ENIGMA DEL FRAUDERO\",\n  \"ganchoTexto\":\"¿MUNDO DE MENTIRAS?\\n¿REAL O FICCIÓN?\",\n  \"descripcion\":\"Descubre la verdad detrás del famoso estafador que engañó al mundo con cheques falsos. Su historia real es más sorprendente que la película. #Fraude #HistoriaReal #Engaño #Seguridad #Investigación\",\n  \"escenas\":[\n    \"¿Sabías que en 1965 un joven ya falsificaba cheques y se escapó?\",\n    \"Después de robar un Mustang, cruzó el país con cheques en blanco, se hizo pasar por piloto de una aerolínea y fue detenido en Nueva York por falsificación del FBI nacional.\",\n    \"En 1969 fue capturado en Francia tras robar un coche y defraudar a familias, pasó meses en prisión francesa, luego fue extraditado a Suecia, donde también cumplió condena por fraude y fue expulsado del gobierno sueco por orden justicia.\",\n    \"Sin embargo, investigaciones demostraron que la mayor parte de sus historias eran inventadas, y pasó parte del tiempo en cárceles.\",\n    \"Hoy dirige una consultora de seguridad, enseñando a bancos a detectar fraudes. ¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme en las redes sociales\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796859892921
+ },
+ "fe72eb6f9c9b3d9ddb38": {
+  "texto": "{\"no_respaldadas\":[\"En 1965 un joven ya falsificaba cheques y se escapó\",\"Fue detenido en Nueva York por falsificación del FBI nacional\"],\"nombres_de_personas\":[\"Frank William Abagnale Jr.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796859899430
+ },
+ "5b287bf3c1dc1ca3d7dd": {
+  "texto": "{\n  \"titulo\": \"Tulipomanía: La Burbuja Dorada\",\n  \"ganchoTexto\": \"¿BULBO DE ORO?\\n¿FUE TRAMPAS?\",\n  \"descripcion\": \"La tulipomanía marcó una época de locura financiera en el siglo XVII. Descubre cómo una flor cambió la historia del mercado. #Tulipomania #HistoriaEconómica #BurbujasFinancieras #SigloXVII #Curiosidades\",\n  \"escenas\": [\n    \"¿Sabías que en 1637 la tulipomanía estalló? Los comerciantes apostaban todo su capital por bulbos que costaban más que un año de trabajo de un artesano exclusivo.\",\n    \"En el apogeo, el bulbo Semper Augustus alcanzó los 10.000 florines, equivalentes a cerca de ciento treinta mil euros actuales, convirtiéndose en la joya codiciada del mercado de la época añadiendo.\",\n    \"Muchos creen que la extraña coloración era culpa de un virus que rompía el pigmento, pero también otras flores como el jacinto mostraron precios altos al inicio, solo para caer cuando se propagaron en los mercados posteriores holandeses.\",\n    \"Sin embargo, estudios cuestionan la catástrofe descrita, sugiriendo que la crisis fue menos devastadora de lo que relata la historia.\",\n    \"¿Fue una burbuja efímera o el inicio de la especulación financiera moderna? ¿Qué opinas del legado? para la historia Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796859911914
+ },
+ "937df1cf1482a4fdd102": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"En 1637 la tulipomanía estalló y los comerciantes apostaban todo su capital por bulbos que costaban más que un año de trabajo de un artesano exclusivo.\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796859915184
+ },
+ "7140a90d7be21594cc1d": {
+  "texto": "{\n  \"titulo\":\"La Tulipomanía: mito o realidad\",\n  \"ganchoTexto\":\"¿FUE LA TULIPANÍA?\\n¿BURBUJA O MITO?\",\n  \"descripcion\":\"Descubre el sorprendente origen de la tulipomanía y su verdadero impacto. La historia oculta que pocos conocen. #Tulipomanía #HistoriaEconómica #Holanda #BurbujaFinanciera #Curiosidades\",\n  \"escenas\":[\n    \"¿Sabías que en 1634 empezó la fiebre de los tulipanes?\",\n    \"Los comerciantes holandeses comenzaron a negociar contratos futuros sobre bulbos, y pronto los precios subieron como espuma, superando incluso los salarios de artesanos calificados en aquel entonces para todos los inversores y alimentó fiebre de inversión sin precedentes.\",\n    \"Entre las variedades más codiciadas estaba el Semper Augustus, vendido por diez mil florines, equivalente a cientos de miles de euros actuales. Su color blanco con llamas carmesíes fascinaba a la nobleza, convirtiéndose en símbolo de estatus en la historia financiera global y provocó competencia desenfrenada entre coleccionistas.\",\n    \"Sin embargo, la crisis no derrumbó la economía holandesa; el verdadero daño fue la leyenda exagerada que perduró siglos posteriormente.\",\n    \"¿Fue una burbuja irracional o una simple moda pasajera? Elige tu versión y reflexiona. en la historia financiera global Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796859926271
+ },
+ "d78a65778c7b57e18a53": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796859933245
  }
 }
