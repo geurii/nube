@@ -1,0 +1,66 @@
+{
+ "slug": "lapiz-conciente",
+ "descripcion": "Lápiz Conciente en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": true,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#261c13",
+   "#433221",
+   "#664c32",
+   "#886644",
+   "#a78666",
+   "#bda185"
+  ],
+  "pelo": "corto",
+  "barba": "candado",
+  "gafas": "oscuras",
+  "capucha": false,
+  "uniforme": [
+   "#22241b",
+   "#464a37",
+   "#707659",
+   "#9ca47b",
+   "#c8d29d"
+  ],
+  "peloColor": [
+   "#080707",
+   "#110f0e",
+   "#1c1817",
+   "#5c5958"
+  ],
+  "cara": {
+   "ancho": 1.1305411764705884,
+   "alto": 0.9577482352941176,
+   "mandibula": 0.39132549019607843,
+   "ojo": 0.9457156862745097,
+   "sep": 1.029764705882353,
+   "nariz": 0.9423529411764705,
+   "ceja": 1.0233333333333332
+  },
+  "ojoColor": [
+   66,
+   40,
+   24
+  ],
+  "cejaColor": [
+   17,
+   15,
+   14
+  ]
+ }
+}
