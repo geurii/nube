@@ -8,6 +8,7 @@
 // Salida: personajes-artistas/<slug>.json (ficha), estado/artistas/<slug>.json (rasgos y fuentes) y estado/artistas/<slug>.png (vista previa).
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
+import {confirmados} from './detalles.mjs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
@@ -93,7 +94,7 @@ export const rasgosAFicha = (nombre, rasgos, pielFinal) => {
     cara: {ancho: ancho * (0.96 + v(1) * 0.08), alto: alto * (0.97 + v(2) * 0.06), mandibula: mand * (0.92 + v(3) * 0.16), ojo: {pequenos: 0.84, normales: 0.95, grandes: 1.08}[r.ojos] * (0.95 + v(4) * 0.1), sep: {cerca: 0.88, normal: 1, lejos: 1.12}[r.separacionOjos] * (0.97 + v(5) * 0.06), nariz: {fina: 0.82, normal: 1, ancha: 1.2}[r.nariz] * (0.94 + v(6) * 0.12), ceja: {finas: 0.75, normales: 1, gruesas: 1.25}[r.cejas] * (0.95 + v(7) * 0.1)},
     ...(r.ojosColor ? {ojoColor: rgb(r.ojosColor)} : {}),
     cejaColor: rgb(rampaPelo(r.peloColor)[1]),
-    ...(mujer ? {mujer: true, peinado: PEINADO_DE[slugDe(nombre)] ?? ['liso', 'ondulado', 'rizado', 'corto', 'cola'][hn[8] % 5], peloMujer: rampaPelo(r.peloColor), labios: true, pestanas: true} : {}),
+    ...(mujer ? {mujer: true, peinado: r.peinado ?? PEINADO_DE[slugDe(nombre)] ?? ['liso', 'ondulado', 'rizado', 'corto', 'cola'][hn[8] % 5], peloMujer: rampaPelo(r.peloColor), labios: true, pestanas: true} : {}),
   };
   return {slug: slugDe(nombre), descripcion: `${nombre} en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)`, base: 'OTRO', epoca: 'artista', fotos: [], notas: 'persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados', aprobado: true, busto};
 };
@@ -183,6 +184,8 @@ export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console
   if (!crudos) { informe.avisos.push('no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)'); crudos = {confianza: 0.1}; informe.origenRasgos = 'neutro'; }
   const rasgos = normalizarRasgos(crudos);
   for (const [re, datos] of CONFIRMADOS) if (re.test(slug)) Object.assign(rasgos, datos);
+  Object.assign(rasgos, confirmados(slug)); // correcciones del dueno
+  if (confirmados(slug).piel) pielMedida = null;
   const conocido = SIMBOLOS_CONOCIDOS.find(([re]) => re.test(slug)); rasgos.simbolo = conocido ? conocido[1] : 'ninguno'; // los simbolos solo salen de la lista confirmada por el dueno: el modelo no inventa emblemas de personas reales
   if (rasgos.simbolo !== 'ninguno') { rasgos.colgante = true; if (rasgos.cadena === 'no') rasgos.cadena = 'cubana'; }
   // piel: la descripcion del modelo se contrasta con el color medido en la foto

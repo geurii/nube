@@ -186,7 +186,7 @@ const planear = async () => {
     // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
     const as = slugDe(a.nombre);
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
-    if (pedido?.foto || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
+    if (pedido?.foto || pedido?.detalles || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
     if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
