@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-09T00:00:55.919Z",
+  "fecha": "2026-12-09T08:48:12.123Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 5,
+  "publicado": 6,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "oro-fantasma-engano-total-ca93",
+      "titulo": "¿ORO FANTASMA?\n¿ENGAÑO TOTAL?",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "operation-paperclip-el-secreto-que-cambio-la-his-bce2",
       "titulo": "Operation Paperclip: El secreto que cambió la historia",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
