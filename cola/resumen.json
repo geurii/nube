@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-08T18:59:28.730Z",
+  "fecha": "2026-12-09T00:00:55.919Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 4,
+  "publicado": 5,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "operation-paperclip-el-secreto-que-cambio-la-his-bce2",
+      "titulo": "Operation Paperclip: El secreto que cambió la historia",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "que-paso-en-1919-f38b",
       "titulo": "¿Qué pasó en 1919?",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
