@@ -86,8 +86,17 @@ if (cmd === 'plan') {
   if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
   else {
     let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);
-    if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; }
-    if (!pendiente) { if (Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000) avisarTelefono('alerta', 'Fábrica sin tema', 'No se pudo escribir un guion verificado hoy (cuotas de IA o Wikipedia). Reintenta a la próxima hora configurada.'); salida('temas', '[]'); salida('motivo', 'sin tema'); }
+    // DESCANSO DE CUOTAS: si hace poco no hubo forma de escribir un guion, no se vuelve a gastar IA en cada latido (cada 15 min); se espera 50 min
+    const SIN = 'estado/sin-tema.json', sin = leer(SIN, {});
+    const espera = !pendiente && !forzado && Date.now() - (Date.parse(sin.ultimo ?? '') || 0) < 50 * 60_000;
+    if (espera) console.log('Descanso de cuotas de IA: se reintenta en unos ' + Math.ceil((50 * 60_000 - (Date.now() - Date.parse(sin.ultimo))) / 60_000) + ' min.');
+    else if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; fs.mkdirSync('estado', {recursive: true}); if (!s) fs.writeFileSync(SIN, JSON.stringify({...sin, ultimo: new Date().toISOString()}, null, 1)); else fs.rmSync(SIN, {force: true}); }
+    if (!pendiente) {
+      const aviso = leer(SIN, {});
+      // un solo aviso cada 6 h, y solo si ya pasaron 8 h sin video
+      if (!espera && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000 && Date.now() - (Date.parse(aviso.avisado ?? '') || 0) > 6 * 3600_000) { avisarTelefono('alerta', 'Fábrica sin tema', 'Las IA gratuitas están saturadas. La fábrica reintenta sola cada hora; no hace falta que hagas nada.'); fs.writeFileSync(SIN, JSON.stringify({...aviso, avisado: new Date().toISOString()}, null, 1)); }
+      salida('temas', '[]'); salida('motivo', espera ? 'descanso de cuotas' : 'sin tema');
+    }
     else { pendiente.slotDia = hoy; pendiente.slotAt = ahora(); guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
   }
 } else if (cmd === 'revisar') {

@@ -150,6 +150,7 @@ const planear = async () => {
   const pedido = rp.pedidos.find((p) => (p.intentos ?? 0) < 2);
   if (pedido) { pedido.intentos = (pedido.intentos ?? 0) + 1; fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RP, JSON.stringify(rp, null, 2) + '\n'); }
   if (!t && !pedido && process.env.FORZAR !== '1') return nada('todavia no es la primera hora de hoy (9:00 RD)');
+  { const sin = leer('estado/sin-tema.json', {}); if (!pedido && Date.now() - (Date.parse(sin.ultimo ?? '') || 0) < 60 * 60_000) return nada('Lo Que No Sabias esta sin cuotas de IA; Urban Files espera para no chocar'); }
   const turnoId = pedido ? `pedido-${pedido.fecha}` : t ?? `forzado-${new Date().toISOString().slice(0, 13)}`;
   const s = e.slots[turnoId] ?? {intentos: 0};
   if (!pedido && s.hecho && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya se hizo`);

@@ -109,6 +109,7 @@ export const escribirGuion = async (art) => {
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)'};
     const g = json(r);
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
+    if (Array.isArray(g.escenas) && g.escenas.length === 5 && !norm(String(g.escenas[4])).includes(norm(CTA))) g.escenas[4] = (String(g.escenas[4]).replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim().replace(/[,;:]$/, '.') + ' ' + CTA).replace(/\s+/g, ' ').trim();
     const fallos = validarGuion(g, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
     const v = await pedirIAcorto(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
