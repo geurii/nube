@@ -1210,5 +1210,29 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796823818233
+ },
+ "8fea0311e2e02f4c1f59": {
+  "texto": "{\n  \"titulo\":\"El robo que no salió como esperaban\",\n  \"ganchoTexto\":\"¿ROBO\\nREAL?\",\n  \"descripcion\":\"Descubre los secretos del asalto cinematográfico de 1959. Un drama que mezcla realidad y ficción. #StLouis #SteveMcQueen #CineClásico #Heist #HistoriaOculta\",\n  \"escenas\":[\n    \"¿Sabías que en 1959 se filmó un robo real en St. Louis?\",\n    \"John Egan, un criminal veterano, planea asaltar el Southwest Bank y necesita un conductor sin historial. Recluta a George Fowler, ex estrella de fútbol universitario, sin saber su pasado oscuro y su ambición desmedida.\",\n    \"Gino, hermano de Ann, teme volver a prisión y busca dinero para su defensa. Ann escribe una advertencia en la ventana del banco, pero Egan la descubre y, en un arrebato, la arroja del escape sin piedad alguna.\",\n    \"El giro: Egan confiesa haber matado a su madre y a Ann, revelando que su violencia nace del trauma profundo.\",\n    \"Al final, George se entrega, dejando al público preguntarse: ¿héroe trágico o ladrón? ¿Qué escogerías entonces, en vida? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796841788914
+ },
+ "4ede818c2c456b5b47b6": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que en 1959 se filmó un robo real en St. Louis?\",\n    \"John Egan, un criminal veterano, planea asaltar el Southwest Bank y necesita un conductor sin historial. Recluta a George Fowler, ex estrella de fútbol universitario, sin saber su pasado oscuro y su ambición desmedida.\"\n  ],\n  \"nombres_de_personas\": [\n    \"John Egan\",\n    \"George Fowler\",\n    \"Gino\",\n    \"Ann\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796841791321
+ },
+ "3925f83fe4ab1472b395": {
+  "texto": "{\n  \"titulo\": \"El atraco que inspiró una película\",\n  \"ganchoTexto\": \"¿ROBO REAL?\\n¿MISTERIO?\",\n  \"descripcion\": \"Una historia basada en un intento real de robo en 1953. Descubre los secretos detrás de la película de 1959. #StLouis #BankHeist #SteveMcQueen #CineClásico #HistoriaOculta\",\n  \"escenas\": [\n    \"¿Sabías que en 1959 se estrenó una película sobre un robo real? La trama sigue a un grupo que planea asaltar el Southwest Bank de St. Louis cautivante.\",\n    \"John Egan, el cerebro del atraco, recluta a Willy como conductor y a Gino, un exconvicto temeroso. Gino persuade a George, exestrella de fútbol universitario, para que sea el chofer sin antecedentes.\",\n    \"Ann, hermana de Gino, descubre el plan y deja una advertencia en la ventana del banco. Egan la rastrea, la obliga a huir y, tras una pesadilla, la arroja al vacío desde la escalera de incendios sin mirar a nadie.\",\n    \"En medio del caos, Egan revela que mató a su madre y a Ann, mostrando su verdadera obsesión violenta letal.\",\n    \"George suelta a la rehén y se entrega, mientras la rodea. ¿Justicia o venganza? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796841792523
+ },
+ "59b1662f4ac5228da620": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [\n    \"John Egan\",\n    \"Willy\",\n    \"Gino\",\n    \"George\",\n    \"Ann\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796841793023
  }
 }
