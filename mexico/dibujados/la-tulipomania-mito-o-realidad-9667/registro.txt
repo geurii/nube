@@ -1,0 +1,123 @@
+indices listos
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/recursive/flint-v1.1:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/recursive/flint-v1.1:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+escenas de la-tulipomania-mito-o-realidad-9667 listas · origen por escena: Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b · 6+6+7+6+6 tomas · 11 personajes distintos · 18 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 11/31 · irreparables 0
+avisos:
+ - escena 2: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 3 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 11 de 31 tomas reparadas (sin objeto/acción 0, no cumplían su frase 7, repetidas 0, rotas 0)
+ - sucesos a pantalla completa: 6 tomas (escena 4: evDerrumbe)
+ - escena 1: "celular" se baja y achica para no tapar la cara
+ - escena 1: "mapa" se baja y achica para no tapar la cara
+ - escena 1: efecto "[object Object]" no existe
+ - escena 2: "documento" se baja y achica para no tapar la cara
+ - escena 2: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "lupaGrande" se baja y achica para no tapar la cara
+ - escena 3: "documento" se baja y achica para no tapar la cara
+ - escena 5: "mapa" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 1: "celular" se baja y achica para no tapar la cara
+ - escena 1: "mapa" se baja y achica para no tapar la cara
+ - escena 1: "mapa" se baja y achica para no tapar la cara
+ - escena 1: efecto "[object Object]" no existe
+ - escena 1: efecto "[object Object]" no existe
+ - escena 2: "documento" se baja y achica para no tapar la cara
+ - escena 2: "mapa" se baja y achica para no tapar la cara
+ - escena 3: "lupaGrande" se baja y achica para no tapar la cara
+ - escena 3: "documento" se baja y achica para no tapar la cara
+ - escena 5: "mapa" se baja y achica para no tapar la cara
+guion dibujado listo: 6 6 7 6 6 planos animados
+indices listos
+
+===== lqns-la-tulipomania-mito-o-realidad-9667 =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 4.7 s, 10 palabras
+  escena 2/5 (edge)... 14.5 s, 38 palabras
+  escena 3/5 (edge)... 18.8 s, 48 palabras
+  escena 4/5 (edge)... 8.3 s, 20 palabras
+  escena 5/5 (edge)... 11.7 s, 30 palabras
+
+Audio: public/audio/lqns-la-tulipomania-mito-o-realidad-9667.wav (60.3 s)
+Tiempos: guion/palabras.json (146 palabras alineadas)
+Aviso: es un Short y la narración dura 60.3 s (máximo 60). Acorta el guion o sube --velocidad.
+  voz: 60.3 s fuera de rango -> regrabo a velocidad 24%
+Voz: es-MX-JorgeNeural · velocidad 24% · tono -6 Hz
+  escena 1/5 (edge)... 4.2 s, 10 palabras
+  escena 2/5 (edge)... 12.8 s, 38 palabras
+  escena 3/5 (edge)... 16.7 s, 48 palabras
+  escena 4/5 (edge)... 7.3 s, 20 palabras
+  escena 5/5 (edge)... 10.4 s, 30 palabras
+
+Audio: public/audio/lqns-la-tulipomania-mito-o-realidad-9667.wav (53.8 s)
+Tiempos: guion/palabras.json (146 palabras alineadas)
+  voz: 53.8 s (dentro de 50-55.5)
+
+Lo Que No Sabías · "La Tulipomanía: mito o realidad" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 54.4 s  (3263 frames a 60 fps)
+Escenas:
+    0.0s →   4.0s    0%  hook       6 fondos               ¿Sabías que en 1634 empezó la fiebre de los tuli…
+    4.0s →  17.2s    7%  historia   6 fondos               Los comerciantes holandeses comenzaron a negocia…
+   17.2s →  34.5s   32%  historia   7 fondos               Entre las variedades más codiciadas estaba el Se…
+   34.5s →  42.7s   63%  revelacion 6 fondos               Sin embargo, la crisis no derrumbó la economía h…
+   42.7s →  54.4s   78%  veredicto  6 fondos               ¿Fue una burbuja irracional o una simple moda pa…
+
+Avisos:
+  ⚠ La revelación empieza al 63% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-la-tulipomania-mito-o-realidad-9667.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-la-tulipomania-mito-o-realidad-9667.mp4
+  compresión 1349 kbps → 9.36 MB
+  ✔ out/serie/lqns-la-tulipomania-mito-o-realidad-9667-subida.mp4 (9.36 MB)
+
+Lote terminado.
