@@ -1,0 +1,40 @@
+name: Motor 3D - prueba
+# Solo existe en la rama motor-3d. Renderiza la prueba 3D y guarda el video en la misma rama. No publica nada.
+on:
+  push:
+    branches: [motor-3d]
+    paths: ['motor3d/src/**', 'motor3d/disparo']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar (solo para esta prueba)
+        working-directory: motor3d
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+          npm init -y >/dev/null
+          V=$(npm view remotion version)
+          timeout 20m npm install --no-audit --no-fund remotion@$V @remotion/cli@$V @remotion/three@$V three @react-three/fiber@9 react@19 react-dom@19
+      - name: Renderizar
+        working-directory: motor3d
+        run: |
+          set -o pipefail
+          mkdir -p salida
+          npx remotion render src/index.jsx Demo salida/prueba3d.mp4 --gl=swangle --concurrency=2 --timeout=120000 2>&1 | tee salida/registro.txt
+          ffmpeg -v error -y -i salida/prueba3d.mp4 -vf "fps=12/9,scale=270:480,tile=6x2" -frames:v 1 salida/hoja.jpg
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          tail -n 60 motor3d/salida/registro.txt > /tmp/r.txt 2>/dev/null || true; cp /tmp/r.txt motor3d/salida/registro.txt || true
+          git add -f motor3d/salida
+          git commit -m "Motor 3D: resultado de la prueba" || exit 0
+          git pull --rebase origin motor-3d && git push origin HEAD:motor-3d
