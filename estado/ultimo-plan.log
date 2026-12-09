@@ -1,12 +1,14 @@
 publicar=1
-Respuesta tomada de la caché (cero gasto de cuota).
   fuentes: wikipedia + sin otras páginas
-Probando tema: Operation Paperclip
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Probando tema: Great Escape
+Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (360 letras)
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (133 letras)
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
 SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
@@ -14,6 +16,81 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema listo: operation-paperclip-el-secreto-que-cambio-la-his-bce2
-temas=["operation-paperclip-el-secreto-que-cambio-la-his-bce2"]
-motivo=ok
+Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (390 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (395 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (387 letras)
+  descartado: el guion no pasó las reglas ni la verificación: la cifra "24" no aparece en la fuente: bórrala
+  sin fuentes utilizables (ni Wikipedia ni web): Escape from Alcatraz
+  sin fuentes utilizables (ni Wikipedia ni web): The St. Louis Bank Robbery Escape
+  sin fuentes utilizables (ni Wikipedia ni web): The 1979 Escape of Ira Einhorn
+  sin fuentes utilizables (ni Wikipedia ni web): The 1905 Escape of Henri Charrière (Papillon)
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Shroud of Turin
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Secondo Pia, Walter McCrone
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Frank Abagnale
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en "y": complétala
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Great Train Robbery (1963)
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (138 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+  descartado: el guion no pasó las reglas ni la verificación: la última escena debe terminar con el llamado fijo: Comparte este video con un amigo que haría lo mismo, sígueme
+  fuentes: wikipedia + sin otras páginas
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Tulip mania
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Lasseter's Reef
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+  descartado: el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Lassler, Paul Johns
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Dreadnought hoax
+  descartado: el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en "la": complétala
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Cottingley Fairies
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  descartado: el guion no pasó las reglas ni la verificación: la última escena debe terminar con el llamado fijo: Comparte este video con un amigo que haría lo mismo, sígueme
+No se pudo sembrar ningún tema esta vez.
+temas=[]
+motivo=sin tema
