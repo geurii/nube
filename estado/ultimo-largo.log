@@ -8,31 +8,55 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
-Tema del largo: fugas y escapes increíbles de la historia (32 candidatos)
-Secreto 1: probando "Shroud of Turin" (fuentes: wikipedia)
-  sin artículo utilizable: The Great Escape (World War II)
-  sin artículo utilizable: Escape from Alcatraz
-  sin artículo utilizable: The 1944 Great Escape from Stalag Luft III
-Secreto 2: probando "Great Train Robbery (1963)" (fuentes: wikipedia)
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Tema del largo: fugas y escapes increíbles de la historia (38 candidatos)
+Secreto 1: probando "Great Train Robbery (1963)" (fuentes: wikipedia)
+  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+Secreto 1: probando "Tulip mania" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Bruce Reynolds, Gordon Goody, Bus
-Secreto 2: probando "Tulip mania" (fuentes: wikipedia)
+Secreto 2: probando "Frank Abagnale" (fuentes: wikipedia)
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"8bcf1b1604ad34427501075322f28f74" }
-OVHcloud/Qwen3.8-27B: JSON roto (vacío)
-OVHcloud/Qwen3.6-27B: JSON roto (vacío)
-  descartado: no pasó las reglas ni la verificación: sin listas, viñetas ni paréntesis
-Secreto 2: probando "Frank Abagnale" (fuentes: wikipedia)
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"780966164c73347b00262377d2fe7921" }
+OVHcloud/Qwen3.8-27B: The operation was aborted due to timeout
+OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Secreto 3: probando "Lasseter's Reef" (fuentes: wikipedia)
+  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Frank William Abagnale Jr., Leona
+Secreto 2: probando "Lasseter's Reef" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 4: probando "Dreadnought hoax" (fuentes: wikipedia)
+Respuesta tomada de la caché (cero gasto de cuota).
+Respuesta tomada de la caché (cero gasto de cuota).
+  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Harold Bell Lasseter, Albert Gree
+Secreto 2: probando "Dreadnought hoax" (fuentes: wikipedia)
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 33s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Horace de Vere Cole, Adrian Steph
+Secreto 2: probando "Shroud of Turin" (fuentes: wikipedia)
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Herbert Richmond, Sir William May
-LARGO FALLÓ: solo se lograron 3 de 5 secretos verificados (faltan historias con fuentes suficientes)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  sin artículo utilizable: The Great Escape (World War II)
+  sin artículo utilizable: Escape from Alcatraz
+  sin artículo utilizable: The 1979 Great Train Robbery escape
+  sin artículo utilizable: The 1945 Auschwitz escape (Sophie Scholl)
+  sin artículo utilizable: The 1962 escape of James Earl Ray from prison
+  sin artículo utilizable: The 1985 escape of John Dillinger from Crown Point jail
+  sin artículo utilizable: The 1993 escape of the 'Moscow Metro' hijackers
+  sin artículo utilizable: The 2015 escape of the 'Mali prison' by the Tuareg rebels
+  sin artículo utilizable: The 1998 escape of the 'Bali Nine' from Indonesian custody
+LARGO FALLÓ: solo se lograron 2 de 5 secretos verificados (faltan historias con fuentes suficientes)
 [ntfy] Aviso aceptado por ntfy (intento 1).
