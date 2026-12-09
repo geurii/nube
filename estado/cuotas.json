@@ -1,14 +1,16 @@
 {
- "fecha": "2026-12-09",
  "usadas": {
-  "Cerebras": 12,
-  "Groq": 12,
-  "Gemini": 1
+  "Cerebras": 18,
+  "Groq": 17,
+  "Gemini": 1,
+  "Pollinations": 1
  },
  "limites": {
   "Gemini": 3,
-  "Cohere": 9,
-  "Groq": 2
+  "Cohere": 12,
+  "Groq": 4,
+  "Cerebras": 1
  },
- "agotados": {}
+ "agotados": {},
+ "fecha": "2026-12-09"
 }
