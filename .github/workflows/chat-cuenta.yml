@@ -55,7 +55,7 @@ jobs:
         if: steps.c.outputs.cambio == '1'
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          for p in config/cuentas.json estado/temas-pedidos.json estado/urban-pedidos.json config/rasgos-confirmados.json; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          for p in config/cuentas.json estado/temas-pedidos.json estado/urban-pedidos.json config/rasgos-confirmados.json cola mexico/guion-auto; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           git commit -m "Chat de cuenta: cambios pedidos por el dueño" || true
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && break; sleep 15; done
       - name: Arrancar la produccion del pedido
