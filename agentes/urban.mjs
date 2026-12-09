@@ -173,10 +173,10 @@ const planear = async () => {
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
   for (const a of artistas.slice(0, 6)) {
     console.log('Urban Files: probando con ' + a.nombre);
-    let art = await articulo(a.wikipedia).catch(() => null);
-    const web = await paginasWeb(a.nombre + ' ' + (pedido?.tema || 'música'), art && !pedido?.tema ? 2 : 4);
+    let art = pedido?.escenas ? {titulo: a.nombre, texto: pedido.guion, url: ''} : await articulo(a.wikipedia).catch(() => null);
+    const web = pedido?.escenas ? [] : await paginasWeb(a.nombre + ' ' + (pedido?.tema || 'música'), art && !pedido?.tema ? 2 : 4);
     if (pedido?.tema) { const extra = await noticias(`${a.nombre} ${pedido.tema}`); a.n = {viral: a.n.viral, limpias: [...extra.limpias, ...a.n.limpias].slice(0, 12)}; }
-    const urls = [...(art ? [art.url] : []), ...web.map((x) => x.url)];
+    const urls = [...(art ? [art.url] : []), ...web.map((x) => x.url)].filter(Boolean);
     if (!art) {
       if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) { console.log('  sin fuentes suficientes'); continue; }
       art = {titulo: a.nombre, texto: 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: web[0].url};
@@ -190,9 +190,9 @@ const planear = async () => {
     if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
-    const g = await escribir(art, pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
+    const g = pedido?.escenas ? {titulo: (pedido.tema || a.nombre).slice(0, 90), ganchoTexto: (pedido.tema || a.nombre).split(' ').slice(0, 6).join(' '), descripcion: pedido.escenas.slice(0, 2).join(' ').slice(0, 280) + ' #' + a.nombre.replace(/[^A-Za-z0-9]/g, '') + ' #UrbanFiles #Reggaeton #MusicaUrbana #Latino', escenas: pedido.escenas} : await escribir(art, pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
     if (!g) { console.log('  no salio un guion verificado'); continue; }
-    if (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6)) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
+    if (!pedido?.escenas && (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6))) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
     e.noticiasUsadas = [...(e.noticiasUsadas ?? []), ...a.n.limpias.slice(0, 4).map((x) => x.titulo)].slice(-300);
     // quien mas se nombra en el guion tambien sale con SU cara (nunca una inventada)
     const otros = [];
