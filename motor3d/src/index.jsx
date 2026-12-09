@@ -79,7 +79,7 @@ const Foco = ({t, f, fps}) => {
 
 const Granja = ({t}) => (
   <>
-    <Camara pos={[-2.5 + t * 1.5, 2.9, 8.2 - t * 0.5]} mira={[0.2, 1.3, 0]} />
+    <Camara pos={[-1.6 + t * 0.9, 3.3, 12.6 - t * 0.6]} mira={[0.1, 1.45, 0]} />
     <color attach="background" args={['#bfe0ff']} />
     <fog attach="fog" args={['#cfe6ff', 14, 32]} />
     <Luces />
@@ -94,23 +94,23 @@ const Granja = ({t}) => (
       </group>
     ))}
     {[0, 1, 2, 3, 4].map((i) => <Bola key={i} p={[-7 + i * 3.4 + t * 0.35, 6.2 + azar(i), -12]} s={[1.5, 0.55, 0.7]} color="#ffffff" />)}
-    <group position={[2.2, 0, 0.9]}>
+    <group position={[0.75, 0, 1.5]}>
       <mesh position={[0, 0.14, 0]} rotation={[Math.PI / 2, 0, 0]} castShadow><torusGeometry args={[0.72, 0.2, 14, 40]} /><M color="#b88a3c" rough={0.9} /></mesh>
       {[[-0.25, 0.05], [0.28, -0.1], [0.02, 0.3]].map(([x, z], i) => <Huevo key={i} p={[x, 0.42, z]} s={0.28} rot={[0, 0, (i - 1) * 0.35]} />)}
     </group>
-    <Gallina t={t} p={[-2.1 + t * 0.6, 0, 0.4]} />
+    <Gallina t={t} p={[-0.85 + t * 0.28, 0, 0.2]} />
   </>
 );
 
 const Corte = ({t}) => (
   <>
-    <Camara pos={[Math.sin(t * 0.7) * 2.6, 0.9, 6.3 - t * 0.35]} mira={[0, 0, 0]} />
-    <color attach="background" args={['#0c1830']} />
+    <Camara pos={[Math.sin(t * 0.7) * 2.6, 0.9, 10 - t * 0.35]} mira={[0, 0, 0]} />
+    <color attach="background" args={['#12244a']} />
     <Luces calida="#ffffff" ambiente={1} />
     {/* cascara transparente, clara y yema */}
-    <Huevo s={1.65} color="#f3e2cb" extra={{transparent: true, opacity: 0.22, depthWrite: false}} />
-    <Huevo s={1.4} color="#fdfbf4" extra={{transparent: true, opacity: 0.3, depthWrite: false}} />
-    <Bola p={[0, -0.12 + Math.sin(t * 2) * 0.05, 0]} r={0.68 + Math.sin(t * 3) * 0.012} color="#f6a312" extra={{emissive: '#8a4a00', emissiveIntensity: 0.35, roughness: 0.3}} />
+    <Huevo s={1.65} color="#ffe9c9" extra={{transparent: true, opacity: 0.16, depthWrite: false, emissive: '#6a5a40', emissiveIntensity: 0.5}} />
+    <Huevo s={1.4} color="#ffffff" extra={{transparent: true, opacity: 0.14, depthWrite: false, emissive: '#8090b0', emissiveIntensity: 0.4}} />
+    <Bola p={[0, -0.12 + Math.sin(t * 2) * 0.05, 0]} r={0.68 + Math.sin(t * 3) * 0.012} color="#ffb000" extra={{emissive: '#d87800', emissiveIntensity: 0.75, roughness: 0.3}} />
     <Bola p={[0.2, 0.22, 0.6]} r={0.09} color="#fff3d0" />
     {Array.from({length: 26}, (_, i) => { const a = t * 0.6 + i * 0.7, r = 0.82 + azar(i) * 0.25; return <Bola key={i} p={[Math.cos(a) * r, (azar(i + 9) - 0.5) * 1.9, Math.sin(a) * r]} r={0.035} color="#bfe6ff" extra={{emissive: '#6ac8ff', emissiveIntensity: 0.8}} />; })}
   </>
