@@ -6,6 +6,7 @@
 // Salida: mexico/guion-auto/<slug>.json + cola/<slug>.json (estado "pendiente"). Uso: node agentes/temas-auto.mjs [--sin-llm]
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import {quitarNombres, quedaAlgunNombre} from './nombres.mjs';
 import {pedirIA} from './ia-paciente.mjs';
 import {nichoDe, formulaDe, temasPedidos, consumirPedido, fallaPedido} from './cuentas.mjs';
 import {temaApto} from './seguridad-tema.mjs';
@@ -21,11 +22,20 @@ const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } 
 const wiki = async (url) => { const r = await fetch(url, {headers: {'User-Agent': 'LoQueNoSabiasBot/1.0 (canal educativo)'}, signal: AbortSignal.timeout(20000)}); if (!r.ok) throw new Error('wikipedia ' + r.status); return r.json(); };
 
 /** Texto del artículo (máx. 7000 caracteres) o null si no existe / es muy corto. */
-export const articulo = async (titulo) => {
+const buscarSimilar = async (titulo) => {
+  try {
+    const j = await wiki(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&srsearch=${encodeURIComponent(titulo)}`);
+    const hallado = j.query?.search?.[0]?.title;
+    const claves = String(titulo).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3);
+    if (!hallado || !claves.some((w) => hallado.toLowerCase().includes(w)) || /\((film|tv|television|novel|album|song|band|video game|musical|play)/i.test(hallado)) return null;
+    return await articulo(hallado, 1);
+  } catch { return null; }
+};
+export const articulo = async (titulo, profundidad = 0) => {
   try {
     const j = await wiki(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(titulo)}`);
     const p = Object.values(j.query?.pages ?? {})[0];
-    if (!p || p.missing !== undefined || (p.extract ?? '').length < 1500) return null;
+    if (!p || p.missing !== undefined || (p.extract ?? '').length < 1500) return profundidad ? null : await buscarSimilar(titulo);
     return {titulo: p.title, texto: p.extract.split(/\n==+ *(?:See also|References|Notes|Further reading|External links|Bibliography|Sources) *==+/i)[0].replace(/\n{2,}/g, '\n').slice(0, 7000), url: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))};
   } catch { return null; }
 };
@@ -115,8 +125,8 @@ export const escribirGuion = async (art) => {
     const v = await pedirIAcorto(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar el guion contra la fuente: no se produce sin verificar'};
-    if (nombresDe(vj).length) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; }
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
+    if (nombresDe(vj).length) { const nn = nombresDe(vj); g.escenas = g.escenas.map((e) => quitarNombres(e, nn)); g.titulo = quitarNombres(g.titulo ?? '', nn); g.descripcion = quitarNombres(g.descripcion ?? '', nn); if (g.escenas.some((e) => quedaAlgunNombre(e, nn))) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nn.join(', '); continue; } }
     return {guion: g, verificadoPor: v.proveedor};
   }
   return {error: 'el guion no pasó las reglas ni la verificación: ' + correcciones.split('\n')[0].slice(0, 160)};

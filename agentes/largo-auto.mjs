@@ -7,6 +7,7 @@
 //   marcar <estado> [motivo]
 // Regla: nada de inventar. Cada secreto se escribe SOLO con el texto de sus fuentes y se verifica contra ellas; sin nombres de personas reales.
 import fs from 'node:fs';
+import {quitarNombres, quedaAlgunNombre} from './nombres.mjs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pedirIA} from './ia-paciente.mjs';
@@ -115,9 +116,10 @@ export const escribirSeccion = async (art, n) => {
     const v = await pedirIA(VERIFICA(art.texto, g.texto), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar: no se produce sin verificar', sinIA: true};
-    if (nombresDe(vj).length) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; }
     if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
-    return {seccion: {n, tituloSecreto: String(g.tituloSecreto ?? `Secreto ${n}`).slice(0, 80), texto: g.texto.trim(), fuente: art.titulo, urls: art.urls ?? [art.url]}};
+    let texto = g.texto.trim();
+    if (nombresDe(vj).length) { texto = quitarNombres(texto, nombresDe(vj)); if (quedaAlgunNombre(texto, nombresDe(vj))) { correcciones = 'Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): ' + nombresDe(vj).join(', '); continue; } }
+    return {seccion: {n, tituloSecreto: String(g.tituloSecreto ?? `Secreto ${n}`).slice(0, 80), texto, fuente: art.titulo, urls: art.urls ?? [art.url]}};
   }
   return {error: 'no pasó las reglas ni la verificación: ' + correcciones.split('\n')[0].slice(0, 140)};
 };
