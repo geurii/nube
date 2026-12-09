@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxg3ud0bz2ig",
+    "fecha": "2026-12-09T12:29:01.403Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 123 rechazados y 205 errores. Próximo ciclo en 13 h."
+  },
+  {
+    "id": "mxg3tkimznk1",
+    "fecha": "2026-12-09T12:28:24.478Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "Guion rechazado: Laki",
+    "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material menciona la emisión de 120 millones de toneladas de dióxido de azufre, pero no indica que el cielo se volvió rojo. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 123 rechazados y 204 errores. No se publica. Próximo ciclo en 13 h."
+  },
+  {
     "id": "mxfvz3ll1oni",
     "fecha": "2026-12-09T08:48:45.561Z",
     "canal": "lqns",
@@ -673,23 +691,5 @@
     "tipo": "reporte",
     "titulo": "Fórmula del momento",
     "texto": "Lo que hoy funciona para Lo Que No Sabías: Pregunta intrigante + elemento misterioso o inesperado + pista de revelación o consecuencia impactante El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (24232 vistas/hora)."
-  },
-  {
-    "id": "mwvh7qakb45a",
-    "fecha": "2026-11-25T02:00:10.460Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "No hay referencia viral de YouTube con subtítulos públicos y autopsia temporal verificable. El video largo no se escribirá sin ese análisis; se reintenta en el  Aprobados: 16. Rechazados: 99. Con error: 56. Próximo ciclo en 23 h."
-  },
-  {
-    "id": "mwvcb4f51shy",
-    "fecha": "2026-11-24T23:42:50.657Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "reporte",
-    "titulo": "Fórmula del momento",
-    "texto": "Lo que hoy funciona para Lo Que No Sabías: Pregunta intrigante + elemento misterioso o prohibido + pista de revelación impactante El mejor video ahora: \"Why Is Antarctica Closed? The Operation Highjump Mystery\" (24765 vistas/hora)."
   }
 ]
