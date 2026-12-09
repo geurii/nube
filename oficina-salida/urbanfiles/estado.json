@@ -35,6 +35,15 @@
       "turno": "2026-12-09-9",
       "estado": "listo",
       "fecha": "2026-12-09T13:40:40.960Z"
+    },
+    {
+      "slug": "uf-wisin-ccb24",
+      "titulo": "Wisin y Marc Anthony: Fiesta Inolvidable en Plaza Figali",
+      "texto": "¿Sabías que esto es lo nuevo que se cuenta de Wisin? ¿Sabías que Wisin encabezó el concierto en Plaza Figali con Marc Anthony y Eddy Herrera, mientras la noche se volvió inolvidable. Según Metrolibre, el evento celebró a las madres con una actuación épica, dejando a la audiencia boquiabierta todos. La crítica destacó la energía de Wisin, quien mezcló clásicos con nuevos ritmos, mostrando su versatilidad como artista. El show también incluyó un breve cameo de Lili Estefan, quien compartió anécdotas familiares, sorprendiendo a los fanáticos. El concierto marcó en la música latina, y Wisin sigue rompiendo récords. . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Wisin",
+      "turno": "2026-12-09-15",
+      "estado": "listo",
+      "fecha": "2026-12-09T19:21:02.739Z"
     }
   ],
   "slots": {
@@ -48,6 +57,10 @@
     },
     "2026-12-09-9": {
       "intentos": 3,
+      "hecho": true
+    },
+    "2026-12-09-15": {
+      "intentos": 1,
       "hecho": true
     }
   },
@@ -67,6 +80,10 @@
     "Romeo Santos y Prince Royce llegan con su gira mundial ‘Mejor Tarde Que Nunca Tour 2026’ - www.oigo.com",
     "Romeo Santos y Prince Royce cancelan conciertos en Torreón y otras cuatro ciudades | Así será el reembolso de - MILENIO",
     "Cancelan gira de conciertos de Romeo Santos y Prince Royce en México - www.superregional.com",
-    "Cancelan concierto de Romeo Santos y Prince Royce en Torreón - Periódico Zócalo"
+    "Cancelan concierto de Romeo Santos y Prince Royce en Torreón - Periódico Zócalo",
+    "Eddy Herrera, Marc Anthony, Wisin y Los Rabanes rindieron tributo a las madres - www.metrolibre.com",
+    "¡La fiesta se extendió hasta la madrugada! Marc Anthony, Wisin y Los Rabanes encendieron la Plaza Figali - Día a Día",
+    "Marc Anthony, Wisin, Eddy Herrera y Los Rabanes encienden la Plaza Figali - CRÍTICA",
+    "¡Las mamás se fueron de rumba! Así fue el concierto de Marc Anthony, Eddy Herrera, Wisin y Los Rabanes en Panamá - Mi Diario"
   ]
 }

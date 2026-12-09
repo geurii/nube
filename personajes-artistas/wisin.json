@@ -1,0 +1,66 @@
+{
+ "slug": "wisin",
+ "descripcion": "Wisin en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#372820",
+   "#624738",
+   "#946c55",
+   "#c79173",
+   "#ddab8e",
+   "#e5bca3"
+  ],
+  "pelo": "rapado",
+  "barba": "sombra",
+  "gafas": "oscuras",
+  "capucha": false,
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#121212",
+   "#171717"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 0.9653333333333333,
+   "alto": 1.03596,
+   "mandibula": 0.5075576470588234,
+   "ojo": 0.911813725490196,
+   "sep": 0.9888235294117647,
+   "nariz": 1.0190588235294118,
+   "ceja": 1.0076470588235293
+  },
+  "ojoColor": [
+   90,
+   77,
+   65
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
