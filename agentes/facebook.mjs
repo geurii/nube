@@ -287,8 +287,8 @@ export const principal = async () => {
     const fpsPartes = String(v?.avg_frame_rate ?? '0/1').split('/').map(Number);
     const fps = fpsPartes[1] ? fpsPartes[0] / fpsPartes[1] : fpsPartes[0];
     const bytes = fs.statSync(archivo).size;
-    if (!v || !Number.isFinite(seg) || seg < 480 || seg > 600 || v.width < 360 || v.height < 360 || !Number.isFinite(fps) || fps < 23 || fps > 60 || bytes > 1024 * 1024 * 1024) {
-      alertar(`TikTok rechazará el largo por sus límites: duración ${Number.isFinite(seg) ? seg.toFixed(1) : 'desconocida'} s (480–600), resolución ${v?.width ?? '?'}x${v?.height ?? '?'}, ${fps.toFixed(1)} fps, ${(bytes/1048576).toFixed(1)} MB.`);
+    if (!v || !Number.isFinite(seg) || seg < 390 || seg > 600 || v.width < 360 || v.height < 360 || !Number.isFinite(fps) || fps < 23 || fps > 60 || bytes > 1024 * 1024 * 1024) {
+      alertar(`TikTok rechazará el largo por sus límites: duración ${Number.isFinite(seg) ? seg.toFixed(1) : 'desconocida'} s (390–600), resolución ${v?.width ?? '?'}x${v?.height ?? '?'}, ${fps.toFixed(1)} fps, ${(bytes/1048576).toFixed(1)} MB.`);
       return {omitido:'fuera de especificación TikTok'};
     }
   }
