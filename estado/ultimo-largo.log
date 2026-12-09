@@ -1,5 +1,4 @@
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
@@ -9,197 +8,31 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema del largo: apuestas y negocios absurdos que terminaron funcionando (43 candidatos)
-Secreto 1: probando "Han van Meegeren" (fuentes: wikipedia)
-Secreto 2: probando "Frank Abagnale" (fuentes: wikipedia)
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+Tema del largo: fugas y escapes increíbles de la historia (32 candidatos)
+Secreto 1: probando "Shroud of Turin" (fuentes: wikipedia)
+  sin artículo utilizable: The Great Escape (World War II)
+  sin artículo utilizable: Escape from Alcatraz
+  sin artículo utilizable: The 1944 Great Escape from Stalag Luft III
+Secreto 2: probando "Great Train Robbery (1963)" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  descartado: no pasó las reglas ni la verificación: tiene 281 palabras (deben ser entre 205 y 245)
-Secreto 2: probando "Lasseter's Reef" (fuentes: wikipedia)
+  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Bruce Reynolds, Gordon Goody, Bus
+Secreto 2: probando "Tulip mania" (fuentes: wikipedia)
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  descartado: no pasó las reglas ni la verificación: tiene 265 palabras (deben ser entre 205 y 245)
-Secreto 2: probando "Dreadnought hoax" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"02b5436b20b81b3c5f8ad53354773827" }
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"8bcf1b1604ad34427501075322f28f74" }
 OVHcloud/Qwen3.8-27B: JSON roto (vacío)
 OVHcloud/Qwen3.6-27B: JSON roto (vacío)
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 11s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
+  descartado: no pasó las reglas ni la verificación: sin listas, viñetas ni paréntesis
+Secreto 2: probando "Frank Abagnale" (fuentes: wikipedia)
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-  descartado: no pasó las reglas ni la verificación: tiene 185 palabras (deben ser entre 205 y 245)
-Secreto 2: probando "Antonio Meucci" (fuentes: wikipedia)
-Secreto 3: probando "Tunguska event" (fuentes: wikipedia)
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Secreto 4: probando "Great Molasses Flood" (fuentes: wikipedia)
-Secreto 5: probando "Operation Paperclip" (fuentes: wikipedia)
+Secreto 3: probando "Lasseter's Reef" (fuentes: wikipedia)
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  descartado: no pasó las reglas ni la verificación: las cifras 600 no aparecen en las fuentes: quítalas
-Secreto 5: probando "Mary Celeste" (fuentes: wikipedia)
+Secreto 4: probando "Dreadnought hoax" (fuentes: wikipedia)
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"3ff39e4b9570d253b4e35c56ba018a48" }
-OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"1c4564394bcb8c43d7d3c82f3ac3b902" }
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 39s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Guion: 1167 palabras, 28 escenas, revelación en la escena 19
-  secreto 1 "Han van Meegeren": 8 fotos libres
-  secreto 2 "Antonio Meucci": 8 fotos libres
-  (foto "Moscow State University Tunguska event 2": descarga 424)
-  (foto "Moscow State University Tunguska event 2": descarga 424)
-  (foto "Moscow State University Tunguska event 2": descarga 424)
-  (foto "Moscow State University Tunguska event 2": descarga 424)
-  secreto 3 "Tunguska event": 6 fotos libres
-  secreto 4 "Great Molasses Flood": 1 fotos libres
-  secreto 5 "Mary Celeste": 8 fotos libres
-Fotos libres pixeladas: 31 en 28 de 28 escenas (0 escenas toman fotos vecinas o fondo animado)
-slug=largo-2026-12-08
-titulo=5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia
-Voz: es-MX-JorgeNeural · velocidad 0% · tono -6 Hz
-  escena 1/28 (edge)... 19.7 s, 45 palabras
-  escena 2/28 (edge)... 21.7 s, 57 palabras
-  escena 3/28 (edge)... 11.3 s, 30 palabras
-  escena 4/28 (edge)... 22.8 s, 49 palabras
-  escena 5/28 (edge)... 10.7 s, 30 palabras
-  escena 6/28 (edge)... 20.3 s, 54 palabras
-  escena 7/28 (edge)... 15.1 s, 33 palabras
-  escena 8/28 (edge)... 15.8 s, 37 palabras
-  escena 9/28 (edge)... 22.3 s, 48 palabras
-  escena 10/28 (edge)... 17.5 s, 35 palabras
-  escena 11/28 (edge)... 17.8 s, 52 palabras
-  escena 12/28 (edge)... 20.6 s, 52 palabras
-  escena 13/28 (edge)... 15.5 s, 40 palabras
-  escena 14/28 (edge)... 20.6 s, 52 palabras
-  escena 15/28 (edge)... 12.9 s, 32 palabras
-  escena 16/28 (edge)... 15.3 s, 44 palabras
-  escena 17/28 (edge)... 14.6 s, 38 palabras
-  escena 18/28 (edge)... 18.0 s, 50 palabras
-  escena 19/28 (edge)... 15.1 s, 40 palabras
-  escena 20/28 (edge)... 15.9 s, 38 palabras
-  escena 21/28 (edge)... 16.0 s, 41 palabras
-  escena 22/28 (edge)... 15.0 s, 32 palabras
-  escena 23/28 (edge)... 16.7 s, 38 palabras
-  escena 24/28 (edge)... 19.4 s, 48 palabras
-  escena 25/28 (edge)... 15.8 s, 34 palabras
-  escena 26/28 (edge)... 23.6 s, 60 palabras
-  escena 27/28 (edge)... 12.4 s, 34 palabras
-  escena 28/28 (edge)... 7.8 s, 19 palabras
-
-Audio: public/audio/lqns-largo-2026-12-08.wav (480.6 s)
-Tiempos: guion/palabras.json (1162 palabras alineadas)
-  voz: 480.6 s fuera de rango -> regrabo a velocidad -11%
-Voz: es-MX-JorgeNeural · velocidad -11% · tono -6 Hz
-  escena 1/28 (edge)... 22.1 s, 45 palabras
-  escena 2/28 (edge)... 24.4 s, 57 palabras
-  escena 3/28 (edge)... 12.8 s, 30 palabras
-  escena 4/28 (edge)... 25.6 s, 49 palabras
-  escena 5/28 (edge)... 11.9 s, 30 palabras
-  escena 6/28 (edge)... 22.8 s, 54 palabras
-  escena 7/28 (edge)... 17.0 s, 33 palabras
-  escena 8/28 (edge)... 17.7 s, 37 palabras
-  escena 9/28 (edge)... 25.1 s, 48 palabras
-  escena 10/28 (edge)... 19.7 s, 35 palabras
-  escena 11/28 (edge)... 20.0 s, 52 palabras
-  escena 12/28 (edge)... 23.2 s, 52 palabras
-  escena 13/28 (edge)... 17.4 s, 40 palabras
-  escena 14/28 (edge)... 23.1 s, 52 palabras
-  escena 15/28 (edge)... 14.4 s, 32 palabras
-  escena 16/28 (edge)... 17.2 s, 44 palabras
-  escena 17/28 (edge)... 16.4 s, 38 palabras
-  escena 18/28 (edge)... 20.2 s, 50 palabras
-  escena 19/28 (edge)... 17.0 s, 40 palabras
-  escena 20/28 (edge)... 17.8 s, 38 palabras
-  escena 21/28 (edge)... 18.0 s, 41 palabras
-  escena 22/28 (edge)... 16.9 s, 32 palabras
-  escena 23/28 (edge)... 18.8 s, 38 palabras
-  escena 24/28 (edge)... 21.8 s, 48 palabras
-  escena 25/28 (edge)... 17.8 s, 34 palabras
-  escena 26/28 (edge)... 26.5 s, 60 palabras
-  escena 27/28 (edge)... 13.9 s, 34 palabras
-  escena 28/28 (edge)... 8.7 s, 19 palabras
-
-Audio: public/audio/lqns-largo-2026-12-08.wav (538.6 s)
-Tiempos: guion/palabras.json (1162 palabras alineadas)
-  voz: 538.6 s (dentro de 500-585)
-
-Lo Que No Sabías · "5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia" · largo · youtube
-Empaquetando...
-Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
-Customize this behavior by adding a onBrowserDownload function to selectComposition().
-Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
-Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
-Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
-
-Duración: 539.2 s  (16176 frames a 30 fps)
-Escenas:
-    0.0s →  21.8s    0%  hook       2 fondos               ¿Sabías que en 1908 una explosión en Siberia lib…
-   21.8s →  46.6s    4%  historia   2 fondos               Secreto número uno. Un pintor holandés logró eng…
-   46.6s →  59.7s    9%  historia   2 fondos               A pesar de estudiar arquitectura, abandonó los p…
-   59.7s →  85.6s   11%  historia   2 fondos               Sus primeras exposiciones le trajeron reconocimi…
-   85.6s →  97.9s   16%  historia   2 fondos               Su mayor audacia llegó durante la ocupación nazi…
-   97.9s → 121.0s   18%  historia   2 fondos               Tras la guerra, fue arrestado por vender patrimo…
-  121.0s → 138.4s   22%  historia   2 fondos               Secreto número dos. Un ingenioso experimento cam…
-  138.4s → 156.5s   26%  historia   2 fondos               Allí, motivado por la enfermedad de su esposa, c…
-  156.5s → 181.9s   29%  historia   2 fondos               Cada vibración del diafragma alteraba la corrien…
-  181.9s → 201.9s   34%  historia   2 fondos               Presentó una solicitud preliminar en 1871, pero …
-  201.9s → 222.3s   37%  historia   2 fondos               Lo más sorprendente es que, pese a la innovación…
-  222.3s → 245.8s   41%  historia   2 fondos               Secreto número tres. Un rugido silencioso cambió…
-  245.8s → 263.6s   46%  historia   2 fondos               A las siete y catorce de la mañana, una explosió…
-  263.6s → 287.1s   49%  historia   2 fondos               El impacto arrasó más de dos mil ciento cincuent…
-  287.1s → 301.9s   53%  historia   2 fondos               La zona, ubicada en los antiguos trapios siberia…
-  301.9s → 319.4s   56%  historia   2 fondos               Lo más sorprendente es que, pese a la magnitud d…
-  319.4s → 336.2s   59%  historia   1 fondos               Secreto número cuatro. Un desastre dulce que cam…
-  336.2s → 356.8s   62%  historia   1 fondos               La ola, de hasta ocho metros de altura, avanzó a…
-  356.8s → 374.3s   66%  historia   1 fondos               Los testigos escucharon un estruendo parecido al…
-  374.3s → 392.7s   69%  revelacion 1 fondos               Al final, veinte y un residentes y varios caball…
-  392.7s → 411.1s   73%  historia   1 fondos               Lo más sorprendente es que, décadas después, los…
-  411.1s → 428.3s   76%  historia   2 fondos               Secreto número cinco. Un misterio que flotó en e…
-  428.3s → 447.4s   79%  historia   2 fondos               La nave, originalmente construida en Nova Scotia…
-  447.4s → 469.6s   83%  historia   2 fondos               Cuando la encontró otro barco, la embarcación es…
-  469.6s → 487.7s   87%  historia   2 fondos               Las investigaciones en Gibraltar consideraron mu…
-  487.7s → 514.6s   90%  historia   2 fondos               Lo más sorprendente es que, tras la recuperación…
-  514.6s → 529.0s   95%  historia   2 fondos               Los cinco relatos comparten la sorprendente capa…
-  529.0s → 539.2s   98%  veredicto  2 fondos               ¿Cuál de los cinco secretos te sorprendió más? C…
-
-Avisos:
-  ⚠ El hook termina en 21.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
-
-Renderizando → out/serie/lqns-largo-2026-12-08.mp4  (RAM 16 GB, hilos: auto)
-  0%
-  10%
-  20%
-  30%
-  40%
-  50%
-  60%
-  70%
-  80%
-  90%
-  100%
-Ampliando a 1080x1920 en pixel real...
-
-✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-largo-2026-12-08.mp4
-REVISIÓN DEL LARGO OK (539.2 s, 163.3 MB)
-ok=1
+  descartado: no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico"): Herbert Richmond, Sir William May
+LARGO FALLÓ: solo se lograron 3 de 5 secretos verificados (faltan historias con fuentes suficientes)
+[ntfy] Aviso aceptado por ntfy (intento 1).
