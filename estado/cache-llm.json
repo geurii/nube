@@ -1126,5 +1126,17 @@
   "proveedor": "Pollinations",
   "modelo": "openai-fast",
   "ts": 1796792812184
+ },
+ "18b1043f98081a417d47": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"en 1917 dos niñas capturaron imágenes que cambiaron la historia\",\n    \"las imágenes mostraban a pequeñas criaturas aladas posadas sobre ramas muy rápidamente\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796805456305
+ },
+ "2a69ae276ac8b77be202": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796805457809
  }
 }
