@@ -1,0 +1,986 @@
+{
+ "slug": "escapismo-y-misterio-del-protagonista-6f98",
+ "nombre": "ufescapismoymist",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 150,
+       "w": 200,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodista-1925",
+       "x": 350,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "HISTORIA",
+       "x": 260,
+       "y": 180
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 80,
+       "y": 140,
+       "w": 180,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-1925",
+       "x": 380,
+       "y": 440,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "sonriente",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "HARLEM",
+       "x": 300,
+       "y": 170
+      }
+     ]
+    },
+    {
+     "fondo": "edificioNoche",
+     "props": [
+      {
+       "tipo": "llave",
+       "x": 120,
+       "y": 200,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 340,
+       "y": 460,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CASA",
+       "x": 280,
+       "y": 190
+      }
+     ]
+    },
+    {
+     "fondo": "parisNoche",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 110,
+       "y": 210,
+       "s": 120,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "policia-1925",
+       "x": 380,
+       "y": 460,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "severo",
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "25,000",
+       "x": 260,
+       "y": 200
+      }
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 130,
+       "y": 180,
+       "w": 180,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "victima-1925",
+       "x": 360,
+       "y": 440,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "preocupado",
+       "accion": "llorando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "DÓLAR",
+       "x": 270,
+       "y": 190
+      }
+     ]
+    },
+    {
+     "fondo": "casa",
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 100,
+       "y": 250,
+       "w": 200,
+       "h": 300
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 380,
+       "y": 460,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "determinado",
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "PROPIEDAD",
+       "x": 260,
+       "y": 210
+      }
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 150,
+       "y": 300,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 380,
+       "y": 460,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "amable",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "MISTERIO",
+       "x": 260,
+       "y": 220
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaMinisterio"
+     },
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 200,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 400,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 450,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 400,
+       "s": 190,
+       "accion": "esposado"
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 450,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaMinisterio"
+     },
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 200,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 400,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 450,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "sobreCarta",
+       "x": 140,
+       "y": 560,
+       "w": 260,
+       "h": 170
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 250,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "policia-1925",
+       "x": 450,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 100,
+       "y": 200,
+       "w": 200,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodico-1925",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DESENMASCARANDO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "boveda",
+       "x": 300,
+       "y": 500,
+       "s": 80,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 120,
+       "y": 400,
+       "s": 130,
+       "accion": "amordazado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "TRUCOS"
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 200,
+       "y": 300,
+       "s": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-1925",
+       "x": 420,
+       "y": 400,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ENGAÑAN"
+     ]
+    },
+    {
+     "fondo": "casa",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 80,
+       "y": 600,
+       "w": 200,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "policia-1925",
+       "x": 300,
+       "y": 400,
+       "s": 190,
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PÚBLICO"
+     ]
+    },
+    {
+     "fondo": "evNaufragio",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 200,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "victima-1925",
+       "x": 120,
+       "y": 400,
+       "s": 130,
+       "accion": "llorando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VERDAD"
+     ]
+    },
+    {
+     "fondo": "evChoque",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 500,
+       "s": 80,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 420,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SOBRE"
+     ]
+    },
+    {
+     "fondo": "evInundacion",
+     "props": [
+      {
+       "tipo": "linterna",
+       "x": 250,
+       "y": 300,
+       "s": 120,
+       "ang": 1.57
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "dama-1925",
+       "x": 120,
+       "y": 400,
+       "s": 130,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MISTERIO"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 350,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NO MAGO"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 420,
+       "y": 340,
+       "w": 100,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodista-1925",
+       "x": 260,
+       "y": 410,
+       "s": 150,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "APODO"
+     ]
+    },
+    {
+     "fondo": "oficinaMinisterio",
+     "props": [
+      {
+       "tipo": "cuadroVacio",
+       "x": 80,
+       "y": 300,
+       "w": 120,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "policia-1925",
+       "x": 420,
+       "y": 420,
+       "s": 150,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NO ORIGEN"
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "cofre",
+       "x": 300,
+       "y": 340,
+       "s": 130,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "comerciante-gordo-1925",
+       "x": 180,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "dama-1925",
+       "x": 460,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EHRI"
+     ]
+    },
+    {
+     "fondo": "liso",
+     "props": [
+      {
+       "tipo": "linterna",
+       "x": 270,
+       "y": 300,
+       "s": 150,
+       "ang": 0
+      },
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 420,
+       "s": 140
+      }
+     ],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "MISTERIO"
+     ]
+    },
+    {
+     "fondo": "callejon",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 250,
+       "y": 350,
+       "w": 80,
+       "h": 80,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 180,
+       "y": 420,
+       "s": 150
+      },
+      {
+       "ficha": "victima-1925",
+       "x": 380,
+       "y": 420,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "REVELADO"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "estacionTren",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 260,
+       "y": 350,
+       "s": 80,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "GENIO ESCAPE",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "estacionTren",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 280,
+       "y": 340,
+       "s": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "frente",
+       "gesto": "sonriente",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SHOWMAN",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "ufListas",
+     "props": [
+      {
+       "tipo": "encuesta",
+       "y": 500,
+       "si": 0.6,
+       "no": 0.4
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodista-1925",
+       "x": 150,
+       "y": 420,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "neutral"
+      },
+      {
+       "ficha": "dama-1925",
+       "x": 390,
+       "y": 420,
+       "s": 120,
+       "mira": "izquierda",
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "DECIDE",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "ufPremio",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 270,
+       "y": 340,
+       "w": 80,
+       "h": 80,
+       "desde": 0.5
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "estafador-1925",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "LEGADO",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "hotelLujo",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 280,
+       "y": 340,
+       "w": 70,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "portero-hotel-1925",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    },
+    {
+     "fondo": "ufRedes",
+     "props": [
+      {
+       "tipo": "bandera",
+       "x": 280,
+       "y": 340,
+       "w": 100,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "periodista-1925",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "frente",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "x": 270,
+       "y": 620,
+       "size": 48
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 32,
+  "sinRepresentacion": 0,
+  "noCumplian": 2,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 2,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "paris"
+}

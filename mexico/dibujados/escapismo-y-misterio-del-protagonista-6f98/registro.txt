@@ -1,0 +1,104 @@
+indices listos
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (2906 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (2806 letras)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (494 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+escenas de escapismo-y-misterio-del-protagonista-6f98 listas · origen por escena: Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-20b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 7+6+7+6+6 tomas · 9 personajes distintos · 21 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 2/32 · irreparables 0
+avisos:
+ - escena 2: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 2 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 2 de 32 tomas reparadas (sin objeto/acción 0, no cumplían su frase 2, repetidas 0, rotas 0)
+ - escena 1: fondo "edificioNoche" no existe: se usa fondo liso
+ - escena 1: fondo "casa" no existe: se usa fondo liso
+ - escena 1: efecto "[object Object]" no existe
+ - escena 3: personaje "periodico-1925" sin ficha aprobada: se omite
+ - escena 3: fondo "casa" no existe: se usa fondo liso
+ - escena 4: "selloRojo" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 1: fondo "edificioNoche" no existe: se usa fondo liso
+ - escena 1: fondo "casa" no existe: se usa fondo liso
+ - escena 1: efecto "[object Object]" no existe
+ - escena 3: personaje "periodico-1925" sin ficha aprobada: se omite
+ - escena 3: fondo "casa" no existe: se usa fondo liso
+ - escena 4: "selloRojo" se baja y achica para no tapar la cara
+guion dibujado listo: 7 6 7 6 6 planos animados
+indices listos
+
+===== lqns-escapismo-y-misterio-del-protagonista-6f98 =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 6.2 s, 13 palabras
+  escena 2/5 (edge)... 10.9 s, 32 palabras
+  escena 3/5 (edge)... 14.5 s, 40 palabras
+  escena 4/5 (edge)... 7.8 s, 21 palabras
+  escena 5/5 (edge)... 12.1 s, 30 palabras
+
+Audio: public/audio/lqns-escapismo-y-misterio-del-protagonista-6f98.wav (53.9 s)
+Tiempos: guion/palabras.json (136 palabras alineadas)
+  voz: 53.9 s (dentro de 50-55.5)
+
+Lo Que No Sabías · "Escapismo y misterio del protagonista" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 54.4 s  (3267 frames a 60 fps)
+Escenas:
+    0.0s →   6.0s    0%  hook       7 fondos               ¿Sabías que en 1904 el protagonista compró una c…
+    6.0s →  17.3s   11%  historia   6 fondos               Desde su llegada a Europa, desafiaba a la policí…
+   17.3s →  32.4s   32%  historia   7 fondos               Además, dedicó gran parte de su vida a desenmasc…
+   32.4s →  41.0s   59%  revelacion 6 fondos               Lo sorprendente es que el 'el protagonista' del …
+   41.0s →  54.4s   75%  veredicto  6 fondos               ¿Genio del escape o simple showman? La historia …
+
+Avisos:
+  ⚠ El hook termina en 5.4 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 59% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-escapismo-y-misterio-del-protagonista-6f98.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-escapismo-y-misterio-del-protagonista-6f98.mp4
+  compresión 1347 kbps → 9.37 MB
+  ✔ out/serie/lqns-escapismo-y-misterio-del-protagonista-6f98-subida.mp4 (9.37 MB)
+
+Lote terminado.
