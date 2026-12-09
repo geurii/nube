@@ -15,6 +15,16 @@
 <body>
 <h1>Urban Files · videos listos</h1>
 <p><small>Aquí no se publica nada solo. Descarga, ponle tu música y súbelo tú.</small></p>
+<div class="v"><h3>Pedirle un video a Jules</h3>
+<input id="pa" placeholder="Artista" style="width:100%;box-sizing:border-box;padding:12px;margin:4px 0;border-radius:8px;border:1px solid #3a3352;background:#0d0b14;color:#fff">
+<input id="pt" placeholder="¿De qué quieres el video?" style="width:100%;box-sizing:border-box;padding:12px;margin:4px 0;border-radius:8px;border:1px solid #3a3352;background:#0d0b14;color:#fff">
+<input id="pf" placeholder="Enlace de una foto (solo si es un artista sin foto pública)" style="width:100%;box-sizing:border-box;padding:12px;margin:4px 0;border-radius:8px;border:1px solid #3a3352;background:#0d0b14;color:#fff">
+<button onclick="pedir()">Pedir video</button><small>Se abre GitHub: pulsa el botón verde «Create» para enviarlo.</small></div>
+<script>function pedir(){const v=(i)=>document.getElementById(i).value.trim();if(!v("pa"))return alert("Escribe el artista");const cuerpo="CHAT-CUENTA ig-urbanfiles
+
+artista: "+v("pa")+(v("pt")?"
+video: "+v("pt"):"")+(v("pf")?"
+foto: "+v("pf"):"");window.open("https://github.com/geurii/nube/issues/new?title="+encodeURIComponent("Pedido Urban Files: "+v("pa"))+"&body="+encodeURIComponent(cuerpo),"_blank")}</script>
 <div id="lista">Cargando…</div>
 <script>
 const BASE = 'https://raw.githubusercontent.com/geurii/nube/mexico-prueba/';

@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 concurrency:
   group: chat-cuenta
   cancel-in-progress: false
@@ -54,9 +55,13 @@ jobs:
         if: steps.c.outputs.cambio == '1'
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          git add config/cuentas.json estado/temas-pedidos.json
+          for p in config/cuentas.json estado/temas-pedidos.json estado/urban-pedidos.json; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           git commit -m "Chat de cuenta: cambios pedidos por el dueño" || true
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && break; sleep 15; done
+      - name: Arrancar la produccion del pedido
+        if: steps.c.outputs.producir != ''
+        run: |
+          if [ "${{ steps.c.outputs.producir }}" = "urban" ]; then gh workflow run urban-video.yml --repo "$GITHUB_REPOSITORY" --ref main; else gh workflow run fabrica.yml --repo "$GITHUB_REPOSITORY" --ref main -f forzar=true; fi
       - name: Responder en el mismo hilo
         if: always()
         run: |
