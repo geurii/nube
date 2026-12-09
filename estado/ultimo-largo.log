@@ -1,3 +1,5 @@
+Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
+Tema del largo: fugas y escapes increíbles de la historia (0 candidatos)
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -10,44 +12,5 @@ Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Gemini/gemini-flash-latest: The operation was aborted due to timeout
 Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Tema del largo: fugas y escapes increíbles de la historia (39 candidatos)
-  tema descartado (Pablo Escobar): el texto fuente es muy violento (7 menciones de muerte o violencia)
-Secreto 1: probando "Great Train Robbery (1963)" (fuentes: wikipedia)
-Secreto 2: probando "Tulip mania" (fuentes: wikipedia)
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Secreto 3: probando "Frank Abagnale" (fuentes: wikipedia)
-Secreto 4: probando "Lasseter's Reef" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-Secreto 4: probando "Dreadnought hoax" (fuentes: wikipedia)
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-Secreto 4: probando "Shroud of Turin" (fuentes: wikipedia)
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Secreto 5: probando "Great Escape" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"0b56772f616bbe182a45e6387990d205" }
-OVHcloud/Qwen3.8-27B: The operation was aborted due to timeout
-OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 14s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
-OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
 LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: Estas afirmaciones NO estan respaldadas por los secretos, quitalas:
 [ntfy] Aviso aceptado por ntfy (intento 1).
