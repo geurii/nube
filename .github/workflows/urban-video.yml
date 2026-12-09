@@ -71,7 +71,7 @@ jobs:
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
           # los cambios temporales del dibujado (Video.tsx, Fondo.tsx...) NO se guardan
-          for p in oficina-salida/urbanfiles personajes personajes-artistas estado/artistas estado/ultimo-urban-video.log mexico/guion-auto mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          for p in estado/urban-pedidos.json oficina-salida/urbanfiles personajes personajes-artistas estado/artistas estado/ultimo-urban-video.log mexico/guion-auto mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           git reset -q personajes/index.json || true
           git diff --cached --quiet && exit 0
           git commit -m "Urban Files: video ${{ steps.p.outputs.tema }}"

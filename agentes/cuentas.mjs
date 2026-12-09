@@ -17,7 +17,7 @@ const normT = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').
 /** Formula/estilo escrita en el chat de la cuenta (primera cuenta activa del canal que tenga una). Vacio = la de siempre. */
 export const formulaDe = (canal = 'lqns') => String((activasDe(canal) ?? []).map((c) => c.formula).find((f) => f && String(f).trim()) ?? '').replace(/\s+/g, ' ').trim().slice(0, 600);
 /** Temas que el dueño pidio por chat, en orden de llegada. */
-export const temasPedidos = () => (leer('estado/temas-pedidos.json', {temas: []}).temas ?? []).filter((t) => t?.titulo).map((t) => t.titulo);
+export const temasPedidos = () => (leer('estado/temas-pedidos.json', {temas: []}).temas ?? []).filter((t) => t?.titulo && !String(t.cuenta ?? '').includes('urbanfiles')).map((t) => t.titulo);
 const escribirPedidos = (lista) => { try { fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync('estado/temas-pedidos.json', JSON.stringify({temas: lista}, null, 2) + '\n'); } catch { /* sin disco */ } };
 /** El tema ya se uso: sale de la cola. */
 export const consumirPedido = (titulo) => { const p = leer('estado/temas-pedidos.json', {temas: []}).temas ?? []; const r = p.filter((t) => normT(t.titulo) !== normT(titulo)); if (r.length !== p.length) escribirPedidos(r); };

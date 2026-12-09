@@ -168,11 +168,11 @@ const vistaPrevia = async (ficha, destino) => {
   return {ok: r.status === 0 && fs.existsSync(destino), pielDibujada: [sr / n, sg / n, sb / n]};
 };
 
-export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console.log} = {}) => {
+export const crearArtista = async (nombre, {rasgosArchivo = null, nota = console.log, fotoUrl = ''} = {}) => {
   const slug = slugDe(nombre); if (!slug) throw new Error('nombre vacío');
   fs.mkdirSync('personajes-artistas', {recursive: true}); fs.mkdirSync('estado/artistas', {recursive: true});
   const informe = {nombre, slug, fecha: new Date().toISOString(), fuentes: [], avisos: []};
-  const art = await buscarArtista(nombre).catch(() => null);
+  const art = fotoUrl ? {url: fotoUrl, foto: fotoUrl} : await buscarArtista(nombre).catch(() => null);
   if (art) informe.fuentes.push(art.url);
   let crudos = null, tmp = null, pielMedida = null;
   if (rasgosArchivo) { crudos = JSON.parse(fs.readFileSync(rasgosArchivo, 'utf8')); informe.origenRasgos = 'archivo'; }

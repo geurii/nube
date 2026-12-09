@@ -146,18 +146,21 @@ const planear = async () => {
   const nada = (m) => { console.log('Urban Files: ' + m); salida('tema', ''); };
   const cfg = leer('config/urbanfiles.json', {});
   if (cfg.activo === false) return nada('apagado en config/urbanfiles.json');
-  if (!t && process.env.FORZAR !== '1') return nada('todavia no es la primera hora de hoy (9:00 RD)');
-  const turnoId = t ?? `forzado-${new Date().toISOString().slice(0, 13)}`;
+  const RP = 'estado/urban-pedidos.json', rp = leer(RP, {pedidos: []});
+  const pedido = rp.pedidos.find((p) => (p.intentos ?? 0) < 2);
+  if (pedido) { pedido.intentos = (pedido.intentos ?? 0) + 1; fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RP, JSON.stringify(rp, null, 2) + '\n'); }
+  if (!t && !pedido && process.env.FORZAR !== '1') return nada('todavia no es la primera hora de hoy (9:00 RD)');
+  const turnoId = pedido ? `pedido-${pedido.fecha}` : t ?? `forzado-${new Date().toISOString().slice(0, 13)}`;
   const s = e.slots[turnoId] ?? {intentos: 0};
-  if (s.hecho && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya se hizo`);
-  if (s.intentos >= 3 && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya fallo 3 veces; se espera al siguiente`);
+  if (!pedido && s.hecho && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya se hizo`);
+  if (!pedido && s.intentos >= 3 && process.env.FORZAR !== '1') return nada(`el turno ${turnoId} ya fallo 3 veces; se espera al siguiente`);
   e.slots[turnoId] = {...s, intentos: s.intentos + 1}; guardar(e);
   const {crearArtista} = await import('./artista-pixel.mjs');
   const veces = (a) => e.videos.filter((v) => v.artista === a).length;
   const ultimo = (a) => Math.max(-1, ...e.videos.map((v, i) => (v.artista === a ? i : -1)));
   // los que salieron en los ultimos 6 videos descansan; entre el resto, primero los mas virales en noticias de la semana
   const recientes = new Set(e.videos.slice(-6).map((v) => v.artista));
-  const libres = (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
+  const libres = pedido ? [(cfg.artistas ?? []).find((a) => norm(a.nombre) === norm(pedido.artista)) ?? {nombre: pedido.artista, wikipedia: pedido.artista, pais: 'latam'}] : (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
   const conNoticias = [];
   for (const a of libres) conNoticias.push({...a, n: await noticias(a.nombre, e.noticiasUsadas ?? [])});
   // PRIORIDAD: Republica Dominicana, Puerto Rico y Latinoamerica (cada turno empieza por uno distinto). USA y otros solo si ellos no traen noticia.
@@ -171,7 +174,8 @@ const planear = async () => {
   for (const a of artistas.slice(0, 6)) {
     console.log('Urban Files: probando con ' + a.nombre);
     let art = await articulo(a.wikipedia).catch(() => null);
-    const web = await paginasWeb(a.nombre + ' música', art ? 2 : 4);
+    const web = await paginasWeb(a.nombre + ' ' + (pedido?.tema || 'música'), art && !pedido?.tema ? 2 : 4);
+    if (pedido?.tema) { const extra = await noticias(`${a.nombre} ${pedido.tema}`); a.n = {viral: a.n.viral, limpias: [...extra.limpias, ...a.n.limpias].slice(0, 12)}; }
     const urls = [...(art ? [art.url] : []), ...web.map((x) => x.url)];
     if (!art) {
       if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) { console.log('  sin fuentes suficientes'); continue; }
@@ -182,11 +186,11 @@ const planear = async () => {
     // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
     const as = slugDe(a.nombre);
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
-    if (!ficha || !informe?.ok) { const r = await crearArtista(a.nombre).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
+    if (pedido?.foto || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
     if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
-    const g = await escribir(art, a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
+    const g = await escribir(art, pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
     if (!g) { console.log('  no salio un guion verificado'); continue; }
     if (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6)) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
     e.noticiasUsadas = [...(e.noticiasUsadas ?? []), ...a.n.limpias.slice(0, 4).map((x) => x.titulo)].slice(-300);
@@ -207,9 +211,11 @@ const planear = async () => {
     if (ficha) fs.writeFileSync(`personajes/uf-${as}.json`, JSON.stringify({...ficha, slug: `uf-${as}`, epoca: 'artista', aprobado: true}, null, 1) + '\n');
     fs.mkdirSync('mexico/guion-auto', {recursive: true});
     fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, ficha: ficha ? `uf-${as}` : '', polemica: /polemic|rumor|\bex\b|pareja|tiraera|romance|novi|infidel|divorc/.test(norm(g.titulo + ' ' + g.escenas.join(' '))), titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
+    if (pedido) { fs.writeFileSync(RP, JSON.stringify({pedidos: rp.pedidos.filter((p) => p !== pedido)}, null, 2) + '\n'); }
     e.videos.push({slug, titulo: g.titulo, texto: g.escenas.join(' '), artista: a.nombre, turno: turnoId, estado: 'pendiente', fecha: new Date().toISOString()}); guardar(e);
     return salida('tema', slug);
   }
+  if (pedido && pedido.intentos >= 2) { const {avisarTelefono} = await import('./aviso.mjs'); avisarTelefono('alerta', `Urban Files: no pude hacer tu pedido de ${pedido.artista}`, 'No encontre fuentes que lo confirmen o el tema no esta permitido. Prueba con otro enfoque.'); }
   nada('no se logro preparar ningun video en este turno; se reintenta');
 };
 

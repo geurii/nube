@@ -6,6 +6,7 @@
 // Salida: jules-respuesta.md (el workflow lo publica como comentario) y cambio=1/0 en GITHUB_OUTPUT.
 import fs from 'node:fs';
 import {pedirIA} from './ia-paciente.mjs';
+import {anotarPedido} from './pedidos.mjs';
 
 const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
 const guardar = (r, d) => { fs.mkdirSync(r.split('/').slice(0, -1).join('/') || '.', {recursive: true}); fs.writeFileSync(r, JSON.stringify(d, null, 2) + '\n'); };
@@ -123,7 +124,9 @@ if (esDirecto) {
   let respuesta = '', cambio = false;
   const k = leer('config/cuentas.json', {cuentas: []});
   const cuenta = (k.cuentas ?? []).find((c) => c.id === id);
+  const pedido = cuenta ? anotarPedido(mensajeCrudo.replace(/CHAT-CUENTA\s+\S+/, ''), cuenta) : null;
   if (!id || !cuenta) respuesta = 'No encuentro esa cuenta en la configuración, así que no pude contestar. Abre el chat desde el apartado de la cuenta en el panel.';
+  else if (pedido) { respuesta = pedido.texto; cambio = pedido.producir !== ''; if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `producir=${pedido.producir}\n`); }
   else {
     const mensaje = mensajeCrudo.replace(/CHAT-CUENTA\s+\S+/, '').trim();
     const links = []; for (const u of extraerLinks(mensaje)) links.push(await analizarLink(u));
