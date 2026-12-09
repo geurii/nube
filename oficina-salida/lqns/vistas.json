@@ -1,9 +1,15 @@
 {
-  "fecha": "2026-12-08T22:10:56.282Z",
+  "fecha": "2026-12-09T04:23:15.933Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 628,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 631,
+  "ganadasDesdeElUltimoCiclo": 3,
   "videos": [
+    {
+      "id": "OfEsZMUQoAY",
+      "titulo": "Operation Paperclip: El secreto que cambió la historia",
+      "publicado": "2026-12-09T00:02:08+00:00",
+      "vistas": 0
+    },
     {
       "id": "7S9Wflx5_UU",
       "titulo": "¿Qué pasó en 1919?",
@@ -14,13 +20,13 @@
       "id": "Bc6Q5DWsiVQ",
       "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
       "publicado": "2026-12-08T10:32:39+00:00",
-      "vistas": 8
+      "vistas": 10
     },
     {
       "id": "8b7PZGh1NZk",
       "titulo": "5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia",
       "publicado": "2026-12-08T08:42:29+00:00",
-      "vistas": 6
+      "vistas": 8
     },
     {
       "id": "XqsoJd6cKAc",
@@ -32,7 +38,7 @@
       "id": "m5qpwzRz8N8",
       "titulo": "¿Quién fue D. B. Cooper?",
       "publicado": "2026-12-07T23:43:10+00:00",
-      "vistas": 144
+      "vistas": 143
     },
     {
       "id": "lDyvJ_O0RmE",
@@ -62,7 +68,7 @@
       "id": "3kh__YJF5RY",
       "titulo": "El refugio de las monarcas que la ciencia buscaba",
       "publicado": "2026-12-03T17:03:57+00:00",
-      "vistas": 319
+      "vistas": 321
     },
     {
       "id": "3ehxlEOus_M",
@@ -87,19 +93,9 @@
       "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
       "publicado": "2026-11-29T10:57:31+00:00",
       "vistas": 11
-    },
-    {
-      "id": "wCGZSekUt1k",
-      "titulo": "Los barcos atrapados en el hielo que desaparecieron en el Ártico",
-      "publicado": "2026-11-29T06:17:55+00:00",
-      "vistas": 2
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T06:01:11.780Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T06:44:00.076Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-08T22:10:56.282Z",
       "total": 628
+    },
+    {
+      "fecha": "2026-12-09T04:23:15.933Z",
+      "total": 631
     }
   ]
 }
