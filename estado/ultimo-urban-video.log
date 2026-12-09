@@ -1,2 +1,42 @@
-Urban Files: el turno 2026-12-08-15 ya se hizo
-tema=
+Urban Files: mas virales: Romeo Santos (46), Juan Luis Guerra (17), Natti Natasha (11), Prince Royce (10), El Alfa (3)
+Urban Files: probando con Romeo Santos
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+  verificador: Romeo Santos canceló su concierto en Torreón y otras cuatro ciudades según Milenio (Tue, 08 Dec 2026)
+  verificador: [object Object]
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  guion rechazado: el guion tiene 57 palabras: deben ser unas 105 (cada escena unas 21)
+  verificador: Romeo Santos y Prince Royce cancelaron su gira de conciertos en México en diciembre de 2026.
+  no salio un guion verificado
+Urban Files: probando con Juan Luis Guerra
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  verificador: Juan Luis Guerra realizó su regreso a Honduras después de diez años de ausencia, en 2026.
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"ef65552373b8b81380bcf74237885e78" }
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"fdd05308d65b067a3849072284bb2860" }
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+  verificador: Juan Luis Guerra conquistó Tegucigalpa con una noche de música y romanticismo (HCH, 6 de diciembre de 2026)
+  guion rechazado: frase cortada que termina en "del"
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  guion rechazado: el guion tiene 67 palabras: deben ser unas 105 (cada escena unas 21)
+  no salio un guion verificado
+Urban Files: probando con Natti Natasha
+  visión Groq: modelos ninguno
+  visión Gemini: modelos gemini-flash-latest, gemini-flash-lite-latest, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión Gemini/gemini-flash-latest: 429 [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For 
+  visión: Gemini/gemini-flash-lite-latest describió la foto
+  guion rechazado: prohibido hablar de "acusacion": solo musica y trayectoria
+  verificador: [object Object]
+  verificador: Raphy Pina afirmó haber "comprado" a Natti Natasha con dinero dominicano (comentario reportado en diciembre de 2026)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+tema=uf-natti-natasha-c7f65
+revision: APROBADO (25.2 s)
+[ntfy] Aviso aceptado por ntfy (intento 1).
+entrega lista: uf-natti-natasha-c7f65

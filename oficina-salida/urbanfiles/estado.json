@@ -17,11 +17,24 @@
       "turno": "2026-12-08-15",
       "estado": "listo",
       "fecha": "2026-12-09T00:04:06.110Z"
+    },
+    {
+      "slug": "uf-natti-natasha-c7f65",
+      "titulo": "Polémica reciente de Natti Natasha",
+      "texto": "¿Sabías que Natti Natasha está en el centro de una polémica reciente? Según Primera Hora, Raphy Pina dijo que ‘compró’ a Natti Natasha con dinero dominicano, causando revuelo. Listín Diario también informó que el comentario generó debate entre fanáticos y medios sobre el respeto a la artista. Otros medios como El Nuevo Diario y MamasLatinas.com citaron la frase como motivo de críticas intensas en la región. Mantente al tanto y comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Natti Natasha",
+      "turno": "2026-12-08-21",
+      "estado": "listo",
+      "fecha": "2026-12-09T01:07:54.057Z"
     }
   ],
   "slots": {
     "2026-12-08-15": {
       "intentos": 5,
+      "hecho": true
+    },
+    "2026-12-08-21": {
+      "intentos": 1,
       "hecho": true
     }
   },
@@ -33,6 +46,10 @@
     "DADDY YANKEE EN NICARAGUA/ Doble oficial tributo a Daddy Yankee - YouTube",
     "Recomiendan a Mireddys González entablar una orden de protección contra Daddy Yankee - Telemundo",
     "Mireddys González rompe el silencio con mensaje a dos años de su separación de Daddy Yankee - El Vocero de Puerto Rico",
-    "De Bad Bunny a Daddy Yankee: conoce al estudio creativo detrás de sus increíbles escenarios - Architectural Digest México y Latinoamérica"
+    "De Bad Bunny a Daddy Yankee: conoce al estudio creativo detrás de sus increíbles escenarios - Architectural Digest México y Latinoamérica",
+    "Critican a Raphy Pina por decir que “compró con dinero” a Natti Natasha - Primera Hora",
+    "¿Por qué se habla de Raphy Pina y Natti Natasha en redes sociales? - Listín Diario",
+    "Raphy Pina dice que “compró” a Natti Natasha y los fans no perdonan - MamasLatinas.com",
+    "Destrozan a Raphy Pina por referirse “despectivamente” a Natti Natasha en público - Emisoras Unidas"
   ]
 }

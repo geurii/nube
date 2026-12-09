@@ -1,0 +1,76 @@
+{
+ "slug": "uf-natti-natasha",
+ "descripcion": "Natti Natasha en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": false,
+  "aros": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#3c312b",
+   "#6b564c",
+   "#a28473",
+   "#dab19b",
+   "#edc6b1",
+   "#f1d1bd"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#353535",
+   "#6c6c6c",
+   "#adadad",
+   "#f0f0f0",
+   "#ffffff"
+  ],
+  "peloColor": [
+   "#050505",
+   "#0b0b0a",
+   "#121110",
+   "#545453"
+  ],
+  "cara": {
+   "ancho": 1.0114509803921568,
+   "alto": 0.99492,
+   "mandibula": 0.6114823529411765,
+   "ojo": 0.9609901960784313,
+   "sep": 1.022,
+   "nariz": 0.8645694117647057,
+   "ceja": 0.9735294117647059
+  },
+  "ojoColor": [
+   92,
+   64,
+   51
+  ],
+  "cejaColor": [
+   11,
+   11,
+   10
+  ],
+  "mujer": true,
+  "peinado": "cola",
+  "peloMujer": [
+   "#050505",
+   "#0b0b0a",
+   "#121110",
+   "#545453"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}
