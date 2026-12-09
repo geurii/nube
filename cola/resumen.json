@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-09T18:55:31.281Z",
+  "fecha": "2026-12-09T23:56:12.637Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 8,
+  "publicado": 9,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "la-tulipomania-mito-o-realidad-9667",
+      "titulo": "La Tulipomanía: mito o realidad",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "el-atraco-que-inspiro-una-pelicula-a85c",
       "titulo": "El atraco que inspiró una película",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -58,12 +64,6 @@
       "slug": "el-robo-que-dejo-vacios-3a2d",
       "titulo": "El robo que dejó vacíos",
       "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "el-misterio-de-la-mina-perdida-4552",
-      "titulo": "El misterio de la mina perdida",
-      "estado": "revisado",
       "motivo": ""
     }
   ]
