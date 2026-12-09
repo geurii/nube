@@ -1,0 +1,66 @@
+{
+ "slug": "uf-daddy-yankee",
+ "descripcion": "Daddy Yankee en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": true,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#372921",
+   "#61483b",
+   "#946d5a",
+   "#c69378",
+   "#dcad93",
+   "#e5bea6"
+  ],
+  "pelo": "fade",
+  "barba": "nada",
+  "gafas": "oscuras",
+  "capucha": false,
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0c0c0c",
+   "#111111",
+   "#161616"
+  ],
+  "peloColor": [
+   "#0a0807",
+   "#14110f",
+   "#211c18",
+   "#5f5c59"
+  ],
+  "cara": {
+   "ancho": 0.9835294117647059,
+   "alto": 1.01988,
+   "mandibula": 0.40920784313725495,
+   "ojo": 0.9628529411764705,
+   "sep": 0.986,
+   "nariz": 0.9475294117647058,
+   "ceja": 0.9523529411764705
+  },
+  "ojoColor": [
+   74,
+   51,
+   25
+  ],
+  "cejaColor": [
+   20,
+   17,
+   15
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "arcangel",
+ "descripcion": "Arcángel en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": true,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#30241e",
+   "#553f35",
+   "#816151",
+   "#ad826c",
+   "#c69e89",
+   "#d4b39f"
+  ],
+  "pelo": "calvo",
+  "barba": "llena",
+  "gafas": "oscuras",
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#0a0b0c",
+   "#141719",
+   "#212529",
+   "#5f6265"
+  ],
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#121212",
+   "#171717"
+  ],
+  "peloColor": [
+   "#000000",
+   "#000000",
+   "#000000",
+   "#474747"
+  ],
+  "cara": {
+   "ancho": 1.0042352941176471,
+   "alto": 1.04796,
+   "mandibula": 0.397763137254902,
+   "ojo": 0.983343137254902,
+   "sep": 1.0022352941176471,
+   "nariz": 1.0049411764705882,
+   "ceja": 0.9978431372549019
+  },
+  "ojoColor": [
+   92,
+   64,
+   51
+  ],
+  "cejaColor": [
+   0,
+   0,
+   0
+  ]
+ }
+}
