@@ -1,20 +1,26 @@
 {
-  "fecha": "2026-12-09T04:23:15.933Z",
+  "fecha": "2026-12-09T11:55:13.705Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 631,
-  "ganadasDesdeElUltimoCiclo": 3,
+  "total": 625,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "9akcC0PJDVg",
+      "titulo": "¿ORO FANTASMA?\n¿ENGAÑO TOTAL?",
+      "publicado": "2026-12-09T08:49:44+00:00",
+      "vistas": 0
+    },
     {
       "id": "OfEsZMUQoAY",
       "titulo": "Operation Paperclip: El secreto que cambió la historia",
       "publicado": "2026-12-09T00:02:08+00:00",
-      "vistas": 0
+      "vistas": 1
     },
     {
       "id": "7S9Wflx5_UU",
       "titulo": "¿Qué pasó en 1919?",
       "publicado": "2026-12-08T19:01:20+00:00",
-      "vistas": 1
+      "vistas": 2
     },
     {
       "id": "Bc6Q5DWsiVQ",
@@ -26,7 +32,7 @@
       "id": "8b7PZGh1NZk",
       "titulo": "5 secretos sorprendentes de fraudes y catástrofes que cambiaron la historia",
       "publicado": "2026-12-08T08:42:29+00:00",
-      "vistas": 8
+      "vistas": 9
     },
     {
       "id": "XqsoJd6cKAc",
@@ -38,7 +44,7 @@
       "id": "m5qpwzRz8N8",
       "titulo": "¿Quién fue D. B. Cooper?",
       "publicado": "2026-12-07T23:43:10+00:00",
-      "vistas": 143
+      "vistas": 145
     },
     {
       "id": "lDyvJ_O0RmE",
@@ -87,19 +93,9 @@
       "titulo": "El golpe en Yucatán que cambió la historia de la Tierra",
       "publicado": "2026-11-29T21:52:12+00:00",
       "vistas": 11
-    },
-    {
-      "id": "PklOHJAIU1M",
-      "titulo": "Cómo movieron las cabezas gigantes de los olmecas",
-      "publicado": "2026-11-29T10:57:31+00:00",
-      "vistas": 11
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T06:44:00.076Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T07:26:49.888Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-09T04:23:15.933Z",
       "total": 631
+    },
+    {
+      "fecha": "2026-12-09T11:55:13.704Z",
+      "total": 625
     }
   ]
 }
