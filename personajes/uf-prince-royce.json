@@ -1,0 +1,66 @@
+{
+ "slug": "uf-prince-royce",
+ "descripcion": "Prince Royce en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": true,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#392a23",
+   "#654b3e",
+   "#9a715e",
+   "#cf987e",
+   "#e3b298",
+   "#eac1aa"
+  ],
+  "pelo": "corto",
+  "barba": "sombra",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#1d1d1e",
+   "#3b3b3d",
+   "#5f5e61",
+   "#848287",
+   "#a9a6ad"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0127058823529411,
+   "alto": 1.04628,
+   "mandibula": 0.47231999999999996,
+   "ojo": 0.9807352941176469,
+   "sep": 1.0147058823529411,
+   "nariz": 0.9508235294117646,
+   "ceja": 1.0362745098039214
+  },
+  "ojoColor": [
+   72,
+   59,
+   50
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}

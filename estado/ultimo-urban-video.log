@@ -1,4 +1,4 @@
-Urban Files: mas virales: Romeo Santos (72), Juan Luis Guerra (21), Prince Royce (7), El Alfa (4), Lápiz Conciente (3)
+Urban Files: mas virales: Romeo Santos (70), Juan Luis Guerra (21), Prince Royce (7), El Alfa (4), Lápiz Conciente (3)
 Urban Files: probando con Romeo Santos
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
@@ -7,67 +7,8 @@ NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to t
 NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
 Gemini: bloqueado 15 minutos por error del servidor.
-  verificador: Romeo Santos anunció su gira mundial 2026 "Mejor Tarde Que Nunca Tour"
-  verificador: Cancelación del concierto de Romeo Santos en Torreón y otras cuatro ciudades mexicanas en 2026 según MILENIO.
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  verificador: Romeo Santos y Prince Royce inician oficialmente gira mundial 2026 juntos
-  verificador: Cancelación de la gira mundial “Mejor Tarde Que Nunca Tour 2026” de Romeo Santos y Prince Royce.
-  no salio un guion verificado
-Urban Files: probando con Juan Luis Guerra
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-  verificador: Juan Luis Guerra sorprendió a Honduras con su concierto lleno de romance
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"7b693f24ecc72d72f27244229f503a29" }
-OVHcloud/Qwen3.8-27B: The operation was aborted due to timeout
-OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Pollinations/openai-fast: JSON roto (5635 letras)
-  IA: ningún proveedor respondió; espero 60 s y reintento (1/2)
-  verificador: Juan Luis Guerra sorprendió a Honduras con un concierto romántico este diciembre
-  verificador: Juan Luis Guerra cantó con un coro estudiantil según el medio Acento
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: faltan las 5 escenas
-  no salio un guion verificado
-Urban Files: probando con Prince Royce
-  verificador: Prince Royce canceló su gira de diciembre de 2026 según Milenio.
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  verificador: [object Object]
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-  verificador: Prince Royce canceló junto a Romeo Santos su gira de diciembre en México
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 37s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-  IA: ningún proveedor respondió; espero 60 s y reintento (1/2)
-  verificador: Prince Royce canceló su concierto en Torreón en diciembre de 2026
-  no salio un guion verificado
-Urban Files: probando con El Alfa
-  verificador: [object Object]
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  verificador: El Alfa Romeo 33 Stradale con fibra de carbono expuesta es increíble - Motor1.com España (Tue, 08 Dec 2026)
-  guion rechazado: el guion tiene 58 palabras: deben ser unas 105 (cada escena unas 21)
-  verificador: El Alfa apareció en la portada de Motor1.com España con un Alfa Romeo 33 Stradale de fibra de carbono expuesta (publicad
-  no salio un guion verificado
-Urban Files: probando con Lápiz Conciente
-OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-  verificador: Lápiz Conciente solicita una segunda oportunidad para el rapero Lil Naay en la justicia.
-  verificador: Lápiz Conciente pide una segunda oportunidad para Lil Naay en la justicia
-  verificador: Lápiz Conciente pidió a las autoridades una segunda oportunidad para Lil Naay
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: el guion tiene 73 palabras: deben ser unas 105 (cada escena unas 21)
-  no salio un guion verificado
-Urban Files: probando con Tokischa
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 21s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-  IA: ningún proveedor respondió; espero 60 s y reintento (1/2)
-  verificador: Tokischa llevará el dembow a los XV años de Bahidorá
-  verificador: Tokischa llevará el dembow a los XV años de Bahidorá
-  guion rechazado: frase cortada que termina en "la"
-  guion rechazado: el guion tiene 61 palabras: deben ser unas 105 (cada escena unas 21)
-  no salio un guion verificado
-Urban Files: no se logro preparar ningun video en este turno; se reintenta
-tema=
+tema=uf-romeo-santos-f9659
+revision: APROBADO (33.9 s)
+[ntfy] Aviso aceptado por ntfy (intento 1).
+entrega lista: uf-romeo-santos-f9659

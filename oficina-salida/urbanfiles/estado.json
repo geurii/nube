@@ -26,6 +26,15 @@
       "turno": "2026-12-08-21",
       "estado": "listo",
       "fecha": "2026-12-09T01:07:54.057Z"
+    },
+    {
+      "slug": "uf-romeo-santos-f9659",
+      "titulo": "Cancelación de la gira de Romeo Santos en México",
+      "texto": "¿Sabías que Romeo Santos canceló su gira en México este diciembre? según el medio MILENIO, la decisión sorprendió a miles de fans. Según MILENIO, los conciertos de Torreón y otras cuatro ciudades fueron anulados, sin explicar motivos, dejando a los seguidores desconcertados. Otros medios como El Siglo de Torreón y El Sol de México repitieron la noticia, diciendo que México se queda sin bachata. La gira ‘Mejor Tarde Que Nunca Tour 2026’, anunciada con Prince Royce, ahora enfrenta incertidumbre tras los cancelados y fans. La música sigue viva, pero la cancelación deja vacío en conciertos mexicanos. . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Romeo Santos",
+      "turno": "2026-12-09-9",
+      "estado": "listo",
+      "fecha": "2026-12-09T13:40:40.960Z"
     }
   ],
   "slots": {
@@ -38,7 +47,8 @@
       "hecho": true
     },
     "2026-12-09-9": {
-      "intentos": 2
+      "intentos": 3,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
@@ -53,6 +63,10 @@
     "Critican a Raphy Pina por decir que “compró con dinero” a Natti Natasha - Primera Hora",
     "¿Por qué se habla de Raphy Pina y Natti Natasha en redes sociales? - Listín Diario",
     "Raphy Pina dice que “compró” a Natti Natasha y los fans no perdonan - MamasLatinas.com",
-    "Destrozan a Raphy Pina por referirse “despectivamente” a Natti Natasha en público - Emisoras Unidas"
+    "Destrozan a Raphy Pina por referirse “despectivamente” a Natti Natasha en público - Emisoras Unidas",
+    "Romeo Santos y Prince Royce llegan con su gira mundial ‘Mejor Tarde Que Nunca Tour 2026’ - www.oigo.com",
+    "Romeo Santos y Prince Royce cancelan conciertos en Torreón y otras cuatro ciudades | Así será el reembolso de - MILENIO",
+    "Cancelan gira de conciertos de Romeo Santos y Prince Royce en México - www.superregional.com",
+    "Cancelan concierto de Romeo Santos y Prince Royce en Torreón - Periódico Zócalo"
   ]
 }
