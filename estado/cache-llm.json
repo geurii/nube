@@ -1168,5 +1168,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796805633468
+ },
+ "8bb74903dcb294dd849e": {
+  "texto": "{\n  \"titulo\": \"Escapismo y misterio de Houdini\",\n  \"ganchoTexto\": \"¿ESCAPAS IMPOSIBL?\\n¿GENIO O SHOWMAN?\",\n  \"descripcion\": \"Descubre los secretos del maestro de la fuga y su lucha contra los fraudes espirituales. Una vida entre escapes y revelaciones que aún sorprende. #Houdini #Escapismo #Magia #Historia #Misterio\",\n  \"escenas\": [\n    \"¿Sabías que en 1904 Houdini compró una casa en Harlem por 25,000 dólares?\",\n    \"Desde su llegada a Europa, desafiaba a la policía local, quien lo encerraba en celdas y lo ataba con esposas, solo para liberarse en minutos frente a asombrados oficiales del país entonces.\",\n    \"Además, dedicó gran parte de su vida a desenmascarar a los falsos espiritualistas, asistiendo a sus sesiones y revelando trucos que engañaban al público, convirtiéndose en un defensor incansable de la verdad sobrenatural para salvaguardar a los buscadores de misterio.\",\n    \"Lo sorprendente es que el 'Harry' de Houdini no proviene de un mago francés, sino de su propio apodo, 'Ehri'.\",\n    \"¿Genio del escape o simple showman? La historia nos invita a decidir. elige la respuesta que refleje su legado. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796823603553
+ },
+ "ef615c6b4e2fb12d9079": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Harry Houdini\",\"Harry\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796823604922
  }
 }
