@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxhp5di19trg",
+    "fecha": "2026-12-10T15:13:13.369Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 125 rechazados y 209 errores. Próximo ciclo en 10 h."
+  },
+  {
     "id": "mxhej074cq6w",
     "fecha": "2026-12-10T10:15:53.536Z",
     "canal": "lqns",
@@ -678,14 +687,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: ¿Por qué un lápiz roto tiene 68 millones de vistas?",
     "texto": "Se renderizó \"¿Por qué un lápiz roto tiene 68 millones de vistas?\" para Lo Que No Sabías (554 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwwmvoau3x1j",
-    "fecha": "2026-11-25T21:26:31.878Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Falló la producción",
-    "texto": "No se pudo producir \"¿Por qué un lápiz roto tiene 68 millones de vistas?\". Revisa la corrida \"Produccion\" en GitHub (Actions)."
   }
 ]

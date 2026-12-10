@@ -1,14 +1,26 @@
 {
-  "fecha": "2026-12-10T08:38:18.478Z",
+  "fecha": "2026-12-10T15:09:31.228Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 712,
+  "total": 705,
   "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "zJWP7BAfinE",
+      "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
+      "publicado": "2026-12-10T10:16:41+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "QypZr-2rjfE",
+      "titulo": "5 secretos que cambiaron la historia de fraudes y tesoros",
+      "publicado": "2026-12-10T08:51:45+00:00",
+      "vistas": 2
+    },
     {
       "id": "6InBhwhRP-E",
       "titulo": "El escándalo que cambió la industria",
       "publicado": "2026-12-10T04:58:37+00:00",
-      "vistas": 0
+      "vistas": 1
     },
     {
       "id": "Ujte2rh55lY",
@@ -20,7 +32,7 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 377
+      "vistas": 382
     },
     {
       "id": "EnSFAwie3t4",
@@ -81,25 +93,9 @@
       "titulo": "El robo que dejó vacíos",
       "publicado": "2026-12-07T18:13:15+00:00",
       "vistas": 94
-    },
-    {
-      "id": "BLM908n26yE",
-      "titulo": "The royal tomb hidden inside a Maya pyramid",
-      "publicado": "2026-12-04T00:11:39+00:00",
-      "vistas": 15
-    },
-    {
-      "id": "ooCGDTpFdE0",
-      "titulo": "The war Mexico remembers because of pastries",
-      "publicado": "2026-12-03T20:51:31+00:00",
-      "vistas": 0
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T09:40:29.661Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T10:23:14.116Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-10T08:38:18.478Z",
       "total": 712
+    },
+    {
+      "fecha": "2026-12-10T15:09:31.228Z",
+      "total": 705
     }
   ]
 }

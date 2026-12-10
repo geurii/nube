@@ -11,13 +11,16 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (4/10): El gancho es demasiado largo y confuso, la historia carece de ritmo y la revelación es demasiado cercana al final.
-- "(calidad)" → El Editor puso 4/10 (mínimo 5). Reescribe si hay una mejora concreta: El gancho es demasiado largo y confuso, la historia carece de ritmo y la revelación es demasiado cercana al final.
+Editor (6/10): Hook is too long and confusing; story sentences are dense and lack pacing; revelation is too late and not impactful enough.
+- "So the next time you see a volcanic eruption, remember that its reach can span continents and alter climate for years. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
+- "¿Did a single fissure in Iceland unleash a red haze that chilled Europe for?" → La afirmación de una "red haze" (neblina roja) que enfrió Europa no está respaldada por el material; el texto menciona "Laki haze" pero no describe el color rojo ni el enfriamiento específico.
+- "The smoky plume turned Europe’s skies a sickly red, lowering temperatures and ruining crops across the continent." → El material indica que hubo una neblina volcánica y caída de temperaturas, pero no menciona que el cielo se volvió "sickly red" (rojo enfermizo).
+- "But here’s what you didn’t know: the Laki haze caused a 0.5 °C drop in global temperatures, sparking droughts in North Africa and India." → El material menciona una caída de temperaturas globales y posibles sequías, pero no cuantifica la disminución como 0.5 °C; esa cifra no está respaldada.
+- "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## Intento 2: RECHAZADO
-Editor (7/10): El gancho es fuerte pero el ritmo decae; falta una transición antes de la revelación y la conclusión es vaga.
-- "The crisis forced many Icelanders to migrate, reshaping the island’s demographic future." → No hay evidencia en el material de que la erupción provocara migraciones masivas ni cambios demográficos.
-- "Did this volcanic disaster reshape Europe’s climate forever?" → El material menciona efectos climáticos temporales (enfriamiento, fallas de cosechas) pero no respalda la afirmación de un cambio climático permanente.
+Editor (8/10): Demasiados datos en una sola frase; necesita dividir la información para mantener el ritmo. El gancho es bueno pero el cierre debería ser más impactante. Asegúrate de que la revelación quede justo en el rango de 65‑72 % del total.
+- "Could another hidden eruption reshape our climate right today? Share this video with a friend who would do the same, follow me." → La afirmación de que una erupción oculta podría estar remodelando el clima hoy no está respaldada por el material proporcionado; es una especulación sin evidencia.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR
