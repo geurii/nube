@@ -1,5 +1,7 @@
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
+Tema del largo: estafas famosas de la historia con un giro final (0 candidatos)
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -10,35 +12,139 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema del largo: estafas famosas de la historia con un giro final (43 candidatos)
-Secreto 1: probando "Lasseter's Reef" (fuentes: wikipedia)
-Secreto 2: probando "Dreadnought hoax" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 3: probando "Shroud of Turin" (fuentes: wikipedia)
-Secreto 4: probando "Bernie Madoff" (fuentes: wikipedia)
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Secreto 5: probando "Charles Ponzi" (fuentes: wikipedia)
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 30s, 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"c51a3e4c94172e154b9057061a31e320" }
-OVHcloud/Qwen3.6-27B: JSON roto (vacío)
-OVHcloud/Qwen3.8-27B: The operation was aborted due to timeout
-OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-  IA: ningún proveedor respondió; espero 150 s y reintento (1/8)
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
-NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-  descartado: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-  sin artículo utilizable: The Great Diamond Hoax of 1859
-Secreto 5: probando "South Sea Company" (fuentes: wikipedia)
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: la introducción tiene 39 palabras (deben ser entre 45 y 110)
-[ntfy] Aviso aceptado por ntfy (intento 1).
+Guion: 1136 palabras, 25 escenas, revelación en la escena 16
+  secreto 1 "Lasseter's Reef": 0 fotos libres
+  secreto 2 "Dreadnought hoax": 5 fotos libres
+  (foto "The Holy Shroud of Turin; above, mournin": tamaño raro: 1141171)
+  secreto 3 "Shroud of Turin": 8 fotos libres
+  secreto 4 "Bernie Madoff": 8 fotos libres
+  secreto 5 "South Sea Company": 8 fotos libres
+Fotos libres pixeladas: 29 en 21 de 25 escenas (4 escenas toman fotos vecinas o fondo animado)
+slug=largo-2026-12-10
+titulo=5 secretos que cambiaron la historia de fraudes y tesoros
+Voz: es-MX-JorgeNeural · velocidad 0% · tono -6 Hz
+  escena 1/25 (edge)... 19.3 s, 50 palabras
+  escena 2/25 (edge)... 25.3 s, 56 palabras
+  escena 3/25 (edge)... 22.7 s, 52 palabras
+  escena 4/25 (edge)... 16.2 s, 42 palabras
+  escena 5/25 (edge)... 25.0 s, 65 palabras
+  escena 6/25 (edge)... 16.5 s, 40 palabras
+  escena 7/25 (edge)... 18.2 s, 45 palabras
+  escena 8/25 (edge)... 12.4 s, 36 palabras
+  escena 9/25 (edge)... 22.2 s, 59 palabras
+  escena 10/25 (edge)... 5.3 s, 15 palabras
+  escena 11/25 (edge)... 20.0 s, 51 palabras
+  escena 12/25 (edge)... 18.7 s, 40 palabras
+  escena 13/25 (edge)... 29.6 s, 70 palabras
+  escena 14/25 (edge)... 28.0 s, 70 palabras
+  escena 15/25 (edge)... 16.6 s, 38 palabras
+  escena 16/25 (edge)... 18.3 s, 49 palabras
+  escena 17/25 (edge)... 14.6 s, 33 palabras
+  escena 18/25 (edge)... 12.8 s, 34 palabras
+  escena 19/25 (edge)... 15.0 s, 38 palabras
+  escena 20/25 (edge)... 18.3 s, 42 palabras
+  escena 21/25 (edge)... 23.1 s, 62 palabras
+  escena 22/25 (edge)... 17.6 s, 40 palabras
+  escena 23/25 (edge)... 21.9 s, 57 palabras
+  escena 24/25 (edge)... 9.9 s, 30 palabras
+  escena 25/25 (edge)... 7.8 s, 19 palabras
+
+Audio: public/audio/lqns-largo-2026-12-10.wav (464.7 s)
+Tiempos: guion/palabras.json (1132 palabras alineadas, 1 sin mapear)
+  voz: 464.7 s fuera de rango -> regrabo a velocidad -14%
+Voz: es-MX-JorgeNeural · velocidad -14% · tono -6 Hz
+  escena 1/25 (edge)... 22.4 s, 50 palabras
+  escena 2/25 (edge)... 29.4 s, 56 palabras
+  escena 3/25 (edge)... 26.4 s, 52 palabras
+  escena 4/25 (edge)... 18.8 s, 42 palabras
+  escena 5/25 (edge)... 29.0 s, 65 palabras
+  escena 6/25 (edge)... 19.2 s, 40 palabras
+  escena 7/25 (edge)... 21.1 s, 45 palabras
+  escena 8/25 (edge)... 14.4 s, 36 palabras
+  escena 9/25 (edge)... 25.9 s, 59 palabras
+  escena 10/25 (edge)... 6.2 s, 15 palabras
+  escena 11/25 (edge)... 23.2 s, 51 palabras
+  escena 12/25 (edge)... 21.8 s, 40 palabras
+  escena 13/25 (edge)... 34.4 s, 70 palabras
+  escena 14/25 (edge)... 32.6 s, 70 palabras
+  escena 15/25 (edge)... 19.3 s, 38 palabras
+  escena 16/25 (edge)... 21.3 s, 49 palabras
+  escena 17/25 (edge)... 16.9 s, 33 palabras
+  escena 18/25 (edge)... 14.8 s, 34 palabras
+  escena 19/25 (edge)... 17.4 s, 38 palabras
+  escena 20/25 (edge)... 21.3 s, 42 palabras
+  escena 21/25 (edge)... 26.9 s, 62 palabras
+  escena 22/25 (edge)... 20.5 s, 40 palabras
+  escena 23/25 (edge)... 25.5 s, 57 palabras
+  escena 24/25 (edge)... 11.4 s, 30 palabras
+  escena 25/25 (edge)... 9.0 s, 19 palabras
+
+Audio: public/audio/lqns-largo-2026-12-10.wav (538.6 s)
+Tiempos: guion/palabras.json (1132 palabras alineadas, 1 sin mapear)
+  voz: 538.6 s (dentro de 500-585)
+
+Lo Que No Sabías · "5 secretos que cambiaron la historia de fraudes y tesoros" · largo · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 539.2 s  (16177 frames a 30 fps)
+Escenas:
+    0.0s →  22.2s    0%  hook       2 fondos               ¿Sabías que en 1930 un aventurero australiano bu…
+   22.2s →  51.9s    4%  historia   2 fondos               Secreto número uno. Un enigma que ha perdurado b…
+   51.9s →  78.6s   10%  historia   2 fondos               Durante la Gran Depresión, logró reunir una cuan…
+   78.6s →  97.8s   15%  historia   2 fondos               El aventurero siguió solo, apoyado por un cazado…
+   97.8s → 127.2s   18%  historia   2 fondos               Fue hallado meses después, emaciado, en una tumb…
+  127.2s → 146.7s   24%  historia   2 fondos               Secreto número dos. Un engaño que hizo temblar a…
+  146.7s → 168.2s   27%  historia   2 fondos               Se vistieron con ropas orientales, turbantes y m…
+  168.2s → 182.9s   31%  historia   2 fondos               El capitán del buque y el almirante al mando del…
+  182.9s → 209.1s   34%  historia   2 fondos               La broma surgió después de una broma universitar…
+  209.1s → 215.7s   39%  historia   2 fondos               ¿Qué otras verdades ocultas se esconden bajo la …
+  215.7s → 239.3s   40%  historia   2 fondos               Secreto número tres. ¿Alguna vez has visto un ve…
+  239.3s → 261.4s   44%  historia   2 fondos               La imagen se percibe mejor en un negativo fotogr…
+  261.4s → 296.2s   48%  historia   2 fondos               Pasó a manos de la Casa de Saboya en 1453 y lueg…
+  296.2s → 329.2s   55%  historia   2 fondos               En 1532, un incendio en Chambéry dejó manchas de…
+  329.2s → 348.8s   61%  historia   2 fondos               Secreto número cuatro. Un enigma que cambió la h…
+  348.8s → 370.7s   65%  historia   2 fondos               Con ingenio tecnológico creó un sistema que alim…
+  370.7s → 388.2s   69%  revelacion 2 fondos               Allí, los clientes confiaban sus ahorros a una p…
+  388.2s → 403.4s   72%  historia   2 fondos               La autoridad federal lo arrestó y, tras admitir …
+  403.4s → 421.2s   75%  historia   2 fondos               La sentencia máxima de ciento cincuenta años sel…
+  421.2s → 442.8s   78%  historia   2 fondos               Secreto número cinco. Una jugada que cambió la h…
+  442.8s → 470.0s   82%  historia   2 fondos               A pesar de que la guerra con España hacía imposi…
+  470.0s → 490.9s   87%  historia   2 fondos               La ilusión se alimentó con loterías estatales qu…
+  490.9s → 516.7s   91%  historia   2 fondos               Cuando la burbuja estalló, el valor cayó al nive…
+  516.7s → 528.7s   96%  historia   2 fondos               Los cinco relatos comparten la sombra de una gra…
+  528.7s → 539.2s   98%  veredicto  2 fondos               ¿Cuál de los cinco secretos te sorprendió más? C…
+
+Avisos:
+  ⚠ El hook termina en 21.4 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+
+Renderizando → out/serie/lqns-largo-2026-12-10.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-largo-2026-12-10.mp4
+REVISIÓN DEL LARGO OK (539.2 s, 162.3 MB)
+ok=1
