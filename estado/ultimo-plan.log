@@ -1,9 +1,10 @@
 publicar=1
 Respuesta tomada de la caché (cero gasto de cuota).
   fuentes: wikipedia + sin otras páginas
-  sin fuentes utilizables (ni Wikipedia ni web): The 1995 TCG (Traveling Circus Gate) con
   fuentes: wikipedia + sin otras páginas
-Probando tema: Ponzi scheme
+  fuentes: wikipedia + sin otras páginas
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Charles Ponzi
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
 Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
@@ -16,6 +17,10 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema listo: escucha-el-enigma-quien-lo-hacia-3825
-temas=["escucha-el-enigma-quien-lo-hacia-3825"]
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  descartado: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+  fuentes: wikipedia + sin otras páginas
+Probando tema: The Great Rock 'n' Roll Swindle
+Tema listo: el-misterio-del-swindle-3498
+temas=["el-misterio-del-swindle-3498"]
 motivo=ok

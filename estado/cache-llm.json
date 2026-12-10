@@ -1468,5 +1468,59 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796897229475
+ },
+ "9f427382cab4972bb64f": {
+  "texto": "{\"titulo\":\"El misterio de Ponzi\",\"ganchoTexto\":\"¿EL ORIGEN\\nDE LA ESTAFA?\",\"descripcion\":\"Descubre cómo surgió la famosa estafa y quién la inspiró. Una historia que sigue sorprendiendo a todos. #Ponzi #Estafa #Historia #Finanzas #Misterio\",\"escenas\":[\"¿Sabías que en 1903 llegó a Boston con apenas 2,50 dólares?\",\"Un estafador sin título universitario, pasó de lavaplatos a gerente bancario también en Montreal, donde observó por primera vez el método de pagar a unos con el dinero de otros.\",\"En 1920 lanzó su famoso plan: comprar cupones postales baratos y venderlos a precio completo, prometiendo un 50% de ganancia en 45 días, pero pagaba a los primeros con el aporte de los nuevos inversores, creando la famosa estafa que lleva su nombre.\",\"Lo sorprendente es que este tipo de esquema ya existía antes, inspirado en un estafador de 1899 llamado Miller en 1899.\",\"Así, pasó de humilde inmigrante a símbolo de la avaricia, dejando una lección sobre la codicia humana. ¿Genio o fraude? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796918883132
+ },
+ "99f6ec3dd2e1c00bad8e": {
+  "texto": "{\n  \"titulo\":\"¿EL ORIGEN\\nDE LA ESTafa?\",\n  \"ganchoTexto\":\"¿EL ORIGEN\\nDE LA ESTafa?\",\n  \"descripcion\":\"Un vistazo al fraude que marcó la historia financiera. Descubre cómo surgió el esquema que lleva su nombre. #Ponzi #EstafaHistórica #Finanzas #HistoriaEconómica #Engaño\",\n  \"escenas\":[\n    \"¿Sabías que en 1903 llegó a Boston con solo 2,50 dólares?\",\n    \"Creció en una familia empobrecida de Italia, abandonó la universidad y emigró a EE. UU., donde trabajó como lavaplatos y camarero, pero fue despedido por robo. Después, se mudó a Montreal, donde descubrió el método de pagar a inversores con dinero de nuevos clientes y aprendió allí la técnica fraudulenta que más.\",\n    \"En 1920, lanzó su plan: comprar cupones postales baratos y venderlos a precio completo, prometiendo un 50 % de ganancia en 45 días. En realidad, usó el dinero de nuevos inversores para pagar a los anteriores, creando el esquema que lleva su nombre.\",\n    \"Lo sorprendente: la estafa se inspiró en un banquero canadiense que ya había usado el mismo truco años antes previo.\",\n    \"Tras colapsar, perdió todo y terminó en la cárcel, mientras su nombre quedó eterno en la historia financiera. ¿Estafador o visionario? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796918887297
+ },
+ "a2655b6c18e71ca12997": {
+  "texto": "{\"titulo\":\"¿Sabías que…\",\"ganchoTexto\":\"¿Sabías que\\nEl estafador más famoso del siglo XX\\n\",\"descripcion\":\"Descubre la historia de un conde falso que engañó a millones y dejó un legado oscuro. \\nAprende de su ascenso y caída en 5 escenas. \\n#Estafa #Historia #Ponzi #Fraude #CondeFalso\",\"escenas\":[\"¿Sabías que en 1920 prometió un 50% de ganancia en 45 días?\",\"Este hombre, nacido en 1882, llegó a Boston con apenas 2,50 dólares y una visión desmedida.\",\"Trabajó como cajero, descubrió el truco de pagar a los primeros con el dinero de los nuevos y lo escaló.\",\"Pero su ambición lo llevó a la cárcel y la muerte de su reputación, convirtiéndolo en leyenda negra.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796918888030
+ },
+ "0e6b6cc841d8be1ab4b3": {
+  "texto": "{\n  \"titulo\": \"EL MISTERIO DE PONZI\",\n  \"ganchoTexto\": \"¿ES EL ORIGEN?\\n¿DE UN BANCO?\",\n  \"descripcion\": \"Descubre la verdad detrás del primer fraude financiero. Un personaje que cambió la historia del dinero. #CharlesPonzi #Estafa #HistoriaFinanciera #EsquemaPonzi #Misterio\",\n  \"escenas\": [\n    \"¿Sabías que en 1903 llegó a EE.UU. con solo $2.50 y poco más?\",\n    \"Trabajó como camarero y fue despedido por robo, luego en Montreal descubrió el truco de pagar a los antiguos con el dinero de los nuevos, práctica que más tarde usaría sin que nadie lo sospechara.\",\n    \"En 1920 lanzó su plan, prometiendo un 50% de ganancia en 45 días o el doble en 90, basándose en cupones postales descontados, pero en realidad pagaba a los inversores iniciales con el dinero de los que llegaban después.\",\n    \"Lo es que el esquema existía en el banco Zarossi, donde vio cómo pagaban a los viejos con dinero nuevo.\",\n    \"¿Estafador o visionario? Decide tú. La historia muestra ambición sin límites, engaños que marcaron la era financiera. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796918889273
+ },
+ "c1dda382042ffb0f169c": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"En 1920 lanzó su plan, prometiendo un 50% de ganancia en 45 días o el doble en 90, basándose en cupones postales descontados\"\n  ],\n  \"nombres_de_personas\": [\n    \"Charles Ponzi\",\n    \"Rose Maria Gnecco\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796918889922
+ },
+ "ff6cd2a7cdffe635451f": {
+  "texto": "{\"titulo\":\"¿Sabías que 1980 fue el año del gran engaño?\",\"ganchoTexto\":\"¿Quién manipuló a los Pistols?\\n¿El verdadero maestro?\\n\",\"descripcion\":\"Descubre la historia oculta detrás de la película que cambió el punk. Sumérgete en la trama y revela al auténtico villano.\\n#SexPistols #PunkHistoria #MalcolmMcLaren #TheGreatSwindle #CineBritánico\",\"escenas\":[\"¿Sabías que en 1980 surgió un film que reveló secretos del punk?\",\"El detective Steve Jones descubre que el manager Malcolm McLaren es el verdadero cerebro, manipulando a la banda como marionetas.\",\"Los protagonistas, como Paul Cook y Sid Vicious, apenas aparecen, mientras el exconvicto Ronnie Biggs y la actriz Irene Handl hacen cameo.\",\"La gran revelación: McLaren no creó a los Pistols, solo los explotó para su propio beneficio, usando la música como su máquina de dinero.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796918891363
+ },
+ "a726eb8bfed458d2fef3": {
+  "texto": "{\"titulo\":\"¿Qué secretos oculta la banda?\",\"ganchoTexto\":\"¿SABÍAS QUE? \\nEN 1980 SE SURGÍA\",\"descripcion\":\"Descubre la trama oculta de la película que desvela la verdad sobre el punk. \\n¿Estás listo para el giro final? \\n#SexPistols #PunkHistoria #CineBritánico #McLaren #TheSwindle\",\"escenas\":[\"¿Sabías que en 1980 surgió una película que revelaba los secretos del punk con un detective disfrazado de guitarrista y un gerente que manipulaba a los rebeldes invisiblemente.\",\"El protagonista, un ladrón de sombras, descubre pistas que apuntan a un hombre llamado McLaren, quien, según la trama, creó la banda y las empujó al éxito para su futuro inmenso y y.\",\"Mientras la historia avanza, se revelan apariciones de figuras extrañas: un ladrón de trenes, una estrella de cine y un personaje llamado 'The Exile', todos conectados a un esquema de chantaje y falsedad que imagen pública.\",\"Pero el giro final: McLaren no era el creador, sino un mero espectador que manipuló la narrativa para su beneficio.\",\"Así concluye la historia, dejando al espectador preguntándose: ¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1796918894443
+ },
+ "f573981c26d9a204fe75": {
+  "texto": "{\n  \"titulo\": \"El misterio del Swindle\",\n  \"ganchoTexto\": \"¿QUIÉN MENTE?\\n¿REAL O FICCIÓN?\",\n  \"descripcion\": \"Descubre la verdad detrás del polémico film de los Sex Pistols. Un relato de engaños y arte. #SexPistols #TheGreatRockSwindle #JulienTemple #McLaren #PunkHistory\",\n  \"escenas\": [\n    \"¿Sabías que en 1980 se estrenó una película sobre los Sex Pistols?\",\n    \"El director Julien Temple narra una historia ficticia donde el manager McLaren se presenta como un maestro del engaño, manipulando al grupo para obtener dinero del caos que provocan y en escena en el oscuro.\",\n    \"Steve Jones interpreta a un detective privado que investiga la verdad tras la desaparición de la música, mientras Paul Cook y Sid Vicious aparecen como piezas menores; incluso Ronnie Biggs, famoso ladrón de tren, hace una aparición inesperada en la para revelar secretos ocultos.\",\n    \"Resulta que la supuesta 'creación' de la banda fue solo una farsa del propio McLaren, quien nunca fundó al grupo.\",\n    \"¿Manipulador o visionario? La película muestra la delgada línea entre arte y estafa. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796918895508
+ },
+ "2b9c52906d543c15ba33": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [\n    \"Julien Temple\",\n    \"Malcolm McLaren\",\n    \"Steve Jones\",\n    \"Paul Cook\",\n    \"Sid Vicious\",\n    \"Ronnie Biggs\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796918896006
  }
 }
