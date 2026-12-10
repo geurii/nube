@@ -1,0 +1,1091 @@
+{
+ "slug": "el-escandalo-que-cambio-la-industria-4cb1",
+ "nombre": "ufelescandaloque",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "severo",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "EPA",
+       "x": 250,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 380,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VW",
+       "x": 260,
+       "y": 120
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 380,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "pensativo",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MANIPULÓ",
+       "x": 240,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "s": 150,
+       "y": 430,
+       "mira": 0,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "11 MILLONES",
+       "x": 200,
+       "y": 150
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 380,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AUTOS",
+       "x": 250,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 180,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "severo",
+       "accion": "idea"
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 360,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "atento",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "ESCÁNDALO",
+       "x": 230,
+       "y": 80
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 200,
+       "y": 350,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EMISIONES ALTAS"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 250,
+       "y": 300,
+       "w": 80,
+       "h": 80,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 150,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "DATOS REVELADOS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "laboratorio"
+     },
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 260,
+       "y": 340,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LABORATORIO LIMPIO"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "vitrina",
+       "x": 250,
+       "y": 300,
+       "w": 140,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VEHICULOS TESTEADOS"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 260,
+       "y": 320,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 150,
+       "y": 420,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "INVESTIGACION GLOBAL"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 250,
+       "y": 340,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 120,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "idea"
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 420,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 420,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CAMBIO INDUSTRIAL"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 320,
+       "y": 500,
+       "w": 200,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 440,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "curioso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROGRAMÓ ECU"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 340,
+       "y": 480,
+       "w": 180,
+       "h": 120,
+       "desde": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 410,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "concentrado"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "DISPOSITIVO SECRETO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "balanza",
+       "x": 300,
+       "y": 460,
+       "s": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 380,
+       "s": 210,
+       "mira": "centro",
+       "gesto": "imponente"
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 470,
+       "y": 410,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      "MULTAS MILLONES"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "arriba",
+       "gesto": "asombrado"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      "33 MIL MILLONES"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 380,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "decidido"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "COMPENSACIÓN"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 410,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "investigando"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "INVESTIGACIÓN"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "centro",
+       "gesto": "reflexivo"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "IMPACTO GLOBAL"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "boveda",
+       "x": 400,
+       "y": 500,
+       "s": 120,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 420,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 300,
+       "y": 500,
+       "w": 200,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 350,
+       "y": 500,
+       "s": 140,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 420,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 400,
+       "y": 450,
+       "w": 100,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      },
+      {
+       "tipo": "boveda",
+       "x": 400,
+       "y": 500,
+       "s": 120,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 420,
+       "y": 400,
+       "s": 130
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 50,
+       "y": 600,
+       "w": 200,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 120,
+       "y": 500,
+       "w": 80,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "idea"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "tenso",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "INGENIO O FRAUDE",
+       "y": 650,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "tele",
+       "x": 200,
+       "y": 480,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 300,
+       "y": 400,
+       "s": 170,
+       "mira": 0,
+       "gesto": "pensando",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "LA POLÉMICA REVELA",
+       "y": 660,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "boveda",
+       "x": 320,
+       "y": 500,
+       "s": 70,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 200,
+       "y": 420,
+       "s": 180,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "rayos"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "CODICIA TECNOLÓGICA",
+       "y": 640,
+       "size": 115
+      }
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 300,
+       "y": 520,
+       "s": 80,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 180,
+       "y": 430,
+       "s": 150,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "ladron-b-gen",
+       "x": 420,
+       "y": 430,
+       "s": 150,
+       "mira": 0,
+       "gesto": "tenso",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "confeti"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "GRAN MENTIRA",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 310,
+       "y": 540,
+       "w": 70,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 260,
+       "y": 420,
+       "s": 170,
+       "mira": 0,
+       "gesto": "sonriente",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "luces"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "y": 650,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "fondo": "ufRedes",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 300,
+       "y": 410,
+       "s": 190,
+       "mira": 0,
+       "gesto": "amigable",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "glitch"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "y": 660,
+       "size": 130
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 32,
+  "sinRepresentacion": 0,
+  "noCumplian": 10,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 15,
+  "fallos": [],
+  "oficios": 6,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
