@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-09T23:56:12.637Z",
+  "fecha": "2026-12-10T04:58:28.904Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 9,
+  "publicado": 10,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "el-escandalo-que-cambio-la-industria-4cb1",
+      "titulo": "El escándalo que cambió la industria",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "la-tulipomania-mito-o-realidad-9667",
       "titulo": "La Tulipomanía: mito o realidad",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "quien-fue-d-b-cooper-5020",
       "titulo": "¿Quién fue D. B. Cooper?",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "el-robo-que-dejo-vacios-3a2d",
-      "titulo": "El robo que dejó vacíos",
       "estado": "publicado",
       "motivo": ""
     }
