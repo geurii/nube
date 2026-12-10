@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-10T10:15:08.235Z",
+  "fecha": "2026-12-10T16:21:12.453Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 11,
+  "publicado": 12,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "el-misterio-del-swindle-3498",
+      "titulo": "El misterio del Swindle",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "escucha-el-enigma-quien-lo-hacia-3825",
       "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "autobiografia-falsa-quien-la-escribio-fd03",
       "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "revolucion-b1f8",
-      "titulo": "¿Revolución?",
       "estado": "publicado",
       "motivo": ""
     }
