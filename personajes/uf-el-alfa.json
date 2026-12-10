@@ -1,0 +1,73 @@
+{
+ "slug": "uf-el-alfa",
+ "descripcion": "El Alfa en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": true,
+  "colgante": true,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#312318",
+   "#563e2b",
+   "#845e41",
+   "#b17e57",
+   "#c99b77",
+   "#d7b091"
+  ],
+  "pelo": "locsAtras",
+  "barba": "llena",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorraBandana",
+  "capColor": [
+   "#0e313f",
+   "#1d6582",
+   "#2fa3d1",
+   "#69bdde"
+  ],
+  "uniforme": [
+   "#08202e",
+   "#10425e",
+   "#196a96",
+   "#2393d1",
+   "#2dbcff"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0309019607843137,
+   "alto": 1.0436400000000001,
+   "mandibula": 0.3674823529411765,
+   "ojo": 0.9457156862745097,
+   "sep": 1.0262352941176471,
+   "nariz": 1.007764705882353,
+   "ceja": 0.9547058823529412
+  },
+  "ojoColor": [
+   99,
+   71,
+   49
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}

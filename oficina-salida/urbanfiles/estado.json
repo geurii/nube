@@ -53,6 +53,15 @@
       "turno": "2026-12-09-21",
       "estado": "listo",
       "fecha": "2026-12-10T01:18:12.150Z"
+    },
+    {
+      "slug": "uf-el-alfa-7d637",
+      "titulo": "El Alfa en el cine",
+      "texto": "¿Sabías que esto es lo nuevo que se cuenta de El Alfa? ¿Sabías que El Alfa aparece en el corto jujeño “El agua nunca es mala”, según El Submarino Jujuy y sorprende a sus fans? El proyecto, estrenado el 9 de diciembre de 2026, marca su primera incursión cinematográfica fuera del escenario musical y genera expectativa global. Aunque su carrera musical concluyó en 2025, este cameo muestra que sigue activo en otras expresiones artísticas, según el medio y abre puertas. El corto ha sido destacado en la prensa por su estilo experimental y la presencia carismática de El Alfa. El Alfa sorprende en cine, una novedad que sus fans celebrarán. . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "El Alfa",
+      "turno": "2026-12-10-9",
+      "estado": "listo",
+      "fecha": "2026-12-10T13:07:00.259Z"
     }
   ],
   "slots": {
@@ -73,6 +82,10 @@
       "hecho": true
     },
     "2026-12-09-21": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-10-9": {
       "intentos": 1,
       "hecho": true
     }
@@ -101,6 +114,9 @@
     "Juan Luis Guerra invita a su público a verlo este viernes en el Festival Presidente - El Nuevo Diario",
     "Juan Luis Guerra y 4.40 reúnen a más de 12 mil personas en Honduras - Diario Tiempo de Honduras",
     "Juan Luis Guerra y 4.40 reúnen a más de 12 mil personas en Honduras para celebrar los 50 años de BAC - Diario Tiempo de Honduras",
-    "De Camilo y Karol G a Juan luis Guerra y Kany Garcia: los encuentros Dial más sorprendentes de este puente de diciembre - Cadena Dial"
+    "De Camilo y Karol G a Juan luis Guerra y Kany Garcia: los encuentros Dial más sorprendentes de este puente de diciembre - Cadena Dial",
+    "El corto jujeño «El agua nunca es mala» se estrena en el Alfa tras ser premiado en Mar del Plata - El Submarino Jujuy",
+    "El Alfa Romeo 33 Stradale con fibra de carbono expuesta es increíble - Motor1.com España",
+    "Miky Woodz & El Alfa: No te mueras (Videoclip 2020) - El Alfa como El Alfa - IMDb"
   ]
 }
