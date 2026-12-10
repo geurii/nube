@@ -11,8 +11,13 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (7/10): Demasiado texto en las escenas originales; falta ritmo y la revelación está fuera de posición.
-- "On June 8 1783 a 25 km fissure erupted, ejecting 14 km³ basalt and 120 million tonnes of sulfur dioxide, sending a 15 km plume across Europe." → El material indica que la columna de gases alcanzó una altitud de alrededor de 15 km, no que la pluma se extendiera 15 km a través de Europa. La descripción del alcance de la pluma es inexacta.
+Editor (4/10): El gancho es demasiado largo y confuso, la historia carece de ritmo y la revelación es demasiado cercana al final.
+- "(calidad)" → El Editor puso 4/10 (mínimo 5). Reescribe si hay una mejora concreta: El gancho es demasiado largo y confuso, la historia carece de ritmo y la revelación es demasiado cercana al final.
+
+## Intento 2: RECHAZADO
+Editor (7/10): El gancho es fuerte pero el ritmo decae; falta una transición antes de la revelación y la conclusión es vaga.
+- "The crisis forced many Icelanders to migrate, reshaping the island’s demographic future." → No hay evidencia en el material de que la erupción provocara migraciones masivas ni cambios demográficos.
+- "Did this volcanic disaster reshape Europe’s climate forever?" → El material menciona efectos climáticos temporales (enfriamiento, fallas de cosechas) pero no respalda la afirmación de un cambio climático permanente.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR

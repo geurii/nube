@@ -1,9 +1,15 @@
 {
-  "fecha": "2026-12-10T03:32:32.796Z",
+  "fecha": "2026-12-10T08:38:18.478Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1015,
-  "ganadasDesdeElUltimoCiclo": 84,
+  "total": 712,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "6InBhwhRP-E",
+      "titulo": "El escándalo que cambió la industria",
+      "publicado": "2026-12-10T04:58:37+00:00",
+      "vistas": 0
+    },
     {
       "id": "Ujte2rh55lY",
       "titulo": "La Tulipomanía: mito o realidad",
@@ -14,13 +20,13 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 362
+      "vistas": 377
     },
     {
       "id": "EnSFAwie3t4",
       "titulo": "Escapismo y misterio del protagonista",
       "publicado": "2026-12-09T13:52:51+00:00",
-      "vistas": 49
+      "vistas": 52
     },
     {
       "id": "9akcC0PJDVg",
@@ -87,19 +93,9 @@
       "titulo": "The war Mexico remembers because of pastries",
       "publicado": "2026-12-03T20:51:31+00:00",
       "vistas": 0
-    },
-    {
-      "id": "3kh__YJF5RY",
-      "titulo": "El refugio de las monarcas que la ciencia buscaba",
-      "publicado": "2026-12-03T17:03:57+00:00",
-      "vistas": 321
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T09:34:53.270Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T09:40:29.661Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-10T03:32:32.796Z",
       "total": 1015
+    },
+    {
+      "fecha": "2026-12-10T08:38:18.478Z",
+      "total": 712
     }
   ]
 }
