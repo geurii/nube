@@ -11,9 +11,8 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (6/10): El guion original es demasiado largo y la revelación llega demasiado tarde; necesita más ritmo y menos relleno.
-- "The Laki disaster reshaped Iceland and showed how volcanic fury can ripple continents. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
-- "But here's what you didn't know: the sulfur plume cooled Europe, forming a red haze months." → El material menciona que el Laki generó una niebla ("Laki haze") y una caída de temperaturas globales, pero no indica que la niebla fuera de color rojo ni que durara varios meses. La afirmación de "red haze" no está respaldada por la fuente.
+Editor (7/10): Demasiado texto en las escenas originales; falta ritmo y la revelación está fuera de posición.
+- "On June 8 1783 a 25 km fissure erupted, ejecting 14 km³ basalt and 120 million tonnes of sulfur dioxide, sending a 15 km plume across Europe." → El material indica que la columna de gases alcanzó una altitud de alrededor de 15 km, no que la pluma se extendiera 15 km a través de Europa. La descripción del alcance de la pluma es inexacta.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR
