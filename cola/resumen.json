@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-10T04:58:28.904Z",
+  "fecha": "2026-12-10T10:15:08.235Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 10,
+  "publicado": 11,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "escucha-el-enigma-quien-lo-hacia-3825",
+      "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "el-escandalo-que-cambio-la-industria-4cb1",
       "titulo": "El escándalo que cambió la industria",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "revolucion-b1f8",
       "titulo": "¿Revolución?",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "quien-fue-d-b-cooper-5020",
-      "titulo": "¿Quién fue D. B. Cooper?",
       "estado": "publicado",
       "motivo": ""
     }
