@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxhbmg2idj1m",
+    "fecha": "2026-12-10T08:54:35.226Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 secretos que cambiaron la historia de fraudes y tesoros\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
+  },
+  {
+    "id": "mxhbhw5gwcmt",
+    "fecha": "2026-12-10T08:51:02.788Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 secretos que cambiaron la historia de fraudes y tesoros\" quedó PÚBLICO ahora mismo: https://youtu.be/QypZr-2rjfE"
+  },
+  {
     "id": "mxhb3z1ql2ol",
     "fecha": "2026-12-10T08:40:13.358Z",
     "canal": "lqns",
@@ -672,22 +688,5 @@
     "tipo": "alerta",
     "titulo": "Falló la producción",
     "texto": "No se pudo producir \"¿Por qué un lápiz roto tiene 68 millones de vistas?\". Revisa la corrida \"Produccion\" en GitHub (Actions)."
-  },
-  {
-    "id": "mwwkofndxi2c",
-    "fecha": "2026-11-25T20:24:54.841Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 115 rechazados y 173 errores. Próximo ciclo en 5 h."
-  },
-  {
-    "id": "mwwdmkjcmtup",
-    "fecha": "2026-11-25T17:07:30.552Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"Nintendo nació vendiendo cartas: la historia antes de los videojuegos\" quedó PÚBLICO ahora mismo: https://youtu.be/VXbbW_o1PWo"
   }
 ]
