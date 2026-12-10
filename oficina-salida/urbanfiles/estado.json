@@ -44,6 +44,15 @@
       "turno": "2026-12-09-15",
       "estado": "listo",
       "fecha": "2026-12-09T19:21:02.739Z"
+    },
+    {
+      "slug": "uf-juan-luis-guerra-8959c",
+      "titulo": "Juan Luis Guerra vuelve al Festival Presidente",
+      "texto": "¿Sabías que esto es lo nuevo que se cuenta de Juan Luis Guerra? ¿Sabías que Juan Luis Guerra invita a su público a verlo este viernes en el Festival Presidente, según El Nuevo Diario? La noticia más reciente sobre el artista dominicano es una invitación para asistir al evento; el titular no ofrece más detalles. Juan Luis Guerra es reconocido por combinar merengue, bachata y bolero, pero este titular se centra únicamente en su invitación. El Nuevo Diario publicó la noticia el jueves diez de diciembre de dos mil veintiséis, sin precisar más información sobre la presentación. ¿Te gustaría verlo en el Festival Presidente? . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Juan Luis Guerra",
+      "turno": "2026-12-09-21",
+      "estado": "listo",
+      "fecha": "2026-12-10T01:18:12.150Z"
     }
   ],
   "slots": {
@@ -60,6 +69,10 @@
       "hecho": true
     },
     "2026-12-09-15": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-09-21": {
       "intentos": 1,
       "hecho": true
     }
@@ -84,6 +97,10 @@
     "Eddy Herrera, Marc Anthony, Wisin y Los Rabanes rindieron tributo a las madres - www.metrolibre.com",
     "¡La fiesta se extendió hasta la madrugada! Marc Anthony, Wisin y Los Rabanes encendieron la Plaza Figali - Día a Día",
     "Marc Anthony, Wisin, Eddy Herrera y Los Rabanes encienden la Plaza Figali - CRÍTICA",
-    "¡Las mamás se fueron de rumba! Así fue el concierto de Marc Anthony, Eddy Herrera, Wisin y Los Rabanes en Panamá - Mi Diario"
+    "¡Las mamás se fueron de rumba! Así fue el concierto de Marc Anthony, Eddy Herrera, Wisin y Los Rabanes en Panamá - Mi Diario",
+    "Juan Luis Guerra invita a su público a verlo este viernes en el Festival Presidente - El Nuevo Diario",
+    "Juan Luis Guerra y 4.40 reúnen a más de 12 mil personas en Honduras - Diario Tiempo de Honduras",
+    "Juan Luis Guerra y 4.40 reúnen a más de 12 mil personas en Honduras para celebrar los 50 años de BAC - Diario Tiempo de Honduras",
+    "De Camilo y Karol G a Juan luis Guerra y Kany Garcia: los encuentros Dial más sorprendentes de este puente de diciembre - Cadena Dial"
   ]
 }

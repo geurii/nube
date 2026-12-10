@@ -1,0 +1,73 @@
+{
+ "slug": "uf-juan-luis-guerra",
+ "descripcion": "Juan Luis Guerra en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#372921",
+   "#62483a",
+   "#956d59",
+   "#c89377",
+   "#ddad92",
+   "#e6bea6"
+  ],
+  "pelo": "rizado",
+  "barba": "llena",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#100e0d",
+   "#211d1b",
+   "#362e2b",
+   "#6e6966"
+  ],
+  "uniforme": [
+   "#28231c",
+   "#534739",
+   "#84725b",
+   "#b89e7f",
+   "#eccaa3"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0036078431372548,
+   "alto": 1.0354800000000002,
+   "mandibula": 0.3896564705882353,
+   "ojo": 0.9852058823529412,
+   "sep": 1.0203529411764705,
+   "nariz": 1.0552941176470587,
+   "ceja": 1.0449019607843137
+  },
+  "ojoColor": [
+   83,
+   58,
+   44
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
