@@ -1360,5 +1360,23 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796860131491
+ },
+ "2612b9f989db4753f90f": {
+  "texto": "{\n  \"titulos\": [\n    \"The Ponzi Scheme\",\n    \"Bernard Madoff\",\n    \"Charles Ponzi\",\n    \"The Great Australian Swindle\",\n    \"The 1998 Russian Mortgage Bank fraud\",\n    \"The Enron scandal\",\n    \"The Nigerian Prince email scam\",\n    \"The Theranos controversy\",\n    \"The 1990s Zoloft lawsuit\",\n    \"The 2001 WorldCom fraud\",\n    \"The 2015 Volkswagen emissions scandal\",\n    \"The 1995 TCG (Traveling Circus Gate) con\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796877976875
+ },
+ "aa9a7a674e6cde75a0ab": {
+  "texto": "{\n  \"titulo\":\"El escándalo que cambió la industria\",\n  \"ganchoTexto\":\"¿TRUCO DE VW?\\n¿EMISIONES FALSAS?\",\n  \"descripcion\":\"Descubre cómo una maniobra oculta de Volkswagen impactó al mundo entero. La historia detrás del fraude que reveló la vulnerabilidad del software automotriz. #Volkswagen #Dieselgate #Emisiones #Escándalo #HistoriaAutomotriz\",\n  \"escenas\":[\n    \"¿Sabías que en 2015 la EPA descubrió que VW manipuló 11 millones de autos?\",\n    \"Investigadores de la Universidad de West Virginia detectaron emisiones de NOx hasta 40 veces superiores en carretera, mientras que en el laboratorio los vehículos cumplían los límites. La revelación provocó una investigación global.\",\n    \"Volkswagen programó el ECU para activar un dispositivo de derrota solo durante pruebas, ocultando hasta 40 veces más NOx en uso real. El escándalo costó más de 33 mil millones de dólares en multas y compensaciones para todos.\",\n    \"Curiosamente, la solución propuesta fue abrir el código fuente del motor, una medida nunca antes vista en la industria automotriz.\",\n    \"¿Ingenio o fraude? La polémica revela cómo la codicia tecnológica encubrió una gran mentira en el sector automotriz global. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796878024273
+ },
+ "de3872880131e578d9fa": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796878044641
  }
 }

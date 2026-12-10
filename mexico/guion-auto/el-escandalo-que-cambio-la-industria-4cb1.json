@@ -1,0 +1,18 @@
+{
+  "slug": "el-escandalo-que-cambio-la-industria-4cb1",
+  "serie": "lqns",
+  "titulo": "El escándalo que cambió la industria",
+  "ganchoTexto": "¿TRUCO DE VW?\n¿EMISIONES FALSAS?",
+  "descripcion": "Descubre cómo una maniobra oculta de Volkswagen impactó al mundo entero. La historia detrás del fraude que reveló la vulnerabilidad del software automotriz. #Volkswagen #Dieselgate #Emisiones #Escándalo #HistoriaAutomotriz",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"
+  ],
+  "notas_verificacion": "Escrito solo con el texto de Wikipedia \"Volkswagen emissions scandal\" y verificado contra ese texto (Groq).",
+  "escenas": [
+    "¿Sabías que en 2015 la EPA descubrió que VW manipuló 11 millones de autos?",
+    "Investigadores de la Universidad de West Virginia detectaron emisiones de NOx hasta 40 veces superiores en carretera, mientras que en el laboratorio los vehículos cumplían los límites. La revelación provocó una investigación global.",
+    "Volkswagen programó el ECU para activar un dispositivo de derrota solo durante pruebas, ocultando hasta 40 veces más NOx en uso real. El escándalo costó más de 33 mil millones de dólares en multas y compensaciones para todos.",
+    "Curiosamente, la solución propuesta fue abrir el código fuente del motor, una medida nunca antes vista en la industria automotriz.",
+    "¿Ingenio o fraude? La polémica revela cómo la codicia tecnológica encubrió una gran mentira en el sector automotriz global. Comparte este video con un amigo que haría lo mismo, sígueme"
+  ]
+}
