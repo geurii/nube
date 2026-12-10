@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxgyxa215rfy",
+    "fecha": "2026-12-10T02:59:05.641Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/48446572552"
+  },
+  {
+    "id": "mxgyxa20s0pk",
+    "fecha": "2026-12-10T02:59:05.640Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 4 video(s) en YouTube, 4 en Facebook, 4 en Instagram, 4 en TikTok. Pendiente: Falló \"Oficina\" en GitHub"
+  },
+  {
     "id": "mxgv9hb2jrf1",
     "fecha": "2026-12-10T01:16:36.446Z",
     "canal": "lqns",
@@ -670,23 +688,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: Nintendo nació vendiendo cartas: la historia antes de los videojuegos",
     "texto": "Se renderizó \"Nintendo nació vendiendo cartas: la historia antes de los videojuegos\" para Lo Que No Sabías (377 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwwcynhi4wql",
-    "fecha": "2026-11-25T16:48:54.630Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Falló la producción",
-    "texto": "No se pudo producir \"Nintendo nació vendiendo cartas: la historia antes de los videojuegos\". Revisa la corrida \"Produccion\" en GitHub (Actions)."
-  },
-  {
-    "id": "mwwcv6i345wh",
-    "fecha": "2026-11-25T16:46:12.651Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Falló la producción",
-    "texto": "No se pudo producir \"Nintendo nació vendiendo cartas: la historia antes de los videojuegos\". Revisa la corrida \"Produccion\" en GitHub (Actions)."
   }
 ]
