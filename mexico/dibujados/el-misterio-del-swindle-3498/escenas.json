@@ -1,0 +1,1123 @@
+{
+ "slug": "el-misterio-del-swindle-3498",
+ "nombre": "ufelmisteriodels",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 80,
+       "y": 720,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "escenario",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 380,
+       "y": 660,
+       "s": 70
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 150,
+       "y": 420,
+       "s": 190,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 200,
+       "y": 200,
+       "w": 300,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 80,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "sospechoso",
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [
+      "sirena"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "mira": 0,
+       "gesto": "tenso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "neutral"
+      }
+     ],
+     "efectos": [
+      "luces"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 320,
+       "y": 300,
+       "w": 180,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 140,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "pensativo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "celda",
+     "props": [
+      {
+       "tipo": "tele",
+       "x": 200,
+       "y": 500,
+       "w": 140,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": 0,
+       "gesto": "asombrada",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 200,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 380,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 380,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "sacoDinero",
+       "x": 270,
+       "y": 480,
+       "s": 230
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "explosion"
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "INVESTIGA",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "PIEZA MINOR",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 90,
+       "y": 440,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VIGILA",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 80,
+       "y": 460,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "sospechoso",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "flash"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "LADRÓN DE TREN",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-c-gen",
+       "x": 120,
+       "y": 440,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "determinado",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "REVELA SECRETO",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 100,
+       "y": 420,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "atenta",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CLAVE EN MOVIL",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "callejon"
+     },
+     "props": [
+      {
+       "tipo": "sombraLadron",
+       "x": 380,
+       "y": 720,
+       "s": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 150,
+       "y": 460,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "pensativo",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "glitch"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "MISTERIO FINAL",
+       "y": 660
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "corcho",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 200,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 380,
+       "y": 420,
+       "s": 200,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "REVELACIÓN"
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 260,
+       "y": 350,
+       "w": 80,
+       "h": 80,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "tenso",
+       "accion": "asustado"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "seria",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FALSA CREACIÓN"
+     ]
+    },
+    {
+     "fondo": "residencial",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 250,
+       "y": 340,
+       "s": 150,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 80,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "sorprendido",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "FUNDADOR INEXISTENTE"
+     ]
+    },
+    {
+     "fondo": "barrioNoche",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 260,
+       "y": 300,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "cauteloso",
+       "accion": ""
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "determinada",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PLAN SECRETO"
+     ]
+    },
+    {
+     "fondo": "consulado",
+     "props": [
+      {
+       "tipo": "cuadroVacio",
+       "x": 250,
+       "y": 260,
+       "w": 140,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 80,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "atento",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "NADA AQUI"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 260,
+       "y": 320,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "concentrado",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "EVIDENCIA"
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 260,
+       "y": 340,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 460,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "mirando",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      "FARSA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cueva",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 80,
+       "y": 300,
+       "w": 120,
+       "h": 160
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 350,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MANIPULADOR?",
+       "y": 650,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "desierto",
+     "props": [
+      {
+       "tipo": "cuadroVacio",
+       "x": 70,
+       "y": 280,
+       "w": 110,
+       "h": 150
+      },
+      {
+       "tipo": "cajaFuerte",
+       "x": 380,
+       "y": 300,
+       "s": 130,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "centro",
+       "gesto": "pensando",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VISIONARIO?",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 150,
+       "y": 350,
+       "w": 60,
+       "h": 100
+      },
+      {
+       "tipo": "celular",
+       "x": 340,
+       "y": 350,
+       "w": 60,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "barco",
+       "x": 200,
+       "y": 280,
+       "s": 200
+      },
+      {
+       "tipo": "sacoDinero",
+       "x": 420,
+       "y": 380,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 140,
+       "y": 440,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "determinado",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AMIGO",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 260,
+       "y": 340,
+       "w": 70,
+       "h": 110
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SIGUEME",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "evIncendio",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 250,
+       "y": 300,
+       "w": 120,
+       "h": 120,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 260,
+       "y": 420,
+       "s": 180,
+       "mira": "centro",
+       "gesto": "asustado",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "confeti"
+      }
+     ],
+     "textos": [
+      {
+       "texto": "FIN",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 34,
+  "sinRepresentacion": 0,
+  "noCumplian": 17,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 18,
+  "fallos": [],
+  "oficios": 13,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
