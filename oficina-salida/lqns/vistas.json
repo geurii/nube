@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-10T01:14:09.626Z",
+  "fecha": "2026-12-10T03:32:32.796Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 931,
-  "ganadasDesdeElUltimoCiclo": 306,
+  "total": 1015,
+  "ganadasDesdeElUltimoCiclo": 84,
   "videos": [
     {
       "id": "Ujte2rh55lY",
@@ -14,13 +14,13 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 283
+      "vistas": 362
     },
     {
       "id": "EnSFAwie3t4",
       "titulo": "Escapismo y misterio del protagonista",
       "publicado": "2026-12-09T13:52:51+00:00",
-      "vistas": 44
+      "vistas": 49
     },
     {
       "id": "9akcC0PJDVg",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T08:52:05.681Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T09:34:53.270Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-10T01:14:09.626Z",
       "total": 931
+    },
+    {
+      "fecha": "2026-12-10T03:32:32.796Z",
+      "total": 1015
     }
   ]
 }
