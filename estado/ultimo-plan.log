@@ -1,6 +1,9 @@
 publicar=1
+Respuesta tomada de la caché (cero gasto de cuota).
   fuentes: wikipedia + sin otras páginas
-Probando tema: Volkswagen emissions scandal
+  sin fuentes utilizables (ni Wikipedia ni web): The 1995 TCG (Traveling Circus Gate) con
+  fuentes: wikipedia + sin otras páginas
+Probando tema: Ponzi scheme
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
 Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
@@ -13,6 +16,6 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema listo: el-escandalo-que-cambio-la-industria-4cb1
-temas=["el-escandalo-que-cambio-la-industria-4cb1"]
+Tema listo: escucha-el-enigma-quien-lo-hacia-3825
+temas=["escucha-el-enigma-quien-lo-hacia-3825"]
 motivo=ok

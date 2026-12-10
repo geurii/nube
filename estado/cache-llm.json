@@ -1408,5 +1408,35 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796878213857
+ },
+ "8ab33bc24e82aae2257f": {
+  "texto": "{\n  \"titulo\": \"¿ES UN GOLPE?\\n¿O UNA IDEA?\",\n  \"ganchoTexto\": \"¿ES UN GOLPE?\\n¿O UNA IDEA?\",\n  \"descripcion\": \"Descubre cómo surgieron los fraudes financieros más famosos y qué señales aún persisten. Aprende a identificar los engaños antes de que sea demasiado tarde. #EstafasFinancieras #Ponzi #HistoriaOculta #InversionSegura #MisterioFinanciero\",\n  \"escenas\": [\n    \"¿Sabías que en 1873 se sentenció a un estafador por fraude bancario?\",\n    \"En la década de 1870, una mujer abrió un banco privado prometiendo enormes retornos, usando el dinero de nuevos clientes para pagar a los anteriores, hasta que la estafa colapsó y dejó millones perdidos total.\",\n    \"Años después, un estafador italiano popularizó el método bajo el supuesto arbitraje de cupones postales, pero la verdadera estrategia nunca existió; simplemente redistribuía fondos de los recién llegados a los primeros inversores, manteniendo la ilusión y engañó a muchos inversores ansiosos por.\",\n    \"La sorpresa: la mayoría de estos fraudes desaparecieron antes de que la ley pudiera atraparlos, dejando pistas invisibles para siempre.\",\n    \"Hoy, millones siguen atrapados en promesas vacías. ¿Estafador o genio? La historia nos advierte sobre la codicia humana límite. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796897061410
+ },
+ "de43b6f8d49ee5223077": {
+  "texto": "{\n  \"titulo\":\"¿ES UN ESQUEMA?\\n¿REAL O FALSO?\",\n  \"ganchoTexto\":\"¿ES UN ESQUEMA?\\n¿REAL O FALSO?\",\n  \"descripcion\":\"Descubre cómo surgieron los fraudes financieros más famosos y qué señales alertan a los inversionistas. Aprende a identificar un esquema Ponzi antes de caer. #Ponzi #EstafaFinanciera #Inversiones #Alerta #Historia\",\n  \"escenas\":[\n    \"¿Sabías que en 1920 surgió el esquema que lleva su nombre? Un estafador prometía ganancias enormes sin riesgo, usando dinero de inversores para pagar a anteriores.\",\n    \"Ya en los años 1870, una banquera alemana engañó a 32,000 depositantes, y en los 1880 una estadounidense ofrecía 8% mensual a mujeres, ambas desaparecieron tras el colapso financieramente total.\",\n    \"Los promotores prometen retornos altísimos sin riesgo y con resultados siempre positivos. No registran sus inversiones, ocultan estrategias y dificultan los pagos, mientras desvían fondos para su propio lujo en lujosos bienes y viajes exóticos sin explicación alguna.\",\n    \"El truco consiste en robar a Pedro para pagar a Pablo, una cadena que solo funciona con nuevos engaños constantes.\",\n    \"Cuando el flujo se agota, todo colapsa y los ahorradores pierden todo. ¿Estafador o visionario? Comparte este video con un amigo que haría lo mismo, sígueme en las redes sociales.\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796897065438
+ },
+ "552bec7d2ccd1c1a68f2": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"En 1920 surgió el esquema que lleva su nombre\",\n    \"desvían fondos para su propio lujo en lujosos bienes y viajes exóticos sin explicación alguna\"\n  ],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796897066780
+ },
+ "0c4185de7f6c82b6d0a6": {
+  "texto": "{\n  \"titulo\": \"ESCUCHA EL ENIGMA\\n¿QUIÉN LO HACÍA?\",\n  \"ganchoTexto\": \"¿Sabías que en 1873 un estafador fue sentenciado por fraude bancario?\",\n  \"descripcion\": \"Descubre cómo surgieron los primeros fraudes financieros y cuál fue su destino. Una historia que aún alerta a los inversores. #Ponzi #Estafa #HistoriaFinanciera #Inversión #Engaño\",\n  \"escenas\": [\n    \"¿Sabías que en 1873 un estafador fue sentenciado por fraude bancario?\",\n    \"En la década de 1870, una mujer abrió un banco privado prometiendo retornos enormes, usando el dinero de nuevos clientes para pagar a los anteriores, hasta que colapsó y desencadenó una crisis\",\n    \"Este método se replicó años después en Estados Unidos, donde un estafador prometía ganancias mediante cupones de correo. Sin negocios reales, pagaba a los primeros inversores con el aporte de los llegados, creando una ilusión de éxito constante\",\n    \"La sorpresa: cuando los inversores exigían retirar todo, el esquema se desplomó y el estafador desapareció con todo el capital.\",\n    \"El truco quedó en la historia como misterio ¿Crees que era un genio o simplemente un ladrón? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796897067572
+ },
+ "1c1d45056eba2ab2430b": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1796897067954
  }
 }
