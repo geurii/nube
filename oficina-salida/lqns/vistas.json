@@ -1,20 +1,26 @@
 {
-  "fecha": "2026-12-10T15:09:31.228Z",
+  "fecha": "2026-12-10T23:25:17.983Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 705,
+  "total": 645,
   "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "bsv0ErlvX5o",
+      "titulo": "El misterio del Swindle",
+      "publicado": "2026-12-10T16:22:23+00:00",
+      "vistas": 16
+    },
     {
       "id": "zJWP7BAfinE",
       "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
       "publicado": "2026-12-10T10:16:41+00:00",
-      "vistas": 0
+      "vistas": 1
     },
     {
       "id": "QypZr-2rjfE",
       "titulo": "5 secretos que cambiaron la historia de fraudes y tesoros",
       "publicado": "2026-12-10T08:51:45+00:00",
-      "vistas": 2
+      "vistas": 10
     },
     {
       "id": "6InBhwhRP-E",
@@ -32,7 +38,7 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 382
+      "vistas": 391
     },
     {
       "id": "EnSFAwie3t4",
@@ -87,19 +93,9 @@
       "titulo": "Los 5 secretos que cambiaron la historia y aún sorprenden",
       "publicado": "2026-12-07T18:38:21+00:00",
       "vistas": 6
-    },
-    {
-      "id": "Kzi0wc1QXiI",
-      "titulo": "El robo que dejó vacíos",
-      "publicado": "2026-12-07T18:13:15+00:00",
-      "vistas": 94
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T10:23:14.116Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T10:30:36.444Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-10T15:09:31.228Z",
       "total": 705
+    },
+    {
+      "fecha": "2026-12-10T23:25:17.983Z",
+      "total": 645
     }
   ]
 }
