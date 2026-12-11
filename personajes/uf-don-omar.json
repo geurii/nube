@@ -1,0 +1,66 @@
+{
+ "slug": "uf-don-omar",
+ "descripcion": "Don Omar en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#362c25",
+   "#604e42",
+   "#927664",
+   "#c49f86",
+   "#d9b79f",
+   "#e3c5af"
+  ],
+  "pelo": "corto",
+  "barba": "perfilada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#121212",
+   "#171717"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 0.9825882352941177,
+   "alto": 1.0138800000000001,
+   "mandibula": 0.3748737254901961,
+   "ojo": 0.959127450980392,
+   "sep": 1.0151764705882353,
+   "nariz": 1.0054117647058822,
+   "ceja": 1.227205882352941
+  },
+  "ojoColor": [
+   75,
+   50,
+   40
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}

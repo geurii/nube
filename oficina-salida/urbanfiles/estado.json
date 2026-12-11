@@ -71,6 +71,15 @@
       "turno": "2026-12-11-9",
       "estado": "listo",
       "fecha": "2026-12-11T13:26:06.492Z"
+    },
+    {
+      "slug": "uf-don-omar-20ed6",
+      "titulo": "Don Omar anuncia su última gira mundial",
+      "texto": "¿Sabías que Don Omar anunció su última gira mundial en el Festival Presidente? Según Revista Mercado, la fecha del evento está programada para el 15 de diciembre, con shows en Miami y San Juan. El anuncio generó polémica cuando algunos críticos compararon su estilo con el de otros artistas, pero Don Omar mantuvo su postura. Los fans esperaban una nueva colaboración, pero el artista confirmó que su foco será la gira y no un nuevo álbum. No olvides apoyar al artista y disfrutar de su música, comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Don Omar",
+      "turno": "2026-12-11-15",
+      "estado": "listo",
+      "fecha": "2026-12-11T19:19:37.812Z"
     }
   ],
   "slots": {
@@ -99,6 +108,10 @@
       "hecho": true
     },
     "2026-12-11-9": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-11-15": {
       "intentos": 1,
       "hecho": true
     }
@@ -134,6 +147,10 @@
     "Se ocupa algo más que un simulacro para proteger a los productores de café | Artículo de Alberto Vizcarra Ozuna - Aristegui Noticias",
     "Lana del Rey, Ozuna y más: Descubrí nuevos singles para tu playlist - Billboard Argentina",
     "Ozuna y De La Rose reviven la esencia del reguetón clásico con “Malas Ideas” - El Mundo Bolivia",
-    "Ozuna y De La Rose reviven el reguetón clásico en “Malas Ideas” - El Diario - Bolivia"
+    "Ozuna y De La Rose reviven el reguetón clásico en “Malas Ideas” - El Diario - Bolivia",
+    "¿A qué hora cantan Juan Luis Guerra, Don Omar y Katy Perry en el Festival Presidente? Horarios - Revista Mercado",
+    "Juan Luis Guerra, Katy Perry, Don Omar y Calvin Harris encabezan el regreso del Festival Presidente - La Propuesta Digital",
+    "Festival Presidente vuelve desde hoy con Juan Luis Guerra, Don Omar y Katy Perry - DiarioDigitalRD",
+    "El Festival Presidente regresa con Juan Luis Guerra, Calvin Harris, Don Omar y Katy Perry - www.abc.com.py"
   ]
 }
