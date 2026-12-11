@@ -28,11 +28,11 @@ jobs:
   render:
     needs: voz
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        parte: [0, 1, 2, 3]
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
         with: { ref: mexico-prueba }
@@ -44,7 +44,7 @@ jobs:
       - name: Renderizar mi parte de los cuadros
         run: |
           NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/voz/tiempos.json'))['duracion']*24))")
-          N=$(( (NF + 3) / 4 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          N=$(( (NF + 11) / 12 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
           echo "cuadros $A a $Z de $NF"
           python3 piloto-lqns/escena_presa.py -- /tmp/cuadros /tmp/voz/tiempos.json $A $Z 20
       - uses: actions/upload-artifact@v4
