@@ -1,5 +1,6 @@
 // FUENTES DE LOS HECHOS (sin Wikipedia): el tema ya viene de un Short viral; aquí solo se COMPRUEBA en la web lo que se va a contar.
-//   1. Buscador web (Ollama web search con llave, DuckDuckGo o Bing) y lectura de las páginas. Wikipedia y sus copias se excluyen.
+//   1. Buscador web (Ollama web search con llave, DuckDuckGo o Bing) con 3 variantes de la consulta, y lectura de las páginas
+//      (directa; si GitHub no la deja abrir, con el lector externo r.jina.ai). Wikipedia, videos y redes sociales se excluyen.
 //   2. Si no alcanza: Gemini con la Búsqueda de Google (grounding), que devuelve el resumen y las páginas que lo respaldan.
 //      Si las fuentes dicen que el hecho viral es FALSO o EXAGERADO, el tema se descarta (no repetimos mitos virales).
 // Devuelve {titulo, texto, url, urls, extra, soloWeb} o {descartar, motivo} o null. Nunca lanza.
@@ -13,35 +14,57 @@ const conLimite = (p, ms) => { let t; return Promise.race([p, new Promise((r) =>
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const limpiar = (h) => String(h ?? '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/\s+/g, ' ').trim();
-/** Texto legible de una página (párrafos de más de 45 letras). Si no se deja abrir, se usa el texto que trajo el buscador. */
+const NO_ES_FUENTE = /youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|reddit\.com|pinterest\.|dailymotion\.|vimeo\.|quora\.com|(^|\.)x\.com$|twitter\.com|threads\.net|9gag\.com|imdb\.com|amazon\.|ebay\.|aliexpress\.|etsy\.com|spotify\.com|soundcloud\.com/i;
+const parrafos = (lineas) => lineas.map((x) => x.trim()).filter((x) => x.length > 60 && /[.,;:]/.test(x) && x !== x.toUpperCase() && !/cookie|subscribe|newsletter|sign in|log in|all rights reserved|privacy policy/i.test(x)).join(' ');
+/** Lector externo (r.jina.ai, gratis y sin llave): abre la página desde sus servidores cuando GitHub no la deja abrir directamente. */
+const lectorExterno = async (url) => {
+  const r = await fetch('https://r.jina.ai/' + url, {headers: {Accept: 'text/plain', 'X-Return-Format': 'text', 'User-Agent': UA}, signal: AbortSignal.timeout(35000)}).catch(() => null);
+  if (!r?.ok) return {texto: '', error: r ? 'lector ' + r.status : 'lector sin respuesta'};
+  return {texto: parrafos((await r.text()).split(/\n+/))};
+};
+/** Texto legible de una página: primero directo; si no se deja, con el lector externo; si tampoco, el texto que trajo el buscador. */
 const leerPagina = async (res) => {
-  const delBuscador = String(res.contenido ?? res.texto ?? '');
+  let motivo = '';
   try {
     const r = await fetch(res.url, {headers: {'User-Agent': UA, 'Accept-Language': 'en,es;q=0.8'}, signal: AbortSignal.timeout(15000), redirect: 'follow'});
     if (r.ok) {
       const html = await r.text();
       const t = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => limpiar(m[1])).filter((x) => x.length > 45).join(' ');
-      if (t.length >= 400) return t;
-    }
-  } catch { /* se usa el texto del buscador */ }
-  return delBuscador.length >= 300 ? delBuscador : '';
+      if (t.length >= 400) return {texto: t, via: 'directo'};
+      motivo = 'directo: poco texto';
+    } else motivo = 'directo ' + r.status;
+  } catch (e) { motivo = 'directo: ' + String(e.name ?? e).slice(0, 30); }
+  const j = await lectorExterno(res.url);
+  if (j.texto.length >= 400) return {texto: j.texto, via: 'lector'};
+  const delBuscador = String(res.contenido ?? '');
+  if (delBuscador.length >= 300) return {texto: delBuscador, via: 'buscador'};
+  return {texto: '', via: '', motivo: `${motivo}; ${j.error ?? 'lector: poco texto'}`};
 };
 
-/** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). Sin Wikipedia. */
+/** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). Sin Wikipedia, sin videos ni redes. */
 export const paginasDelHecho = async (busqueda, max = 4) => {
-  let res = [];
-  try { res = await buscarOllama(busqueda, 8); console.log(`  buscador Ollama: ${res.length} resultados`); } catch (e) { console.log(`  buscador Ollama: ${String(e.message ?? e).slice(0, 120)}`); }
-  if (res.length < 3) { try { const otros = await buscarEnLaWeb(busqueda, 8); console.log(`  buscador web (DuckDuckGo/Bing): ${otros.length} resultados`); res = [...res, ...otros]; } catch (e) { console.log(`  buscador web: ${String(e.message ?? e).slice(0, 160)}`); } }
-  const claves = norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3);
-  const vistos = new Set(), salida = [];
-  for (const x of res) {
-    const dominio = hostDe(x.url);
-    if (!dominio || vistos.has(dominio) || WIKI.test(dominio) || /youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|reddit\.com|pinterest\.|dailymotion\.|vimeo\.|quora\.com|x\.com|twitter\.com/i.test(dominio)) continue;
-    const texto = await leerPagina(x);
-    const t = norm(texto);
-    if (texto.length < 300 || (claves.length && claves.filter((w) => t.includes(w)).length < Math.ceil(claves.length / 2))) continue;
-    vistos.add(dominio); salida.push({dominio, url: x.url, texto: texto.slice(0, 2600)});
-    if (salida.length >= max) break;
+  const claves = norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !['does', 'what', 'when', 'where', 'which', 'with', 'that', 'this', 'from', 'have', 'they', 'their', 'there', 'about', 'into', 'than', 'then', 'them', 'were', 'been', 'only', 'still', 'today'].includes(w));
+  const vistos = new Set(), probados = new Set(), salida = [];
+  for (const consulta of [busqueda, `${busqueda} explained`, `${busqueda} facts true story`]) {
+    let res = [];
+    try { res = await buscarOllama(consulta, 10); console.log(`  buscador Ollama (${consulta}): ${res.length} resultados`); } catch (e) { if (!/sin OLLAMA_API_KEY/.test(String(e.message))) console.log(`  buscador Ollama: ${String(e.message ?? e).slice(0, 120)}`); }
+    if (res.length < 3) { try { const otros = await buscarEnLaWeb(consulta, 10); res = [...res, ...otros]; } catch (e) { console.log(`  buscador web: ${String(e.message ?? e).slice(0, 160)}`); } }
+    const utiles = res.filter((x) => { const d = hostDe(x.url); return d && !WIKI.test(d) && !NO_ES_FUENTE.test(d) && !vistos.has(d) && !probados.has(x.url); });
+    console.log(`  buscador (${consulta}): ${res.length} resultados, ${utiles.length} de sitios que no son videos ni redes`);
+    for (const x of utiles) {
+      const dominio = hostDe(x.url);
+      if (vistos.has(dominio)) continue;
+      probados.add(x.url);
+      const p = await leerPagina(x);
+      const t = norm(p.texto);
+      const coinciden = claves.filter((w) => t.includes(w)).length;
+      if (p.texto.length < 300) { console.log(`    ${dominio}: no se pudo leer (${p.motivo})`); continue; }
+      if (claves.length && coinciden < Math.ceil(claves.length / 2)) { console.log(`    ${dominio}: no habla del tema (${coinciden}/${claves.length} palabras clave)`); continue; }
+      vistos.add(dominio); salida.push({dominio, url: x.url, texto: p.texto.slice(0, 2600)});
+      console.log(`    ${dominio}: sirve (${p.via}, ${p.texto.length} letras)`);
+      if (salida.length >= max) break;
+    }
+    if (salida.length >= Math.min(3, max)) break;
   }
   console.log(`  páginas útiles: ${salida.length}${salida.length ? ' (' + salida.map((x) => x.dominio).join(', ') + ')' : ''}`);
   return salida;
@@ -51,7 +74,7 @@ export const paginasDelHecho = async (busqueda, max = 4) => {
 export const investigarConGroq = async (tema, busqueda) => {
   const key = (process.env.GROQ_API_KEY || '').trim();
   if (!key) return null;
-  for (const modelo of ['groq/compound', 'groq/compound-mini', 'compound-beta']) {
+  for (const modelo of ['groq/compound']) {
     const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: `Bearer ${key}`}, body: JSON.stringify({model: modelo, temperature: 0.2, max_tokens: 1400, messages: [{role: 'user', content: PIDE(tema, busqueda)}]}), signal: AbortSignal.timeout(90_000)}).catch(() => null);
     if (!r?.ok) { console.log(`  Groq con búsqueda (${modelo}): ${r ? r.status + ' ' + (await r.text().catch(() => '')).slice(0, 120) : 'sin respuesta'}`); continue; }
     const j = await r.json().catch(() => ({}));
