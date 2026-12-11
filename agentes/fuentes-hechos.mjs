@@ -3,7 +3,7 @@
 //   2. Si no alcanza: Gemini con la Búsqueda de Google (grounding), que devuelve el resumen y las páginas que lo respaldan.
 //      Si las fuentes dicen que el hecho viral es FALSO o EXAGERADO, el tema se descarta (no repetimos mitos virales).
 // Devuelve {titulo, texto, url, urls, extra, soloWeb} o {descartar, motivo} o null. Nunca lanza.
-import {investigarEnLaWeb} from './investigar-web.mjs';
+import {buscarOllama, buscarEnLaWeb} from './investigar-web.mjs';
 import {modelosGemini} from './gemini-modelos.mjs';
 
 const WIKI = /wiki(pedia|media|wand|data)|dbpedia/i;
@@ -11,15 +11,59 @@ const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
 const hostDe = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const conLimite = (p, ms) => { let t; return Promise.race([p, new Promise((r) => { t = setTimeout(() => r(null), ms); })]).finally(() => clearTimeout(t)); };
 
-/** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). */
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+const limpiar = (h) => String(h ?? '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/\s+/g, ' ').trim();
+/** Texto legible de una página (párrafos de más de 45 letras). Si no se deja abrir, se usa el texto que trajo el buscador. */
+const leerPagina = async (res) => {
+  const delBuscador = String(res.contenido ?? res.texto ?? '');
+  try {
+    const r = await fetch(res.url, {headers: {'User-Agent': UA, 'Accept-Language': 'en,es;q=0.8'}, signal: AbortSignal.timeout(15000), redirect: 'follow'});
+    if (r.ok) {
+      const html = await r.text();
+      const t = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => limpiar(m[1])).filter((x) => x.length > 45).join(' ');
+      if (t.length >= 400) return t;
+    }
+  } catch { /* se usa el texto del buscador */ }
+  return delBuscador.length >= 300 ? delBuscador : '';
+};
+
+/** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). Sin Wikipedia. */
 export const paginasDelHecho = async (busqueda, max = 4) => {
-  const pags = await conLimite(investigarEnLaWeb(busqueda, {maxPorFuente: 3}).catch(() => []), 100_000) ?? [];
+  let res = [];
+  try { res = await buscarOllama(busqueda, 8); console.log(`  buscador Ollama: ${res.length} resultados`); } catch (e) { console.log(`  buscador Ollama: ${String(e.message ?? e).slice(0, 120)}`); }
+  if (res.length < 3) { try { const otros = await buscarEnLaWeb(busqueda, 8); console.log(`  buscador web (DuckDuckGo/Bing): ${otros.length} resultados`); res = [...res, ...otros]; } catch (e) { console.log(`  buscador web: ${String(e.message ?? e).slice(0, 160)}`); } }
   const claves = norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3);
-  const vistos = new Set();
-  return pags.filter((x) => String(x.texto ?? '').length >= 300 && !WIKI.test(x.url ?? '') && !WIKI.test(x.dominio ?? ''))
-    .filter((x) => { const t = norm(x.texto); return !claves.length || claves.filter((w) => t.includes(w)).length >= Math.ceil(claves.length / 2); })
-    .filter((x) => { const d = x.dominio || hostDe(x.url); if (vistos.has(d)) return false; vistos.add(d); return true; })
-    .slice(0, max).map((x) => ({dominio: x.dominio || hostDe(x.url), url: x.url, texto: String(x.texto).slice(0, 2600)}));
+  const vistos = new Set(), salida = [];
+  for (const x of res) {
+    const dominio = hostDe(x.url);
+    if (!dominio || vistos.has(dominio) || WIKI.test(dominio) || /youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|reddit\.com|pinterest\.|dailymotion\.|vimeo\.|quora\.com|x\.com|twitter\.com/i.test(dominio)) continue;
+    const texto = await leerPagina(x);
+    const t = norm(texto);
+    if (texto.length < 300 || (claves.length && claves.filter((w) => t.includes(w)).length < Math.ceil(claves.length / 2))) continue;
+    vistos.add(dominio); salida.push({dominio, url: x.url, texto: texto.slice(0, 2600)});
+    if (salida.length >= max) break;
+  }
+  console.log(`  páginas útiles: ${salida.length}${salida.length ? ' (' + salida.map((x) => x.dominio).join(', ') + ')' : ''}`);
+  return salida;
+};
+
+/** Groq "compound" (modelo con búsqueda web incluida) como segunda vía. Devuelve {texto, fuentes[{titulo,url}]} o null. */
+export const investigarConGroq = async (tema, busqueda) => {
+  const key = (process.env.GROQ_API_KEY || '').trim();
+  if (!key) return null;
+  for (const modelo of ['groq/compound', 'groq/compound-mini', 'compound-beta']) {
+    const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: `Bearer ${key}`}, body: JSON.stringify({model: modelo, temperature: 0.2, max_tokens: 1400, messages: [{role: 'user', content: PIDE(tema, busqueda)}]}), signal: AbortSignal.timeout(90_000)}).catch(() => null);
+    if (!r?.ok) { console.log(`  Groq con búsqueda (${modelo}): ${r ? r.status + ' ' + (await r.text().catch(() => '')).slice(0, 120) : 'sin respuesta'}`); continue; }
+    const j = await r.json().catch(() => ({}));
+    const m = j.choices?.[0]?.message ?? {};
+    const texto = String(m.content ?? '').trim();
+    const fuentes = [];
+    for (const t of m.executed_tools ?? []) for (const x of t?.search_results?.results ?? []) if (x?.url && !WIKI.test(x.url)) fuentes.push({titulo: hostDe(x.url), url: x.url});
+    const unicos = [...new Map(fuentes.map((x) => [x.titulo, x])).values()];
+    if (texto.length >= 500 && unicos.length >= 2) return {texto, fuentes: unicos, modelo};
+    console.log(`  Groq con búsqueda (${modelo}): respuesta corta o sin fuentes (${texto.length} letras, ${unicos.length} fuentes)`);
+  }
+  return null;
 };
 
 const PIDE = (tema, busqueda) => `Research with Google Search this claim that went viral in a short video: "${tema}" (search terms: ${busqueda}).\nWrite a factual summary in English of 250-400 words with the exact numbers, dates, places and mechanism, and say clearly what is known and what is not.\nUse only what reliable sources say. Do not use Wikipedia.\nIf the sources show the viral claim is false, start your answer with "FALSE:". If it is exaggerated or misleading, start with "EXAGGERATED:" and explain the real version.`;
@@ -28,9 +72,9 @@ const PIDE = (tema, busqueda) => `Research with Google Search this claim that we
 export const investigarConGoogle = async (tema, busqueda) => {
   const key = (process.env.GEMINI_API_KEY || '').trim();
   if (!key) return null;
-  for (const m of await modelosGemini(key, 4)) {
+  for (const m of [...new Set([...(await modelosGemini(key, 4)), 'gemini-2.5-flash', 'gemini-2.0-flash'])]) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {method: 'POST', headers: {'Content-Type': 'application/json', 'x-goog-api-key': key}, body: JSON.stringify({contents: [{role: 'user', parts: [{text: PIDE(tema, busqueda)}]}], tools: [{google_search: {}}], generationConfig: {temperature: 0.2, maxOutputTokens: 1600}}), signal: AbortSignal.timeout(90_000)}).catch(() => null);
-    if (!r?.ok) { console.log(`  Gemini con Google (${m}): ${r ? r.status : 'sin respuesta'}`); continue; }
+    if (!r?.ok) { console.log(`  Gemini con Google (${m}): ${r ? r.status + ' ' + (await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 140) : 'sin respuesta'}`); continue; }
     const j = await r.json().catch(() => ({}));
     const c = j.candidates?.[0];
     const texto = (c?.content?.parts ?? []).map((p) => p.text ?? '').join('').trim();
@@ -46,10 +90,10 @@ export const reunirFuentes = async ({tema, busqueda}) => {
   const pags = await paginasDelHecho(busqueda);
   let texto = pags.map((x) => `[FUENTE: ${x.dominio}]\n${x.texto}`).join('\n\n'), urls = pags.map((x) => x.url), extra = pags.map((x) => x.dominio), nota = '';
   if (pags.length < 2 || texto.length < 1800) {
-    const g = await investigarConGoogle(tema, busqueda);
+    const g = (await investigarConGoogle(tema, busqueda)) ?? (await investigarConGroq(tema, busqueda));
     if (g) {
       if (/^\s*FALSE:/i.test(g.texto)) return {descartar: true, motivo: 'las fuentes dicen que el hecho viral es falso'};
-      texto = `${texto}\n\n[RESUMEN CON BUSQUEDA DE GOOGLE, respaldado por: ${g.fuentes.map((x) => x.titulo).join(', ')}]\n${g.texto.replace(/^\s*EXAGGERATED:\s*/i, 'NOTE: the viral version is exaggerated. ')}`.trim();
+      texto = `${texto}\n\n[RESUMEN CON BUSQUEDA WEB, respaldado por: ${g.fuentes.map((x) => x.titulo).join(', ')}]\n${g.texto.replace(/^\s*EXAGGERATED:\s*/i, 'NOTE: the viral version is exaggerated. ')}`.trim();
       urls = [...urls, ...g.fuentes.map((x) => x.url)]; extra = [...new Set([...extra, ...g.fuentes.map((x) => x.titulo)])];
       if (/^\s*EXAGGERATED:/i.test(g.texto)) nota = 'la versión viral está exagerada: se cuenta la real';
     }
@@ -57,3 +101,10 @@ export const reunirFuentes = async ({tema, busqueda}) => {
   if (texto.length < 1200 || new Set(extra).size < 2) return null;
   return {titulo: busqueda, texto: texto.slice(0, 9000), url: urls[0], urls: [...new Set(urls)].slice(0, 8), extra, nota, soloWeb: true};
 };
+
+// Diagnóstico: node agentes/fuentes-hechos.mjs "consulta en inglés"
+if (process.argv[1]?.endsWith('fuentes-hechos.mjs')) {
+  const q = process.argv.slice(2).join(' ') || 'why do paper cuts hurt so much';
+  const f = await reunirFuentes({tema: q, busqueda: q});
+  console.log(f ? `RESULTADO: ${f.descartar ? 'descartar: ' + f.motivo : `${f.extra.length} fuentes (${f.extra.join(', ')}), ${f.texto.length} letras`}` : 'RESULTADO: sin fuentes suficientes');
+}

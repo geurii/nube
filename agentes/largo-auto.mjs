@@ -1,6 +1,7 @@
 // LARGO DIARIO (horizontal 16:9, 6:30-10 min, "5 secretos"). Lo llama .github/workflows/largo.yml. No requiere a Claude ni al PC.
 //   plan      decide si toca producir hoy (config/fabrica.json -> largo) y deja la marca cola/largos/<fecha>.json
-//   guion     elige 5 historias reales, las investiga (Wikipedia + otras paginas web), escribe y VERIFICA cada "secreto",
+//   guion     elige 5 historias que YA fueron virales en Shorts (agentes/radar-viral.mjs; Wikipedia no elige temas), las comprueba en la web
+//             (agentes/fuentes-hechos.mjs, sin Wikipedia), escribe y VERIFICA cada "secreto",
 //             busca fotos libres por escena y las pixela. Escribe guion/serie/lqns-<slug>.json
 //   voz       graba la voz y la ajusta para que el video dure entre 8:20 y 9:45
 //   revisar   revision tecnica del MP4 horizontal. Marca cola/largos/<fecha>.json: revisado | fallido
@@ -11,7 +12,9 @@ import {quitarNombres, quedaAlgunNombre} from './nombres.mjs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pedirIA} from './ia-paciente.mjs';
-import {CTA, slugDe, articulo, paginasWeb} from './temas-auto.mjs';
+import {CTA, slugDe} from './temas-auto.mjs';
+import {actualizarRadar, candidatosLibres, marcarCandidato} from './radar-viral.mjs';
+import {reunirFuentes} from './fuentes-hechos.mjs';
 import {buscarCandidatas, descargar, leerUsadas, guardarUsadas, creditosDe} from './fotos.mjs';
 import {temaApto} from './seguridad-tema.mjs';
 import {avisarTelefono} from './aviso.mjs';
@@ -84,16 +87,11 @@ export const partirEnEscenas = (texto) => {
 const usadosLargos = () => new Set(leer('cola/largos/usados.json', {titulos: []}).titulos.map(norm));
 const usadosCola = () => new Set(fs.existsSync('cola') ? fs.readdirSync('cola').filter((f) => f.endsWith('.json') && !['resumen.json', 'indice.json', 'usados.json'].includes(f)).map((f) => norm(leer(`cola/${f}`, {}).fuenteTitulo ?? '')) : []);
 
+/** Candidatos del largo: temas pedidos por el dueño + Shorts virales verificados del radar (nunca Wikipedia). */
 const candidatos = async () => {
-  const c = leer('config/temas-semilla.json', {temas: [], semilla: []});
-  const dia = Math.floor(Date.now() / 86400_000);
-  const tema = nichoDe('lqns') || (c.temas[dia % Math.max(1, c.temas.length)] ?? 'historias reales con giro sorprendente'); // nicho elegido en el panel > temas por defecto
-  let lista = [];
-  const r = await llamarJSON([{role: 'system', content: 'Respondes solo JSON valido.'}, {role: 'user', content: `Dame 14 titulos EXACTOS de articulos de Wikipedia en ingles, TODOS distintos entre si, sobre: ${tema}. Deben ser historias reales, bien documentadas, con un giro o revelacion. Evita: abuso sexual o menores, violencia grafica, politica actual, personas privadas, tragedias recientes con muchas victimas. Formato: {"titulos":["..."]}`}], 600);
-  if (Array.isArray(r?.titulos)) lista = r.titulos.filter((x) => typeof x === 'string' && x.length < 60 && !/ - | – |:/.test(x) && !/^(the )?(resolution|uncovering|identification|discovery|solving|mystery|story|case|search|hunt|history) of/i.test(x));
-  const base = [...new Set([...lista, ...c.semilla])];
-  const rot = dia % Math.max(1, base.length);
-  return {tema, titulos: [...new Set([...temasPedidos(), ...base.slice(rot), ...base.slice(0, rot)])]}; // los temas pedidos por chat van primero
+  try { await actualizarRadar(); } catch (e) { console.log('Radar viral: ' + String(e.message ?? e)); }
+  const virales = candidatosLibres().map((c) => ({id: c.id, tema: c.ia.tema, busqueda: c.ia.busqueda, viral: c}));
+  return {tema: 'historias que ya fueron virales en Shorts', titulos: [...temasPedidos().map((p) => ({pedido: p, tema: p, busqueda: p})), ...virales]};
 };
 
 const PROMPT_SECCION = (art, n, correcciones) => [
@@ -224,21 +222,23 @@ if (esEjecucionDirecta && cmd === 'plan') {
   if (parcial.length) console.log(`Conservo ${parcial.length} secretos ya verificados de hoy.`);
   if (usarCache) console.log('Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).');
   console.log(`Tema del largo: ${tema} (${titulos.length} candidatos)`);
-  const ya = new Set([...usadosLargos(), ...usadosCola(), ...(await import('./hechos.mjs')).temasHechos(), ...parcial.map((s) => norm(s.fuente ?? ''))]);
+  const ya = new Set([...usadosLargos(), ...usadosCola(), ...parcial.map((s) => norm(s.fuente ?? ''))]);
   const secciones = usarCache ? cacheSec.secciones : [...parcial]; const probados = []; let sinIA = false;
-  for (const t of titulos) {
+  for (const c of titulos) {
     if (secciones.length >= 5 || probados.length >= 16 || sinIA) break;
-    if (ya.has(norm(t))) continue;
-    let art = await articulo(t);
-    if (art) { const extra = await paginasWeb(art.titulo, 3); art = {...art, texto: extra.length ? `${art.texto}\n\n${extra.map((x) => `[OTRA FUENTE: ${x.dominio}]\n${x.texto}`).join('\n\n')}` : art.texto, urls: [art.url, ...extra.map((x) => x.url)], extra: extra.map((x) => x.dominio)}; }
-    if (!art) { console.log(`  sin artículo utilizable: ${t}`); fallaPedido(t); continue; }
-    if (ya.has(norm(art.titulo))) continue;
-    { const apto = temaApto(art.titulo, art.texto); if (!apto.ok) { console.log(`  tema descartado (${art.titulo}): ${apto.motivo}`); consumirPedido(t); continue; } }
-    probados.push(art.titulo);
-    console.log(`Secreto ${secciones.length + 1}: probando "${art.titulo}" (fuentes: wikipedia${art.extra?.length ? ' + ' + art.extra.join(', ') : ''})`);
+    if (ya.has(norm(c.tema)) || ya.has(norm(c.busqueda))) continue;
+    const descartar = (m) => { console.log('  descartado: ' + m); if (c.pedido) fallaPedido(c.pedido); else marcarCandidato(c.id, 'descartado', 'largo: ' + m); };
+    { const apto = temaApto(c.busqueda, ''); if (!apto.ok) { descartar(apto.motivo); continue; } }
+    const f = await reunirFuentes({tema: c.tema, busqueda: c.busqueda});
+    if (!f || f.descartar) { descartar(f?.motivo ?? 'no hay al menos 2 fuentes web que comprueben el hecho'); continue; }
+    { const apto = temaApto(c.busqueda, f.texto); if (!apto.ok) { descartar(apto.motivo); continue; } }
+    const art = {...f, titulo: c.busqueda};
+    probados.push(c.tema);
+    console.log(`Secreto ${secciones.length + 1}: probando "${c.tema}"${c.viral ? ` (viral: ${c.viral.vistas.toLocaleString('es')} vistas, ${c.viral.url})` : ' (pedido por el dueño)'} · fuentes: ${f.extra.join(', ')}`);
     const r = await escribirSeccion(art, secciones.length + 1);
-    if (r.error) { console.log('  descartado: ' + r.error); if (r.sinIA) sinIA = true; continue; }
-    secciones.push(r.seccion); ya.add(norm(art.titulo)); consumirPedido(t); consumirPedido(art.titulo);
+    if (r.error) { console.log('  descartado: ' + r.error); if (r.sinIA) sinIA = true; else if (!c.pedido) marcarCandidato(c.id, 'descartado', 'largo: ' + r.error); continue; }
+    secciones.push({...r.seccion, respaldoViral: c.viral ? {url: c.viral.url, vistas: c.viral.vistas, canal: c.viral.canal, consultado: c.viral.consultado} : null}); ya.add(norm(c.tema));
+    if (c.pedido) consumirPedido(c.pedido); else marcarCandidato(c.id, 'usado', `largo-${fecha}`);
   }
   if (secciones.length > 0 && !usarCache) { fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync('estado/largo-secciones.json', JSON.stringify({fecha, tema, secciones}, null, 1)); }
   if (secciones.length < 5) fallar(`solo se lograron ${secciones.length} de 5 secretos verificados (${sinIA ? 'las IA no respondieron: cuotas o red' : 'faltan historias con fuentes suficientes'})`);

@@ -120,7 +120,7 @@ else if (cmd === 'cierre') {
     const mp4 = `mexico/dibujados/${x.slug}/${x.slug}.mp4`;
     if (['publicado', 'fallido'].includes(x.estado) && Date.now() - (Date.parse(x.actualizado ?? '') || Date.now()) > 14 * 86400_000 && fs.existsSync(mp4)) spawnSync('git', ['rm', '-q', '--ignore-unmatch', mp4]);
   }
-  fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado})), null, 1));
+  fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado, viral: x.respaldoViral ? {url: x.respaldoViral.url, vistas: x.respaldoViral.vistas, canal: x.respaldoViral.canal} : null})), null, 1));
   const u = res.ultimos[0];
   if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : 'listo', u.estado === 'fallido' ? 'Un video falló y se saltó' : 'Video listo para revisar', `${u.titulo}\nEstado: ${u.estado}${u.motivo ? '\n' + u.motivo : ''}\nRevisados: ${res.revisado} · Publicados: ${res.publicado} · Fallidos: ${res.fallido}`);
 }

@@ -50,14 +50,15 @@ jobs:
         with:
           node-version: 22
       - name: Buscar los Shorts virales del nicho
-        run: node agentes/radar-viral.mjs ${{ github.event_name != 'schedule' && '--forzar' || '' }} 2>&1 | tee /tmp/radar.log
+        run: node agentes/radar-viral.mjs ${{ github.event_name == 'workflow_dispatch' && '--forzar' || '' }} 2>&1 | tee /tmp/radar.log
       - name: Guion de muestra (no entra en la cola)
         if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.prueba)
         env:
           INTENTOS: '3'
         run: |
           set +e
-          timeout 1500 node agentes/temas-auto.mjs --prueba 2>&1 | tee /tmp/prueba.log
+          (timeout 240 node agentes/fuentes-hechos.mjs "why do paper cuts hurt so badly" || true) 2>&1 | tee /tmp/prueba.log
+          timeout 1500 node agentes/temas-auto.mjs --prueba 2>&1 | tee -a /tmp/prueba.log
           mkdir -p radar-viral; cp /tmp/prueba.log radar-viral/ultima-prueba.log
           exit 0
       - name: Guardar
