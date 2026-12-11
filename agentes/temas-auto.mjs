@@ -12,7 +12,7 @@ import {pedirIA} from './ia-paciente.mjs';
 import {nichoDe, formulaDe, temasPedidos, consumirPedido, fallaPedido} from './cuentas.mjs';
 import {temaApto} from './seguridad-tema.mjs';
 import {investigarEnLaWeb} from './investigar-web.mjs';
-import {actualizarRadar, candidatosLibres, marcarCandidato, temasYaHechos, normTema} from './radar-viral.mjs';
+import {actualizarRadar, candidatosLibres, marcarCandidato, aplazarCandidato, temasYaHechos, normTema} from './radar-viral.mjs';
 import {reunirFuentes} from './fuentes-hechos.mjs';
 const pedirIAcorto = (m, o) => pedirIA(m, o, {esperas: 2, pausaMs: 120_000}); // los Shorts esperan poco: el plan de fabrica.yml tiene tiempo limitado
 
@@ -154,16 +154,18 @@ export const sembrar = async ({intentos = 3, prueba = false} = {}) => {
     if (probados >= intentos) break;
     const tema = c.pedido ?? c.ia.tema, busqueda = c.pedido ?? c.ia.busqueda;
     const descartar = (motivo) => { console.log(`  descartado: ${motivo}`); if (prueba) return; if (c.pedido) fallaPedido(c.pedido); else marcarCandidato(c.id, 'descartado', motivo); };
+    const aplazar = (motivo) => { console.log(`  aplazado 12 h: ${motivo}`); if (prueba) return; if (c.pedido) fallaPedido(c.pedido); else aplazarCandidato(c.id, motivo); };
     if (!c.pedido && parecido(tema, hechos)) { descartar('se parece a un tema ya hecho'); continue; }
     { const apto = temaApto(`${busqueda} ${c.titulo ?? ''}`, ''); if (!apto.ok) { descartar(apto.motivo); continue; } }
     probados++;
     console.log(`Probando tema: ${tema}${c.pedido ? ' (pedido por el dueño)' : `\n  respaldo viral: ${c.vistas.toLocaleString('es')} vistas · ${c.canal} · ${c.url}`}`);
     const f = await reunirFuentes({tema, busqueda});
-    if (!f || f.descartar) { descartar(f?.motivo ?? 'no hay al menos 2 fuentes web que comprueben el hecho'); continue; }
+    if (!f) { aplazar('no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)'); continue; }
+    if (f.descartar) { descartar(f.motivo); continue; }
     console.log(`  fuentes: ${f.extra.join(', ')}${f.nota ? ' · ' + f.nota : ''}`);
     { const apto = temaApto(busqueda, f.texto); if (!apto.ok) { descartar(apto.motivo); continue; } }
     const r = await escribirGuion({...f, tema, viral: c.pedido ? null : c});
-    if (r.error) { if (/ningún proveedor/.test(r.error)) { console.log('  ' + r.error + ' (el tema queda libre para la próxima)'); break; } descartar(r.error); continue; }
+    if (r.error) { if (/ningún proveedor/.test(r.error)) { console.log('  ' + r.error + ' (el tema queda libre para la próxima)'); break; } aplazar(r.error); continue; }
     const g = r.guion;
     const slug = slugDe(g.titulo) + '-' + crypto.createHash('sha1').update(c.id ?? tema).digest('hex').slice(0, 4);
     const respaldoViral = c.pedido ? null : {url: c.url, titulo: c.titulo, canal: c.canal, vistas: c.vistas, likes: c.likes, comentarios: c.comentarios, publicado: c.publicado, suscriptoresCanal: c.suscriptores, vistasPorDia: c.vistasPorDia, consultado: c.consultado};

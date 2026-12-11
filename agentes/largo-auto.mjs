@@ -13,7 +13,7 @@ import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pedirIA} from './ia-paciente.mjs';
 import {CTA, slugDe} from './temas-auto.mjs';
-import {actualizarRadar, candidatosLibres, marcarCandidato} from './radar-viral.mjs';
+import {actualizarRadar, candidatosLibres, marcarCandidato, aplazarCandidato} from './radar-viral.mjs';
 import {reunirFuentes} from './fuentes-hechos.mjs';
 import {buscarCandidatas, descargar, leerUsadas, guardarUsadas, creditosDe} from './fotos.mjs';
 import {temaApto} from './seguridad-tema.mjs';
@@ -230,13 +230,14 @@ if (esEjecucionDirecta && cmd === 'plan') {
     const descartar = (m) => { console.log('  descartado: ' + m); if (c.pedido) fallaPedido(c.pedido); else marcarCandidato(c.id, 'descartado', 'largo: ' + m); };
     { const apto = temaApto(c.busqueda, ''); if (!apto.ok) { descartar(apto.motivo); continue; } }
     const f = await reunirFuentes({tema: c.tema, busqueda: c.busqueda});
-    if (!f || f.descartar) { descartar(f?.motivo ?? 'no hay al menos 2 fuentes web que comprueben el hecho'); continue; }
+    if (!f) { console.log('  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)'); if (c.pedido) fallaPedido(c.pedido); else aplazarCandidato(c.id, 'largo: sin 2 fuentes web'); continue; }
+    if (f.descartar) { descartar(f.motivo); continue; }
     { const apto = temaApto(c.busqueda, f.texto); if (!apto.ok) { descartar(apto.motivo); continue; } }
     const art = {...f, titulo: c.busqueda};
     probados.push(c.tema);
     console.log(`Secreto ${secciones.length + 1}: probando "${c.tema}"${c.viral ? ` (viral: ${c.viral.vistas.toLocaleString('es')} vistas, ${c.viral.url})` : ' (pedido por el dueño)'} · fuentes: ${f.extra.join(', ')}`);
     const r = await escribirSeccion(art, secciones.length + 1);
-    if (r.error) { console.log('  descartado: ' + r.error); if (r.sinIA) sinIA = true; else if (!c.pedido) marcarCandidato(c.id, 'descartado', 'largo: ' + r.error); continue; }
+    if (r.error) { console.log('  aplazado 12 h: ' + r.error); if (r.sinIA) sinIA = true; else if (!c.pedido) aplazarCandidato(c.id, 'largo: ' + r.error); continue; }
     secciones.push({...r.seccion, respaldoViral: c.viral ? {url: c.viral.url, vistas: c.viral.vistas, canal: c.viral.canal, consultado: c.viral.consultado} : null}); ya.add(norm(c.tema));
     if (c.pedido) consumirPedido(c.pedido); else marcarCandidato(c.id, 'usado', `largo-${fecha}`);
   }

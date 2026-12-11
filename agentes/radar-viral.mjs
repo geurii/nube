@@ -140,8 +140,19 @@ export const actualizarRadar = async ({forzar = false} = {}) => {
 };
 
 /** Candidatos libres y aptos, del más viral al menos viral. */
-export const candidatosLibres = (pool = leerPool()) => pool.candidatos.filter((x) => x.estado === 'libre' && !TITULO_NO_APTO.test(x.titulo ?? '') && !TITULO_NO_APTO.test(x.ia?.tema ?? '')).sort((a, b) => b.puntaje - a.puntaje);
+export const candidatosLibres = (pool = leerPool()) => pool.candidatos.filter((x) => x.estado === 'libre' && !(Date.parse(x.aplazadoHasta ?? '') > Date.now()) && !TITULO_NO_APTO.test(x.titulo ?? '') && !TITULO_NO_APTO.test(x.ia?.tema ?? '')).sort((a, b) => b.puntaje - a.puntaje);
 /** Cambia el estado de un candidato (usado, descartado...) y lo guarda. */
+/** Fallo pasajero (sin fuentes ese momento, la IA no escribió un guion válido): el tema se aparta unas horas; a los 3 fallos se descarta. */
+export const aplazarCandidato = (id, motivo = '', horas = 12, maxFallos = 3) => {
+  const pool = leerPool(), x = pool.candidatos.find((y) => y.id === id);
+  if (!x) return;
+  const ahora = new Date().toISOString();
+  x.fallos = (x.fallos ?? 0) + 1;
+  if (x.fallos >= maxFallos) Object.assign(x, {estado: 'descartado', motivoEstado: `${maxFallos} intentos fallidos: ${motivo}`.slice(0, 200), cambiado: ahora});
+  else Object.assign(x, {aplazadoHasta: new Date(Date.now() + horas * 3600_000).toISOString(), motivoEstado: String(motivo).slice(0, 200), cambiado: ahora});
+  guardarPool(pool);
+};
+
 export const marcarCandidato = (id, estado, motivo = '') => {
   const pool = leerPool(), x = pool.candidatos.find((y) => y.id === id);
   if (!x) return;
