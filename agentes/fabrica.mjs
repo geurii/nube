@@ -44,7 +44,7 @@ export const revisarVideo = (mp4, registro = '') => {
   const dur = Number(m.format?.duration ?? 0), v = (m.streams ?? []).find((s) => s.codec_type === 'video'), a = (m.streams ?? []).find((s) => s.codec_type === 'audio');
   if (!v) fallos.push('no tiene imagen'); else if (v.width !== 1080 || v.height !== 1920) fallos.push(`resolución ${v.width}x${v.height} (debe ser 1080x1920)`);
   if (!a) fallos.push('no tiene audio');
-  if (dur < 40 || dur > 75) fallos.push(`duración ${dur.toFixed(1)} s (debe estar entre 40 y 75 s)`);
+  if (dur < 25 || dur > 52) fallos.push(`duración ${dur.toFixed(1)} s (debe estar entre 25 y 52 s: los Shorts del canal duran 30-45 s)`);
   const datos = {duracion: +dur.toFixed(1)};
   if (a) {
     const f = spawnSync('ffmpeg', ['-hide_banner', '-i', mp4, '-vn', '-af', 'volumedetect', '-f', 'null', '-'], {encoding: 'utf8'}).stderr ?? '';
@@ -90,11 +90,11 @@ if (cmd === 'plan') {
     const SIN = 'estado/sin-tema.json', sin = leer(SIN, {});
     const espera = !pendiente && !forzado && Date.now() - (Date.parse(sin.ultimo ?? '') || 0) < 50 * 60_000;
     if (espera) console.log('Descanso de cuotas de IA: se reintenta en unos ' + Math.ceil((50 * 60_000 - (Date.now() - Date.parse(sin.ultimo))) / 60_000) + ' min.');
-    else if (!pendiente) { const s = await sembrar({usarLLM: true}); pendiente = s ? leer(`cola/${s}.json`, null) : null; fs.mkdirSync('estado', {recursive: true}); if (!s) fs.writeFileSync(SIN, JSON.stringify({...sin, ultimo: new Date().toISOString()}, null, 1)); else fs.rmSync(SIN, {force: true}); }
+    else if (!pendiente) { const s = await sembrar(); pendiente = s ? leer(`cola/${s}.json`, null) : null; fs.mkdirSync('estado', {recursive: true}); if (!s) fs.writeFileSync(SIN, JSON.stringify({...sin, ultimo: new Date().toISOString()}, null, 1)); else fs.rmSync(SIN, {force: true}); }
     if (!pendiente) {
       const aviso = leer(SIN, {});
       // un solo aviso cada 6 h, y solo si ya pasaron 8 h sin video
-      if (!espera && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000 && Date.now() - (Date.parse(aviso.avisado ?? '') || 0) > 6 * 3600_000) { avisarTelefono('alerta', 'Fábrica sin tema', 'Las IA gratuitas están saturadas. La fábrica reintenta sola cada hora; no hace falta que hagas nada.'); fs.writeFileSync(SIN, JSON.stringify({...aviso, avisado: new Date().toISOString()}, null, 1)); }
+      if (!espera && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000 && Date.now() - (Date.parse(aviso.avisado ?? '') || 0) > 6 * 3600_000) { avisarTelefono('alerta', 'Fábrica sin tema', 'No hubo un Short viral verificado con fuentes suficientes (o las IA gratuitas estaban saturadas). Sin respaldo viral no se produce. La fábrica reintenta sola cada hora.'); fs.writeFileSync(SIN, JSON.stringify({...aviso, avisado: new Date().toISOString()}, null, 1)); }
       salida('temas', '[]'); salida('motivo', espera ? 'descanso de cuotas' : 'sin tema');
     }
     else { pendiente.slotDia = hoy; pendiente.slotAt = ahora(); guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }
