@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-12-11T04:01:26.358Z",
+  "fecha": "2026-12-11T09:54:04.779Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 701,
-  "ganadasDesdeElUltimoCiclo": 56,
+  "total": 705,
+  "ganadasDesdeElUltimoCiclo": 4,
   "videos": [
+    {
+      "id": "bQwJuTgrwQU",
+      "titulo": "5 secretos de robos legendarios que dejaron millones sin rastro",
+      "publicado": "2026-12-11T08:26:37+00:00",
+      "vistas": 0
+    },
     {
       "id": "bsv0ErlvX5o",
       "titulo": "El misterio del Swindle",
       "publicado": "2026-12-10T16:22:23+00:00",
-      "vistas": 27
+      "vistas": 29
     },
     {
       "id": "zJWP7BAfinE",
@@ -38,7 +44,7 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 436
+      "vistas": 444
     },
     {
       "id": "EnSFAwie3t4",
@@ -87,19 +93,9 @@
       "titulo": "¿Quién fue D. B. Cooper?",
       "publicado": "2026-12-07T23:43:10+00:00",
       "vistas": 146
-    },
-    {
-      "id": "lDyvJ_O0RmE",
-      "titulo": "Los 5 secretos que cambiaron la historia y aún sorprenden",
-      "publicado": "2026-12-07T18:38:21+00:00",
-      "vistas": 6
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T11:23:57.180Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T11:34:40.783Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-11T04:01:26.358Z",
       "total": 701
+    },
+    {
+      "fecha": "2026-12-11T09:54:04.779Z",
+      "total": 705
     }
   ]
 }
