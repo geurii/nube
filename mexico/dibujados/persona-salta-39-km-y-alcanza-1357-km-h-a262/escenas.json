@@ -1,0 +1,963 @@
+{
+ "slug": "persona-salta-39-km-y-alcanza-1357-km-h-a262",
+ "nombre": "ufpersonasalta39",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 100,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 260,
+       "y": 200,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 100,
+       "y": 550,
+       "s": 110,
+       "mira": "arriba",
+       "gesto": "asustado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "montaña",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "severo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 250,
+       "y": 300,
+       "s": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "astronauta-gen",
+       "x": 100,
+       "y": 500,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "velocidad",
+       "x": 0,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 350,
+       "y": 400,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "desierto",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 400,
+       "y": 350,
+       "s": 130,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 150,
+       "y": 460,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "sigiloso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "evExplosion",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 300,
+       "y": 380,
+       "s": 190,
+       "mira": "frente",
+       "gesto": "asombrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": []
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "carretera",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 120,
+       "y": 340,
+       "s": 210
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 120
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "1357 KM/H"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 80,
+       "y": 300,
+       "w": 200,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 350,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VELOCIDAD EXTREMA"
+     ]
+    },
+    {
+     "fondo": "biblioteca",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 100,
+       "y": 310,
+       "w": 180,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 280,
+       "y": 400,
+       "s": 150
+      },
+      {
+       "ficha": "agente-gen",
+       "x": 460,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "CAPA DELGADA"
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 250,
+       "y": 350,
+       "s": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 420,
+       "y": 420,
+       "s": 120,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "MENOS DE MINUTO"
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 70,
+       "y": 280,
+       "w": 200,
+       "h": 240
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 380,
+       "y": 410,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "ALTITUD ALTAS"
+     ]
+    },
+    {
+     "fondo": "evTornado",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 340,
+       "y": 400,
+       "s": 150,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "relampago"
+     ],
+     "textos": [
+      "SIN DRAG"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 340,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SIN RESISTENCIA",
+       "x": 270,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 560
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 320,
+       "y": 380,
+       "s": 150,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "ladron-gen",
+       "x": 420,
+       "y": 380,
+       "s": 150
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      {
+       "texto": "GIRA RÁPIDO",
+       "x": 270,
+       "y": 120
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "linterna",
+       "x": 260,
+       "y": 480,
+       "s": 180,
+       "ang": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 180,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 360,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      {
+       "texto": "60 RPM",
+       "x": 270,
+       "y": 140
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 340,
+       "y": 500,
+       "s": 120,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 250,
+       "y": 380,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "ROMPE BARRERA",
+       "x": 270,
+       "y": 160
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 340,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "explosion"
+     ],
+     "textos": [
+      {
+       "texto": "SONIDO",
+       "x": 270,
+       "y": 180
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "avion",
+       "x": 340,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "llorando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ALTO",
+       "x": 270,
+       "y": 200
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 310,
+       "y": 380,
+       "s": 30,
+       "desde": 1
+      },
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 500,
+       "w": 100,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "SECRETO"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "mapa",
+       "x": 200,
+       "y": 450,
+       "w": 120,
+       "h": 80
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 310,
+       "y": 380,
+       "s": 30,
+       "desde": 2
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "pensando",
+       "accion": "amordazado"
+      }
+     ],
+     "efectos": [
+      "lluvia"
+     ],
+     "textos": [
+      "28 KM"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 310,
+       "y": 380,
+       "s": 30,
+       "desde": 3
+      },
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 500,
+       "w": 100,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "esposado"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "-50°C"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "linterna",
+       "x": 260,
+       "y": 420,
+       "s": 50,
+       "ang": 1.57
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "soldado-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [
+      "fuego"
+     ],
+     "textos": [
+      "1080"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "selloRojo",
+       "x": 310,
+       "y": 380,
+       "s": 30,
+       "desde": 4
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "marinero-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "amordazado"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "SONIDO"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "abierta": true
+      },
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 500,
+       "w": 100,
+       "h": 60
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "REDUCCIÓN"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "ventanaRota",
+       "x": 110,
+       "y": 120,
+       "w": 320,
+       "h": 380
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-c-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LISTO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "ventanaRota",
+       "x": 110,
+       "y": 120,
+       "w": 320,
+       "h": 380
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SEGURIDAD"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "ventanaRota",
+       "x": 110,
+       "y": 120,
+       "w": 320,
+       "h": 380
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "guardia-b-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 340,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTE"
+     ]
+    },
+    {
+     "fondo": "discoteca",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 550
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "ladron-gen",
+       "x": 210,
+       "y": 420,
+       "s": 130
+      },
+      {
+       "ficha": "explorador-gen",
+       "x": 340,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AMIGO"
+     ]
+    },
+    {
+     "fondo": "carretera",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 400,
+       "y": 500,
+       "w": 100,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SIGUEME"
+     ]
+    },
+    {
+     "fondo": "ufRedes",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 270,
+       "y": 500,
+       "s": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FOLLOW"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 31,
+  "sinRepresentacion": 0,
+  "noCumplian": 3,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 3,
+  "fallos": [],
+  "oficios": 3,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
