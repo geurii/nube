@@ -2,7 +2,7 @@
 Regla: separar OBSERVADO (visto/medido), INFERIDO y NO VERIFICADO. No se declara equivalencia sin comparar con piloto.
 
 ## Referencia 1 - Reel "Construye una central nuclear paso a paso" (instagram.com/reel/Df0lI_8xvCd)
-- Acceso: el video esta tras el login de Instagram. SOLO se obtuvo la portada (360x640) y el texto de la publicacion.
+- Acceso al Reel en linea: el video esta tras el login de Instagram; solo se obtuvo la portada. Ver abajo la grabacion de pantalla Screen_Recording_20261209_142256.mp4 (tramo de 19,7 s, parece ser de esta serie: tiene el mismo diorama y la portada coincide en estilo; no se pudo confirmar que sea el mismo Reel).
 - OBSERVADO (solo portada): diorama 3D en miniatura, formas simples y mate, sombras suaves, camara alta 3/4, corte transversal de un domo que muestra la vasija con barras amarillas, campos en franjas, arboles redondos oscuros, rio azul, tanque azul, torre de enfriamiento; rotulo grande arriba (blanco y verde, borde negro).
 - NO VERIFICADO: movimiento, camara en accion, ritmo, transiciones, voz, duracion.
 - Tipo: visualizacion explicativa industrial.
@@ -37,3 +37,26 @@ Vocabulario: pocas tomas largas con movimiento continuo; un sujeto principal con
 6. Luz con sombras suaves y profundidad (fondo desenfocado o en capas); sin planos fijos con zoom.
 7. Sin personas reales, marcas ni copias de los personajes de las referencias.
 8. Comparacion lado a lado con hoja de fotogramas y lista de diferencias antes de cualquier migracion.
+
+## Referencia 1b - grabacion Screen_Recording_20261209_142256.mp4 (diorama nuclear, serie "PARTE 4")
+Archivo: 720x1600, 19,66 s, audio -17,9 dB medio / -1,1 dB pico. Grabacion de la app: contadores, usuario y descripcion NO son contenido. Tramo, no video completo.
+### OBSERVADO
+- Apertura 0-8 s: primer plano de un ojo ilustrado/3D (iris pardo con fibras, pestañas, brillo), pildora "PARTE 4"; al decir "debajo esconden..." el iris se acerca y se ven vetas azules. Despues corte al diorama.
+- Diorama 8-19,7 s (mismo mundo, camara continua): cilindro de vidrio verde con agua y burbujas que suben; barras de uranio naranja-amarillo brillantes con halo; rio, cesped en franjas, arboles oscuros, suelo gris; obreros diminutos de chaleco naranja para dar escala; tuberias metalicas con reflejos; turbina y generador; barras de control con marco oscuro que bajan; electroimanes (caja roja); desenfoque de profundidad (el fondo se desenfoca en tomas cercanas y hay cambio de foco).
+- Camara: acercamientos, retrocesos, giros y travelling continuos; salta de escala macro (barras) a vista general (central entera) dentro del mismo mundo. Cortes detectados (ffmpeg, escena>0,18): 4,4 / 8,4 / 10,1 / 11,4 / 12,6 / 15,0 / 16,1 / 17,4 / 18,7 s (~1 cada 2,2 s, casi todos son movimientos de camara en el mismo mundo).
+- Estructura narrativa "paso a paso" (construir y romper): mete uranio en agua -> se calienta -> "central nuclear TERMINADA (¿no?)" -> agua caliente no da luz -> vapor mueve turbina -> generador -> ¡LUZ! -> problema: se calienta cada vez mas (444 C) -> barras de control "se tragan los neutrones" -> emergencia: electroimanes sueltan las barras y "caen solas por gravedad (SCRAM)". Cada frase hablada produce un cambio visible en el mismo diorama.
+- Rotulos: pildoras oscuras con icono+texto cortos ("URANIO", "TANQUE DE AGUA", "SE CALIENTA", "TURBINA", "GENERADOR", "BARRAS", "SE TRAGAN LOS NEUTRONES", "444 C", "¡EMERGENCIA!"), lineas guia hacia el objeto, titulos grandes con borde ("CENTRAL NUCLEAR - TERMINADA (¿no?)", "BARRAS DE CONTROL", "¡CAEN SOLAS! por gravedad - SCRAM"). Pildora roja para advertencias.
+- Pie de pantalla (texto pequeño, gris): "Central nuclear de agua a presion (PWR) - ilustracion simplificada" y "Barras sujetas por electroimanes: caen por gravedad - US NRC": etiqueta de simplificacion y fuente.
+- Subtitulos arriba (~23 % de la altura util), palabra actual en blanco/negrita, el resto atenuado; con un recuadro azul fino alrededor de la palabra activa.
+### INFERIDO
+- Es un render 3D con luz suave y profundidad de campo; la tecnica exacta (motor 3D o video generado) no se puede saber desde una grabacion.
+### NO VERIFICADO
+- Que sea el mismo Reel del enlace; musica; contenido antes y despues del tramo.
+### Que se llevaria a LQNS
+Un solo diorama continuo por video; cada frase cambia algo en el mundo; camara que cambia de escala; rotulos cortos con linea guia; pie de "ilustracion simplificada + fuente"; objetos con vidrio, brillo y burbujas/particulas. Todo con tema y personajes propios.
+
+## Criterios de aceptacion - adicionales por la referencia 1b
+9. Un unico mundo 3D continuo por video (sin cortes a fondos no relacionados).
+10. >= 1 accion fisica real animada por frase clave (agua que baja, turbina que gira, luces que se encienden).
+11. Rotulos con linea guia hacia el objeto + pie "ilustracion simplificada" + fuente verificable.
+12. Cambio de escala de camara (de detalle a vista general) al menos una vez.
