@@ -129,7 +129,12 @@ export const escribirGuion = async (art) => {
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)'};
     const g = json(r);
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
-    if (Array.isArray(g.escenas) && g.escenas.length === 5 && !norm(String(g.escenas[4])).includes(norm(CTA))) g.escenas[4] = (String(g.escenas[4]).replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim().replace(/[,;:]$/, '.') + ' ' + CTA).replace(/\s+/g, ' ').trim();
+    // la escena 5 termina SIEMPRE con el llamado fijo exacto (sin punto ni variantes de acentos que escriba la IA)
+    if (Array.isArray(g.escenas) && g.escenas.length === 5) {
+      const e4 = String(g.escenas[4]), k = norm(e4).indexOf('comparte este video');
+      const antes = (k >= 0 ? e4.slice(0, k) : e4.replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '')).trim().replace(/[,;:]$/, '.');
+      g.escenas[4] = (antes + ' ' + CTA).replace(/\s+/g, ' ').trim();
+    }
     if (Array.isArray(g.hashtags)) g.hashtags = g.hashtags.map((x) => '#' + String(x).trim().replace(/^#+/, '').replace(/\s+/g, ''));
     const fallos = validarGuion(g, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
