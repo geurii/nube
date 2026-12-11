@@ -19,6 +19,7 @@ jobs:
         with: { ref: mexico-prueba }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm i --no-save msedge-tts
       - run: node piloto-lqns/voz-presa.mjs /tmp/voz
       - run: python3 -c "import json;t=json.load(open('/tmp/voz/tiempos.json'));print(t['duracion'])"
@@ -61,6 +62,7 @@ jobs:
         with: { pattern: 'cuadros-*', merge-multiple: true, path: /tmp/cuadros }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install pillow
       - run: python3 piloto-lqns/componer.py /tmp/cuadros /tmp/voz/tiempos.json /tmp/voz/narracion.mp3 /tmp/salida
       - name: Revisar el archivo y guardar
