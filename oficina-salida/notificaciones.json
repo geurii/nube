@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxiq5zo46q7k",
+    "fecha": "2026-12-11T08:29:27.892Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 secretos de robos legendarios que dejaron millones sin rastro\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
+  },
+  {
+    "id": "mxiq1g8zgob2",
+    "fecha": "2026-12-11T08:25:56.099Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 secretos de robos legendarios que dejaron millones sin rastro\" quedó PÚBLICO ahora mismo: https://youtu.be/bQwJuTgrwQU"
+  },
+  {
     "id": "mxigp2s56vxw",
     "fecha": "2026-12-11T04:04:22.229Z",
     "canal": "lqns",
@@ -671,23 +687,5 @@
     "tipo": "listo",
     "titulo": "Video renderizado: ¿Ovnis reales captados en cámara?",
     "texto": "Se renderizó \"¿Ovnis reales captados en cámara?\" para Lo Que No Sabías (400 MB). Sigue en cola de publicación; este aviso NO significa que ya esté publicado."
-  },
-  {
-    "id": "mwwrxvbcr9eq",
-    "fecha": "2026-11-25T23:48:12.360Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Falló la producción",
-    "texto": "No se pudo producir \"¿Ovnis reales captados en cámara?\". Revisa la corrida \"Produccion\" en GitHub (Actions)."
-  },
-  {
-    "id": "mwwnd8pwdh9p",
-    "fecha": "2026-11-25T21:40:11.493Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "6 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/45693887479"
   }
 ]
