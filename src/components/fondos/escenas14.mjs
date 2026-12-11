@@ -8,7 +8,9 @@ import {PIEZAS14, LOOKS14, PIELES14, busto14} from './lote14.mjs';
 import {ACCIONES, ACCIONES_LISTA, dibujarAccion, PIEZAS15} from './acciones15.mjs';
 import {EVENTOS16} from './eventos16.mjs';
 import {URBANAS17} from './urbanas17.mjs';
-import {PIEZAS_GENERICAS, FONDOS_PARIS, PROPS_PARIS, FONDOS_GENERICOS} from './generico14.mjs';
+import {PIEZAS_GENERICAS, FONDOS_PARIS, PROPS_PARIS, FONDOS_GENERICOS as FONDOS_GENERICOS_14} from './generico14.mjs';
+import {PIEZAS_VIRALES, FONDOS_VIRALES} from './generico15.mjs';
+const FONDOS_GENERICOS = [...FONDOS_GENERICOS_14, ...FONDOS_VIRALES];
 import {PIEZAS_PARIS, estacionTren, cafeParis, oficinaMinisterio, reloj, sobreCarta, torreEiffel, parisNoche, hotelLujo, mesaReunion, maletin, trenNoche, periodico, lluviaFina, sombreroEpoca, bigoteEpoca, kepiEpoca} from './paris1925.mjs';
 
 const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isFinite(x) ? Math.min(b, Math.max(a, x)) : d; };
@@ -16,6 +18,7 @@ const n_ = (v, d, a = -1e9, b = 1e9) => { const x = Number(v); return Number.isF
 export const PIEZAS = {
   ...PIEZAS14,
   ...PIEZAS_GENERICAS,
+  ...PIEZAS_VIRALES,
   ...PIEZAS15,
   ...EVENTOS16,
   ...URBANAS17,

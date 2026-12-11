@@ -1,0 +1,18 @@
+{
+  "actualizado": "2026-12-11T16:53Z",
+  "temas": "Solo Shorts virales verificados de YouTube (agentes/radar-viral.mjs, minimo 500.000 vistas). Wikipedia no elige temas.",
+  "fuentes_de_datos": "Paginas web reales (DuckDuckGo, DuckDuckGo lite, Bing con enlace real; lectura directa, copia del Internet Archive o lector externo). Gemini con Google cuando tiene cuota. Minimo 2 sitios distintos.",
+  "si_falla_una_fuente": "El tema se aparta 12 h y se reintenta; a los 3 fallos se descarta.",
+  "produccion": "4 Shorts al dia (config/fabrica.json), publicacion automatica activa (publicarAuto=true) solo si pasa la revision tecnica.",
+  "panel": "https://geurii.github.io/nube/ (GitHub Pages activo desde el 11 dic)",
+  "aun_usan_wikipedia": [
+    "Urban Files (datos de artistas)",
+    "Oficina antigua (documentales)",
+    "Jules (respuestas del chat)"
+  ],
+  "pendiente": [
+    "Revision de relevancia imagen-guion",
+    "Catalogo de fondos para temas nuevos (oceano, espacio, animales)",
+    "Instagram y TikTok no se pueden leer sin iniciar sesion"
+  ]
+}

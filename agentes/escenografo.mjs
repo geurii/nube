@@ -76,6 +76,14 @@ const NUEVAS_GEN = [
 ];
 const OBJETO_FUERTE = new Set(['cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
 const REGLAS_GEN = [
+  // temas de los Shorts virales (fondos de src/components/fondos/generico15.mjs)
+  [/cerebro|memoria|olvid|neuron|nervio|mente\b/i, {fondo: 'hospital', props: [{tipo: 'cerebro', x: 150, y: 220, w: 240, h: 200}]}],
+  [/cuerpo|piel|dolor|duele|herida|sangre|parto|dar a luz|beb[eé]|m[eé]dic|hospital|enfermedad|s[ií]ndrome|amputa|extremidad|gemel/i, {fondo: 'hospital'}],
+  [/comida|alimento|fruta|manzana|cera\b|cocina|cocin|sabor|comer|verdura|az[uú]car|supermercado|miel/i, {fondo: 'cocina', props: [{tipo: 'manzana', x: 170, y: 200, w: 200, h: 220}]}],
+  [/espacio|estratosfera|[oó]rbita|astronaut|sat[eé]lite|planeta|cohete|nave espacial|gravedad|velocidad del sonido|campo magn[eé]tico|n[uú]cleo de la tierra/i, {fondo: 'espacio'}],
+  [/oc[eé]ano profundo|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|profundidad|sonido del oc[eé]ano|sonidos del mar|bucea/i, {fondo: 'fondoMarino'}],
+  [/tr[aá]fico|atasco|carretera|autopista|coche|carro|auto\b|conductor|frena|veh[ií]culo|camino/i, {fondo: 'carretera'}],
+  [/casa|hogar|sala|sof[aá]|familia|objeto de casa|cada d[ií]a|vida diaria/i, {fondo: 'salaCasa'}],
   ...NUEVAS_GEN,
   [/fósil|fosil|cr[aá]neo|mand[ií]bula|hueso|arque|excav|descubr|hall[oó]|encontr|antig/i, {fondo: 'excavacion'}],
   [/museo|exhib|vitrina|colecci[oó]n|muestra|presentó|anunci/i, {fondo: 'museo'}],
