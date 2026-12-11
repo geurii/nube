@@ -1,0 +1,39 @@
+name: Piloto LQNS - render 3D (aislado)
+# PRUEBA AISLADA. No publica nada ni toca la fabrica. Renderiza una escena 3D con Blender (bpy, gratis) y guarda el resultado en piloto-lqns/salida/.
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['piloto-lqns/disparo.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: piloto-lqns
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Instalar Blender como modulo (gratis)
+        run: pip install bpy==5.2.5
+      - name: Renderizar 72 cuadros (3 s a 24 fps)
+        run: |
+          mkdir -p /tmp/cuadros piloto-lqns/salida
+          time python piloto-lqns/escena_piloto.py -- /tmp/cuadros/c_ 72
+      - name: Codificar MP4 y hoja de fotogramas
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          ffmpeg -y -loglevel error -framerate 24 -i /tmp/cuadros/c_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 18 piloto-lqns/salida/piloto.mp4
+          ffmpeg -y -loglevel error -i piloto-lqns/salida/piloto.mp4 -vf "select='not(mod(n\,12))',scale=270:480,tile=6x1" -frames:v 1 piloto-lqns/salida/hoja.png
+          ffprobe -v error -show_entries stream=width,height,nb_frames,duration -of default=nw=1 piloto-lqns/salida/piloto.mp4 | tee piloto-lqns/salida/ficha.txt
+      - name: Guardar resultado
+        run: |
+          git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
+          git add piloto-lqns/salida
+          git commit -m "Piloto LQNS: render 3D de prueba" || exit 0
+          git pull -q --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba
