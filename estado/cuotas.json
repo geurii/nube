@@ -1,8 +1,11 @@
 {
- "fecha": "2026-12-11",
  "usadas": {
-  "Cerebras": 1
+  "Cerebras": 1,
+  "Groq": 2
  },
- "limites": {},
- "agotados": {}
+ "limites": {
+  "Cohere": 3
+ },
+ "agotados": {},
+ "fecha": "2026-12-11"
 }

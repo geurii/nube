@@ -1558,5 +1558,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1796961914335
+ },
+ "f73a9a0c5451c996244e": {
+  "texto": "{\"titulo\":\"Los misterios de las joyas reales\",\"ganchoTexto\":\"¿REINAS OCULTAS?\\n¿SABES QUIÉN LAS VE?\",\"descripcion\":\"Descubre cómo las coronas viajan entre palacios y altares. Un legado que desafía al tiempo. #CrownJewels #HistoriaReal #Ethiopia #Monarquía #TesoroOculto\",\"escenas\":[\"¿Sabías que en 1890 se fabricó una corona pesada para Ranavalona I?\",\"Estos objetos de metal y joyas acompañan coronaciones y retratos, simbolizando poder y continuidad. Se conservan en bóvedas, pero también se exhiben al público en museos y atraen a visitantes curiosos de todo el mundo.\",\"En Etiopía, las coronas imperiales son cilindros de oro sobre turbantes, con cruces y filigranas, acompañadas de espadas, orbes y mantos escarlata bordados. Cada pieza se entrega tras una unción con aceites sagrados para legitimar su linaje y reforzar la autoridad divina.\",\"Curiosamente, muchas de esas joyas reales terminan en iglesias, como la Corona de Etiopía guardada en la Iglesia de Axum.\",\"Así, los tesoros que representan reinos siguen viajando entre palacios y altares, desafiando al tiempo. ¿Historia viva o mito guardado? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796995380969
+ },
+ "b24ea3d66bf78de340fd": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Ranavalona I\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1796995401607
  }
 }
