@@ -1,0 +1,66 @@
+{
+ "slug": "uf-ozuna",
+ "descripcion": "Ozuna en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": true,
+  "plata": true,
+  "colgante": true,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#2d1f16",
+   "#4f3727",
+   "#78533b",
+   "#a27050",
+   "#bd8f71",
+   "#cda78d"
+  ],
+  "pelo": "rizoCorto",
+  "barba": "fina",
+  "gafas": false,
+  "capucha": true,
+  "uniforme": [
+   "#030304",
+   "#060608",
+   "#090a0d",
+   "#0d0e12",
+   "#111217"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 0.9822745098039215,
+   "alto": 0.99348,
+   "mandibula": 0.46750117647058825,
+   "ojo": 0.959127450980392,
+   "sep": 1.0001176470588236,
+   "nariz": 0.9545882352941176,
+   "ceja": 0.99
+  },
+  "ojoColor": [
+   99,
+   71,
+   49
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}

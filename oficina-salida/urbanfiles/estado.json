@@ -62,6 +62,15 @@
       "turno": "2026-12-10-9",
       "estado": "listo",
       "fecha": "2026-12-10T13:07:00.259Z"
+    },
+    {
+      "slug": "uf-ozuna-99b22",
+      "titulo": "Ozuna y la polémica cafetera",
+      "texto": "¿Sabías que Ozuna está en medio de una polémica cafetera? El cantante se ve implicado en la discusión sobre la protección de productores de café. Segun Aristegui Noticias, el debate gira en torno a la necesidad de medidas más allá de simulacros para salvaguardar a los agricultores. El enfoque busca fortalecer la seguridad del sector. El medio destaca la importancia de la iniciativa y la presión pública para que el gobierno implemente soluciones efectivas. La figura de Ozuna añade visibilidad al tema. La noticia ha generado reacciones mixtas entre seguidores y críticos, quienes analizan la responsabilidad del artista en la causa social. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Ozuna",
+      "turno": "2026-12-11-9",
+      "estado": "listo",
+      "fecha": "2026-12-11T13:26:06.492Z"
     }
   ],
   "slots": {
@@ -86,6 +95,10 @@
       "hecho": true
     },
     "2026-12-10-9": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-11-9": {
       "intentos": 1,
       "hecho": true
     }
@@ -117,6 +130,10 @@
     "De Camilo y Karol G a Juan luis Guerra y Kany Garcia: los encuentros Dial más sorprendentes de este puente de diciembre - Cadena Dial",
     "El corto jujeño «El agua nunca es mala» se estrena en el Alfa tras ser premiado en Mar del Plata - El Submarino Jujuy",
     "El Alfa Romeo 33 Stradale con fibra de carbono expuesta es increíble - Motor1.com España",
-    "Miky Woodz & El Alfa: No te mueras (Videoclip 2020) - El Alfa como El Alfa - IMDb"
+    "Miky Woodz & El Alfa: No te mueras (Videoclip 2020) - El Alfa como El Alfa - IMDb",
+    "Se ocupa algo más que un simulacro para proteger a los productores de café | Artículo de Alberto Vizcarra Ozuna - Aristegui Noticias",
+    "Lana del Rey, Ozuna y más: Descubrí nuevos singles para tu playlist - Billboard Argentina",
+    "Ozuna y De La Rose reviven la esencia del reguetón clásico con “Malas Ideas” - El Mundo Bolivia",
+    "Ozuna y De La Rose reviven el reguetón clásico en “Malas Ideas” - El Diario - Bolivia"
   ]
 }
