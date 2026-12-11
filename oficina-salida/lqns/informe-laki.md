@@ -11,13 +11,15 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (7/10): El gancho es intrigante pero demasiado largo; la historia mezcla datos sin ritmo; la revelación aparece muy pronto, antes del 65 % del total.
-- "Ash fell on Europe, altering weather for years, and its legacy haunts Iceland's farms. Share this video with a friend who would do same, follow me." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
-- "Ash fell on Europe, altering weather for years, and its legacy haunts Iceland's farms. Share this video with a friend who would do same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
+Editor (7/10): Hook is strong but the history sections are too long; tighten the pacing and keep each line under 22 words.
+- "So next time you see a red sky, remember that a single fissure can turn a nation into ash and a continent into a haze. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
+- "Did a single fissure in Iceland darken Europe for eight months?" → La afirmación de que la erupción oscureció Europa durante ocho meses no está respaldada por el material proporcionado.
+- "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## Intento 2: RECHAZADO
-Editor (5/10): El guion es demasiado denso; la historia se apila sin pausas visuales. Falta ritmo: frases largas que pierden al espectador. La revelación llega demasiado tarde y no está bien posicionada para mantener la tensión.
-- "But here's what you didn't know: the priest's fire mass halted the lava's advance." → The source does not state that the priest's fire mass caused the lava to stop; it only notes that the lava diverted away from the church and the event was later named after the fire mass. This implies causation not supported by the material.
+Editor (6/10): El gancho es intrigante pero demasiado largo; la revelación llega demasiado pronto y el cierre carece de fuerza. Falta ritmo constante y variedad visual.
+- "Could another hidden eruption reshape our climate today? Share this video with a friend who would do the same, follow me now." → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
+- "But here's what you didn't know: the eruption cooled temperatures, sending a red haze over Europe." → El material menciona una "Laki haze" pero no especifica que sea de color rojo; la descripción de "red haze" no está respaldada por la fuente.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR

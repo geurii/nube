@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxj6op8cxhpi",
+    "fecha": "2026-12-11T16:11:54.684Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 214 errores. Próximo ciclo en 9 h."
+  },
+  {
     "id": "mxj475gr7ipf",
     "fecha": "2026-12-11T15:02:16.683Z",
     "canal": "lqns",
@@ -680,13 +689,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 2 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 2 en TikTok. Todo en orden."
-  },
-  {
-    "id": "mwwsag9e2cr5",
-    "fecha": "2026-11-25T23:57:59.378Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"¿Ovnis reales captados en cámara?\" quedó PÚBLICO ahora mismo: https://youtu.be/xL9E7Ru2UM4"
   }
 ]
