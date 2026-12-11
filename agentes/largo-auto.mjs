@@ -12,7 +12,7 @@ import {quitarNombres, quedaAlgunNombre} from './nombres.mjs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pedirIA} from './ia-paciente.mjs';
-import {CTA, slugDe} from './temas-auto.mjs';
+import {CTA, slugDe, limpiarCifras} from './temas-auto.mjs';
 import {actualizarRadar, candidatosLibres, marcarCandidato, aplazarCandidato} from './radar-viral.mjs';
 import {reunirFuentes} from './fuentes-hechos.mjs';
 import {buscarCandidatas, descargar, leerUsadas, guardarUsadas, creditosDe} from './fotos.mjs';
@@ -111,6 +111,7 @@ export const escribirSeccion = async (art, n) => {
     const r = await pedirIA(PROMPT_SECCION(art, n, correcciones), {maxTokens: 1100, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió (cuotas o red)', sinIA: true};
     const g = json(r);
+    if (g && typeof g.texto === 'string') g.texto = limpiarCifras({escenas: [g.texto]}).escenas[0]; // "1 357" -> "1357" para la voz
     const fallos = validarSeccion(g, n, art.texto);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
     const v = await pedirIA(VERIFICA(art.texto, g.texto), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
@@ -135,6 +136,7 @@ export const escribirCierre = async (secciones, tema) => {
     const r = await pedirIA(PROMPT_CIERRE(secciones, tema, correcciones), {maxTokens: 1200, temperatura: 0.6 + intento * 0.1, json: true}).catch(() => null);
     if (!r) return {error: 'ningún proveedor de IA respondió', sinIA: true};
     const g = json(r);
+    if (g) for (const k of ['intro', 'outro', 'titulo', 'descripcion']) if (typeof g[k] === 'string') g[k] = limpiarCifras({escenas: [g[k]]}).escenas[0];
     const fallos = validarCierre(g, fuente);
     if (fallos.length) { correcciones = fallos.join('\n'); continue; }
     const v = await pedirIA(VERIFICA(fuente, `${g.intro}\n${g.outro}`), {maxTokens: 600, temperatura: 0.1, json: true}).catch(() => null);
