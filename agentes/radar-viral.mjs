@@ -18,7 +18,7 @@ export const leerPool = () => leer(RUTA, {actualizado: null, candidatos: []});
 const guardarPool = (p) => { fs.mkdirSync('radar-viral', {recursive: true}); fs.writeFileSync(RUTA, JSON.stringify(p, null, 1)); };
 
 /** Títulos que delatan un Short que no es un hecho comprobable (memes, ediciones de películas, bromas, POV...). */
-export const TITULO_NO_APTO = /\btop\s*\d+|^\s*\d+\s|\b\d+\s+(weird|weirdest|shocking|amazing|surprising|crazy|insane|fun|cool|simple)\b|facts about|food facts|\bpart\s*\d|\bparte\s*\d|#edit\b|\bedits?\b|relatable|\bmeme|\bprank|\bpov\b|\bskit|\basmr\b|#anime|\btrailer\b|\bmovie\b|\bfilm\b|\bscene\b|\bcosplay|\bunboxing|\btutorial\b|\brecipe\b|\breceta\b|\bbroma\b|lego|minecraft|roblox|fortnite|\bsong\b|\bcanci[oó]n\b|school ?safety|lockdown|active shooter|shooting|tiroteo|lock doors|\bwar\b|\bguerra\b/i;
+export const TITULO_NO_APTO = /\btop\s*\d+|^\s*\d+\s|\b\d+\s+(weird|weirdest|shocking|amazing|surprising|crazy|insane|fun|cool|simple)\b|facts about|food facts|\bpart\s*\d|\bparte\s*\d|#edit\b|\bedits?\b|relatable|\bmeme|\bprank|\bpov\b|\bskit|\basmr\b|#anime|\btrailer\b|\bmovie\b|\bfilm\b|\bscene\b|\bcosplay|\bunboxing|\btutorial\b|\brecipe\b|\breceta\b|\bbroma\b|lego|minecraft|roblox|fortnite|\bsong\b|\bcanci[oó]n\b|school ?safety|lockdown|active shooter|shooting|shooter|tiroteo|lock doors|lock(ing)? (the )?classroom|classroom doors?|cerrar con llave las aulas|aulas? cerrad|\bwar\b|\bguerra\b/i;
 /** Duración ISO 8601 de YouTube (PT1M5S) a segundos. */
 export const segundosDe = (iso) => {
   const m = /^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(String(iso ?? ''));
@@ -140,7 +140,11 @@ export const actualizarRadar = async ({forzar = false} = {}) => {
 };
 
 /** Candidatos libres y aptos, del más viral al menos viral. */
-export const candidatosLibres = (pool = leerPool()) => pool.candidatos.filter((x) => x.estado === 'libre' && !(Date.parse(x.aplazadoHasta ?? '') > Date.now()) && !TITULO_NO_APTO.test(x.titulo ?? '') && !TITULO_NO_APTO.test(x.ia?.tema ?? '')).sort((a, b) => b.puntaje - a.puntaje);
+// Orden de las auditorias del canal (11 dic 2026): primero los temas CERCANOS al espectador (cuerpo, comida, dinero, objetos de casa,
+// empresas, personas que hicieron algo imposible); luego ciencia/animales/naturaleza; al final historia lejana y "otro".
+const PRIORIDAD_FAMILIA = {cuerpo: 0, comida: 0, dinero: 0, objeto: 0, empresa: 0, persona: 0, ingenio: 0, animal: 1, ciencia: 1, naturaleza: 1, historia: 2, otro: 2};
+const prioridadDe = (x) => PRIORIDAD_FAMILIA[normTema(x.ia?.familia ?? 'otro')] ?? 2;
+export const candidatosLibres = (pool = leerPool()) => pool.candidatos.filter((x) => x.estado === 'libre' && !(Date.parse(x.aplazadoHasta ?? '') > Date.now()) && !TITULO_NO_APTO.test(x.titulo ?? '') && !TITULO_NO_APTO.test(x.ia?.tema ?? '')).sort((a, b) => prioridadDe(a) - prioridadDe(b) || b.puntaje - a.puntaje);
 /** Cambia el estado de un candidato (usado, descartado...) y lo guarda. */
 /** Fallo pasajero (sin fuentes ese momento, la IA no escribió un guion válido): el tema se aparta unas horas; a los 3 fallos se descarta. */
 export const aplazarCandidato = (id, motivo = '', horas = 12, maxFallos = 3) => {

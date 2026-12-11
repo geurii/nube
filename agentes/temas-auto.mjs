@@ -122,6 +122,16 @@ const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{')
 export const descripcionDe = (g) => [String(g.escenas[0]).split(/(?<=[?!.…])\s/)[0], g.resumen, CTA, (g.hashtags ?? []).join(' ')].map((x) => String(x ?? '').replace(/https?:\/\/\S+|www\.\S+/g, '').trim()).filter(Boolean).join('\n\n');
 
 /** Escribe y verifica el guion de un hecho. Devuelve {guion} o {error}. */
+// El reintento CORRIGE el intento anterior (con las palabras de cada escena) en vez de empezar de cero:
+// asi la IA sabe exactamente cuanto alargar o recortar, y un guion casi bueno no se pierde.
+const intentoAnterior = (g) => {
+  if (!Array.isArray(g?.escenas) || g.escenas.length !== 5) return '';
+  const n = g.escenas.map((x) => palabras(x)), total = n.reduce((a, b) => a + b, 0);
+  const cortas = n.map((v, i) => [v, i + 1]).sort((a, b) => a[0] - b[0]).slice(0, 2).map((x) => x[1]).sort((a, b) => a - b);
+  const ajuste = total < MIN_P ? `\nTOTAL: ${total} palabras. FALTAN entre ${MIN_P - total} y ${MAX_P - total}: alarga sobre todo las escenas ${cortas.join(' y ')} con una o dos frases completas mas cada una, con datos del TEXTO FUENTE (la escena 5 ya incluye el llamado fijo de 11 palabras).`
+    : total > MAX_P ? `\nTOTAL: ${total} palabras. SOBRAN entre ${total - MAX_P} y ${total - MIN_P}: quita frases enteras de las escenas mas largas (nunca cortes una frase).` : '';
+  return `\nTU INTENTO ANTERIOR (corrigelo y conserva lo que ya estaba bien; no empieces de cero):\n${g.escenas.map((x, i) => `${i + 1}. (${n[i]} palabras) ${x}`).join('\n')}\nTITULO: ${g.titulo ?? ''}${ajuste}`;
+};
 export const escribirGuion = async (art) => {
   let correcciones = '';
   for (let intento = 0; intento < 4; intento++) {
@@ -137,17 +147,17 @@ export const escribirGuion = async (art) => {
     }
     if (Array.isArray(g.hashtags)) g.hashtags = g.hashtags.map((x) => '#' + String(x).trim().replace(/^#+/, '').replace(/\s+/g, ''));
     const fallos = validarGuion(g, art.texto);
-    if (fallos.length) { correcciones = fallos.join('\n'); continue; }
+    if (fallos.length) { correcciones = fallos.join('\n') + intentoAnterior(g); continue; }
     const v = await pedirIAcorto(VERIFICA(art, g), {maxTokens: 700, temperatura: 0.1, json: true}).catch(() => null);
     const vj = v && json(v);
     if (!vj || !Array.isArray(vj.no_respaldadas)) return {error: 'no se pudo verificar el guion contra las fuentes: no se produce sin verificar'};
-    if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:\n- ' + vj.no_respaldadas.join('\n- '); continue; }
+    if (vj.no_respaldadas.length) { correcciones = 'Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):\n- ' + vj.no_respaldadas.join('\n- ') + intentoAnterior(g); continue; }
     if (nombresDe(vj).length) {
       const nn = nombresDe(vj);
       g.escenas = g.escenas.map((e) => quitarNombres(e, nn)); g.titulo = quitarNombres(g.titulo ?? '', nn); g.resumen = quitarNombres(g.resumen ?? '', nn);
       const malos = g.hashtags.filter((x) => nn.some((n) => norm(x).includes(norm(n).replace(/\s+/g, ''))));
       if (malos.length || g.escenas.some((e) => quedaAlgunNombre(e, nn))) { correcciones = `Quita estos nombres de personas reales (usa descripciones como "un pintor", "un ladron", "un cientifico") del guion, el titulo y los hashtags: ${nn.join(', ')}`; continue; }
-      const otra = validarGuion(g, art.texto); if (otra.length) { correcciones = otra.join('\n'); continue; }
+      const otra = validarGuion(g, art.texto); if (otra.length) { correcciones = otra.join('\n') + intentoAnterior(g); continue; }
     }
     g.descripcion = descripcionDe(g);
     return {guion: g, verificadoPor: v.proveedor};
