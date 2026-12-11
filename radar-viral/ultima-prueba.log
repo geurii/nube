@@ -6,21 +6,21 @@
     livescience.com: sirve (directo, 174503 letras)
   páginas útiles: 4 (health.osu.edu, healthline.com, webmd.com, livescience.com)
 RESULTADO: 4 fuentes (health.osu.edu, healthline.com, webmd.com, livescience.com), 9000 letras
-Radar viral: lista de hace 0.3 h, no se gasta cuota.
+Radar viral: lista de hace 0.4 h, no se gasta cuota.
 Probando tema: Por qué el sonido del océano resulta tan inquietante
   respaldo viral: 52.668.141 vistas · Nyvra  · https://www.youtube.com/shorts/ablqAmWvZZ0
   DuckDuckGo (why does ocean sound creepy): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why does ocean sound creepy): 7 resultados, 4 relevantes
-  Bing (why does ocean sound creepy): 10 resultados, 0 relevantes
+  DuckDuckGo lite (why does ocean sound creepy): 8 resultados, 3 relevantes
+  Bing (why does ocean sound creepy): 9 resultados, 0 relevantes
     strangesounds.org: sirve (directo, 2953 letras)
-    iflscience.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    sciencealert.com: sirve (directo, 3762 letras)
+    iflscience.com: no se pudo leer (directo 403; archivo 429; lector 401)
+    sciencefocus.com: sirve (directo, 3654 letras)
   DuckDuckGo (why does ocean sound creepy explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why does ocean sound creepy explained): 7 resultados, 4 relevantes
-  Bing (why does ocean sound creepy explained): 10 resultados, 0 relevantes
-    voiddeck.science.edu.sg: sirve (directo, 4361 letras)
-  páginas útiles: 3 (strangesounds.org, sciencealert.com, voiddeck.science.edu.sg)
-  fuentes: strangesounds.org, sciencealert.com, voiddeck.science.edu.sg
+  DuckDuckGo lite (why does ocean sound creepy explained): 8 resultados, 4 relevantes
+  Bing (why does ocean sound creepy explained): 9 resultados, 0 relevantes
+    michelegargiulo.com: sirve (directo, 15462 letras)
+  páginas útiles: 3 (strangesounds.org, sciencefocus.com, michelegargiulo.com)
+  fuentes: strangesounds.org, sciencefocus.com, michelegargiulo.com
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
 Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
@@ -33,32 +33,40 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: resumen: una frase sin enlaces y que no empiece con "Descubre"
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
 Probando tema: Cómo se forma el campo magnético de la Tierra
   respaldo viral: 62.873.584 vistas · Beyond the Observable Universe · https://www.youtube.com/shorts/xyNhmmRmOw8
   DuckDuckGo (how is Earth magnetic field generated): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how is Earth magnetic field generated): 8 resultados, 7 relevantes
-    space.com: sirve (directo, 185287 letras)
+  DuckDuckGo lite (how is Earth magnetic field generated): 6 resultados, 6 relevantes
     usgs.gov: sirve (directo, 14132 letras)
+    space.com: sirve (directo, 185287 letras)
     scienceabc.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    geomag.nrcan.gc.ca: sirve (directo, 2851 letras)
     geomag.bgs.ac.uk: sirve (directo, 26858 letras)
-  páginas útiles: 4 (space.com, usgs.gov, geomag.nrcan.gc.ca, geomag.bgs.ac.uk)
-  fuentes: space.com, usgs.gov, geomag.nrcan.gc.ca, geomag.bgs.ac.uk
+    geomag.nrcan.gc.ca: sirve (directo, 2851 letras)
+  páginas útiles: 4 (usgs.gov, space.com, geomag.bgs.ac.uk, geomag.nrcan.gc.ca)
+  fuentes: usgs.gov, space.com, geomag.bgs.ac.uk, geomag.nrcan.gc.ca
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-PRUEBA (no entra en la cola): radar-viral/prueba/hierro-fundido-generando-campo-magnetico-en-15-0-1a34.json
-Hierro fundido generando campo magnético en 15 000 años
-¿Sabías que el campo magnético de la Tierra desaparecería en 15 000 años sin
-En el núcleo externo, el hierro fundido se mueve como un líquido conductor, creando corrientes que generan su propio campo magnético continua
-Esta convección es alimentada por el calor radiactivo y la diferencia de composición, mientras la rotación terrestre ordena los flujos en espirales magnéticas intensas
-Así, el núcleo actúa como una dinamo natural que mantiene vivo el campo
-¿Dinamo o magia? ¿Real o mito? verdad Comparte este video con un amigo que haría lo mismo, sígueme
----
-¿Sabías que el campo magnético de la Tierra desaparecería en 15 000 años sin
-
-Entiende cómo el interior de la Tierra mantiene vivo su escudo magnético.
-
-Comparte este video con un amigo que haría lo mismo, sígueme
-
-#magnetismo #geofísica #dinamo #núcleo #ciencia
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: total de palabras 70 (debe estar entre 85 y 108, para que la voz dure 30-45 s)
+Probando tema: Kante Wale Baba pasó 24 horas acostado sobre una cama de espinas en la Kumbh Mela
+  respaldo viral: 20.334.004 vistas · Fact Journey · https://www.youtube.com/shorts/mofFvwxjIg8
+  DuckDuckGo (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela): 0 resultados, 0 relevantes
+  Bing (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela): 6 resultados, 0 relevantes
+  DuckDuckGo (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela explained): 0 resultados, 0 relevantes
+  Bing (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela explained): 9 resultados, 0 relevantes
+  DuckDuckGo (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela facts): 0 resultados, 0 relevantes
+  Bing (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela facts): 9 resultados, 0 relevantes
+  páginas útiles: 0
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+No se pudo sembrar ningún tema esta vez.
