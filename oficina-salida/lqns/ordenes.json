@@ -1,5 +1,10 @@
 [
   {
+    "fecha": "2026-12-11T07:20:08.974Z",
+    "orden": "Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática.",
+    "nivel": 5
+  },
+  {
     "fecha": "2026-12-11T07:18:57.166Z",
     "orden": "Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática.",
     "nivel": 5
@@ -42,11 +47,6 @@
   {
     "fecha": "2026-11-23T02:38:25.523Z",
     "orden": "Carolina arranca AHORA el workflow de render y Fernanda me confirma en menos de 10 minutos el número de run, el link directo y la captura de pantalla; si no arranca o falla, me lo reporta de inmediato sin excusas.",
-    "nivel": 5
-  },
-  {
-    "fecha": "2026-11-23T02:34:58.891Z",
-    "orden": "Carolina crea y lanza un nuevo workflow de render para GTA VI en GitHub Actions; Fernanda verifica que el run inicia sin errores y envía al dueño el número y el link inmediatamente.",
     "nivel": 5
   }
 ]
