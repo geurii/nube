@@ -1,15 +1,27 @@
 {
-  "fecha": "2026-12-11T13:35:36.320Z",
+  "fecha": "2026-12-11T18:38:14.336Z",
   "pendiente": 0,
   "dibujando": 0,
-  "revisado": 2,
-  "publicado": 13,
+  "revisado": 1,
+  "publicado": 14,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "persona-salta-39-km-y-alcanza-1357-km-h-a262",
+      "titulo": "Persona salta 39 km y alcanza 1357 km/h",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
+      "slug": "el-misterio-de-la-mina-perdida-4552",
+      "titulo": "El misterio de la mina perdida",
+      "estado": "reemplazado",
+      "motivo": "no cumple las reglas nuevas: tema de Wikipedia sin respaldo viral, título con misterio y 61 s; no se publica"
+    },
+    {
       "slug": "los-misterios-de-las-joyas-reales-3e31",
       "titulo": "Los misterios de las joyas reales",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -51,18 +63,6 @@
     {
       "slug": "oro-fantasma-engano-total-ca93",
       "titulo": "¿ORO FANTASMA?\n¿ENGAÑO TOTAL?",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "operation-paperclip-el-secreto-que-cambio-la-his-bce2",
-      "titulo": "Operation Paperclip: El secreto que cambió la historia",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "que-paso-en-1919-f38b",
-      "titulo": "¿Qué pasó en 1919?",
       "estado": "publicado",
       "motivo": ""
     }
