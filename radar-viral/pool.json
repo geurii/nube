@@ -229,7 +229,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la revelación empieza al 58 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T06:25:46.712Z",
+   "cambiado": "2026-12-11T18:25:46.712Z"
   },
   {
    "id": "nY_X2wUFW-E",
@@ -275,8 +278,9 @@
     "busqueda": "Felix Baumgartner 1357 km/h speed 2012",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "persona-salta-39-km-y-alcanza-1357-km-h-a262",
+   "cambiado": "2026-12-11T18:26:02.760Z"
   },
   {
    "id": "jbHJamKqBN0",

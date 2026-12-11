@@ -1,21 +1,21 @@
 publicar=1
-Respuesta tomada de la caché (cero gasto de cuota).
-  fuentes: wikipedia + sin otras páginas
-  fuentes: wikipedia + sin otras páginas
-  sin fuentes utilizables (ni Wikipedia ni web): The 1995 Dunbar Bank robbery
-  sin fuentes utilizables (ni Wikipedia ni web): The Great Diamond Heist of 1902
-  sin fuentes utilizables (ni Wikipedia ni web): Banco Central robbery (Brazil, 2005)
-  sin fuentes utilizables (ni Wikipedia ni web): The Great Brink's Robbery (1950)
-  sin fuentes utilizables (ni Wikipedia ni web): The Great Gold Heist of Fort Knox (rumored)
-  sin fuentes utilizables (ni Wikipedia ni web): The 1976 Lufthansa Heist
-  sin fuentes utilizables (ni Wikipedia ni web): The 1978 Lufthansa Flight 182 hijacking and ransom
-  sin fuentes utilizables (ni Wikipedia ni web): The 1992 Antwerp Diamond Heist
-  fuentes: wikipedia + sin otras páginas
-Probando tema: Crown jewels
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: lista de hace 1.8 h, no se gasta cuota.
+Probando tema: Kante Wale Baba pasó 24 horas acostado sobre una cama de espinas en la Kumbh Mela
+  respaldo viral: 20.334.004 vistas · Fact Journey · https://www.youtube.com/shorts/mofFvwxjIg8
+  DuckDuckGo (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela): 10 resultados, 8 relevantes
+    news18.com: sirve (directo, 2932 letras)
+    economictimes.indiatimes.com: no habla del tema (0/8 palabras clave)
+    news.abplive.com: sirve (directo, 2454 letras)
+    prameyanews.com: sirve (directo, 4037 letras)
+    wionews.com: sirve (directo, 2533 letras)
+  páginas útiles: 4 (news18.com, news.abplive.com, prameyanews.com, wionews.com)
+  fuentes: news18.com, news.abplive.com, prameyanews.com, wionews.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-OpenRouter/~recursive/flint-latest:free: Unexpected end of JSON input
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
 SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
@@ -23,6 +23,18 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Tema listo: los-misterios-de-las-joyas-reales-3e31
-temas=["los-misterios-de-las-joyas-reales-3e31"]
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la revelación empieza al 58 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)
+Probando tema: Felix Baumgartner alcanzó 1.357 km/h al saltar desde 39 km de altura en 2012
+  respaldo viral: 21.189.045 vistas · Ahmetle Fizik · https://www.youtube.com/shorts/nY_X2wUFW-E
+  DuckDuckGo (Felix Baumgartner 1357 km/h speed 2012): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Felix Baumgartner 1357 km/h speed 2012): 8 resultados, 5 relevantes
+  Bing (Felix Baumgartner 1357 km/h speed 2012): 10 resultados, 0 relevantes
+    guinnessworldrecords.com: sirve (lector, 5099 letras)
+    universemagazine.com: sirve (directo, 10020 letras)
+    missedhistory.com: sirve (lector, 2978 letras)
+  páginas útiles: 3 (guinnessworldrecords.com, universemagazine.com, missedhistory.com)
+  fuentes: guinnessworldrecords.com, universemagazine.com, missedhistory.com
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Tema listo: persona-salta-39-km-y-alcanza-1357-km-h-a262
+temas=["persona-salta-39-km-y-alcanza-1357-km-h-a262"]
 motivo=ok

@@ -1570,5 +1570,53 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1796995401607
+ },
+ "b4b28896a730fd2f0b43": {
+  "texto": "{\n  \"titulo\": \"Mago recostado sobre espinas durante 40 años\",\n  \"ganchoTexto\": \"ESPINAS\\n40 AÑOS\",\n  \"resumen\": \"Una tradición sorprendente que transforma el sufrimiento en meditación en la mayor feria espiritual.\",\n  \"hashtags\": [\"#espinas\", \"#meditación\", \"#kumbh\", \"#devoción\", \"#misterio\"],\n  \"escenas\": [\n    \"¿Sabías que alguien yace sobre espinas durante 40 años sin ayuda médica ni anestesia?\",\n    \"En la Magh Mela de Prayagraj, el mago se recuesta sobre una cama de espinas mientras toca su tambor, atrayendo a devotos.\",\n    \"Asegura que nunca le duele, que la práctica fortalece su cuerpo y dona la mitad de las ofrendas para ayudar a los necesitados humanos.\",\n    \"En realidad, es una meditación que usa el dolor para vaciar la mente.\",\n    \"¿Crees que fueron 40 años o mito? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797013539035
+ },
+ "cffcb9e0590c52f4445d": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"alguien yace sobre espinas durante 40 años sin ayuda médica ni anestesia\",\n    \"el mago se recuesta sobre una cama de espinas mientras toca su tambor\",\n    \"En realidad, es una meditación que usa el dolor para vaciar la mente\",\n    \"¿Crees que fueron 40 años o mito?\"\n  ],\n  \"nombres_de_personas\": [\n    \"Ramesh Kumar Manjhi\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797013539434
+ },
+ "9b04df885e08846c2239": {
+  "texto": "{\n  \"titulo\":\"Baba recostado sobre espinas durante 40 años\",\n  \"ganchoTexto\":\"40 AÑOS EN ESPINAS\\nMISTERIO VIVO\",\n  \"resumen\":\"Conoce al santo que desafía el dolor en la Magh Mela\",\n  \"hashtags\":[\"#espinas\",\"#mela\",\"#devoción\",\"#voto\",\"#india\"],\n  \"escenas\":[\n    \"¿Sabías que alguien yace sobre espinas durante 40 años sin pausa?\",\n    \"En la Magh Mela de Prayagraj, Kaante Wale Baba se recuesta sobre espinas y toca su tambor mientras los devotos lo observan.\",\n    \"Afirma que la práctica fortalece su cuerpo, nunca le duele y dona la mitad de la dakshina que recibe para ayudar a los necesitados.\",\n    \"Es voto de servicio al gurú que, según él, no le causa daño.\",\n    \"¿Voto sagrado o truco inesperado? Comparte este video con un amigo que haría lo realmente mismo, sígueme ya.\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797013543866
+ },
+ "08720e00b7ac5f2891d2": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"alguien yace sobre espinas durante 40 años sin pausa\"\n  ],\n  \"nombres_de_personas\": [\n    \"Ramesh Kumar Manjhi\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797013544919
+ },
+ "2ae7112323e466be442d": {
+  "texto": "{\n  \"titulo\": \"Baba recostado sobre espinas durante 40 años en la Magh Mela\",\n  \"ganchoTexto\": \"ESPINAS DURANTE 40 AÑOS\\nMISTERO EN PRAYAGRAJ\",\n  \"resumen\": \"Un hombre transforma espinas en un altar viviente en la Magh Mela.\",\n  \"hashtags\": [\"#espinas\", \"#devoción\", \"#mela\", \"#baba\", \"#fe\"],\n  \"escenas\": [\n    \"¿Sabías que alguien yace sobre espinas durante 40 años sin pausa?\",\n    \"En la Magh Mela de Prayagraj, Kaante Wale Baba se recuesta sobre una cama de afiladas espinas y toca su tambor continuamente.\",\n    \"Afirma que la práctica fortalece su cuerpo, nunca le duele y dona la mitad de la dakshina que recibe a los necesitados en todo.\",\n    \"Es un voto de servicio al gurú, quien le otorgó la fuerza divina.\",\n    \"¿Fe sincera o espectáculo extraordinario? Ahora simplemente Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797013545952
+ },
+ "6b17e5534551f37e1e12": {
+  "texto": "{\n  \"titulo\": \"Baba recostado sobre espinas durante 40 años en la Magh Mela\",\n  \"ganchoTexto\": \"BABA EN ESPINAS\\n40 AÑOS\",\n  \"resumen\": \"Una práctica milenaria que desafía el dolor y la fe.\",\n  \"hashtags\": [\"espinas\", \"devoción\", \"mela\", \"baba\", \"promesa\"],\n  \"escenas\": [\n    \"¿Sabías que alguien yace sobre espinas 40 años sin moverse?\",\n    \"En la Magh Mela de Prayagraj, Kaante Wale Baba se recuesta sobre una cama de espinas y toca su tambor sin descanso.\",\n    \"Afirma que la práctica fortalece su cuerpo, nunca le duele y que dona la mitad de la dakshina que recibe a en los necesitados.\",\n    \"Es un voto de servicio al gurú que le brinda fuerza divina.\",\n    \"¿Crees que su entrega es pura devoción o simplemente un truco y búsqueda de ganancias para atraer miradas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797013546707
+ },
+ "fb01a2ac688bebe13a72": {
+  "texto": "{\"titulo\":\"Persona salta 39 km y alcanza 1 357 km/h\",\"ganchoTexto\":\"39 KM SIN MOTOR\\n1 357 KM/H RÁPIDO\",\"resumen\":\"Un salto que rompe la velocidad del sonido sin motor ni ayuda.\",\"hashtags\":[\"#salto\",\"#velocidad\",\"#atmósfera\",\"#supersonico\",\"#aventura\"],\"escenas\":[\"¿Sabías que saltó 39 km sin motor?\",\"y alcanzó 1 357 km/h en menos de un minuto sobre una capa de aire tan delgada que el drag era casi inexistente.\",\"Durante 35 segundos, no sintió resistencia; su cuerpo giró 60 revoluciones por minuto antes de estabilizarse y romper la barrera del sonido en el aire.\",\"Secreto: 28 km temperatura es -50°C, reduciendo velocidad del sonido a 1 080 km/h.\",\"¿Estás listo romper límites o prefieres la seguridad? Comparte este video con un amigo que haría mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797013562328
+ },
+ "adf7de9752e12d52f02f": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Felix Baumgartner\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797013562752
  }
 }
