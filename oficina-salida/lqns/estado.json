@@ -1,11 +1,19 @@
 {
-  "actualizado": "2026-12-11T07:19:08.985Z",
+  "actualizado": "2026-12-11T08:00:25.914Z",
   "totales": {
     "aprobados": 16,
     "rechazados": 126,
-    "errores": 211
+    "errores": 212
   },
   "historial": [
+    {
+      "fecha": "2026-12-11T08:00:25.908Z",
+      "tema": "(sin tema)",
+      "formato": "largo",
+      "resultado": "error",
+      "intentos": 0,
+      "detalle": "No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda."
+    },
     {
       "fecha": "2026-12-11T07:19:08.977Z",
       "tema": "The Voynich manuscript",
@@ -157,170 +165,162 @@
       "resultado": "error",
       "intentos": 0,
       "detalle": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes."
-    },
-    {
-      "fecha": "2026-12-07T01:32:31.556Z",
-      "tema": "Laki",
-      "formato": "short",
-      "resultado": "error",
-      "intentos": 0,
-      "detalle": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes."
     }
   ],
   "agentes": {
     "Directora de contenido": {
       "estado": "trabajando",
       "actividad": "pensando",
-      "tarea": "La oficina falló en su último ciclo: El tema explícito \"The Voynich manuscript\" ya figura en el historial de este canal. No se sustituirá silenciosamente por otro tema. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 20.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta. JEFA: Falló el ciclo. Quiero la causa y el arreglo antes de las próximas 18 h."
+      "tarea": "La oficina falló en su último ciclo: No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 20.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos. JEFA: Falló el ciclo. Quiero la causa y el arreglo antes de las próximas 17 h."
     },
     "Investigador de temas": {
       "estado": "libre",
       "actividad": "leyendo",
-      "tarea": "Dejó material consultable sobre \"Laki\". ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
+      "tarea": "Dejó material consultable sobre \"Laki\". ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta."
     },
     "Guionista": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "Intentó 4 veces escribir \"Laki\" sin que el Verificador lo aprobara. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
+      "tarea": "Intentó 4 veces escribir \"Laki\" sin que el Verificador lo aprobara. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
     },
     "Verificador de datos": {
       "estado": "trabajando",
       "actividad": "leyendo",
-      "tarea": "Rechazó \"Laki\": El material menciona la emisión de 120 millones de toneladas de SO₂ y su efecto en cosechas europeas, pero no afirma que el cielo se volvió amarillento. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "Rechazó \"Laki\": El material menciona la emisión de 120 millones de toneladas de SO₂ y su efecto en cosechas europeas, pero no afirma que el cielo se volvió amarillento. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Editor de guion": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título SOY Mariana «El Pulidor de Palabras»: detallista, colaborativo. PIENSA: Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno. INICIATIVA: Usar herramientas de control de versiones (Git) para rastrear cambios y realizar revisiones cruzadas diarias. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título SOY Mariana «El Pulidor de Palabras»: detallista, colaborativo. PIENSA: Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno. INICIATIVA: Usar herramientas de control de versiones (Git) para rastrear cambios y realizar revisiones cruzadas diarias. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Locutor": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Guionista). Entregó: 5 ganchos nuevos SOY Isabella «El Voz de la Emoción»: carismático, expresivo. PIENSA: Siento la presión de mantener mi voz en forma mientras aún no he grabado nada. INICIATIVA: Practicar ejercicios de dicción y grabar pruebas de voz diarias para crear un banco de clips de reserva. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta."
+      "tarea": "AYUDA: le echó una mano a (Guionista). Entregó: 5 ganchos nuevos SOY Isabella «El Voz de la Emoción»: carismático, expresivo. PIENSA: Siento la presión de mantener mi voz en forma mientras aún no he grabado nada. INICIATIVA: Practicar ejercicios de dicción y grabar pruebas de voz diarias para crear un banco de clips de reserva. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
     },
     "Técnico de render": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 1 mejoras al último guion SOY Paula «El Renderizador Supremo»: técnico, paciente. PIENSA: Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción. INICIATIVA: Realizar pruebas de render de 5 minutos cada 6 h y mantener backups automáticos del proyecto. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta."
+      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 1 mejoras al último guion SOY Paula «El Renderizador Supremo»: técnico, paciente. PIENSA: Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción. INICIATIVA: Realizar pruebas de render de 5 minutos cada 6 h y mantener backups automáticos del proyecto. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
     },
     "Publicador": {
       "estado": "libre",
       "actividad": "pensando",
-      "tarea": "Registro confirmado: 57 videos subidos a YouTube. El último: \"El misterio del Swindle\". ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "Registro confirmado: 57 videos subidos a YouTube. El último: \"El misterio del Swindle\". ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítico: padre trabajador": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítica: fan del misterio": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítico: adolescente": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítica: universitaria": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 3 mejoras al último guion ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta."
+      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 3 mejoras al último guion ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
     },
     "Crítico: joven dominicano": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Investigador de temas). Entregó: 5 temas candidatos ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Investigador de temas). Entregó: 5 temas candidatos ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítica: ama de casa": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Titulista). Entregó: 4 plantillas de título ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Crítico: escéptico": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Guionista). Entregó: 5 ganchos nuevos ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "AYUDA: le echó una mano a (Guionista). Entregó: 5 ganchos nuevos ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Crítico: abuelo": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 3 mejoras al último guion ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "AYUDA: le echó una mano a (Editor de guion). Entregó: 3 mejoras al último guion ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Enlace de datos": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "En su puesto, preparando el próximo ciclo. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "En su puesto, preparando el próximo ciclo. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Coordinador de producción": {
       "estado": "libre",
       "actividad": "pensando",
-      "tarea": "En espera entre ciclos. Calendario configurado: Shorts cada 3 horas y videos largos cada 12 horas; la programación real está en GitHub Actions. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "En espera entre ciclos. Calendario configurado: Shorts cada 3 horas y videos largos cada 12 horas; la programación real está en GitHub Actions. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Jefa de calidad": {
       "estado": "trabajando",
       "actividad": "leyendo",
-      "tarea": "Frenó \"The Voynich manuscript\": no pasó la verificación ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
+      "tarea": "Frenó \"\": no pasó la verificación ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Faltan 3 días y sin un video viral no cobras. ¿Qué entregaste hoy?"
     },
     "Cazador de fórmulas": {
       "estado": "libre",
       "actividad": "leyendo",
-      "tarea": "Revisó 134 videos de 9 canales. Mejor ahora: \"Inner Earth’s Darkest Secret | The Shaver Mystery\" (21927 vistas/hora). Sin análisis de IA esta vez. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
+      "tarea": "Revisó 134 videos de 9 canales. Mejor ahora: \"Inner Earth’s Darkest Secret | The Shaver Mystery\" (21927 vistas/hora). Sin análisis de IA esta vez. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
     },
     "Vigía de tendencias": {
       "estado": "libre",
       "actividad": "leyendo",
-      "tarea": "Revisión de feeds terminada: 9 canales vigilados en este ciclo. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
+      "tarea": "Revisión de feeds terminada: 9 canales vigilados en este ciclo. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
     },
     "Titulista": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
+      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
     },
     "Redactor de descripción": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Especialista en hashtags": {
       "estado": "trabajando",
       "actividad": "pensando",
-      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
+      "tarea": "La Mesa de publicación no pudo trabajar en este ciclo; se usó lo que escribió el Guionista. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Quiero ideas más atrevidas, pero verdaderas. Lo flojo no se publica."
     },
     "Auditor de fuentes": {
       "estado": "libre",
       "actividad": "leyendo",
-      "tarea": "Comprobó que cada dato salga de las 0 fuentes del material y las puso en la descripción. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "Comprobó que cada dato salga de las 0 fuentes del material y las puso en la descripción. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Auditor de normas": {
       "estado": "trabajando",
       "actividad": "leyendo",
-      "tarea": "Encontró incumplimientos:  ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta."
+      "tarea": "Encontró incumplimientos:  ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
     },
     "Revisor de nombres": {
       "estado": "libre",
       "actividad": "leyendo",
-      "tarea": "Busca nombres reales de personas en el guion y en lo que escribe la Mesa. Si aparece uno, rechaza. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "Busca nombres reales de personas en el guion y en lo que escribe la Mesa. Si aparece uno, rechaza. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Revisor de ganchos": {
       "estado": "trabajando",
       "actividad": "pensando",
-      "tarea": "Espera un guion aprobado para medir el gancho. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "Espera un guion aprobado para medir el gancho. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Pintor de imágenes": {
       "estado": "trabajando",
       "actividad": "escribiendo",
-      "tarea": "Pintor de composición y color: espera un guion aprobado para dibujar sus escenas. PRESIÓN: Gemini RECHAZA el video si las imágenes no muestran lo que se dice, y un video rechazado cuesta vistas y tu paga. Aquí no se entrega nada que no sea de maestro. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "Pintor de composición y color: espera un guion aprobado para dibujar sus escenas. PRESIÓN: Gemini RECHAZA el video si las imágenes no muestran lo que se dice, y un video rechazado cuesta vistas y tu paga. Aquí no se entrega nada que no sea de maestro. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     },
     "Pintor de luz y detalle": {
       "estado": "trabajando",
       "actividad": "pensando",
-      "tarea": "Pintor de luz y detalle: espera los cuadros de su compañero para revisarlos y no firma nada flojo. PRESIÓN: Gemini RECHAZA el video si las imágenes no muestran lo que se dice, y un video rechazado cuesta vistas y tu paga. Aquí no se entrega nada que no sea de maestro. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos."
+      "tarea": "Pintor de luz y detalle: espera los cuadros de su compañero para revisarlos y no firma nada flojo. PRESIÓN: Gemini RECHAZA el video si las imágenes no muestran lo que se dice, y un video rechazado cuesta vistas y tu paga. Aquí no se entrega nada que no sea de maestro. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 10.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: La competencia no descansa. Si no hay vistas, no cobras; ponte las pilas."
     }
   },
   "jefa": {
-    "mensaje": "La oficina falló en su último ciclo: El tema explícito \"The Voynich manuscript\" ya figura en el historial de este canal. No se sustituirá silenciosamente por otro tema. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 20.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Un video del montón no paga la comida de tu casa. Quiero algo que la gente comparta. JEFA: Falló el ciclo. Quiero la causa y el arreglo antes de las próximas 18 h.",
-    "horasParaProximoCiclo": 18
+    "mensaje": "La oficina falló en su último ciclo: No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. ORDEN DE JULES (nivel 5/5): Reasigna a Camila y a un nuevo investigador para que produzcan los 5 guiones aprobados antes de las 12 h de mañana, con revisión de Fernanda y el panel antes de la publicación automática. PAGA: te deben 20.000 vistas ganadas; el canal lleva 0 (0 %). Todavía no cobras: tu familia depende de esto. JULES: Cinco maestrías y todavía no hay un viral. Mejora el gancho de los primeros 3 segundos. JEFA: Falló el ciclo. Quiero la causa y el arreglo antes de las próximas 17 h.",
+    "horasParaProximoCiclo": 17
   }
 }
