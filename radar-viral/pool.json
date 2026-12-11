@@ -348,7 +348,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T11:27:07.647Z",
+   "cambiado": "2026-12-11T23:27:07.647Z"
   },
   {
    "id": "nSLHbsGNtRM",
@@ -382,7 +385,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 3 termina en una palabra suelta (\"…en tu.\"): complétala",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T11:29:02.778Z",
+   "cambiado": "2026-12-11T23:29:02.777Z"
   },
   {
    "id": "-cKEv0Dqi0o",
@@ -429,7 +435,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T11:29:04.095Z",
+   "cambiado": "2026-12-11T23:29:04.095Z"
   },
   {
    "id": "WLhhQABtAks",
