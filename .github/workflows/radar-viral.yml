@@ -1,0 +1,72 @@
+name: Radar viral (temas de Shorts virales)
+# Una vez al dia busca con la API oficial de YouTube los Shorts mas vistos del nicho y deja radar-viral/pool.json.
+# La fabrica toma de ahi el tema de cada Short (Wikipedia ya no elige temas). Con "prueba" escribe un guion de muestra sin tocar la cola.
+on:
+  schedule:
+    - cron: '23 8 * * *'
+  push:
+    branches: [mexico-prueba]
+    paths: ['radar-viral/disparo.txt']
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Escribir guiones de muestra (no entran en la cola)'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: radar-viral
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+      ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+      OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+      LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+      REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+      OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar los Shorts virales del nicho
+        run: node agentes/radar-viral.mjs ${{ github.event_name == 'workflow_dispatch' && '--forzar' || '' }} 2>&1 | tee /tmp/radar.log
+      - name: Guion de muestra (no entra en la cola)
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.prueba)
+        env:
+          INTENTOS: '3'
+        run: |
+          set +e
+          (timeout 240 node agentes/fuentes-hechos.mjs "why do paper cuts hurt so badly" || true) 2>&1 | tee /tmp/prueba.log
+          timeout 1500 node agentes/temas-auto.mjs --prueba 2>&1 | tee -a /tmp/prueba.log
+          mkdir -p radar-viral; cp /tmp/prueba.log radar-viral/ultima-prueba.log
+          exit 0
+      - name: Guardar
+        if: always()
+        run: |
+          cp /tmp/radar.log radar-viral/ultimo-radar.log 2>/dev/null || true
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add -f radar-viral 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar viral: $(date -u +%F-%H)"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done

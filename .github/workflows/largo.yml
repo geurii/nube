@@ -104,6 +104,12 @@ jobs:
       - name: Escribir el guion y buscar las fotos
         id: g
         shell: bash
+        env:
+          # los 5 secretos salen del radar viral (agentes/radar-viral.mjs), que lee la API oficial de YouTube
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
         run: |
           mkdir -p estado
           node agentes/largo-auto.mjs guion 2>&1 | tee estado/ultimo-largo.log
@@ -144,7 +150,7 @@ jobs:
         if: always()
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          for p in cola/largos mexico/largos estado/ultimo-largo.log estado/largo-secciones.json; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          for p in cola/largos mexico/largos estado/ultimo-largo.log estado/largo-secciones.json radar-viral/pool.json; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           if ls guion/serie/lqns-largo-*.json >/dev/null 2>&1; then git add -f guion/serie/lqns-largo-*.json; fi
           git diff --cached --quiet && exit 0
           git commit -m "Largo: resultado $(date -u +%F)"
