@@ -1,5 +1,5 @@
 name: Piloto LQNS - render 3D (aislado)
-# PRUEBA AISLADA. No publica nada ni toca la fabrica. Renderiza una escena 3D con Blender (bpy, gratis) y guarda el resultado en piloto-lqns/salida/.
+# PRUEBA AISLADA. No publica nada ni toca la fabrica. Voz + escena 3D (Blender gratis) + subtitulos/rotulos -> piloto-lqns/salida-presa/.
 on:
   push:
     branches: [mexico-prueba]
@@ -11,29 +11,67 @@ concurrency:
   group: piloto-lqns
   cancel-in-progress: false
 jobs:
-  render:
+  voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with: { ref: mexico-prueba }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save msedge-tts
+      - run: node piloto-lqns/voz-presa.mjs /tmp/voz
+      - run: python3 -c "import json;t=json.load(open('/tmp/voz/tiempos.json'));print(t['duracion'])"
+      - uses: actions/upload-artifact@v4
+        with: { name: voz, path: /tmp/voz, retention-days: 2 }
+  render:
+    needs: voz
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: /tmp/voz }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
-      - name: Instalar Blender como modulo (gratis)
-        run: pip install bpy==5.2.5
-      - name: Renderizar 72 cuadros (3 s a 24 fps)
+      - run: pip install bpy==5.2.5
+      - name: Renderizar mi parte de los cuadros
         run: |
-          mkdir -p /tmp/cuadros piloto-lqns/salida
-          time python piloto-lqns/escena_piloto.py -- /tmp/cuadros/c_ 72
-      - name: Codificar MP4 y hoja de fotogramas
+          NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/voz/tiempos.json'))['duracion']*24))")
+          N=$(( (NF + 3) / 4 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          echo "cuadros $A a $Z de $NF"
+          python3 piloto-lqns/escena_presa.py -- /tmp/cuadros /tmp/voz/tiempos.json $A $Z 20
+      - uses: actions/upload-artifact@v4
+        with: { name: 'cuadros-${{ matrix.parte }}', path: /tmp/cuadros, retention-days: 2 }
+  componer:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: /tmp/voz }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'cuadros-*', merge-multiple: true, path: /tmp/cuadros }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install pillow
+      - run: python3 piloto-lqns/componer.py /tmp/cuadros /tmp/voz/tiempos.json /tmp/voz/narracion.mp3 /tmp/salida
+      - name: Revisar el archivo y guardar
         run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
-          ffmpeg -y -loglevel error -framerate 24 -i /tmp/cuadros/c_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 18 piloto-lqns/salida/piloto.mp4
-          ffmpeg -y -loglevel error -i piloto-lqns/salida/piloto.mp4 -vf "select='not(mod(n\,12))',scale=270:480,tile=6x1" -frames:v 1 piloto-lqns/salida/hoja.png
-          ffprobe -v error -show_entries stream=width,height,nb_frames,duration -of default=nw=1 piloto-lqns/salida/piloto.mp4 | tee piloto-lqns/salida/ficha.txt
-      - name: Guardar resultado
-        run: |
+          mkdir -p piloto-lqns/salida-presa
+          cp /tmp/salida/piloto-presa.mp4 /tmp/salida/medidas.json piloto-lqns/salida-presa/
+          cp /tmp/voz/tiempos.json piloto-lqns/salida-presa/
+          ffprobe -v error -show_entries stream=codec_type,width,height,duration,nb_frames -of default=nw=1 piloto-lqns/salida-presa/piloto-presa.mp4 | tee piloto-lqns/salida-presa/ficha.txt
+          ffmpeg -hide_banner -i piloto-lqns/salida-presa/piloto-presa.mp4 -af volumedetect -vn -f null - 2>&1 | grep -E "mean_volume|max_volume" | tee -a piloto-lqns/salida-presa/ficha.txt
+          ffmpeg -y -loglevel error -i piloto-lqns/salida-presa/piloto-presa.mp4 -vf "fps=1/2,scale=270:-1,tile=9x2" -frames:v 1 piloto-lqns/salida-presa/hoja.png
           git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
-          git add piloto-lqns/salida
-          git commit -m "Piloto LQNS: render 3D de prueba" || exit 0
+          git add piloto-lqns/salida-presa
+          git commit -m "Piloto LQNS #2: presa (render en GitHub)" || exit 0
           git pull -q --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba

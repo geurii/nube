@@ -1,0 +1,22 @@
+{
+  "tema": "Como una presa enciende una ciudad",
+  "nota": "Piloto LQNS. Texto propio. Datos de fisica basica (energia potencial del agua -> turbina -> generador). Fuente a confirmar antes de publicar: U.S. Department of Energy (energy.gov), explicacion de la energia hidroelectrica.",
+  "frases": [
+    "¿Sabías que una presa puede encender una ciudad entera solo con agua que cae?",
+    "Primero, el agua del embalse entra por una tubería y se lanza hacia abajo.",
+    "Al caer, empuja una turbina y la hace girar cada vez más rápido.",
+    "La turbina mueve un generador, y el generador convierte ese giro en electricidad.",
+    "Así, la fuerza de la gravedad acaba convertida en luz.",
+    "Comparte este video con un amigo que haría lo mismo, sígueme."
+  ],
+  "rotulos": [
+    {"frase": 1, "palabra": "embalse", "texto": "EMBALSE", "ancla": "embalse", "color": "azul"},
+    {"frase": 1, "palabra": "tubería", "texto": "TUBERÍA", "ancla": "tuberia", "color": "gris"},
+    {"frase": 2, "palabra": "turbina", "texto": "TURBINA", "ancla": "turbina", "color": "gris"},
+    {"frase": 3, "palabra": "generador,", "texto": "GENERADOR", "ancla": "generador", "color": "gris"},
+    {"frase": 3, "palabra": "electricidad.", "texto": "¡LUZ!", "ancla": "ciudad", "color": "amarillo"},
+    {"frase": 4, "palabra": "gravedad", "texto": "GRAVEDAD", "ancla": "embalse", "color": "azul"}
+  ],
+  "titulo": ["¿UNA PRESA", "ENCIENDE UNA CIUDAD?"],
+  "pie": "Ilustración simplificada · Fuente: U.S. Department of Energy"
+}
