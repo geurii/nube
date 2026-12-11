@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-10T16:21:12.453Z",
+  "fecha": "2026-12-11T13:35:36.320Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 2,
-  "publicado": 12,
+  "publicado": 13,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "los-misterios-de-las-joyas-reales-3e31",
+      "titulo": "Los misterios de las joyas reales",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "el-misterio-del-swindle-3498",
       "titulo": "El misterio del Swindle",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "que-paso-en-1919-f38b",
       "titulo": "¿Qué pasó en 1919?",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "autobiografia-falsa-quien-la-escribio-fd03",
-      "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
       "estado": "publicado",
       "motivo": ""
     }
