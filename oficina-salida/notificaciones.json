@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxigp2s56vxw",
+    "fecha": "2026-12-11T04:04:22.229Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 210 errores. Próximo ciclo en 21 h."
+  },
+  {
+    "id": "mxigo8mfbfqe",
+    "fecha": "2026-12-11T04:03:43.143Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "Guion rechazado: Laki",
+    "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material menciona la emisión de 120 millones de toneladas de SO₂ y su efecto en cosechas europeas, pero no afirma que el cielo se volvió amarillento. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 209 errores. No se publica. Próximo ciclo en 21 h."
+  },
+  {
     "id": "mxi51ork3zvj",
     "fecha": "2026-12-10T22:38:15.200Z",
     "canal": "lqns",
@@ -671,22 +689,5 @@
     "tipo": "alerta",
     "titulo": "Falló \"Oficina\" en GitHub",
     "texto": "6 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/45693887479"
-  },
-  {
-    "id": "mwwnd8pvx7eo",
-    "fecha": "2026-11-25T21:40:11.491Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 2 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 3 en TikTok. Pendiente: Falló \"Oficina\" en GitHub"
-  },
-  {
-    "id": "mwwnaggmp74t",
-    "fecha": "2026-11-25T21:38:01.558Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"¿Por qué un lápiz roto tiene 68 millones de vistas?\" quedó PÚBLICO ahora mismo: https://youtu.be/ERL-GCARL8I"
   }
 ]

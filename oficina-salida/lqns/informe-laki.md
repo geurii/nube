@@ -11,16 +11,17 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
 ## Intento 1: RECHAZADO
-Editor (6/10): Hook is too long and confusing; story sentences are dense and lack pacing; revelation is too late and not impactful enough.
-- "So the next time you see a volcanic eruption, remember that its reach can span continents and alter climate for years. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
-- "¿Did a single fissure in Iceland unleash a red haze that chilled Europe for?" → La afirmación de una "red haze" (neblina roja) que enfrió Europa no está respaldada por el material; el texto menciona "Laki haze" pero no describe el color rojo ni el enfriamiento específico.
-- "The smoky plume turned Europe’s skies a sickly red, lowering temperatures and ruining crops across the continent." → El material indica que hubo una neblina volcánica y caída de temperaturas, pero no menciona que el cielo se volvió "sickly red" (rojo enfermizo).
-- "But here’s what you didn’t know: the Laki haze caused a 0.5 °C drop in global temperatures, sparking droughts in North Africa and India." → El material menciona una caída de temperaturas globales y posibles sequías, pero no cuantifica la disminución como 0.5 °C; esa cifra no está respaldada.
+Editor (7/10): El gancho es débil y la revelación llega demasiado tarde; falta ritmo sostenido y la conclusión es demasiado larga.
+- "That volcanic fury left Iceland's pastures barren, its people starving, and Europe's climate chilled, proving how a single fissure can rewrite history. What other natural events have reshaped our world?" → El cierre debe terminar exactamente con "Share this video with a friend who would do the same, follow me.".
+- "That volcanic fury left Iceland's pastures barren, its people starving, and Europe's climate chilled, proving how a single fissure can rewrite history. What other natural events have reshaped our world?" → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
+- "The eruption released 8 million tonnes of fluorine, turning grass bright yellow and the air smelled like burnt rubber." → El material menciona la liberación de 8 millones de toneladas de flúor y que la hierba se volvió amarilla, pero no indica que el aire oliera a goma quemada.
+- "Human famine followed, killing about 20% of Iceland’s population and many families lost their homes." → El material confirma la mortalidad de ~20 % de la población por hambruna, pero no menciona que "muchas familias perdieran sus hogares".
+- "But here's what you didn't know: the Laki haze blanketed Europe for months, dimming the sun." → El material habla del "Laki haze" en Europa, pero no especifica la duración "por meses" ni que oscureciera el sol.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## Intento 2: RECHAZADO
-Editor (8/10): Demasiados datos en una sola frase; necesita dividir la información para mantener el ritmo. El gancho es bueno pero el cierre debería ser más impactante. Asegúrate de que la revelación quede justo en el rango de 65‑72 % del total.
-- "Could another hidden eruption reshape our climate right today? Share this video with a friend who would do the same, follow me." → La afirmación de que una erupción oculta podría estar remodelando el clima hoy no está respaldada por el material proporcionado; es una especulación sin evidencia.
+Editor (8/10): The hook is strong but could be punchier; the history segment is still dense—trim the numbers further. The revelation is placed well, but the closing question should feel more urgent. Overall pacing is good, yet tighten the prose for maximum impact.
+- "But the haze lingered over Europe for weeks, dimming the sun." → La duración exacta de la persistencia de la niebla en Europa no está especificada en el material; la afirmación de "se quedó durante semanas" no está respaldada.
 - "(verificador)" → El Verificador no confirmó una aprobación explícita.
 
 ## ERROR
