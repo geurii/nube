@@ -15,8 +15,9 @@ Pausar / reanudar: botones del mismo panel. Publicación automática: botones Ap
 5. Ver cuotas de IA: panel → "Cuotas de IA de hoy". Cambiar topes: `config/cuotas.json`.
 
 ## Lo que aún no está hecho (honesto)
-- Para que la hora automática y las órdenes del panel funcionen, los archivos `fabrica.yml`, `panel-ordenes.yml` y `docs/` deben estar en la rama **main** y GitHub Pages activado (Settings → Pages → main /docs). Hasta entonces la fábrica se dispara cambiando `mexico/fabrica.txt` en la rama `mexico-prueba`.
-- Publicación automática conectada a `mexico-publicar.yml`: falta enlazarla (apagada).
+- **Temas**: desde el 11 dic salen solo de Shorts virales verificados de YouTube (`radar-viral/pool.json`). Instagram y TikTok no se pueden leer sin iniciar sesión, así que hoy no aportan temas.
+- **Fuentes de los datos**: se buscan en la web (DuckDuckGo/Bing y un lector externo). Si una página no se deja leer, el tema se aparta 12 h; a los 3 fallos se descarta. Gemini con búsqueda de Google se usa cuando tiene cuota.
 - Revisión con Gemini (relevancia imagen-guion por visión): no conectada; hoy la coherencia se comprueba por reglas.
+- Fichas y fondos genéricos son un primer catálogo; un tema nuevo (océano, espacio, animales) puede pedir piezas que no existen todavía.
+- Urban Files y la Oficina antigua todavía consultan Wikipedia para datos de artistas y documentales (no se tocaron).
 - Versión en inglés y flujo de nuevas fichas con fotos reales: pendientes.
-- Fichas y fondos genéricos son un primer catálogo; cada tema nuevo puede pedir piezas que no existen todavía.
