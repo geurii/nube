@@ -64,6 +64,8 @@ export const revisarVideo = (mp4, registro = '') => {
   return {ok: fallos.length === 0, fallos, datos};
 };
 
+// Lista ligera de videos para el panel (se rehace en cada latido para que el estado publicado aparezca enseguida)
+const escribirIndice = (todos) => { if (fs.existsSync('cola')) fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado, viral: x.respaldoViral ? {url: x.respaldoViral.url, vistas: x.respaldoViral.vistas, canal: x.respaldoViral.canal} : null})), null, 1)); };
 const [, , cmd, a1, a2, ...resto] = process.argv;
 if (cmd === 'plan') {
   const c = cfg();
@@ -71,6 +73,7 @@ if (cmd === 'plan') {
   const h = new Date();
   const hoy = h.toISOString().slice(0, 10), hora = h.getUTCHours();
   const todos = cola();
+  escribirIndice(todos);
   const hechos = [...todos].filter((x) => x.estado !== 'pendiente').sort((x, y) => (y.actualizado ?? '').localeCompare(x.actualizado ?? ''));
   let fallosSeguidos = 0; for (const x of hechos) { if (x.estado === 'fallido') fallosSeguidos++; else break; }
   const forzado = process.env.FORZAR === '1';
@@ -120,7 +123,7 @@ else if (cmd === 'cierre') {
     const mp4 = `mexico/dibujados/${x.slug}/${x.slug}.mp4`;
     if (['publicado', 'fallido'].includes(x.estado) && Date.now() - (Date.parse(x.actualizado ?? '') || Date.now()) > 14 * 86400_000 && fs.existsSync(mp4)) spawnSync('git', ['rm', '-q', '--ignore-unmatch', mp4]);
   }
-  fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado, viral: x.respaldoViral ? {url: x.respaldoViral.url, vistas: x.respaldoViral.vistas, canal: x.respaldoViral.canal} : null})), null, 1));
+  escribirIndice(todos);
   const u = res.ultimos[0];
   if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : 'listo', u.estado === 'fallido' ? 'Un video falló y se saltó' : 'Video listo para revisar', `${u.titulo}\nEstado: ${u.estado}${u.motivo ? '\n' + u.motivo : ''}\nRevisados: ${res.revisado} · Publicados: ${res.publicado} · Fallidos: ${res.fallido}`);
 }
