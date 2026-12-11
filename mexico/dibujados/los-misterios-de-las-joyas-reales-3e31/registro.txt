@@ -1,0 +1,99 @@
+indices listos
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cerebras: catálogo en límite (429); cooldown persistido durante 15 minutos.
+Cerebras: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: JSON roto (3485 letras)
+OVHcloud/Meta-Llama-3_3-70B-Instruct: The operation was aborted due to timeout
+OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+escenas de los-misterios-de-las-joyas-reales-3e31 listas · origen por escena: respaldo | respaldo | respaldo | respaldo | respaldo · 6+6+6+6+6 tomas · 15 personajes distintos · 10 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 18/30 · irreparables 0
+avisos:
+ - control de calidad: 18 de 30 tomas reparadas (sin objeto/acción 9, no cumplían su frase 9, repetidas 0, rotas 0)
+ - escena 5: "mapa" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 5: "mapa" se baja y achica para no tapar la cara
+guion dibujado listo: 6 6 6 6 6 planos animados
+indices listos
+
+===== lqns-los-misterios-de-las-joyas-reales-3e31 =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 5.2 s, 12 palabras
+  escena 2/5 (edge)... 13.3 s, 35 palabras
+  escena 3/5 (edge)... 16.5 s, 42 palabras
+  escena 4/5 (edge)... 7.4 s, 20 palabras
+  escena 5/5 (edge)... 12.7 s, 31 palabras
+
+Audio: public/audio/lqns-los-misterios-de-las-joyas-reales-3e31.wav (57.4 s)
+Tiempos: guion/palabras.json (140 palabras alineadas)
+  voz: 57.4 s fuera de rango -> regrabo a velocidad 18%
+Voz: es-MX-JorgeNeural · velocidad 18% · tono -6 Hz
+  escena 1/5 (edge)... 4.8 s, 12 palabras
+  escena 2/5 (edge)... 12.4 s, 35 palabras
+  escena 3/5 (edge)... 15.3 s, 42 palabras
+  escena 4/5 (edge)... 6.9 s, 20 palabras
+  escena 5/5 (edge)... 11.8 s, 31 palabras
+
+Audio: public/audio/lqns-los-misterios-de-las-joyas-reales-3e31.wav (53.7 s)
+Tiempos: guion/palabras.json (140 palabras alineadas)
+  voz: 53.7 s (dentro de 50-55.5)
+
+Lo Que No Sabías · "Los misterios de las joyas reales" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 54.3 s  (3256 frames a 60 fps)
+Escenas:
+    0.0s →   4.7s    0%  hook       6 fondos               ¿Sabías que en 1890 se fabricó una corona pesada…
+    4.7s →  17.4s    9%  historia   6 fondos               Estos objetos de metal y joyas acompañan coronac…
+   17.4s →  33.3s   32%  historia   6 fondos               En Etiopía, las coronas imperiales son cilindros…
+   33.3s →  41.1s   61%  revelacion 6 fondos               Curiosamente, muchas de esas joyas reales termin…
+   41.1s →  54.3s   76%  veredicto  6 fondos               Así, los tesoros que representan reinos siguen v…
+
+Avisos:
+  ⚠ La revelación empieza al 61% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-los-misterios-de-las-joyas-reales-3e31.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-los-misterios-de-las-joyas-reales-3e31.mp4
+  compresión 1352 kbps → 9.44 MB
+  ✔ out/serie/lqns-los-misterios-de-las-joyas-reales-3e31-subida.mp4 (9.44 MB)
+
+Lote terminado.

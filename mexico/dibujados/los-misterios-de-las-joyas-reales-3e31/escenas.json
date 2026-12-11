@@ -1,0 +1,767 @@
+{
+ "slug": "los-misterios-de-las-joyas-reales-3e31",
+ "nombre": "uflosmisteriosde",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "accion": "pensando",
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "agente-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "accion": "pensando",
+     "fondo": "ciudadDia",
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "accion": "pensando",
+     "fondo": "biblioteca",
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "detective-b-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "detective-c-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "accion": "pensando",
+     "fondo": "laboratorio",
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "gesto": "sorpresa",
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "accion": "pensando",
+     "fondo": "excavacion",
+     "sujetos": [
+      {
+       "ficha": "detective-c-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "accion": "pensando",
+     "fondo": "oficinaModerna",
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "explorador-b-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "explorador-c-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    }
+   ],
+   "origen": "respaldo"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 130,
+       "y": 150,
+       "w": 280,
+       "h": 340
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 135,
+       "s": 118,
+       "y": 470,
+       "mira": 0
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "museo"
+     },
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 130,
+       "y": 150,
+       "w": 280,
+       "h": 340
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 405,
+       "s": 118,
+       "y": 470,
+       "mira": 0.25
+      }
+     ]
+    },
+    {
+     "fondo": "museo",
+     "props": [
+      {
+       "tipo": "cuadroArte",
+       "x": 130,
+       "y": 150,
+       "w": 280,
+       "h": 340
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 135,
+       "s": 118,
+       "y": 470,
+       "mira": 0.5
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 320,
+       "s": 300,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 405,
+       "s": 118,
+       "y": 470,
+       "mira": 0,
+       "gesto": "sorpresa"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 320,
+       "s": 300,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "s": 118,
+       "y": 470,
+       "mira": 0.25
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "oficinaModerna"
+     },
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 320,
+       "s": 300,
+       "abierta": true
+      }
+     ]
+    }
+   ],
+   "origen": "respaldo"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "biblioteca",
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 405,
+       "s": 118,
+       "y": 470,
+       "mira": 0.25
+      }
+     ]
+    },
+    {
+     "fondo": "excavacion",
+     "sujetos": [
+      {
+       "ficha": "detective-c-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "idea"
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "explorador-b-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "gesto": "sorpresa"
+      }
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "ciudadNoche"
+     },
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25
+      },
+      {
+       "ficha": "explorador-c-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25
+      }
+     ],
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ]
+    },
+    {
+     "fondo": "ciudadNoche",
+     "props": [
+      {
+       "tipo": "puertaForzada",
+       "x": 150,
+       "y": 120,
+       "w": 240,
+       "h": 520
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-c-gen",
+       "x": 405,
+       "s": 118,
+       "y": 470,
+       "mira": 0.5
+      }
+     ]
+    }
+   ],
+   "origen": "respaldo"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "sujetos": [
+      {
+       "ficha": "detective-b-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "accion": "asustado"
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "excavacion",
+     "sujetos": [
+      {
+       "ficha": "detective-c-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "detective-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "oficinaModerna",
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "idea"
+      },
+      {
+       "ficha": "explorador-b-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "explorador-c-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "puerto",
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "gesto": "sorpresa",
+       "accion": "asustado"
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "tribunal",
+     "sujetos": [
+      {
+       "ficha": "explorador-c-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "explorador-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "idea"
+      },
+      {
+       "ficha": "guardia-b-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "guardia-c-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": []
+    }
+   ],
+   "origen": "respaldo"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cueva",
+     "props": [
+      {
+       "tipo": "cofre",
+       "x": 300,
+       "y": 660,
+       "s": 300
+      },
+      {
+       "tipo": "antorcha",
+       "x": 110,
+       "y": 640,
+       "s": 300
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 135,
+       "s": 118,
+       "y": 470,
+       "mira": 0
+      }
+     ]
+    },
+    {
+     "accion": "pensando",
+     "fondo": {
+      "tipo": "cueva"
+     },
+     "sujetos": [
+      {
+       "ficha": "detective-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "explorador-b-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25,
+       "accion": "pensando"
+      }
+     ],
+     "props": [
+      {
+       "tipo": "cofre",
+       "x": 300,
+       "y": 660,
+       "s": 300
+      },
+      {
+       "tipo": "antorcha",
+       "x": 110,
+       "y": 640,
+       "s": 300
+      }
+     ]
+    },
+    {
+     "fondo": "puerto",
+     "sujetos": [
+      {
+       "ficha": "explorador-b-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "explorador-c-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "explorador-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "puerto",
+     "props": [
+      {
+       "tipo": "mapa"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 270,
+       "s": 190,
+       "y": 400,
+       "mira": 0,
+       "gesto": "sorpresa",
+       "accion": "pensando"
+      }
+     ]
+    },
+    {
+     "accion": "pensando",
+     "fondo": "museo",
+     "sujetos": [
+      {
+       "ficha": "explorador-gen",
+       "x": 150,
+       "s": 140,
+       "y": 400,
+       "mira": 0.25,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "guardia-b-gen",
+       "x": 390,
+       "s": 140,
+       "y": 400,
+       "mira": -0.25,
+       "accion": "pensando"
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "ciudadDia",
+     "sujetos": [
+      {
+       "ficha": "guardia-b-gen",
+       "x": 100,
+       "s": 110,
+       "y": 400,
+       "mira": 0.5,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "guardia-c-gen",
+       "x": 270,
+       "s": 110,
+       "y": 400,
+       "mira": 0
+      },
+      {
+       "ficha": "guardia-gen",
+       "x": 440,
+       "s": 110,
+       "y": 400,
+       "mira": -0.5
+      }
+     ],
+     "props": []
+    }
+   ],
+   "origen": "respaldo"
+  }
+ ],
+ "qa": {
+  "total": 30,
+  "sinRepresentacion": 9,
+  "noCumplian": 9,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 18,
+  "fallos": [],
+  "oficios": 1,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "respaldo",
+  "respaldo",
+  "respaldo",
+  "respaldo",
+  "respaldo"
+ ],
+ "contexto": "generico"
+}
