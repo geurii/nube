@@ -4,7 +4,7 @@
 //   2. Si no alcanza: Gemini con la Búsqueda de Google (grounding), que devuelve el resumen y las páginas que lo respaldan.
 //      Si las fuentes dicen que el hecho viral es FALSO o EXAGERADO, el tema se descarta (no repetimos mitos virales).
 // Devuelve {titulo, texto, url, urls, extra, soloWeb} o {descartar, motivo} o null. Nunca lanza.
-import {buscarOllama, buscarEnLaWeb} from './investigar-web.mjs';
+import {buscarOllama, buscarDuckDuckGo, buscarDuckDuckGoLite, buscarBing} from './investigar-web.mjs';
 import {modelosGemini} from './gemini-modelos.mjs';
 
 const WIKI = /wiki(pedia|media|wand|data)|dbpedia/i;
@@ -16,44 +16,66 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const limpiar = (h) => String(h ?? '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/\s+/g, ' ').trim();
 const NO_ES_FUENTE = /youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|reddit\.com|pinterest\.|dailymotion\.|vimeo\.|quora\.com|(^|\.)x\.com$|twitter\.com|threads\.net|9gag\.com|imdb\.com|amazon\.|ebay\.|aliexpress\.|etsy\.com|spotify\.com|soundcloud\.com/i;
 const parrafos = (lineas) => lineas.map((x) => x.trim()).filter((x) => x.length > 60 && /[.,;:]/.test(x) && x !== x.toUpperCase() && !/cookie|subscribe|newsletter|sign in|log in|all rights reserved|privacy policy/i.test(x)).join(' ');
-/** Lector externo (r.jina.ai, gratis y sin llave): abre la página desde sus servidores cuando GitHub no la deja abrir directamente. */
+const parrafosHtml = (html) => [...String(html).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => limpiar(m[1])).filter((x) => x.length > 45).join(' ');
+let lectorCerrado = false; // si el lector externo rechaza a GitHub (401/403/429), no se insiste en el resto de la corrida
+/** Lector externo (r.jina.ai, gratis): abre la página desde sus servidores cuando GitHub no la deja abrir directamente. */
 const lectorExterno = async (url) => {
+  if (lectorCerrado) return {texto: '', error: 'lector cerrado'};
   const r = await fetch('https://r.jina.ai/' + url, {headers: {Accept: 'text/plain', 'X-Return-Format': 'text', 'User-Agent': UA}, signal: AbortSignal.timeout(35000)}).catch(() => null);
-  if (!r?.ok) return {texto: '', error: r ? 'lector ' + r.status : 'lector sin respuesta'};
+  if (!r?.ok) { if (r && [401, 403, 429].includes(r.status)) lectorCerrado = true; return {texto: '', error: r ? 'lector ' + r.status : 'lector sin respuesta'}; }
   return {texto: parrafos((await r.text()).split(/\n+/))};
 };
-/** Texto legible de una página: primero directo; si no se deja, con el lector externo; si tampoco, el texto que trajo el buscador. */
+/** Copia guardada en el Internet Archive (web.archive.org): sirve cuando la página bloquea a GitHub. */
+const copiaArchivada = async (url) => {
+  const r = await fetch(`https://web.archive.org/web/2026id_/${url}`, {headers: {'User-Agent': UA}, signal: AbortSignal.timeout(30000), redirect: 'follow'}).catch(() => null);
+  if (!r?.ok) return {texto: '', error: r ? 'archivo ' + r.status : 'archivo sin respuesta'};
+  return {texto: parrafosHtml(await r.text())};
+};
+/** Texto legible de una página: directo; si no, copia del Internet Archive; si no, lector externo; si no, el texto del buscador. */
 const leerPagina = async (res) => {
   let motivo = '';
   try {
     const r = await fetch(res.url, {headers: {'User-Agent': UA, 'Accept-Language': 'en,es;q=0.8'}, signal: AbortSignal.timeout(15000), redirect: 'follow'});
     if (r.ok) {
-      const html = await r.text();
-      const t = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => limpiar(m[1])).filter((x) => x.length > 45).join(' ');
+      const t = parrafosHtml(await r.text());
       if (t.length >= 400) return {texto: t, via: 'directo'};
       motivo = 'directo: poco texto';
     } else motivo = 'directo ' + r.status;
   } catch (e) { motivo = 'directo: ' + String(e.name ?? e).slice(0, 30); }
+  const a = await copiaArchivada(res.url);
+  if (a.texto.length >= 400) return {texto: a.texto, via: 'archivo'};
   const j = await lectorExterno(res.url);
   if (j.texto.length >= 400) return {texto: j.texto, via: 'lector'};
   const delBuscador = String(res.contenido ?? '');
   if (delBuscador.length >= 300) return {texto: delBuscador, via: 'buscador'};
-  return {texto: '', via: '', motivo: `${motivo}; ${j.error ?? 'lector: poco texto'}`};
+  return {texto: '', via: '', motivo: `${motivo}; ${a.error ?? 'archivo: poco texto'}; ${j.error ?? 'lector: poco texto'}`};
+};
+
+const PALABRAS_VACIAS = ['does', 'what', 'when', 'where', 'which', 'with', 'that', 'this', 'from', 'have', 'they', 'their', 'there', 'about', 'into', 'than', 'then', 'them', 'were', 'been', 'only', 'still', 'today', 'explained', 'facts', 'true', 'story', 'really', 'much', 'many', 'some', 'most', 'very'];
+const MOTORES = [['Ollama', buscarOllama], ['DuckDuckGo', buscarDuckDuckGo], ['DuckDuckGo lite', buscarDuckDuckGoLite], ['Bing', buscarBing]];
+/** Resultados de varios buscadores que mencionan el tema en su título o resumen (Bing a veces devuelve basura a los robots: se filtra). */
+const candidatosDe = async (consulta, claves) => {
+  const vistos = new Map();
+  for (const [nombre, buscar] of MOTORES) {
+    if (String(process.env.FUENTES_SALTAR ?? '').split(',').includes(nombre)) continue; // solo para pruebas
+    let r = [];
+    try { r = await buscar(consulta, 10); } catch (e) { if (!/sin OLLAMA_API_KEY/.test(String(e.message))) console.log(`  ${nombre}: ${String(e.message ?? e).slice(0, 80)}`); continue; }
+    const rel = r.filter((x) => { const d = hostDe(x.url); if (!d || WIKI.test(d) || NO_ES_FUENTE.test(d)) return false; const t = norm(`${x.titulo} ${x.texto} ${x.url}`); return !claves.length || claves.filter((w) => t.includes(w)).length >= Math.min(2, claves.length); });
+    console.log(`  ${nombre} (${consulta}): ${r.length} resultados, ${rel.length} relevantes`);
+    for (const x of rel) if (!vistos.has(x.url)) vistos.set(x.url, x);
+    if (vistos.size >= 6) break;
+  }
+  return [...vistos.values()];
 };
 
 /** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). Sin Wikipedia, sin videos ni redes. */
 export const paginasDelHecho = async (busqueda, max = 4) => {
-  const claves = norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !['does', 'what', 'when', 'where', 'which', 'with', 'that', 'this', 'from', 'have', 'they', 'their', 'there', 'about', 'into', 'than', 'then', 'them', 'were', 'been', 'only', 'still', 'today'].includes(w));
+  const claves = [...new Set(norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !PALABRAS_VACIAS.includes(w)))];
   const vistos = new Set(), probados = new Set(), salida = [];
-  for (const consulta of [busqueda, `${busqueda} explained`, `${busqueda} facts true story`]) {
-    let res = [];
-    try { res = await buscarOllama(consulta, 10); console.log(`  buscador Ollama (${consulta}): ${res.length} resultados`); } catch (e) { if (!/sin OLLAMA_API_KEY/.test(String(e.message))) console.log(`  buscador Ollama: ${String(e.message ?? e).slice(0, 120)}`); }
-    if (res.length < 3) { try { const otros = await buscarEnLaWeb(consulta, 10); res = [...res, ...otros]; } catch (e) { console.log(`  buscador web: ${String(e.message ?? e).slice(0, 160)}`); } }
-    const utiles = res.filter((x) => { const d = hostDe(x.url); return d && !WIKI.test(d) && !NO_ES_FUENTE.test(d) && !vistos.has(d) && !probados.has(x.url); });
-    console.log(`  buscador (${consulta}): ${res.length} resultados, ${utiles.length} de sitios que no son videos ni redes`);
-    for (const x of utiles) {
+  for (const consulta of [busqueda, `${busqueda} explained`, `${busqueda} facts`]) {
+    for (const x of await candidatosDe(consulta, claves)) {
       const dominio = hostDe(x.url);
-      if (vistos.has(dominio)) continue;
+      if (vistos.has(dominio) || probados.has(x.url)) continue;
       probados.add(x.url);
       const p = await leerPagina(x);
       const t = norm(p.texto);

@@ -25,7 +25,7 @@ const destino = (href) => {
   try { const u = href.startsWith('//') ? 'https:' + href : href; const real = new URL(u).searchParams.get('uddg'); return real ? decodeURIComponent(real) : u; }
   catch { return null; }
 };
-const buscarDuckDuckGo = async (consulta, max = 6) => {
+export const buscarDuckDuckGo = async (consulta, max = 6) => {
   const r = await fetch(`https://html.duckduckgo.com/html/?q=${encodeURIComponent(consulta)}`, {headers: {'User-Agent': UA}, signal: AbortSignal.timeout(25000)});
   if (!r.ok) throw new Error('buscador ' + r.status);
   const html = await r.text(), salida = [];
@@ -53,9 +53,40 @@ const buscarDuckDuckGo = async (consulta, max = 6) => {
   return salida;
 };
 
+// Versión "lite" de DuckDuckGo: otra puerta del mismo buscador, a veces abierta cuando la normal no responde desde GitHub.
+export const buscarDuckDuckGoLite = async (consulta, max = 6) => {
+  const r = await fetch(`https://lite.duckduckgo.com/lite/?q=${encodeURIComponent(consulta)}`, {headers: {'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9'}, signal: AbortSignal.timeout(25000)});
+  if (!r.ok) throw new Error('buscador lite ' + r.status);
+  const html = await r.text(), salida = [];
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*class=['"]result-link['"][^>]*>([\s\S]*?)<\/a>/gi)) {
+    const url = destino(m[1].replace(/&amp;/g, '&'));
+    if (!url || !/^https?:/.test(url) || SIN_WIKI.test(hostDe(url))) continue;
+    const titulo = limpiar(m[2]);
+    const resto = html.slice(m.index + m[0].length, m.index + m[0].length + 1500);
+    const texto = limpiar(/class=['"]result-snippet['"][^>]*>([\s\S]*?)<\/td>/i.exec(resto)?.[1] ?? '');
+    if (!titulo) continue;
+    salida.push({titulo: titulo.slice(0, 160), url, texto: texto.slice(0, 500), host: hostDe(url)});
+    if (salida.length >= max) break;
+  }
+  return salida;
+};
+
 // Buscador alternativo: DuckDuckGo puede limitar IPs de GitHub Actions (429/403).
 // Bing se consulta de forma independiente para que una caída del primero no agote la selección editorial.
-const buscarBing = async (consulta, max = 6) => {
+// Bing entrega enlaces de seguimiento (bing.com/ck/a?...&u=a1<base64>): se decodifica la dirección real de la página.
+const realDeBing = (href) => {
+  try {
+    const h = String(href).replace(/&amp;/g, '&');
+    const u = new URL(h);
+    if (!/(^|\.)bing\.com$/i.test(u.hostname)) return h;
+    const enc = u.searchParams.get('u');
+    if (!enc) return null;
+    const b = enc.replace(/^a1/, '').replace(/-/g, '+').replace(/_/g, '/');
+    const real = Buffer.from(b + '='.repeat((4 - (b.length % 4)) % 4), 'base64').toString('utf8');
+    return /^https?:\/\/[^\s]+$/i.test(real) ? real : null;
+  } catch { return null; }
+};
+export const buscarBing = async (consulta, max = 6) => {
   const r = await fetch(`https://www.bing.com/search?q=${encodeURIComponent(consulta)}&count=10&setlang=es`, {
     headers: {'User-Agent': UA, 'Accept-Language': 'es,en;q=0.8'},
     signal: AbortSignal.timeout(25000),
@@ -65,7 +96,7 @@ const buscarBing = async (consulta, max = 6) => {
   const salida = [];
   for (const m of html.matchAll(/<li[^>]*class=["'][^"']*b_algo[^"']*["'][^>]*>([\s\S]*?)<\/li>/gi)) {
     const bloque = m[1];
-    const href = /<h2[^>]*>\s*<a[^>]*href=["']([^"']+)["']/i.exec(bloque)?.[1];
+    const href = realDeBing(/<h2[^>]*>\s*<a[^>]*href=["']([^"']+)["']/i.exec(bloque)?.[1] ?? '');
     const titulo = limpiar(/<h2[^>]*>([\s\S]*?)<\/h2>/i.exec(bloque)?.[1] ?? '');
     const texto = limpiar(/<p[^>]*>([\s\S]*?)<\/p>/i.exec(bloque)?.[1] ?? '');
     if (!href || !/^https?:\/\//i.test(href) || SIN_WIKI.test(hostDe(href)) || !titulo) continue;
