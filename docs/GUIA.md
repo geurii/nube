@@ -1,7 +1,7 @@
 # Guía de una página · la fábrica de videos
 
 ## Qué hace la máquina
-Cada hora, GitHub mira `config/fabrica.json`. Si es una hora de producción: toma un tema de un **Short viral verificado** de YouTube (mínimo 500.000 vistas), busca los datos en **al menos 2 páginas web**, escribe un guion de 5 escenas usando **solo** lo que dicen esas páginas, lo verifica, dibuja el video en pixel art (fondos y objetos que muestran lo que se dice), lo narra, lo renderiza (~10 min) y lo revisa (imagen, sonido, duración, coherencia). **Nunca repite un tema ya publicado** (lista en `config/temas-hechos.json`). Con `publicarAuto` encendido, lo que pasa la revisión se publica solo en YouTube, Facebook, Instagram y TikTok; si no, queda esperando tu aprobación. Te llega un aviso al celular en palabras simples.
+Cada hora, GitHub mira `config/fabrica.json`. Si es una hora de producción: toma un tema de un **Short viral verificado** de YouTube (mínimo 500.000 vistas), busca los datos en **al menos 2 páginas web**, escribe un guion de 5 escenas usando **solo** lo que dicen esas páginas, lo verifica (y comprueba que cuenta **el mismo hecho** del Short viral), dibuja el video en pixel art (fondos y objetos que muestran lo que se dice), lo narra, lo renderiza (~10 min) y lo revisa (imagen, sonido, duración, coherencia). **Nunca repite un tema ya publicado** (lista en `config/temas-hechos.json`). Con `publicarAuto` encendido, lo que pasa la revisión se publica solo en YouTube, Facebook, Instagram y TikTok; si no, queda esperando tu aprobación. Te llega un aviso al celular en palabras simples.
 
 ## Cómo se cambia el horario
 Panel (https://geurii.github.io/nube/) → "Horario y videos por día": escribe las horas de República Dominicana (ej. `10, 18`) y los videos por día → "Aplicar" → en GitHub pulsa **Submit new issue**. En menos de un minuto Jules confirma. (Alternativa: editar `config/fabrica.json`; horas en UTC = hora RD + 4.)
@@ -19,7 +19,9 @@ Pausar / reanudar: botones del mismo panel. Publicación automática: botones Ap
 - **Temas**: desde el 11 dic salen solo de Shorts virales verificados de YouTube (`radar-viral/pool.json`). Instagram y TikTok no se pueden leer sin iniciar sesión, así que hoy no aportan temas.
 - **Fuentes de los datos**: se buscan en la web (Mwmbl primero desde el 12 dic; luego DuckDuckGo/Bing y un lector externo). Si una página no se deja leer, el tema se aparta 12 h; a los 3 fallos se descarta. Gemini con búsqueda de Google se usa cuando tiene cuota.
 - Revisión con Gemini (relevancia imagen-guion por visión): no conectada; hoy la coherencia se comprueba por reglas.
-- Fichas y fondos genéricos: ya hay cielo, espacio, mar, cocina, hospital, carretera y sala; cada video usa los fondos de su tema y un protagonista fijo (12 dic). Animales y naturaleza aún tienen pocas piezas.
+- Fichas y fondos genéricos: ya hay cielo, espacio, mar, cocina, hospital, carretera y sala; cada video usa los fondos de su tema y un protagonista fijo (12 dic). Desde el 12 dic también hay selva de día, mono, ADN, escalera de la evolución y ramas del ancestro; aun así, animales y naturaleza tienen pocas piezas.
 - Si un video revisado no se puede subir, la fábrica lo reintenta sola (3 veces en 72 h) y solo avisa si falla las 3.
 - Urban Files y la Oficina antigua todavía consultan Wikipedia para datos de artistas y documentales (no se tocaron).
 - Versión en inglés y flujo de nuevas fichas con fotos reales: pendientes.
+- **Primer video del motor nuevo publicado**: 12 dic 06:51 UTC, "Un mono macaco con el 93% de tu ADN" (YouTube, Facebook, Instagram y TikTok).
+- La copia pública del MP4 para las redes falla con "Bad credentials" (token de GitHub vencido); las redes usan un enlace temporal de 24 h y funcionan igual.
