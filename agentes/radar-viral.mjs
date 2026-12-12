@@ -58,6 +58,7 @@ const api = async (tk, ruta, params) => {
 export const temasYaHechos = () => {
   const s = [];
   for (const dir of ['cola', 'mexico/guion-auto']) if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f.endsWith('.json')) { const x = leer(`${dir}/${f}`, {}); for (const k of ['titulo', 'fuenteTitulo']) if (x[k]) s.push(String(x[k])); }
+  for (const t of leer('config/temas-hechos.json', {}).titulos ?? []) s.push(String(t)); // temas publicados antes de la fabrica (Bloop, Mary Celeste...)
   return [...new Set(s)];
 };
 

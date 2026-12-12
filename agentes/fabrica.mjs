@@ -6,7 +6,7 @@
 // Regla: un video que falla se SALTA; la cola sigue. Nada se publica salvo publicarAuto=true Y revisión aprobada.
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {sembrar} from './temas-auto.mjs';
+import {sembrar, yaPublicado} from './temas-auto.mjs';
 import {avisarTelefono} from './aviso.mjs';
 import {formatoActivo} from './cuentas.mjs';
 
@@ -123,6 +123,7 @@ if (cmd === 'plan') {
   const reg = fs.existsSync(`mexico/dibujados/${slug}/registro.txt`) ? fs.readFileSync(`mexico/dibujados/${slug}/registro.txt`, 'utf8') : '';
   const r = revisarVideo(mp4, reg);
   const inco = revisarCoherencia(`mexico/auto/${slug}.json`); if (inco.length) { r.ok = false; r.fallos.push(...inco); }
+  { const gA = leer(`mexico/guion-auto/${slug}.json`, null); const rep = gA && yaPublicado(`${gA.titulo ?? ''} ${(gA.escenas ?? []).join(' ')} ${(gA.hashtags ?? []).join(' ')}`); if (rep) { r.ok = false; r.fallos.push(`tema ya publicado en el canal (${rep}): no se repite`); } }
   const dir = `mexico/dibujados/${slug}`; fs.mkdirSync(dir, {recursive: true});
   fs.writeFileSync(`${dir}/revision.json`, JSON.stringify({fecha: ahora(), ...r}, null, 2));
   marcar(slug, r.ok ? 'revisado' : 'fallido', r.ok ? '' : 'revisión técnica: ' + r.fallos.join('; '));
