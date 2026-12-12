@@ -1,0 +1,962 @@
+{
+ "slug": "huevo-que-gira-en-circulo-perfecto-sobre-acantil-c6a4",
+ "nombre": "ufhuevoquegiraen",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 100,
+       "y": 600,
+       "w": 340,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "49175 FOTOS"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 150,
+       "y": 620,
+       "w": 240,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "asombrado",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "flash"
+     ],
+     "textos": [
+      "FOTOGRAFÍAS"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "lupaGrande",
+       "x": 200,
+       "y": 300,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 460,
+       "s": 130,
+       "mira": "arriba",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DETALLE"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "mapa",
+       "x": 80,
+       "y": 280,
+       "w": 380,
+       "h": 300
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 460,
+       "y": 460,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "analítico",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "CIFRAS"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 250,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130,
+       "mira": "centro",
+       "gesto": "sorprendido",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "confeti"
+     ],
+     "textos": [
+      "INCREÍBLE"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 300,
+       "y": 200,
+       "w": 200,
+       "h": 200,
+       "desde": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 440,
+       "s": 150,
+       "mira": "arriba",
+       "gesto": "triunfante",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "¡SORPRENDENTE!"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AL EMPUJARSE"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EL HUEVO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 200,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "TRAZA"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 200,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "UNA"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 200,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "TRAYECTORIA"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 200,
+       "y": 400,
+       "s": 150,
+       "abierta": false
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 400,
+       "s": 190,
+       "accion": "amarrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CIRCULAR"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 100,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 200,
+       "mira": 0,
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "HUEVOS OVALADOS"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 250,
+       "y": 550,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 400,
+       "s": 180,
+       "mira": 0,
+       "gesto": "neutral",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "RUEDAN CIRCULO"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 200,
+       "y": 560,
+       "s": 110
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "sospechoso",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CIRCULO ESTRECHO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 240,
+       "y": 570,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 160,
+       "mira": 0,
+       "gesto": "severo",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 460,
+       "y": 420,
+       "s": 160,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "rayos"
+     ],
+     "textos": [
+      "RARA VEZ CAEN"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 260,
+       "y": 560,
+       "s": 115
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 170,
+       "mira": 0,
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PRECARIO BORDE"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 220,
+       "y": 560,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 180,
+       "mira": 0,
+       "gesto": "curioso",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "lluviaFina"
+     ],
+     "textos": [
+      "ACANTILADO"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 240,
+       "y": 560,
+       "s": 130
+      },
+      {
+       "tipo": "linterna",
+       "x": 380,
+       "y": 500,
+       "s": 80,
+       "origen": 0,
+       "ang": 0
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 460,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "HUEVO GIRA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 380,
+       "y": 500,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ASIMETRÍA FACILITA"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 300,
+       "y": 200,
+       "s": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 350,
+       "s": 130,
+       "mira": 180,
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GALLINA EXPULSA"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "cinta",
+       "x": 260,
+       "y": 600
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "HUEVO SIN ESFUERZO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 250,
+       "y": 250,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130,
+       "mira": 180,
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FORMA ASIMÉTRICA"
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 340,
+       "y": 480,
+       "s": 110
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 430,
+       "s": 140,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EXPULSIÓN FÁCIL"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "vinilo",
+       "x": 320,
+       "y": 300,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 360,
+       "s": 130,
+       "mira": 180,
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "HUEVO EN VUELO"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "cinta",
+       "y": 420
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CÍRCULO PERFECTO",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "linterna",
+       "x": 200,
+       "y": 350,
+       "w": 80,
+       "h": 200,
+       "s": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 340,
+       "y": 400,
+       "s": 180,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "TRUCO EVOLUTIVO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "documento",
+       "x": 150,
+       "y": 350,
+       "w": 120,
+       "h": 80
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "REAL VERDADERO",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "cajaFuerte",
+       "x": 260,
+       "y": 350,
+       "s": 130,
+       "abierta": true
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 420,
+       "s": 120,
+       "accion": "idea"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 120,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "celular",
+       "x": 300,
+       "y": 340,
+       "w": 100,
+       "h": 180
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 270,
+       "y": 420,
+       "s": 170,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VIDEO",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "selloRojo",
+       "x": 260,
+       "y": 300,
+       "w": 120,
+       "h": 120,
+       "desde": 1
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 180,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "cocina",
+     "props": [
+      {
+       "tipo": "microfono",
+       "x": 250,
+       "y": 350,
+       "s": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 180,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 320,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 440,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AMIGO",
+       "y": 660
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 32,
+  "sinRepresentacion": 0,
+  "noCumplian": 2,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 2,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
