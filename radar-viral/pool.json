@@ -1119,7 +1119,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 1 termina a medias (\"…madre lo note\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:16:07.820Z",
+   "cambiado": "2026-12-12T05:16:07.820Z"
   },
   {
    "id": "2h9sVRJDh6k",
@@ -1493,7 +1496,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"2,7\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:16:16.958Z",
+   "cambiado": "2026-12-12T05:16:16.958Z"
   },
   {
    "id": "k9iMOO8jELc",
@@ -1527,7 +1533,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 22 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:16:58.748Z",
+   "cambiado": "2026-12-12T05:16:58.748Z"
   },
   {
    "id": "6GLtV5fauD8",
