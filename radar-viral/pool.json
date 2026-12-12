@@ -232,11 +232,11 @@
     "busqueda": "Kante Wale Baba 24 hours sleeping on thorns Kumbh Mela",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-12T20:02:32.316Z",
-   "cambiado": "2026-12-12T08:02:32.316Z"
+   "cambiado": "2026-12-12T23:06:06.946Z"
   },
   {
    "id": "nY_X2wUFW-E",
@@ -1273,10 +1273,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 1 termina a medias (\"…madre lo note\"): escribe la frase completa y ciérrala con punto o signo",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T17:16:07.820Z",
-   "cambiado": "2026-12-12T05:16:07.820Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 termina a medias (\"…Ahora por favor\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T11:08:16.735Z",
+   "cambiado": "2026-12-12T23:08:16.735Z"
   },
   {
    "id": "2h9sVRJDh6k",
@@ -1651,10 +1651,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"2,7\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T17:16:16.958Z",
-   "cambiado": "2026-12-12T05:16:16.958Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: relleno \"realmente?\": quita las palabras vacías y agrega otro dato verdadero del texto",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T11:09:18.682Z",
+   "cambiado": "2026-12-12T23:09:18.682Z"
   },
   {
    "id": "k9iMOO8jELc",

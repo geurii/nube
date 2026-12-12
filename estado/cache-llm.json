@@ -1,58 +1,4 @@
 {
- "f0b19872f273d39b3234": {
-  "texto": "{\n  \"titulo\": \"¿ENGAÑO MORTAL?\\n¿QUIÉN LO CREYÓ?\",\n  \"ganchoTexto\": \"¿ENGAÑO MORTAL?\\n¿QUIÉN LO CREYÓ?\",\n  \"descripcion\": \"Una trama de espionaje que cambió el rumbo de la guerra. Descubre cómo un cadáver se convirtió en la clave del engaño. #OperationMincemeat #Decepción #SegundaGuerraMundial #HistoriaSecreta #Ingenio\",\n  \"escenas\": [\n    \"¿Sabías que en 1943 engañaron a los alemanes con un cadáver?\",\n    \"Dos agentes británicos obtuvieron el cuerpo de un vagabundo que había muerto por envenenamiento, lo vistieron como oficial de la Marina y le colocaron documentos falsos que sugerían un ataque a Grecia y Cerdeña.\",\n    \"El cadáver fue lanzado desde un submarino frente a la costa española, donde un pescador lo recogió. Las autoridades neutrales enviaron los papeles a la inteligencia alemana, que los estudió y creyó la trampa, desviando tropas hacia el este.\",\n    \"El giro: los alemanes no solo leyeron los documentos, también los compartieron con sus espías, confirmando la ilusión completa.\",\n    \"La operación cambió la guerra, mostrando que una mentira bien puesta puede mover ejércitos. ¿Ingenioso engaño o simple farsante? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796705094432
- },
- "25abae6aa0234907cb86": {
-  "texto": "{\"no_respaldadas\":[\"los alemanes no solo leyeron los documentos, también los compartieron con sus espías\"],\"nombres_de_personas\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1796705095281
- },
- "0f20772bab7ccb4ecebb": {
-  "texto": "{\"titulo\":\"¿Quién engañó a los alemanes?\",\"ganchoTexto\":\"¿Sabías que\\nEn 1943 un cadáver fingió ser oficial y engañó a los alemanes?\",\"descripcion\":\"Descubre cómo un cuerpo falso cambió la guerra. La historia que nadie contó. #OperaciónMincemeat #DecepciónMilitar #HistoriaOscura #GuerraSegunda #Estrategia\",\"escenas\":[\"¿Sabías que en 1943 un cadáver fingió ser oficial y engañó a los alemanes?\",\"El cuerpo, de un vagabundo que murió por veneno, fue vestido con uniforme y cargado con papeles que indicaban que atacarían Grecia y Sardinia antes de Sicilia.\",\"Los documentos, junto con una carta de un general británico, fueron dejados en la costa española, donde un pescador los recuperó y los entregó al gobierno neutral para que los alemanes.\",\"Al abrirlos, los alemanes creyeron que el invasor se dirigía a Sicilia, por lo que redirigieron refuerzos a Grecia y Sardinia, dejando a Sicilia sin defensa y acelerando su liberación para los aliados en el mar y tierra.\",\"Así, la mentira salvó miles y cambió la historia. ¿Genio o estafador? Comparte este video con un amigo que haría lo mismo, sígueme y no olvides sus sueños.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1796705096556
- },
- "144aa5a4b1c1902d06f0": {
-  "texto": "{\n  \"titulo\": \"¿ENGAÑO MORTAL?\\n¿SICILIA SALVADA?\",\n  \"ganchoTexto\": \"¿ENGAÑO MORTAL?\\n¿SICILIA SALVADA?\",\n  \"descripcion\": \"Una trama de espionaje que cambió el curso de la Segunda Guerra Mundial. Descubre cómo un cuerpo fingido engañó a los alemanes. #OperationMincemeat #Decepción #SegundaGuerraMundial #HistoriaSecreta #Ingenio\",\n  \"escenas\": [\n    \"¿Sabías que en 1943 una muerte fingida cambió la guerra? Los británicos usaron el cuerpo de un vagabundo llamado Glyndwr Michael, vestido como oficial de la Marina Real.\",\n    \"Colocaron documentos falsos que hablaban de invasiones a Grecia y Cerdeña, mientras la verdadera intención era atacar Sicilia. La trama se entregó a un pescador español en la madrugada del.\",\n    \"Los documentos fueron copiados por la Abwehr y enviados a los altos mandos alemanes. Creyeron que los aliados se enfocaban en Grecia, desplazando tropas que hubieran protegido Sicilia, lo que aceleró su liberación mucho antes de lo esperado.\",\n    \"Todo el plan fue ideado por un joven escritor que luego creó la novela que inspiró la película del 2021.\",\n    \"Reflexiona sobre la moralidad bélica. Comparte este video con un amigo que haría lo mismo, sígueme y descubre cuántas veces la historia se repite en la actualidad en cada guerra.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796705097467
- },
- "1370380b5c708f9b045f": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Todo el plan fue ideado por un joven escritor que luego creó la novela que inspiró la película del 2021.\"\n  ],\n  \"nombres_de_personas\": [\n    \"Glyndwr Michael\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796705097999
- },
- "ea6abad2a362e85b9f6d": {
-  "texto": "{\n  \"titulo\":\"Operación engaño\",\n  \"ganchoTexto\":\"¿TRUCO MILITAR?\\n¿FUE REAL?\",\n  \"descripcion\":\"Una historia de astucia en la guerra. Descubre cómo un cadáver cambió el destino de una isla. #OperaciónMincemeat #Decepción #SegundaGuerraMundial #HistoriaSecreta #IngenioMilitar\",\n  \"escenas\":[\n    \"¿Sabías que en 1943 los británicos usaron un cadáver para engañar al enemigo?\",\n    \"Obtuvieron el cuerpo de vagabundo muerto por envenenamiento, lo vistieron de oficial de la Marina y le añadieron documentos que señalaban una invasión a Grecia y Cerdeña para confundir a los altos mandos enemigos.\",\n    \"El cuerpo fue lanzado desde un submarino frente a la costa sur de España, donde un pescador lo recogió y las autoridades neutrales entregaron los papeles secretos al espionaje muy alemán con la esperanza de que fuera creíble.\",\n    \"Los alemanes, creyendo la trampa, desplazaron sus tropas a Grecia, dejando Sicilia sin defensa y acelerando su liberación y cambió la campaña entera.\",\n    \"¿Ingenioso engaño o peligrosa manipulación? Decide tú y elige la opción que prefieras en la historia de la guerra Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796705254978
- },
- "20270b85ae4a8d419a6e": {
-  "texto": "{\"titulo\":\"Tulipomanía: la burbuja del siglo XVII\",\"ganchoTexto\":\"¿TULIPANÍA?\\n¿BURBUJA LEGENDARIA?\",\"descripcion\":\"Descubre cómo unos bulbos cambiaron la historia económica de Holanda. La locura que aún sorprende a los expertos.\",\"escenas\":[\"¿Sabías que en 1637 la tulipomanía estalló y arrasó fortunas?\",\"Los comerciantes holandeses comenzaron a intercambiar bulbos como si fueran oro, y pronto surgieron contratos futuros que elevaban los precios sin control en cada mercado, alimentando una fiebre que nadie podía detener\",\"Entre las variedades, la Semper Augustus brillaba con manchas carmesí sobre fondo azul; pocos la poseían y su precio alcanzó los diez mil florines, equivalentes a la renta anual de un artesano experto, desatando la locura colectiva que se extendió la República\",\"Lo sorprendente es que la crisis no derrumbó la economía holandesa; el comercio siguió floreciendo mientras la tulipomanía quedó en leyenda duradera\",\"¿Fue la tulipomanía una burbuja inevitable o una manipulación astuta? Decide tú y en la historia de los mercados y lecciones comparte este video con un amigo que haría lo mismo, sígueme\"],\"hashtags\":\"#Tulipomanía #HistoriaEconómica #BurbujaFinanciera #Holanda #Curiosidades\"}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796705289126
- },
- "57f1cee51f0793e28393": {
-  "texto": "{\n  \"titulo\": \"Tulipomanía: la burbuja floral\",\n  \"ganchoTexto\": \"¿BUBBLE DE FLORES?\\n¿REAL O MITO?\",\n  \"descripcion\": \"Descubre la verdadera historia detrás de la tulipomanía y su impacto económico. Un fenómeno que aún inspira lecciones financieras. #Tulipomania #HistoriaEconómica #BurbujaFinanciera #SigloXVII #Holanda\",\n  \"escenas\": [\n    \"¿Sabías que en 1637 la tulipomanía estalló y arrasó a inversores? Los bulbos alcanzaron precios imposibles, superando diez veces el salario de un artesano en aquel entonces.\",\n    \"Todo empezó cuando el embajador Busbecq llevó los primeros bulbos del Imperio Otomano a Viena en 1554, y el botánico Clusius los cultivó en Ámsterdam y cautivó a la nobleza holandesa.\",\n    \"En el pico de febrero de 1637, un bulbo llamado Semper Augustus alcanzó los 10.000 florines, equivalente a más de ciento treinta mil euros actuales, y pocos podían permitírselo desatando fiebre de compra entre la aristocracia y comerciantes.\",\n    \"Sorprendente, la crisis no devastó la economía holandesa; la verdadera causa fue un virus que coloreaba los pétalos y limitaba.\",\n    \"La tulipomanía muestra cómo la codicia puede inflar el mercado, el de flores. ¿Ficción o lección financiera? Decide tú. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796705290362
- },
- "e9b2e48296ff0b4ef820": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"el botánico Clusius los cultivó en Ámsterdam\",\n    \"cautivó a la nobleza holandesa\",\n    \"la verdadera causa fue un virus que coloreaba los pétalos y limitaba\"\n  ],\n  \"nombres_de_personas\": [\n    \"Busbecq\",\n    \"Clusius\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796705290822
- },
  "5e265c6766457c704f24": {
   "texto": "{\n  \"titulo\":\"Tulipanes y locura\",\n  \"ganchoTexto\":\"¿EL TULIPÁN\\n¿LA BURBUJA?\",\n  \"descripcion\":\"Descubre cómo un bulbo cambió la historia económica de Holanda. La fiebre de los tulipanes sigue intrigando. #tulipmania #historia #economía #burbuja #Holanda\",\n  \"escenas\":[\n    \"¿Sabías que en 1634 comenzó la fiebre de los tulipanes en Holanda?\",\n    \"Los comerciantes comenzaron a intercambiar bulbos como si fueran oro, y algunos alcanzaron precios diez veces superiores al salario anual de un artesano. En poco tiempo, los contratos futuros surgieron, creando un mercado clandestino de especulación, y alimentó una competencia entre los gremios.\",\n    \"El bulbo más codiciado, llamado Semper Augustus, se vendió por diez mil florines, equivalente a cientos de miles de euros actuales. Su color vibrante era causado por un virus que rompía la pigmentación, pero también debilitaba la planta.\",\n    \"A pesar del alboroto, la economía holandesa siguió prosperando; la locura de los tulipanes fue más un espectáculo social que una crisis real, y dejó lecciones sobre la naturaleza humana.\",\n    \"¿Fue una burbuja inflada por la codicia o simplemente una moda pasajera? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Groq",
@@ -1798,5 +1744,59 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797098946868
+ },
+ "25e08956ccfa9e9c9ef4": {
+  "texto": "{\n  \"titulo\": \"Gemelo que desaparece en 6 semanas: el misterio del embarazo\",\n  \"ganchoTexto\": \"DESAPARICIÓN\\nEN 6 SEMANAS\",\n  \"resumen\": \"Una sorprendente condición que transforma un embarazo doble en uno solo sin dejar rastro.\",\n  \"hashtags\": [\"#embarazo\", \"#gemelos\", \"#sindrome\", \"#primertrimestre\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un gemelo puede desaparecer en solo 6 semanas? El cuerpo lo reabsorbe y a veces ni notas la pérdida total.\",\n    \"Muchas mujeres ni siquiera saben que fueron gemelas porque los síntomas se confunden con un embarazo normal en el primer trimestre temprano.\",\n    \"Aunque desaparezca, el gemelo puede influir en el crecimiento del otro, aumentando riesgos de parto prematuro o bajo peso según algunos estudios recientes más.\",\n    \"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\n    \"¿Crees que es una tragedia o una curiosidad? Comparte este video con un amigo haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797116851422
+ },
+ "f824704418e98014c461": {
+  "texto": "{\"titulo\":\"Mujer descubre que su gemelo desapareció antes de la semana 12\",\"ganchoTexto\":\"GEMELO DESAPARECE\\nANTES DE 12 SEMANAS\",\"resumen\":\"Un embarazo que empieza con dos corazones y termina con uno sin que lo notes.\",\"hashtags\":[\"#embarazo\",\"#gemelos\",\"#maternidad\",\"#salud\",\"#ultrasonido\"],\"escenas\":[\"¿Sabías que un gemelo puede desaparecer antes de la semana 12, sin que la madre lo note, durante el primer trimestre?\",\"Muchas embarazadas nunca descubren que fueron gemelas porque el sangrado leve y los calambres se confunden con síntomas normales del primer trimestre.\",\"Algunos estudios indican que el gemelo desaparecido puede elevar el riesgo de parto prematuro o bajo peso en el hermano que sobrevive del embarazo.\",\"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\"¿Tragedia o simple curiosidad para las madres? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797116868002
+ },
+ "be2b35faabd5b13885d1": {
+  "texto": "{\"titulo\":\"Mujer observa eco y pierde gemelo en 12 semanas\",\"ganchoTexto\":\"GEMELO DESAPARECE\\nANTES DE 12 SEMANAS\",\"resumen\":\"Entiende el extraño proceso que transforma dos embriones en uno solo.\",\"hashtags\":[\"gemelos\",\"embarazo\",\"maternidad\",\"salud\",\"ultrasonido\"],\"escenas\":[\"¿Sabías que un gemelo puede desaparecer antes de la semana 12?\",\"Muchas madres no notan la pérdida porque el sangrado leve y los calambres se confunden con síntomas normales del embarazo temprano total.\",\"Algunos estudios sugieren que el gemelo desaparecido puede aumentar el riesgo de parto prematuro o de bajo peso en el bebé que sobrevive final.\",\"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\"¿Misterio médico o simple hecho natural? Comparte este video con un amigo que haría lo mismo, por sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797116878150
+ },
+ "d7e654409d6eb21151bf": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Mujer observa eco y pierde gemelo en 12 semanas\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797116882514
+ },
+ "553787f65ef5898ddcf6": {
+  "texto": "{\n  \"titulo\": \"Gemelo que desaparece antes de la semana 12\",\n  \"ganchoTexto\": \"GEMELO QUE DESAPARECE\\nANTES DE 12 SEMANAS\",\n  \"resumen\": \"Entérate del sorprendente proceso que borra a un gemelo sin que la madre lo note.\",\n  \"hashtags\": [\"#gemelos\", \"#embarazo\", \"#salud\", \"#maternidad\", \"#sindrome\"],\n  \"escenas\": [\n    \"¿Sabías que un gemelo puede desaparecer antes de la semana 12? En muchos casos la madre ni se percata totalmente todavía.\",\n    \"Muchas madres no notan la pérdida porque el sangrado leve y los calambres se confunden con síntomas normales del embarazo temprano total.\",\n    \"Algunos estudios sugieren que el gemelo desaparecido puede aumentar el riesgo de parto prematuro o de bajo peso en el bebé que sobrevive final.\",\n    \"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\n    \"¿Desapareció o nunca existió? Ahora por favor comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797116896732
+ },
+ "3fef3c7c0c39be09a257": {
+  "texto": "{\"titulo\":\"Simeón el monje sobre una columna de 6 metros\",\"ganchoTexto\":\"40 AÑOS EN EL AIRE\\nCOLUMNA DE 6M\",\"resumen\":\"Una forma extrema de buscar la soledad que cambió la historia de la fe.\",\"hashtags\":[\"#stylite\",\"#monje\",\"#pilar\",\"#oración\",\"#historia\"],\"escenas\":[\"¿Sabías que Simeón vivió 40 años sobre una columna sin bajar?\",\"Comenzó en una columna de apenas tres metros, pero la reemplazaron varias veces hasta alcanzar casi seis metros de altura sobre él.\",\"A diario, una pequeña escalera permitía a cientos de peregrinos subir al cuadrado de un metro donde él rezaba sin descanso ni una pausa.\",\"Su truco fue buscar soledad vertical, no horizontal, para mantener la vida monástica.\",\"¿Aislamiento total o devoción extrema? Entonces elige Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797116917584
+ },
+ "23f883f95034caef3aa0": {
+  "texto": "{\"titulo\":\"Monje sobre una columna de 20 metros\",\"ganchoTexto\":\"¿Sabías que\\nuna columna de 20 metros\\n?\",\"resumen\":\"Un monje vivió décadas sobre una columna, enseñando y rezando a quienes lo visitaban.\",\"hashtags\":[\"#simon\",\"#pilas\",\"#ascetismo\",\"#monje\",\"#pilar\"],\"escenas\":[\"¿Sabías que una columna de 20 metros\\n?\",\"Comenzó en una columna de 9 metros, luego pasaron a 20 metros para permanecer en su retiro.\",\"Cada día, una escalera permitía a pocos peregrinos subir al pequeño cuadrado donde rezaba sin cesar.\",\"El secreto fue buscar soledad vertical, no horizontal, para mantener su vida monástica.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797116930879
+ },
+ "ad9249f795f00637655b": {
+  "texto": "{\n  \"titulo\": \"Monje que rezó 40 años sobre una columna de 20 metros\",\n  \"ganchoTexto\": \"MONJE EN COLUMNA\\n40 AÑOS 20M\",\n  \"resumen\": \"Una historia de devoción extrema que desafía los límites de la soledad humana.\",\n  \"hashtags\": [\"#estilo\", \"#monjes\", \"#ascetismo\", \"#historia\", \"#siria\"],\n  \"escenas\": [\n    \"¿Sabías que un monje vivió 40 años sobre una columna de 20 metros?\",\n    \"Comenzó con una columna de apenas 9 metros, la reemplazaron veces hasta alcanzar los 20 metros, manteniendo una platforma de un metro cuadrado.\",\n    \"Cada tarde permitía que unos pocos peregrinos subieran por una escalera hasta el cuadrado para escuchar sus consejos y rezos y pedir oraciones.\",\n    \"Su búsqueda era una soledad vertical para proteger su vida monástica y su.\",\n    \"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme en su desafío último.\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797116944867
+ },
+ "8d0a28cd35862152018d": {
+  "texto": "{\n  \"titulo\": \"Monje que vivió 40 años en la cima de una columna\",\n  \"ganchoTexto\": \"MONJE EN CIMA\\n40 AÑOS\",\n  \"resumen\": \"Una historia de fe que desafía los límites humanos.\",\n  \"hashtags\": [\"#monje\", \"#oración\", \"#historia\", \"#santidad\", \"#ascetismo\"],\n  \"escenas\": [\n    \"¿Sabías que un monje vivió 40 años sobre una columna realmente?\",\n    \"Comenzó con una columna pequeña, la reemplazaron varias veces hasta quedar más alta, con una plataforma de un metro cuadrado para rezar.\",\n    \"Cada tarde permitía que unos pocos peregrinos subieran por una escalera hasta el pequeño cuadrado para escuchar sus consejos y oraciones y sus peticiones.\",\n    \"Buscaba una soledad para proteger su vida monástica y mantenerse en oración constante.\",\n    \"¿Devoción extrema o locura? Comparte este video con un amigo que haría lo mismo, y sus ideas sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797116958678
  }
 }
