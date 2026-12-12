@@ -1,0 +1,796 @@
+{
+ "slug": "alguien-salto-desde-7620-metros-sin-paracaidas-4365",
+ "nombre": "ufalguiensaltode",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿SABÍAS QUE...?",
+       "x": 270,
+       "y": 130
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 190,
+       "y": 400,
+       "s": 170,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ALGUIEN SALTÓ",
+       "x": 270,
+       "y": 150
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 120,
+       "y": 450,
+       "s": 120,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 420,
+       "y": 450,
+       "s": 120,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "7620 METROS",
+       "x": 270,
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 350,
+       "y": 420,
+       "s": 180,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "DESDE MUY ALTO",
+       "x": 270,
+       "y": 150
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SIN PARACAÍDAS",
+       "x": 270,
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 170,
+       "y": 420,
+       "s": 150,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 370,
+       "y": 420,
+       "s": 150,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿ES POSIBLE?",
+       "x": 270,
+       "y": 130
+      }
+     ],
+     "props": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 140,
+       "y": 440,
+       "s": 130,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 440,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 400,
+       "y": 440,
+       "s": 130,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "7620 METROS",
+       "x": 270,
+       "y": 650
+      }
+     ]
+    }
+   ],
+   "origen": "OpenRouter/meta/muse-ember-1.1:free"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "abajo",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 380,
+       "s": 150,
+       "mira": "abajo",
+       "gesto": "serio",
+       "accion": ""
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "arriba",
+       "gesto": "sorprendido",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "abajo",
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "abajo",
+       "gesto": "concentrado",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cielo",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "abajo",
+       "gesto": "pensando",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "abajo",
+       "gesto": "atento",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "espacio",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 130,
+       "mira": "abajo",
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "RED 30,5 METROS"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "idea"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 270,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CENTRO SEGURO 8,5"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 270,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUNTO SEGURO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 270,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SEGURO CENTRO"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "idea"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 270,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUNTO CENTRAL"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 270,
+       "y": 400,
+       "s": 110
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CENTRO SEGURO"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 120,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ATERRIZÓ"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUNTO EXACTO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 100,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ILESO"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 180,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 440,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SIN DAÑO"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "accion": "idea"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 440,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ASOMBRO"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 170,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 100,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LIBRE"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VICTORIA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VALENTÍA?"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "right",
+       "gesto": "sonriente",
+       "accion": "idea"
+      },
+      {
+       "ficha": "mujer-morena-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "left",
+       "gesto": "animada"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTE"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 410,
+       "s": 190,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "TEMERIDAD"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 130,
+       "y": 430,
+       "s": 130,
+       "mira": "right",
+       "gesto": "curioso",
+       "accion": "asustado"
+      },
+      {
+       "ficha": "sombraLadron",
+       "x": 410,
+       "y": 430,
+       "s": 130,
+       "mira": "left",
+       "gesto": "sigiloso"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿QUIÉN?"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "mira": "center",
+       "gesto": "atento",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "INVESTIGA"
+     ]
+    },
+    {
+     "fondo": "espacio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "mira": "center",
+       "gesto": "concentrado",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SEGURIDAD"
+     ]
+    },
+    {
+     "fondo": "cielo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SÍGUEME"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 33,
+  "sinRepresentacion": 17,
+  "noCumplian": 6,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 23,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "OpenRouter/meta/muse-ember-1.1:free",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
