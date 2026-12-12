@@ -1,0 +1,105 @@
+{
+ "mundo": "selva",
+ "semilla": 7,
+ "fps": 24,
+ "muestras": 16,
+ "piezas": [
+  {
+   "tipo": "mono",
+   "id": "mono",
+   "en": "asiento",
+   "accion": "rascar"
+  },
+  {
+   "tipo": "adn",
+   "id": "adn",
+   "pos": [
+    1.9,
+    0.6,
+    0.9
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 3.329,
+   "camara": {
+    "de": [
+     1.2,
+     -10.5,
+     3.4
+    ],
+    "a": [
+     0.7,
+     -7.2,
+     2.6
+    ],
+    "mira": [
+     0.6,
+     0.3,
+     1.6
+    ],
+    "mira2": [
+     0.7,
+     0.3,
+     1.7
+    ],
+    "lente": 38,
+    "fstop": 2.2
+   }
+  },
+  {
+   "desde": 3.329,
+   "hasta": 999,
+   "camara": {
+    "de": [
+     -1.7,
+     -4.6,
+     2.3
+    ],
+    "a": [
+     -1,
+     -4,
+     2.2
+    ],
+    "mira": [
+     0.2,
+     0.2,
+     1.85
+    ],
+    "mira2": [
+     0.4,
+     0.3,
+     1.9
+    ],
+    "lente": 42,
+    "fstop": 2
+   }
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "macaco",
+   "texto": "MACACO",
+   "ancla": "mono.cabeza",
+   "color": "cafe"
+  },
+  {
+   "frase": 0,
+   "palabra": "ADN",
+   "texto": "ADN",
+   "ancla": "adn.centro",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "93%",
+   "texto": "93% de ADN"
+  }
+ ],
+ "pie": "Ilustración simplificada"
+}
