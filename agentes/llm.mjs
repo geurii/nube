@@ -90,7 +90,24 @@ const descansar = (nombre, r, minimo = 900) => {
   bloquearProveedor(nombre, Math.max(5, espera));
 };
 const opciones_cache = (mensajes) => Array.isArray(mensajes) && mensajes.length > 0;
-export const chatAlternativo = async (mensajes, {maxTokens = 2500, temperatura = 0.4, json = false} = {}) => {
+// PACIENCIA CON LOS LIMITES POR MINUTO (12 dic 2026): Groq y Cerebras cortan por minuto cuando se les piden varias cosas seguidas.
+// Antes la fabrica se rendia en segundos y descartaba temas buenos; ahora, si todas las IA estan en su limite por minuto,
+// espera a que se libere la primera (max. 75 s) y reintenta, hasta 2 veces. Los bloqueos largos (pago, cuota del dia) no se esperan.
+export const chatAlternativo = async (mensajes, opciones = {}) => {
+  for (let ronda = 1; ronda <= 3; ronda++) {
+    const r = await chatUnaRonda(mensajes, opciones);
+    if (r) return r;
+    if (ronda === 3) break;
+    const ahora = Date.now();
+    const pronto = [...bloqueadoHasta.values(), ...modelosBloqueados.values()].filter((t) => t > ahora && t - ahora <= 75_000);
+    if (!pronto.length) break;
+    const espera = Math.min(...pronto) - ahora + 2000;
+    nota(`Todas las IA están en su límite por minuto: se espera ${Math.round(espera / 1000)} s y se reintenta (ronda ${ronda + 1} de 3).`);
+    await dormir(espera);
+  }
+  return null;
+};
+const chatUnaRonda = async (mensajes, {maxTokens = 2500, temperatura = 0.4, json = false} = {}) => {
   if (opciones_cache(mensajes)) { const c = cacheGet(mensajes, {json}); if (c) { nota('Respuesta tomada de la caché (cero gasto de cuota).'); return c; } }
   const limite = Date.now() + 180_000; // no permitir que el respaldo consuma toda la ventana de producción
   const disponibles = ordenados();
