@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxk7tql6mfwb",
+    "fecha": "2026-12-12T09:31:35.514Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Falló \"Oficina\" en GitHub",
+    "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/48950314643"
+  },
+  {
     "id": "mxk4t637u1ul",
     "fecha": "2026-12-12T08:07:10.099Z",
     "canal": "lqns",
@@ -679,14 +688,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 14 video(s) en YouTube, 14 en Facebook, 14 en Instagram, 14 en TikTok. Todo en orden."
-  },
-  {
-    "id": "mwzhcc144ry6",
-    "fecha": "2026-11-27T21:14:49.960Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Llevan más de 36 horas sin publicar",
-    "texto": "El último video público salió hace 45 horas. La meta exige constancia."
   }
 ]
