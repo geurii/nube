@@ -1,58 +1,4 @@
 {
- "9119c2b5ca0736105a39": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 100, \"y\": 150, \"w\": 80, \"h\": 60 },\n        { \"tipo\": \"selloRojo\", \"x\": 300, \"y\": 200, \"w\": 50, \"h\": 50, \"desde\": 0 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 260, \"y\": 380, \"s\": 200, \"mira\": \"derecha\", \"gesto\": \"sorprendido\" },\n        { \"ficha\": \"mujer-morena-gen\", \"x\": 340, \"y\": 380, \"s\": 200, \"mira\": \"izquierda\", \"gesto\": \"seria\" }\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [\"DOCUMENTOS FALSOS\"]\n    },\n    {\n      \"fondo\": \"tribunal\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 120, \"y\": 180, \"w\": 80, \"h\": 60 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 270, \"y\": 400, \"s\": 210, \"mira\": \"centro\", \"gesto\": \"enojado\" },\n        { \"ficha\": \"anciano-gen\", \"x\": 380, \"y\": 400, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"confundido\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"ESTA EN JUICIO\"]\n    },\n    {\n      \"fondo\": \"museo\",\n      \"props\": [\n        { \"tipo\": \"vitrina\", \"x\": 200, \"y\": 250, \"w\": 140, \"h\": 180 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"cientifico-gen\", \"x\": 260, \"y\": 380, \"s\": 200, \"mira\": \"derecha\", \"gesto\": \"analitico\" }\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [\"FRAUDE REVELADO\"]\n    },\n    {\n      \"fondo\": \"corcho\",\n      \"props\": [\n        { \"tipo\": \"mapa\", \"x\": 150, \"y\": 200, \"w\": 120, \"h\": 120 },\n        { \"tipo\": \"lupaGrande\", \"x\": 320, \"y\": 210, \"w\": 100, \"h\": 100 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 270, \"y\": 380, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"pensativo\" },\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 380, \"y\": 380, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"interesado\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"MAPA ENMASCARADO\"]\n    },\n    {\n      \"fondo\": \"liso\",\n      \"props\": [\n        { \"tipo\": \"billetes\", \"x\": 0, \"y\": 0, \"w\": 540, \"h\": 960 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"mujer-ejecutiva-gen\", \"x\": 300, \"y\": 380, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"sonrisa\" }\n      ],\n      \"efectos\": [\"lluviaFina\"],\n      \"textos\": [\"DINERO FÁCIL\"]\n    },\n    {\n      \"fondo\": \"barrioNoche\",\n      \"props\": [\n        { \"tipo\": \"cinta\", \"y\": 750 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 260, \"y\": 400, \"s\": 210, \"mira\": \"centro\", \"gesto\": \"serio\" },\n        { \"ficha\": \"anciano-gen\", \"x\": 380, \"y\": 400, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"asombrado\" }\n      ],\n      \"efectos\": [\"sirena\"],\n      \"textos\": [\"ESTA ES LA VERDAD\"]\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 200, \"y\": 250, \"w\": 100, \"h\": 70 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 270, \"y\": 380, \"s\": 200, \"mira\": \"derecha\", \"gesto\": \"satisfecho\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"FIN DEL FRAUDE\"]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796641404294
- },
- "1f7ac75459eb35f64021": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"ciudadNoche\",\n      \"props\": [\n        { \"tipo\": \"microfono\", \"x\": 250, \"y\": 600, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 260, \"y\": 420, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"sonriente\" },\n        { \"ficha\": \"mujer-morena-gen\", \"x\": 340, \"y\": 420, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"pensativa\" }\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [\n        { \"texto\": \"MINA MITO\", \"x\": 200, \"y\": 100, \"tamaño\": 100 }\n      ]\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 300, \"y\": 650, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"anciano-gen\", \"x\": 270, \"y\": 410, \"s\": 200, \"mira\": \"derecha\", \"gesto\": \"serio\" },\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 350, \"y\": 410, \"s\": 200, \"mira\": \"izquierda\", \"gesto\": \"curioso\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\n        { \"texto\": \"¿MITO?\", \"x\": 210, \"y\": 120, \"tamaño\": 100 }\n      ]\n    },\n    {\n      \"fondo\": \"puerto\",\n      \"props\": [\n        { \"tipo\": \"avion\", \"x\": 280, \"y\": 700, \"s\": 150 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 260, \"y\": 430, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"neutral\" },\n        { \"ficha\": \"mujer-ejecutiva-gen\", \"x\": 340, \"y\": 430, \"s\": 190, \"mira\": \"centro\", \"gesto\": \"decidida\" }\n      ],\n      \"efectos\": [\"sirena\"],\n      \"textos\": [\n        { \"texto\": \"COMPARTE\", \"x\": 220, \"y\": 110, \"tamaño\": 100 }\n      ]\n    },\n    {\n      \"fondo\": \"barrioNoche\",\n      \"props\": [\n        { \"tipo\": \"candado\", \"x\": 310, \"y\": 680, \"s\": 70 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"cientifico-gen\", \"x\": 280, \"y\": 420, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"analitico\" }\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [\n        { \"texto\": \"TRAPAS\", \"x\": 230, \"y\": 130, \"tamaño\": 100 }\n      ]\n    },\n    {\n      \"fondo\": \"liso\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 320, \"y\": 660, \"w\": 100, \"h\": 180 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 300, \"y\": 410, \"s\": 210, \"mira\": \"centro\", \"gesto\": \"serio\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\n        { \"texto\": \"SIGUEME\", \"x\": 240, \"y\": 100, \"tamaño\": 100 }\n      ]\n    },\n    {\n      \"fondo\": \"escenario\",\n      \"props\": [\n        { \"tipo\": \"vinilo\", \"x\": 260, \"y\": 720, \"s\": 90 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 270, \"y\": 430, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"severo\" },\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 350, \"y\": 430, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"sonriente\" }\n      ],\n      \"efectos\": [\"confeti\"],\n      \"textos\": [\n        { \"texto\": \"FIN\", \"x\": 260, \"y\": 120, \"tamaño\": 120 }\n      ]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796641405090
- },
- "6e267702502f5aefec75": {
-  "texto": "{\n  \"titulo\": \"MELAZA MORTAL?\\nEL DESASTRE?\",\n  \"ganchoTexto\": \"¿MELAZA MORTAL?\\nEL DESASTRE?\",\n  \"descripcion\": \"Una ola de melaza arrasó Boston en 1919, dejando 21 muertos. La tragedia reveló los peligros de los tanques industriales. #GreatMolassesFlood #Boston1919 #HistoriaOscura #DesastreIndustrial #Curiosidades\",\n  \"escenas\": [\n    \"¿Sabías que en 1919 una cisterna de melaza explotó en Boston? El tanque contenía 2.3 millones de galones y la ola alcanzó 25 pies de altura.\",\n    \"A las 12:30 p.m., el frío se encontró con el calor del nuevo cargamento y la presión hizo estallar la estructura. El rugido se escuchó como un tren elevado sobre la ciudad.\",\n    \"La ola de melaza, densa como el acero, arrasó calles y carriles, derribó un tranvía y atrapó a gente, caballos y perros. Quince metros de calle quedaron cubiertos de un moco pegajoso que no dejaba respirar en el.\",\n    \"Lo sorprendente es que la melaza, al enfriarse, se volvió casi sólida, atrapando cuerpos durante semanas. Sin posibilidad de escapar. ¡Increíble!\",\n    \"Tras la catástrofe, la empresa pagó cientos de miles en indemnizaciones, marcando un precedente legal. ¿Responsabilidad corporativa o tragedia inevitable? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796660298341
- },
- "b0a65adb05e5d4dfe5f5": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Quince metros de calle quedaron cubiertos de un moco pegajoso que no dejaba respirar en el.\",\n    \"La ola de melaza, densa como el acero, arrasó calles y carriles, derribó un tranvía y atrapó a gente, caballos y perros.\",\n    \"La melaza, al enfriarse, se volvió casi sólida, atrapando cuerpos durante semanas.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796660298643
- },
- "e622a2f8870b9907f140": {
-  "texto": "{\n  \"titulo\": \"El desastre de melaza de Boston\",\n  \"ganchoTexto\": \"¿MELAZA MORTAL?\\n¿LO SABÍAS?\",\n  \"descripcion\": \"Una ola de melaza arrasó Boston en 1919, dejando una huella que aún se percibe. Descubre los detalles de esta tragedia poco conocida. #Boston1919 #MolassesFlood #HistoriaOscura #Desastres #Curiosidades\",\n  \"escenas\": [\n    \"¿Sabías que en 1919 una torre de melaza explotó en Boston?\",\n    \"El tanque almacenaba 2.3 millones de galones de melaza, pesando 13,000 toneladas. Cuando estalló, una ola de 8 metros de altura avanzó a 35 millas por hora, arrasando calles del vecindario bostonense.\",\n    \"Los cadetes del USS Nantucket fueron los primeros en entrar, arrastrando a sobrevivientes entre la melaza espesa. La fluidez cambiante, típica de un fluido no newtoniano, hizo que la masa se moviera rápido y luego se volviera gelatinosa, atrapando a los heridos.\",\n    \"Lo insólito es que, décadas después, los residentes aún perciben olor a melaza en los veranos, como si la tragedia nunca hubiera desaparecido.\",\n    \"¿Misterio o negligencia? Reflexiona sobre cómo una simple fuga pudo transformar una ciudad entera. La respuesta queda en tus manos. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796660299477
- },
- "e3949829630144f9ba40": {
-  "texto": "{\n  \"titulo\": \"¿QUIÉN ESCONDE?\\nEL CIERTO?\",\n  \"ganchoTexto\": \"¿QUIÉN ESCONDE?\\nEL CIERTO?\",\n  \"descripcion\": \"Operation Paperclip reclutó a científicos alemanes tras la Segunda Guerra Mundial. Su legado sigue marcando la historia espacial. #OperationPaperclip #HistoriaSecreta #Ciencia #NASA #GuerraFría\",\n  \"escenas\": [\n    \"¿Sabías que en 1945 EE.UU. reclutó a científicos alemanes?\",\n    \"El programa, llamado Operation Paperclip, surgió tras la guerra para impedir que la Unión Soviética capturara a estos expertos. Más de mil quinientos fueron trasladados a EE.UU. en la NASA\",\n    \"Entre los reclutados estaba un ingeniero de cohetes que diseñó los V‑2. Sus conocimientos impulsaron los misiles Redstone y Jupiter, y después la nave Saturn V que llevó al hombre a la Luna en la carrera espacial global.\",\n    \"Lo inesperado: muchos de esos científicos habían sido miembros del partido nazi, pero sus archivos fueron ocultados por EE.UU. secretamente\",\n    \"¿Ingeniero o cómplice? La historia nos obliga a decidir, pues su legado aún influye en la tecnología moderna. Hoy Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796660301408
- },
- "372fadd742307a00f102": {
-  "texto": "{\n  \"titulo\": \"MISTERIOS DE LA GUERRA\",\n  \"ganchoTexto\": \"¿CÓMO\\nPAPERC LÍNEA?\",\n  \"descripcion\": \"Descubre el programa secreto que cambió la historia. La ciencia detrás del espionaje y la carrera espacial. #OperationPaperclip #HistoriaSecreta #Ciencia #NASA #GuerraFría\",\n  \"escenas\": [\n    \"¿Sabías que en 1945 comenzaron los EE. UU. a reclutar científicos alemanes?\",\n    \"El programa, llamado Operation Paperclip, trasladó a más de mil quinientos expertos a EE. UU., buscando tecnología de cohetes, aviación y química para la guerra contra Japón y la posguerra, para impedir que la URSS obtuviera esa tecnología.\",\n    \"Estos científicos impulsaron el desarrollo de misiles como Redstone y Jupiter, y luego, bajo la NASA, crearon los cohetes Saturn que llevaron al Apolo a la Luna, marcando la carrera espacial, que revolucionó la tecnología aeroespacial mundial.\",\n    \"Lo inesperado es que varios de esos genios habían servido en la SS, pero EE. UU. los protegió de juicios.\",\n    \"¿Visionario o cómplice? ¿Crees que el progreso justifica la moral? Entonces piensa. Comparte este video con un amigo que haría lo mismo, sígueme ahora\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796660302724
- },
- "5620008000b8ff34cd94": {
-  "texto": "{\"no_respaldadas\":[\"La afirmación de que el reclutamiento comenzó en 1945: el texto dice que la operación se estableció en 1945 y que el esfuerzo comenzó ese año, pero no especifica que el reclutamiento de científicos comenzara entonces.\",\"La afirmación de que el programa buscaba impedir que la URSS obtuviera la tecnología: el texto señala que inicialmente no se dirigía contra la Unión Soviética; más adelante lo enmarca en la estrategia de evitar que la experiencia alemana cayera en manos soviéticas u otros países.\",\"La afirmación de que los científicos «crearon» los cohetes Saturn: el texto dice que el equipo fue central en el desarrollo de los vehículos de lanzamiento Saturn, no que los creara por sí solo.\",\"La afirmación de que los cohetes Saturn llevaron al Apolo a la Luna: el texto solo indica que se usaron en el programa Apolo, sin afirmar que llevaran misiones a la Luna.\",\"La afirmación de que el programa marcó la carrera espacial y revolucionó la tecnología aeroespacial mundial: el texto no respalda esas valoraciones o efectos mundiales.\",\"La afirmación de que varios reclutas habían servido en la SS: el texto dice que varios eran antiguos miembros del Partido Nazi, incluidos algunos de la SS o la SA; no afirma específicamente que varios hubieran servido en la SS.\",\"La afirmación de que EE. UU. protegió a los reclutas de juicios: el texto no dice que fueran protegidos de juicios.\"]}",
-  "proveedor": "Pollinations",
-  "modelo": "openai-fast",
-  "ts": 1796660308852
- },
- "c43e139d8d0119b4518b": {
-  "texto": "{\n  \"titulo\":\"El gran impostor que engañó al mundo\",\n  \"ganchoTexto\":\"¿IDENTIDAD MISTER?\\n¿QUIÉN ES REAL?\",\n  \"descripcion\":\"Una vida de mil máscaras y engaños. Descubre al hombre que se hizo doctor sin serlo. #impostor #historia #misterio #engañó #curiosidades\",\n  \"escenas\":[\n    \"¿Sabías que en 1941 un joven escapó de su familia y se alistó? Ese mismo chico, sin saberlo, comenzaría una vida de mil identidades falsas sin límites.\",\n    \"Se hizo pasar por ingeniero civil, sheriff, doctor, monje y profesor, siempre confiando en su memoria fotográfica para aprender de libros en cuestión de días sin certificación oficial que lo respaldara.\",\n    \"Durante la Guerra de Corea, se infiltró como cirujano naval en un destructor canadiense, atendiendo a soldados heridos bajo fuego y ganándose una medalla por valentía, sin saber que su verdadera identidad estaba a punto de ser descubierta.\",\n    \"Tras tres días encerrado, confesó el fraude y fue liberado, dejando al mundo preguntándose su verdadera motivación en medio del.\",\n    \"¿Ingenio o engaño? La historia de este impostor sigue intrigando a generaciones. y aún hoy nadie entiende su lógica. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796665993210
- },
  "76da0e667fd2b6b8c5ba": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"1. En 1941 un joven escapó de su familia y se alistó.\",\n    \"3. Durante la Guerra de Corea, se infiltró como cirujano naval en un destructor canadiense, atendiendo a soldados heridos bajo fuego y ganándose una medalla por valentía.\"\n  ]\n}",
   "proveedor": "Groq",
@@ -1798,5 +1744,59 @@
   "proveedor": "Pollinations",
   "modelo": "openai-fast",
   "ts": 1797054213757
+ },
+ "e13c3a633a559ccd89f2": {
+  "texto": "{\"titulo\":\"Isla flotante con 300 casas y su propia criptomoneda\",\"ganchoTexto\":\"ISLA DE 300\\nCASAS CRIPTO\",\"resumen\":\"Una comunidad que combina vivienda, dinero digital y gobierno propio en el mar.\",\"hashtags\":[\"#islas\",\"#cripto\",\"#sostenibilidad\",\"#innovación\",\"#arquitectura\"],\"escenas\":[\"¿Sabías que una isla flotante alberga más de 300 casas para vivir permanentemente todos?\",\"El proyecto también incluye diseñar una criptomoneda propia que permitirá a los residentes pagar servicios y comerciar sin bancos tradicionales de forma.\",\"Además, la comunidad planea establecer un gobierno autónomo con leyes propias, elecciones internas y una bandera que represente su identidad marítima única sobre el.\",\"Así, vivienda, economía digital y soberanía convergen en un experimento sin precedentes real.\",\"¿Utopía visionaria o peligroso experimento? Comparte este video con un amigo que haría lo mismo, y aprendas sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797054454379
+ },
+ "77248fd319e4836e9a80": {
+  "texto": "{\"titulo\":\"Isla flotante de 300 casas con cripto y gobierno propio\",\"ganchoTexto\":\"ISLA DE 300 CASA\\nCRYPTO Y GOBIERNO\",\"resumen\":\"Una comunidad surca el agua con cientos de hogares, su propia moneda y leyes independientes.\",\"hashtags\":[\"flotante\",\"cripto\",\"isla\",\"soberania\",\"innovacion\"],\"escenas\":[\"¿Sabías que una isla flotante alberga más de 300 casas habitables?\",\"El proyecto también contempla crear una criptomoneda propia que los residentes usarán para pagar servicios, comprar alimentos y comerciar sin bancos tradicionales.\",\"Además, la comunidad planea establecer un gobierno autónomo con leyes propias, elecciones internas y una bandera que simbolice su identidad marítima única para todos.\",\"Así, vivienda, economía digital y soberanía convergen en un experimento real sin precedentes.\",\"¿Utopía visionaria o peligroso experimento? Comparte este video con un amigo que haría lo mismo, sígueme también ahora\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797054457032
+ },
+ "a4c002eaf25c6ae380d4": {
+  "texto": "{\"no_respaldadas\":[\"¿Sabías que una isla flotante alberga más de 300 casas habitables?\",\"El proyecto también contempla crear una criptomoneda propia que los residentes usarán para pagar servicios, comprar alimentos y comerciar sin bancos tradicionales.\",\"Además, la comunidad planea establecer un gobierno autónomo con leyes propias, elecciones internas y una bandera que simbolice su identidad marítima única para todos.\",\"Así, vivienda, economía digital y soberanía convergen en un experimento real sin precedentes.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797054457748
+ },
+ "41231256d840989d132a": {
+  "texto": "{\"titulo\":\"Isla flotante con 300 casas y su propia moneda\",\"ganchoTexto\":\"ISLA FLOTA\\n300 VIVIENDAS\",\"resumen\":\"Una comunidad que vive sobre el agua y usa su propia criptomoneda.\",\"hashtags\":[\"#isla\",\"#crypo\",\"#vivienda\",\"#mar\",\"#innovación\"],\"escenas\":[\"¿Sabías que una isla flotante alberga 300 casas?\",\"Estas casas usan una moneda propia para comprar alimentos y servicios.\",\"El proyecto también incluye un gobierno autónomo con leyes propias.\",\"Así, la isla funciona como un estado independiente sobre el agua.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797054458523
+ },
+ "b86bfcfc1673ac8ac752": {
+  "texto": "{\n  \"titulo\": \"Isla flotante con 300 casas y criptomoneda\",\n  \"ganchoTexto\": \"ISLA FLOTA\\nCON 300 CASAS\",\n  \"resumen\": \"Una comunidad única que vive en el agua usando su propia moneda digital.\",\n  \"hashtags\": [\"#islas\", \"#flotante\", \"#cripto\", \"#innovación\", \"#sostenibilidad\"],\n  \"escenas\": [\n    \"¿Sabías que una isla flotante alberga 300 casas y su propia criptomoneda?\",\n    \"Cada una de esas viviendas depende de una moneda digital diseñada para financiar servicios y mantener la economía aislada del mundo exterior.\",\n    \"Además, la comunidad ha creado un gobierno autónomo con leyes propias, que decide el uso de la criptomoneda y la gestión de recursos.\",\n    \"Así, la isla opera como un estado independiente sobre el agua, totalmente aislada.\",\n    \"¿Estafador o genio? Y aprende más hoy. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797054459737
+ },
+ "d078ca94407b179880f1": {
+  "texto": "{\n  \"titulo\": \"El Bloop, el rugido de un iceberg a 5 000 km\",\n  \"ganchoTexto\": \"BLOOP\\n5 000 KM\",\n  \"resumen\": \"Te sorprenderá el origen real del rugido que estremeció a la ciencia.\",\n  \"hashtags\": [\"#océano\", \"#sonidos\", \"#misterio\", \"#bloop\", \"#iceberg\"],\n  \"escenas\": [\n    \"¿Sabías que el sonido Bloop alcanzó 5 000 km de distancia profundo?\",\n    \"En 1997 los hidrófonos captaron ese rugido ultra bajo, tan potente que superó el nivel de cualquier animal conocido del mar actual.\",\n    \"Misterios incluyen el “Bio‑Duck”, una serie de cuacks grabados en los años 60 que tardaron décadas en identificar como llamadas de ballenas minke antárticas.\",\n    \"El Bloop resultó ser iceberg fracturándose, no el grito de una criatura gigante.\",\n    \"¿Truco natural o monstruo marino invisible antiguo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797054466983
+ },
+ "d4f932d52b9523ffada1": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"En 1997 los hidrófonos captaron ese rugido ultra bajo, tan potente que superó el nivel de cualquier animal conocido del mar actual.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"¿Sabías que el sonido Bloop alcanzó 5000 km de distancia profundo?\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797054467496
+ },
+ "fb263fe661be5acc82aa": {
+  "texto": "{\n  \"titulo\": \"Bloop: el sonido de un iceberg a 5000 km\",\n  \"ganchoTexto\": \"BLOOP\\n5000 KM DE ECO\",\n  \"resumen\": \"Un sonido que viajó miles de kilómetros ocultó su origen bajo un iceberg.\",\n  \"hashtags\": [\"#océano\", \"#sonidos\", \"#misterio\", \"#bloop\", \"#iceberg\"],\n  \"escenas\": [\n    \"¿Sabías que el sonido Bloop se escuchó a 5000 km?\",\n    \"En 1997 el NOAA registró el Bloop, un sonido ultra bajo que se detectó a más de cinco mil kilómetros en el océano.\",\n    \"El sonido llamado Bio‑Duck, grabado en los años sesenta, consistía en cuacks repetitivos que años después se identificaron como llamadas de ballenas minke antárticas.\",\n    \"El Bloop fue un iceberg fracturándose, no el grito de una criatura gigante.\",\n    \"¿Truco natural o monstruo marino invisible? Comparte este video con un amigo que haría lo mismo, rápidamente sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797054468381
+ },
+ "f11d58507e87bcba4a83": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797054468644
  }
 }
