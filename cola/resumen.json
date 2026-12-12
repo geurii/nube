@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-12T11:59:25.563Z",
+  "fecha": "2026-12-12T18:16:47.129Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 15,
+  "publicado": 16,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d",
+      "titulo": "Hoja de afeitar pierde 37% de peso en 24 h de ácido estomacal",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "alguien-salto-desde-7620-metros-sin-paracaidas-4365",
       "titulo": "Alguien saltó desde 7620 metros sin paracaídas",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "el-misterio-del-swindle-3498",
       "titulo": "El misterio del Swindle",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "escucha-el-enigma-quien-lo-hacia-3825",
-      "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
       "estado": "publicado",
       "motivo": ""
     }
