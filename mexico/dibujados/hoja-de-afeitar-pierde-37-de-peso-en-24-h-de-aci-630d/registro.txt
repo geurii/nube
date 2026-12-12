@@ -1,0 +1,113 @@
+indices listos
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/recursive/flint-v1.1:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+OpenRouter/recursive/flint-v1.1:free: 429 · {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter
+escenas de hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d listas · origen por escena: Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Groq/openai/gpt-oss-120b · 7+6+7+6+6 tomas · 4 personajes distintos · 3 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 28/32 · irreparables 0
+avisos:
+ - escena 1: 17 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 9 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 15 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 11 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 7 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 28 de 32 tomas reparadas (sin objeto/acción 0, no cumplían su frase 26, repetidas 2, rotas 0)
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+avisos del pintor:
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+ - escena 2: "cerebro" se baja y achica para no tapar la cara
+guion dibujado listo: 7 6 7 6 6 planos animados
+indices listos
+
+===== lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 5.5 s, 12 palabras
+  escena 2/5 (edge)... 8.2 s, 22 palabras
+  escena 3/5 (edge)... 7.8 s, 23 palabras
+  escena 4/5 (edge)... 6.4 s, 11 palabras
+  escena 5/5 (edge)... 7.3 s, 18 palabras
+
+Audio: public/audio/lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d.wav (37.6 s)
+Tiempos: guion/palabras.json (86 palabras alineadas)
+  voz: 37.6 s fuera de rango -> regrabo a velocidad -10%
+Voz: es-MX-JorgeNeural · velocidad -10% · tono -6 Hz
+  escena 1/5 (edge)... 6.7 s, 12 palabras
+  escena 2/5 (edge)... 10.0 s, 22 palabras
+  escena 3/5 (edge)... 9.6 s, 23 palabras
+  escena 4/5 (edge)... 7.8 s, 11 palabras
+  escena 5/5 (edge)... 8.9 s, 18 palabras
+
+Audio: public/audio/lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d.wav (45.4 s)
+Tiempos: guion/palabras.json (86 palabras alineadas)
+  voz: 45.4 s; la velocidad ya esta al limite (-10%)
+
+Lo Que No Sabías · "Hoja de afeitar pierde 37% de peso en 24 h de ácido estomacal" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 46.0 s  (2759 frames a 60 fps)
+Escenas:
+    0.0s →   6.4s    0%  hook       7 fondos               ¿Sabías que una hoja de afeitar pierde 37% de pe…
+    6.4s →  16.8s   14%  historia   6 fondos               El ácido clorhídrico del estómago tiene un pH en…
+   16.8s →  27.0s   37%  historia   7 fondos               En pruebas, una hoja doble perdió masa y se volv…
+   27.0s →  35.6s   59%  revelacion 6 fondos               Sin embargo, la comida permanece 30 a 120 minuto…
+   35.6s →  46.0s   77%  veredicto  6 fondos               ¿Ácido destructor o solo corrosivo en laboratori…
+
+Avisos:
+  ⚠ El hook termina en 5.7 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 59% (ideal 65-75%). Mueve texto entre historia y revelación.
+
+Renderizando → out/serie/lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d.mp4  (RAM 16 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d.mp4
+  compresión 1614 kbps → 9.37 MB
+  ✔ out/serie/lqns-hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d-subida.mp4 (9.37 MB)
+
+Lote terminado.
