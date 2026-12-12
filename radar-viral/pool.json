@@ -162,7 +162,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T18:02:34.868Z",
+   "cambiado": "2026-12-12T06:02:34.868Z"
   },
   {
    "id": "BZdv-9Qs8I8",
@@ -472,8 +475,9 @@
     "busqueda": "why monkeys still exist today evolution",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "monos-y-humanos-93-de-adn-compartido-3c3c",
+   "cambiado": "2026-12-12T06:04:29.182Z"
   },
   {
    "id": "jBTahEPAr-I",

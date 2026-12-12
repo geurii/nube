@@ -1,19 +1,54 @@
 publicar=1
-Radar viral: lista de hace 13.1 h, no se gasta cuota.
-Probando tema: Un hombre construyó su propia isla flotante.
-  respaldo viral: 6.622.434 vistas · Zack D. Films · https://www.youtube.com/shorts/4zTPkFOBG20
-  Mwmbl (person built floating island): 1 resultados, 1 relevantes
-  DuckDuckGo (person built floating island): 0 resultados, 0 relevantes
-  DuckDuckGo lite (person built floating island): 8 resultados, 6 relevantes
-    bitcointalk.org: sirve (lector, 13509 letras)
-    touropia.com: sirve (directo, 8430 letras)
-    happymuncher.com: no se pudo leer (directo 404; archivo 429; lector: poco texto)
-    bbc.com: sirve (directo, 11901 letras)
-    trendingamerican.com: sirve (directo, 8828 letras)
-  páginas útiles: 4 (bitcointalk.org, touropia.com, bbc.com, trendingamerican.com)
-  fuentes: bitcointalk.org, touropia.com, bbc.com, trendingamerican.com
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: lista de hace 13.4 h, no se gasta cuota.
+Probando tema: Cómo se forma el campo magnético de la Tierra
+  respaldo viral: 62.873.584 vistas · Beyond the Observable Universe · https://www.youtube.com/shorts/xyNhmmRmOw8
+  Mwmbl (how is Earth magnetic field generated): 10 resultados, 10 relevantes
+    popularmechanics.com: sirve (directo, 2722 letras)
+    vishub.org: no se pudo leer (directo 404; archivo 429; lector 422)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+  Mwmbl (how is Earth magnetic field generated explained): 10 resultados, 10 relevantes
+    arxiv.org: no habla del tema (0/4 palabras clave)
+  Mwmbl (how is Earth magnetic field generated facts): 10 resultados, 10 relevantes
+  páginas útiles: 1 (popularmechanics.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Los monos siguen existiendo porque evolucionaron y se adaptaron a diversos hábitats.
+  respaldo viral: 79.986.632 vistas · FactoHolic · https://www.youtube.com/shorts/WLhhQABtAks
+  Mwmbl (why monkeys still exist today evolution): 0 resultados, 0 relevantes
+  DuckDuckGo (why monkeys still exist today evolution): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why monkeys still exist today evolution): 6 resultados, 6 relevantes
+    iflscience.com: no se pudo leer (directo 403; archivo 429; lector 403)
+    link.springer.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    nedhardy.com: sirve (directo, 1971 letras)
+    abc.net.au: sirve (directo, 2628 letras)
+    academia.edu: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  Mwmbl (why monkeys still exist today evolution explained): 0 resultados, 0 relevantes
+  DuckDuckGo (why monkeys still exist today evolution explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why monkeys still exist today evolution explained): 7 resultados, 6 relevantes
+    curioussphere.blog: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    animalpulse.blog: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  Mwmbl (why monkeys still exist today evolution facts): 0 resultados, 0 relevantes
+  DuckDuckGo (why monkeys still exist today evolution facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why monkeys still exist today evolution facts): 7 resultados, 7 relevantes
+    monkeygene.com: sirve (directo, 5211 letras)
+  páginas útiles: 3 (nedhardy.com, abc.net.au, monkeygene.com)
+  fuentes: nedhardy.com, abc.net.au, monkeygene.com
+Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-3-flash-preview: JSON roto (362 letras)
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -24,26 +59,8 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en "?" y justo después el llamado fijo (nada más en medio)
-Probando tema: Por qué el sonido del océano resulta tan inquietante
-  respaldo viral: 52.668.141 vistas · Nyvra  · https://www.youtube.com/shorts/ablqAmWvZZ0
-  Mwmbl (why does ocean sound creepy): 1 resultados, 0 relevantes
-  DuckDuckGo (why does ocean sound creepy): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why does ocean sound creepy): 8 resultados, 3 relevantes
-  Bing (why does ocean sound creepy): 9 resultados, 0 relevantes
-    strangesounds.org: sirve (directo, 2953 letras)
-    thevoyaging.com: sirve (directo, 5581 letras)
-  Mwmbl (why does ocean sound creepy explained): 0 resultados, 0 relevantes
-  DuckDuckGo (why does ocean sound creepy explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why does ocean sound creepy explained): 8 resultados, 4 relevantes
-  Bing (why does ocean sound creepy explained): 9 resultados, 0 relevantes
-    voiddeck.science.edu.sg: sirve (directo, 4361 letras)
-    iflscience.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    acoustics.org: sirve (directo, 5171 letras)
-  páginas útiles: 4 (strangesounds.org, thevoyaging.com, voiddeck.science.edu.sg, acoustics.org)
-  fuentes: strangesounds.org, thevoyaging.com, voiddeck.science.edu.sg, acoustics.org
-Tema listo: bloop-el-sonido-de-un-iceberg-a-5000-km-36cf
-temas=["bloop-el-sonido-de-un-iceberg-a-5000-km-36cf"]
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Tema listo: monos-y-humanos-93-de-adn-compartido-3c3c
+temas=["monos-y-humanos-93-de-adn-compartido-3c3c"]
 motivo=ok

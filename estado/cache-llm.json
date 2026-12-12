@@ -1,16 +1,4 @@
 {
- "0ef66b025f726317b092": {
-  "texto": "{\n  \"titulo\": \"El robo que dejó vacíos\",\n  \"ganchoTexto\": \"¿ROBO MISTERIOSO?\\n¿QUIÉN LO HIZO?\",\n  \"descripcion\": \"Un caso sin resolver que sigue atrapando a investigadores. Descubre los misterios detrás del mayor robo de arte de EE.UU. #IsabellaStewartGardner #RoboDeArte #Misterio #HistoriaDelArte #Boston\",\n  \"escenas\": [\n    \"¿Sabías que en 1990 se robaron 13 obras de arte? Los ladrones se hicieron pasar por policías, engañaron a los guardias nocturnos y comenzaron el robo cultural.\",\n    \"El museo, fundado en 1903 por una coleccionista visionaria, carecía de seguros y climatización, y sus medidas de seguridad eran limitadas por restricciones históricas aunque se instaló un sistema de cámaras.\",\n    \"A la 1:24 a.m., los impostores entraron por la puerta lateral, desactivaron alarmas y ataron a los guardias, robando obras de Vermeer, Rembrandt y Degas durante una hora sin ser detectados dejando vacíos que persisten en sus paredes.\",\n    \"Curiosamente, los ladrones dejaron intactas obras de mayor valor, enfocándose en piezas que el coleccionista había prometido nunca vender jamás.\",\n    \"Entonces, reflexiona y ¿Fue un golpe maestro o una simple distracción? La respuesta sigue oculta entre los marcos vacíos. Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796666000913
- },
- "e04075c4b3d0fc2b6165": {
-  "texto": "{\n  \"no_respaldadas\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796666001245
- },
  "ab593d8db94bf1d15f50": {
   "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"museo\",\n      \"props\": [\n        { \"tipo\": \"vitrina\", \"x\": 120, \"y\": 350, \"w\": 200, \"h\": 300 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 270, \"y\": 400, \"s\": 200, \"mira\": \"center\", \"gesto\": \"serio\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"ciudadNoche\",\n      \"props\": [\n        { \"tipo\": \"cinta\", \"y\": 500 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 180, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"neutral\" },\n        { \"ficha\": \"mujer-morena-gen\", \"x\": 360, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"neutral\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"celda\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 250, \"y\": 300, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"anciano-gen\", \"x\": 270, \"y\": 400, \"s\": 190, \"mira\": \"center\", \"gesto\": \"pensativo\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"lupaGrande\", \"x\": 200, \"y\": 350, \"w\": 140, \"h\": 140 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"cientifico-gen\", \"x\": 270, \"y\": 400, \"s\": 200, \"mira\": \"center\", \"gesto\": \"analitico\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 180, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"curioso\" },\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 360, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"curioso\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"oficinaModerna\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 260, \"y\": 300, \"w\": 80, \"h\": 150 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"mujer-ejecutiva-gen\", \"x\": 270, \"y\": 400, \"s\": 190, \"mira\": \"center\", \"gesto\": \"determinada\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    },\n    {\n      \"fondo\": \"barrioNoche\",\n      \"props\": [\n        { \"tipo\": \"bandera\", \"x\": 100, \"y\": 250, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 180, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"serio\" },\n        { \"ficha\": \"mujer-morena-gen\", \"x\": 360, \"y\": 420, \"s\": 150, \"mira\": \"center\", \"gesto\": \"serio\" }\n      ],\n      \"efectos\": [],\n      \"textos\": []\n    }\n  ]\n}",
   "proveedor": "Groq",
@@ -1798,5 +1786,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797054663448
+ },
+ "2d6ccddaf464ac0d3d04": {
+  "texto": "{\n  \"titulo\":\"Monos y humanos: 93% de ADN compartido\",\n  \"ganchoTexto\":\"93% DE ADN\\nCOMPARTIDO\",\n  \"resumen\":\"Descubre por qué los monos siguen aquí y qué revela su ADN con los humanos.\",\n  \"hashtags\":[\"#evolución\",\"#genética\",\"#monos\",\"#ciencia\",\"#biología\"],\n  \"escenas\":[\n    \"¿Sabías que compartimos un 93% de ADN con los monos?\",\n    \"Los monos no evolucionaron para convertirse en humanos; ambos descendemos de un ancestro común hace 25 millones de años del planeta Tierra.\",\n    \"Además, los monos están perfectamente adaptados a sus hábitats; su supervivencia no necesita transformarse, pues ya están optimizados para vivir en cualquier entorno natural.\",\n    \"La evolución no tiene meta; solo favorece lo que funciona en cada especie.\",\n    \"¿El 93% de ADN nos hace iguales o solo parientes? Comparte este video con amigo haría mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797055449539
+ },
+ "3d4f25863c6057c51a1c": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797055469178
  }
 }
