@@ -66,6 +66,7 @@ export const revisarVideo = (mp4, registro = '') => {
 
 // Lista ligera de videos para el panel (se rehace en cada latido para que el estado publicado aparezca enseguida)
 const escribirIndice = (todos) => { if (fs.existsSync('cola')) fs.writeFileSync('cola/indice.json', JSON.stringify(todos.map((x) => ({slug: x.slug, titulo: x.titulo, estado: x.estado, motivo: x.motivo, actualizado: x.actualizado, viral: x.respaldoViral ? {url: x.respaldoViral.url, vistas: x.respaldoViral.vistas, canal: x.respaldoViral.canal} : null})), null, 1)); };
+const NO_CUENTA = new Set(['fallido', 'reemplazado']);
 const [, , cmd, a1, a2, ...resto] = process.argv;
 if (cmd === 'plan') {
   const c = cfg();
@@ -82,9 +83,11 @@ if (cmd === 'plan') {
   else if (!forzado && !c.horasUTC.some((x) => x <= hora)) motivo = `todavía no es hora de producir (ahora ${hora} UTC; horas ${c.horasUTC.join(', ')} UTC)`;
   else if (!forzado && !formatoActivo('shorts')) motivo = 'ninguna cuenta activa tiene los Shorts encendidos (apartado de cuentas del panel)';
   // separación mínima entre videos (config minHorasEntre): evita dos publicaciones seguidas cuando la fábrica "se pone al día"
-  else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
+  // (12 dic 2026) un video FALLIDO o APARTADO no ocupa hueco: no se publico, asi que ni frena la separacion entre videos ni cuenta para el maximo del dia.
+  // Para no entrar en un bucle, como mucho maxPorDia + 3 intentos al dia.
+  else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.filter((x) => !NO_CUENTA.has(x.estado)).map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
-  else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length)) motivo = 'ya se produjo lo que tocaba hasta ahora';
+  else if (!forzado && (todos.filter((x) => x.slotDia === hoy && !NO_CUENTA.has(x.estado)).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length) || todos.filter((x) => x.slotDia === hoy).length >= c.maxPorDia + 3)) motivo = 'ya se produjo lo que tocaba hasta ahora';
   else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) < 6 * 3600_000) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa 6 h desde el último fallo (se reanuda sola)`;
   // REINTENTO DE PUBLICACION (12 dic 2026): un video del motor nuevo (con respaldo viral) que paso la revision tecnica pero no se
   // pudo publicar (fallo pasajero de GitHub, YouTube o la red) se vuelve a publicar solo: max. 3 intentos, el primero 1 h despues

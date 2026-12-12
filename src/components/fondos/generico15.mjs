@@ -193,6 +193,44 @@ export const acantilado = (g, t) => {
   for (let i = 0; i < 4; i++) { const x = 280 + ((t * 35 + i * 70) % 260), y = 160 + i * 55 + Math.sin(t * 2 + i) * 10, a = Math.sin(t * 6 + i) * 5; g.rect(x - 12, y - a, 12, 3, [250, 250, 250]); g.rect(x, y - a, 12, 3, [250, 250, 250]); g.rect(x - 2, y - 1, 5, 4, [40, 40, 48]); }
 };
 
+/** ONDAS DE SONIDO (12 dic 2026): un altavoz y arcos que salen y se desvanecen (sonido, ruido, voz, grabacion, eco). (x,y,w,h) */
+export const ondas = (g, t, x, y, w, h) => {
+  const cx = x + w * 0.16, cy = y + h / 2, r0 = Math.min(w, h) * 0.12;
+  g.disco(cx + 4, cy + 6, r0 * 1.1, r0 * 1.1, [0, 0, 0], 0.25);
+  g.rect(cx - r0 * 0.9, cy - r0 * 0.5, r0 * 0.7, r0, [40, 44, 56]);
+  poli(g, [[cx - r0 * 0.25, cy - r0 * 0.5], [cx + r0 * 0.6, cy - r0 * 1.1], [cx + r0 * 0.6, cy + r0 * 1.1], [cx - r0 * 0.25, cy + r0 * 0.5]], [70, 76, 92]);
+  for (let k = 0; k < 4; k++) {
+    const fase = (t * 0.9 + k / 4) % 1, r = r0 * 1.4 + fase * (w * 0.78), a = Math.max(0, 1 - fase) * 0.95;
+    for (let j = -16; j <= 16; j++) {
+      const ang = (j / 16) * 0.75, ang2 = ((j + 1) / 16) * 0.75;
+      if (j === 16) break;
+      g.linea(cx + Math.cos(ang) * r, cy + Math.sin(ang) * r * (h / w) * 1.6, cx + Math.cos(ang2) * r, cy + Math.sin(ang2) * r * (h / w) * 1.6, [120, 230, 255], 5, a);
+    }
+  }
+};
+/** ICEBERG que flota: parte blanca arriba del agua y la parte grande, azulada, debajo (hielo, glaciar, Antartida). (x,y,w,h) */
+export const iceberg = (g, t, x, y, w, h) => {
+  const b = Math.sin(t * 1.4) * 4, ag = y + h * 0.42 + b;
+  poli(g, [[x + w * 0.1, ag], [x + w * 0.3, ag + h * 0.5], [x + w * 0.62, ag + h * 0.56], [x + w * 0.9, ag + h * 0.22], [x + w * 0.86, ag]], [150, 200, 230]);
+  poli(g, [[x + w * 0.14, ag], [x + w * 0.3, y + h * 0.12 + b], [x + w * 0.46, y + h * 0.2 + b], [x + w * 0.58, y + b], [x + w * 0.74, y + h * 0.18 + b], [x + w * 0.86, ag]], [244, 250, 255]);
+  poli(g, [[x + w * 0.58, y + b], [x + w * 0.74, y + h * 0.18 + b], [x + w * 0.86, ag], [x + w * 0.66, ag]], [196, 224, 244]);
+  g.rect(x, ag - 2, w, 5, [230, 246, 255], 0.7);
+  for (let k = 0; k < 5; k++) g.rect(x + ((k * 53 + t * 30) % w), ag + 4 + (k % 2) * 6, 26, 3, [255, 255, 255], 0.45);
+};
+/** BALLENA que nada y sube y baja despacio, con su chorro (ballenas, animales marinos, cantos del mar). (x,y,w,h) */
+export const ballena = (g, t, x, y, w, h) => {
+  const b = Math.sin(t * 1.2) * 6, cx = x + w * 0.44, cy = y + h * 0.55 + b, rx = w * 0.4, ry = h * 0.26;
+  const cola = Math.sin(t * 2.4) * h * 0.08;
+  poli(g, [[cx + rx * 0.8, cy - ry * 0.1], [x + w * 0.98, cy - ry * 1.1 + cola], [x + w * 0.9, cy + cola * 0.4], [x + w * 0.98, cy + ry * 0.9 + cola], [cx + rx * 0.8, cy + ry * 0.2]], [52, 78, 110]);
+  g.disco(cx, cy, rx, ry, [58, 86, 122]);
+  g.disco(cx - rx * 0.15, cy + ry * 0.45, rx * 0.78, ry * 0.42, [176, 196, 214]);
+  for (let k = 0; k < 6; k++) g.linea(cx - rx * 0.75 + k * rx * 0.2, cy + ry * 0.35, cx - rx * 0.7 + k * rx * 0.2, cy + ry * 0.75, [130, 150, 172], 2);
+  g.disco(cx - rx * 0.62, cy - ry * 0.12, 7, 7, [250, 250, 250]); g.disco(cx - rx * 0.62, cy - ry * 0.12, 4, 4, [20, 24, 30]);
+  poli(g, [[cx - rx * 0.1, cy + ry * 0.3], [cx + rx * 0.05, cy + ry * 1.15], [cx + rx * 0.25, cy + ry * 0.35]], [46, 70, 100]);
+  const ch = (t * 1.5) % 1;
+  if (ch < 0.6) for (let k = 0; k < 7; k++) g.disco(cx - rx * 0.3 + (k - 3) * 7 * ch * 2, cy - ry - ch * h * 0.4 + Math.abs(k - 3) * 6, 6, 6, [230, 246, 255], 0.75 - ch);
+};
+
 export const PIEZAS_VIRALES = {
   campo: {tipo: 'fondo', ayuda: 'campo verde de dia con colinas, arboles, flores y pajaros (animales, naturaleza, granja, insectos)', f: (g, t) => campo(g, t)},
   acantilado: {tipo: 'fondo', ayuda: 'acantilado de roca junto al mar, de dia, con nidos y aves marinas (aves, nidos, huevos de aves, costa)', f: (g, t) => acantilado(g, t)},
@@ -205,5 +243,8 @@ export const PIEZAS_VIRALES = {
   salaCasa: {tipo: 'fondo', ayuda: 'sala de una casa con sofa, ventana con cortinas, lampara y alfombra (hogar, objetos de casa, vida diaria, familia)', f: (g, t) => salaCasa(g, t)},
   cerebro: {tipo: 'prop', ayuda: 'cerebro humano rosado que late (mente, memoria, dolor, nervios, olvidar) (x,y,w,h)', f: (g, t, p) => cerebro(g, t, p.x ?? 150, p.y ?? 220, p.w ?? 240, p.h ?? 220)},
   manzana: {tipo: 'prop', ayuda: 'manzana roja brillante (fruta, comida, cera, alimentos) (x,y,w,h)', f: (g, t, p) => manzana(g, t, p.x ?? 170, p.y ?? 220, p.w ?? 200, p.h ?? 220)},
+  ondas: {tipo: 'prop', ayuda: 'ondas de sonido saliendo de un altavoz (sonido, ruido, voz, grabacion, eco, cantos) (x,y,w,h)', f: (g, t, p) => ondas(g, t, p.x ?? 110, p.y ?? 200, p.w ?? 320, p.h ?? 200)},
+  iceberg: {tipo: 'prop', ayuda: 'iceberg blanco flotando, con la parte grande bajo el agua (hielo, glaciar, Antartida, frio extremo) (x,y,w,h)', f: (g, t, p) => iceberg(g, t, p.x ?? 120, p.y ?? 190, p.w ?? 300, p.h ?? 250)},
+  ballena: {tipo: 'prop', ayuda: 'ballena grande que nada y lanza su chorro (ballenas, animales marinos, cantos) (x,y,w,h)', f: (g, t, p) => ballena(g, t, p.x ?? 90, p.y ?? 190, p.w ?? 360, p.h ?? 220)},
 };
 export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo', 'campo', 'acantilado'];

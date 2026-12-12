@@ -76,6 +76,21 @@ const NUEVAS_GEN = [
 ];
 const OBJETO_FUERTE = new Set(['cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
 const REGLAS_GEN = [
+  // OBJETOS QUE MUESTRAN LO QUE SE DICE (12 dic 2026): el Bloop salio con 31 tomas de caras bajo el agua y ningun objeto.
+  // "tambien" = objetos que la IA puede elegir y se CONSERVAN si la frase dice esas palabras (el resto se quita).
+  [/iceberg|hielo|glaciar|ant[aá]rtida|polo (sur|norte)|congelad/i, {fondo: 'mar', props: [{tipo: 'iceberg'}]}],
+  [/ballena|cachalote|\borcas?\b|delf[ií]n/i, {props: [{tipo: 'ballena'}]}],
+  [/sonido|ruido|escuch|grab(ó|o|ar|aci[oó]n|ado|aron)\b|\bo[ií]do\b|\bvoz\b|\bcanto|llamadas?\b|m[uú]sica|\beco\b|cuack|grito|retumb|zumbido/i, {props: [{tipo: 'ondas'}], tambien: ['microfono']}],
+  [/reloj|\bhoras?\b|minutos?\b|segundos?\b|cuenta atr[aá]s/i, {props: [{tipo: 'reloj'}]}],
+  [/d[oó]lares|millones de (pesos|euros)|precio|pag[oó]|vendi[oó]|cost[oó]|fortuna|billetes/i, {props: [{tipo: 'billetes'}], tambien: ['sacoDinero', 'contador']}],
+  [/peri[oó]dico|noticia|prensa|titulares?\b/i, {props: [{tipo: 'periodico'}], tambien: ['tele']}],
+  [/tel[eé]fono|celular|m[oó]vil\b|redes sociales|internet|mensaje de texto/i, {props: [{tipo: 'celular'}]}],
+  [/televisi[oó]n|\btele\b|transmisi[oó]n|en vivo/i, {props: [{tipo: 'tele'}]}],
+  [/\bcartas?\b|correo/i, {props: [{tipo: 'sobreCarta'}]}],
+  [/documento|contrato|informe|certificado|papeles|firm[oó]/i, {props: [{tipo: 'documento'}], tambien: ['firma', 'selloRojo', 'pasaporte']}],
+  [/barco|buque|velero|naveg/i, {props: [{tipo: 'barco'}]}],
+  [/coraz[oó]n|latido/i, {props: [{tipo: 'corazon'}]}],
+  [/kil[oó]metros|\bkm\b|distancia|recorri[oó]|a lo lejos/i, {props: [{tipo: 'mapa'}]}],
   // temas de los Shorts virales (fondos de src/components/fondos/generico15.mjs)
   [/cerebro|memoria|olvid|neuron|nervio|mente\b/i, {fondo: 'hospital', props: [{tipo: 'cerebro', x: 150, y: 220, w: 240, h: 200}]}],
   [/dolor|duele|herida|sangre|parto|dar a luz|beb[eé]|m[eé]dic|hospital|enfermedad|s[ií]ndrome|amputa|extremidad|gemel|cirug|paciente/i, {fondo: 'hospital'}],
@@ -170,7 +185,7 @@ const MUNDOS = [
   [/cielo|nubes?\b|avi[oó]n|aviones|vuelo|volar|vol[oó]\b|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura|atm[oó]sfera|p[aá]jaro|aves?\b/i, 'cielo'],
   [/hospital|m[eé]dic|doctor|cirug|paciente|enfermedad|s[ií]ndrome|\bparto|cerebro|neurona|sangre|herida|vacuna|\bdolor|duele|ri[ñn][oó]n|pulm[oó]n|est[oó]mago|o[ií]do interno/i, 'hospital'],
   [/comida|alimento|fruta|manzana|cocina|cocin|sabor|verdura|az[uú]car|\bmiel\b|\bpan\b|queso|chocolate|supermercado|nevera|refrigerador|arroz|leche|huevo frito|huevos? de gallina/i, 'cocina'],
-  [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa|\bmarin[oa]s?\b|iceberg|hidr[oó]fono/i, 'fondoMarino'],
+  [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa|\bmarin[oa]s?\b|hidr[oó]fono/i, 'fondoMarino'],
   [/tr[aá]fico|atasco|carretera|autopista|\bcoches?\b|\bcarros?\b|conductor|veh[ií]culo|cami[oó]n|sem[aá]foro/i, 'carretera'],
   [/\bcasa\b|hogar|sof[aá]|dormitorio|\bcama\b|ba[ñn]o|ducha|televisor|lavadora|microondas|mueble/i, 'salaCasa'],
   [/f[oó]sil|dinosaur|arqueol[oó]g|excavaci|tumba|pir[aá]mide|momia|ruinas/i, 'excavacion'],
@@ -179,6 +194,7 @@ const MUNDOS = [
   [/juicio|tribunal|\bjuez|abogado|demand[oó]|condena/i, 'tribunal'],
   [/empresa|banco|inversi[oó]n|inversor|negocio|dinero|d[oó]lares|fraude|millonari|billete|moneda|sueldo|salario/i, 'oficinaModerna'],
   [/barco|buque|puerto|naveg|marinero|\bisla\b|crucero/i, 'puerto'],
+  [/iceberg|hielo|glaciar|ant[aá]rtida|polo (sur|norte)|alta mar|mar abierto|\bolas?\b|tormenta en el mar|naufrag/i, 'mar'],
   [/c[aá]rcel|prisi[oó]n|preso|celda|recluso/i, 'celda'],
   [/cueva|caverna|gruta|\bmina\b|t[uú]nel/i, 'cueva'],
   [/bosque|selva|jungla/i, 'bosque'],
@@ -217,7 +233,7 @@ export const fondosDelTema = (titulo, escenas, contexto = 'generico') => {
   if (mundo.length === 1 && COMPANERO[mundo[0]]) mundo.push(COMPANERO[mundo[0]]);
   return mundo;
 };
-const COMPANERO = {fondoMarino: 'puerto', puerto: 'fondoMarino', espacio: 'cielo', cielo: 'espacio', hospital: 'laboratorio', cocina: 'salaCasa', salaCasa: 'cocina', carretera: 'ciudadDia', ciudadDia: 'oficinaModerna', excavacion: 'museo', museo: 'excavacion', laboratorio: 'biblioteca', biblioteca: 'museo', tribunal: 'oficinaModerna', oficinaModerna: 'ciudadDia', celda: 'tribunal', cueva: 'bosque', bosque: 'campo', campo: 'bosque', desierto: 'excavacion', acantilado: 'cielo'};
+const COMPANERO = {fondoMarino: 'mar', mar: 'fondoMarino', puerto: 'mar', espacio: 'cielo', cielo: 'espacio', hospital: 'laboratorio', cocina: 'salaCasa', salaCasa: 'cocina', carretera: 'ciudadDia', ciudadDia: 'oficinaModerna', excavacion: 'museo', museo: 'excavacion', laboratorio: 'biblioteca', biblioteca: 'museo', tribunal: 'oficinaModerna', oficinaModerna: 'ciudadDia', celda: 'tribunal', cueva: 'bosque', bosque: 'campo', campo: 'bosque', desierto: 'excavacion', acantilado: 'cielo'};
 /** Con un mundo definido, una regla de la frase solo puede cambiar el fondo a uno del mundo o a uno que la frase NOMBRE con palabra fuerte. */
 const reglaPermitida = (f, mundo) => { const fu = fuertes(f); return ([, r]) => !r.fondo || !mundo.length || mundo.includes(r.fondo) || fu.has(r.fondo); };
 
@@ -236,7 +252,7 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris', mundo = [], r
     // AMARRADO para "lo mantiene seguro", y discos de vinilo para "ruedan en circulos". Ahora solo queda lo que la frase pide por sus
     // palabras (reglas) y las reacciones neutras (pensar, idea, susto); lo demas se quita y el control de calidad pone una reaccion.
     if (reparto) {
-      const propsOk = new Set(reglas.flatMap(([, r]) => (r.props ?? []).map((q) => q.tipo)));
+      const propsOk = new Set(reglas.flatMap(([, r]) => [...(r.props ?? []).map((q) => q.tipo), ...(r.tambien ?? [])]));
       const efectosOk = new Set(['glitch', ...reglas.flatMap(([, r]) => r.efectos ?? [])]);
       const accionesOk = new Set(['pensando', 'idea', 'asustado', ...reglas.map(([, r]) => r.accion).filter(Boolean)]);
       const props = (t.props ?? []).filter((q) => propsOk.has(q.tipo));
