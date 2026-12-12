@@ -1,0 +1,87 @@
+name: Motor 3D - clip de prueba (no publica)
+# PRUEBA. Toma un guion REAL de la fabrica (mexico/guion-auto/<tema>.json), graba la voz de las frases pedidas,
+# escribe el plan 3D, renderiza con Blender (gratis) y guarda el clip en motor3d/salida/. No publica nada.
+# Se dispara cambiando motor3d/disparo.txt (linea 1: tema, linea 2: frases "0" o "0-1", linea 3: alto en pixeles).
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['motor3d/disparo.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: motor3d-prueba
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      tema: ${{ steps.p.outputs.tema }}
+      alto: ${{ steps.p.outputs.alto }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm i --no-save --no-audit --no-fund msedge-tts@2.1.1
+      - id: p
+        run: |
+          tema=$(sed -n 1p motor3d/disparo.txt); frases=$(sed -n 2p motor3d/disparo.txt); alto=$(sed -n 3p motor3d/disparo.txt)
+          case "$tema" in *[!a-z0-9-]*|'') echo "tema no valido"; exit 1;; esac
+          echo "tema=$tema" >> $GITHUB_OUTPUT; echo "alto=${alto:-640}" >> $GITHUB_OUTPUT
+          node motor3d/voz.mjs mexico/guion-auto/$tema.json /tmp/t3d "${frases:-0}"
+          node motor3d/plan.mjs mexico/guion-auto/$tema.json /tmp/t3d/tiempos.json /tmp/t3d/plan.json
+      - uses: actions/upload-artifact@v4
+        with: { name: t3d, path: /tmp/t3d, retention-days: 2 }
+  render:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: true
+      matrix:
+        parte: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/download-artifact@v4
+        with: { name: t3d, path: /tmp/t3d }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1-mesa-dri libegl-mesa0
+      - run: pip install -q bpy==5.2.5
+      - name: Renderizar mi parte
+        run: |
+          H=${{ needs.preparar.outputs.alto }}; W=$(( H * 9 / 16 ))
+          NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
+          N=$(( (NF + 3) / 4 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          echo "cuadros $A a $Z de $NF a ${W}x${H}"
+          python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+          test -f /tmp/cuadros/f_$(printf %05d $Z).png
+      - uses: actions/upload-artifact@v4
+        with: { name: 'cuadros-${{ matrix.parte }}', path: /tmp/cuadros, retention-days: 2 }
+  componer:
+    needs: [preparar, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: mexico-prueba }
+      - uses: actions/download-artifact@v4
+        with: { name: t3d, path: /tmp/t3d }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'cuadros-*', merge-multiple: true, path: /tmp/cuadros }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q pillow
+      - name: Componer, revisar y guardar (sin publicar)
+        run: |
+          tema=${{ needs.preparar.outputs.tema }}; d=motor3d/salida/$tema; mkdir -p $d
+          python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $d/clip.mp4
+          rm -rf $d/clip.mp4.cuadros; cp /tmp/t3d/plan.json /tmp/t3d/tiempos.json $d/
+          ffprobe -v error -show_entries stream=codec_type,width,height,duration -of default=nw=1 $d/clip.mp4 | tee $d/ficha.txt
+          ffmpeg -y -loglevel error -i $d/clip.mp4 -vf "fps=2,tile=7x2" -frames:v 1 $d/hoja.jpg
+          git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
+          git add $d; git commit -m "Motor 3D: clip de prueba $tema (no se publica)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done; exit 1
