@@ -98,6 +98,15 @@
       "turno": "2026-12-12-9",
       "estado": "listo",
       "fecha": "2026-12-12T13:06:43.101Z"
+    },
+    {
+      "slug": "uf-arcangel-117a0",
+      "titulo": "Arcángel: Padrino, concierto y tiradera",
+      "texto": "¿Sabías que Arcángel ofreció ser padrino de una fan? Según De Último Minuto, lo hará si la llama Austin Mauricio. Según Eluniversal.com.co, Arcángel anunció concierto en Cali con fecha, lugar y precios de boletas, generando gran expectativa para sus fans. Según El Nuevo Día, Draco Rosa sorprendió a Arcángel durante su primer concierto en el Coliseo de Puerto Rico, creando momento épico. Según El Vocero de Puerto Rico, Arcángel lanzó tiradera 'Feliz Navidad 8' contra Anuel AA, iniciando serie de respuestas musicales en la escena. Arcángel sigue dominando la escena urbana; su impacto no se detiene. . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Arcángel",
+      "turno": "2026-12-12-15",
+      "estado": "listo",
+      "fecha": "2026-12-12T19:08:30.327Z"
     }
   ],
   "slots": {
@@ -138,6 +147,10 @@
       "hecho": true
     },
     "2026-12-12-9": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-12-15": {
       "intentos": 1,
       "hecho": true
     }
@@ -183,6 +196,10 @@
     "VIDEO: “Nadie me la encargó”: Shakira revela cómo surgió la canción del Mundial 2026 - Tv Azteca Guatemala",
     "Shakira no iba a tener la canción oficial del Mundial 2026: así convenció a la FIFA - LOS40 USA",
     "Romeo Santos y Prince Royce finalmente colaboraron, y los resultados fueron tremendos: ‘Ha sido una bendición’ - Billboard",
-    "Municipio y Provincia realizarán un operativo de ordenamiento en el Kempes por la presentación de Romeo Santos y Prince Royce - Municipalidad de Córdoba."
+    "Municipio y Provincia realizarán un operativo de ordenamiento en el Kempes por la presentación de Romeo Santos y Prince Royce - Municipalidad de Córdoba.",
+    "Arcángel ofrece ser padrino del bebé de una fan y regalarle entradas de por vida si lo llama Austin Mauricio - De Último Minuto",
+    "El Córdoba CF-Castellón apunta a la mejor entrada de la temporada en El Arcángel - Diario Córdoba",
+    "Córdoba CF-Castellón: El Arcángel mide a los dos equipos más temidos de Segunda - Diario Córdoba",
+    "Córdoba CF-Castellón: Alto voltaje en El Arcángel - El Día de Córdoba"
   ]
 }
