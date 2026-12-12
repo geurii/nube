@@ -93,6 +93,11 @@ if (cmd === 'plan') {
     && Date.now() - (Date.parse(x.creado ?? '') || 0) < 72 * 3600_000
     && Date.now() - (Date.parse(x.ultimoIntentoPublicar ?? '') || 0) > 30 * 60_000
     && Date.now() - (Date.parse(x.actualizado ?? '') || 0) > 60 * 60_000).sort((x, y) => (x.creado ?? '').localeCompare(y.creado ?? ''))[0] : null;
+  // tras 3 intentos fallidos se avisa UNA vez al telefono (el video queda guardado sin publicar)
+  for (const x of todos.filter((v) => v.estado === 'revisado' && v.respaldoViral && (v.intentosPublicar ?? 0) >= 3 && !v.avisoSinPublicar)) {
+    x.avisoSinPublicar = ahora(); guardar(x);
+    await Promise.resolve(avisarTelefono('alerta', 'Un video no se pudo publicar', `"${x.titulo}" pasó la revisión pero la subida falló 3 veces. Queda guardado sin publicar; la fábrica sigue con los siguientes.`)).catch(() => {});
+  }
   if (porPublicar) {
     porPublicar.intentosPublicar = (porPublicar.intentosPublicar ?? 0) + 1; porPublicar.ultimoIntentoPublicar = ahora(); guardar(porPublicar);
     console.log(`Reintento de publicación ${porPublicar.intentosPublicar}/3: ${porPublicar.titulo}`);
