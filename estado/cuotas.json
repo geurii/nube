@@ -1,16 +1,17 @@
 {
  "usadas": {
   "Cerebras": 49,
-  "Groq": 45,
+  "Groq": 48,
   "Pollinations": 1,
   "Gemini": 1,
   "OpenRouter": 1
  },
  "limites": {
-  "Cohere": 48,
-  "Groq": 29,
+  "Cohere": 51,
+  "Groq": 30,
   "Cerebras": 1,
-  "Gemini": 2
+  "Gemini": 2,
+  "OpenRouter": 2
  },
  "agotados": {},
  "fecha": "2026-12-12"
