@@ -97,8 +97,9 @@ jobs:
           echo "solo=$solo" >> "$GITHUB_OUTPUT"
       - name: Preparar FFmpeg, Chrome y la voz
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 && break; sleep 10; done || true
+          for i in 1 2 3; do sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0 && break; sleep 15; sudo apt-get update -o Acquire::Retries=3 || true; done
           timeout 15m npm install --no-audit --no-fund
           timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1
       - name: Escribir el guion y buscar las fotos
@@ -176,8 +177,9 @@ jobs:
           node-version: 22
       - name: Preparar ffprobe
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 && break; sleep 10; done || true
+          for i in 1 2 3; do sudo apt-get install -y ffmpeg && break; sleep 15; sudo apt-get update -o Acquire::Retries=3 || true; done
       - uses: actions/download-artifact@v4
         with:
           name: largo-video
