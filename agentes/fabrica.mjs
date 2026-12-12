@@ -142,5 +142,8 @@ else if (cmd === 'cierre') {
   }
   escribirIndice(todos);
   const u = res.ultimos[0];
-  if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : 'listo', u.estado === 'fallido' ? 'Un video falló y se saltó' : 'Video listo para revisar', `${u.titulo}\nEstado: ${u.estado}${u.motivo ? '\n' + u.motivo : ''}\nRevisados: ${res.revisado} · Publicados: ${res.publicado} · Fallidos: ${res.fallido}`);
+  // aviso en palabras simples (12 dic 2026): "Video listo para revisar" con estado "reemplazado" confundia
+  const TIT = {fallido: 'Un video falló y se saltó', reemplazado: 'Video apartado: no se publica', revisado: cfg().publicarAuto ? 'Video listo: se publica ahora' : 'Video listo para revisar', publicado: 'Video publicado'};
+  const EST = {fallido: 'falló', reemplazado: 'apartado', revisado: 'pasó la revisión', publicado: 'publicado', pendiente: 'en espera', dibujando: 'dibujándose'};
+  if (u && process.env.AVISO !== '0') avisarTelefono(u.estado === 'fallido' ? 'alerta' : u.estado === 'reemplazado' ? 'info' : 'listo', TIT[u.estado] ?? 'Estado de la fábrica', `${u.titulo}\nEstado: ${EST[u.estado] ?? u.estado}${u.motivo ? '\n' + u.motivo : ''}\nPublicados: ${res.publicado} · Listos: ${res.revisado} · Fallidos: ${res.fallido}`);
 }
