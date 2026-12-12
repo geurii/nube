@@ -17,10 +17,12 @@ jobs:
         env:
           GITHUB_MODELS_TOKEN: ${{ github.token }}
         run: |
-          curl -s -o cat.json -w "catalogo %{http_code}\n" -H "Authorization: Bearer $GITHUB_MODELS_TOKEN" https://models.github.ai/catalog/models
-          python3 -c "import json;d=json.load(open('cat.json'));print(len(d),'modelos:',', '.join(x.get('id','?') for x in d[:60]))" || head -c 300 cat.json
-          for m in openai/gpt-4.1-mini openai/gpt-4o-mini meta/Llama-3.3-70B-Instruct; do
-            printf '{"model":"%s","messages":[{"role":"user","content":"Responde solo con este JSON: {\\"ok\\": true}"}],"max_tokens":20,"response_format":{"type":"json_object"}}' "$m" > pedido.json
-            curl -s -o r.json -w "$m %{http_code}\n" -H "Authorization: Bearer $GITHUB_MODELS_TOKEN" -H "Content-Type: application/json" https://models.github.ai/inference/chat/completions -d @pedido.json
-            head -c 400 r.json; echo
+          H=(-H "Authorization: Bearer $GITHUB_MODELS_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
+          curl -s -D h1.txt -o cat.json -w "catalogo %{http_code} %{content_type}\n" "${H[@]}" https://models.github.ai/catalog/models
+          head -c 300 cat.json; echo; grep -i "^content-type\|^x-\|^server" h1.txt | head -8
+          printf '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Responde solo con este JSON: {\\"ok\\": true}"}],"max_tokens":20}' > pedido.json
+          cat pedido.json; echo
+          for url in https://models.github.ai/inference/chat/completions https://models.inference.ai.azure.com/chat/completions; do
+            curl -s -D h2.txt -o r.json -w "$url %{http_code} %{content_type}\n" "${H[@]}" -H "Content-Type: application/json" -X POST "$url" --data-binary @pedido.json
+            head -c 500 r.json; echo; grep -i "^content-type\|^x-ratelimit\|^server" h2.txt | head -6
           done
