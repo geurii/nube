@@ -81,6 +81,8 @@ const REGLAS_GEN = [
   [/dolor|duele|herida|sangre|parto|dar a luz|beb[eé]|m[eé]dic|hospital|enfermedad|s[ií]ndrome|amputa|extremidad|gemel|cirug|paciente/i, {fondo: 'hospital'}],
   [/comida|alimento|fruta|manzana|cera\b|cocina|cocin|sabor|comer|verdura|az[uú]car|supermercado|miel/i, {fondo: 'cocina', props: [{tipo: 'manzana', x: 170, y: 200, w: 200, h: 220}]}],
   [/espacio|estratosfera|[oó]rbita|astronaut|sat[eé]lite|planeta|cohete|nave espacial|gravedad|velocidad del sonido|campo magn[eé]tico|n[uú]cleo de la tierra/i, {fondo: 'espacio'}],
+  [/acantilad|\bnidos?\b|aves? marin|gaviota|ping[uü]ino/i, {fondo: 'acantilado'}],
+  [/granja|insecto|hormiga|abeja|mariposa|\bvacas?\b|oveja|cerdo|elefante|jirafa|le[oó]n|tigre/i, {fondo: 'campo'}],
   [/cielo|nubes?\b|avi[oó]n|vuelo|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura/i, {fondo: 'cielo'}],
   [/oc[eé]ano profundo|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|profundidad|sonido del oc[eé]ano|sonidos del mar|bucea/i, {fondo: 'fondoMarino'}],
   [/tr[aá]fico|atasco|carretera|autopista|coche|carro|auto\b|conductor|frena|veh[ií]culo|camino/i, {fondo: 'carretera'}],
@@ -167,7 +169,7 @@ const MUNDOS = [
   [/espacio|estratosfera|[oó]rbita|astronaut|sat[eé]lite|planeta|cohete|nave espacial|barrera del sonido|velocidad del sonido|\bluna\b|marte|galaxia|campo magn[eé]tico|n[uú]cleo de la tierra|gravedad/i, 'espacio'],
   [/cielo|nubes?\b|avi[oó]n|aviones|vuelo|volar|vol[oó]\b|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura|atm[oó]sfera|p[aá]jaro|aves?\b/i, 'cielo'],
   [/hospital|m[eé]dic|doctor|cirug|paciente|enfermedad|s[ií]ndrome|\bparto|cerebro|neurona|sangre|herida|vacuna|\bdolor|duele|ri[ñn][oó]n|pulm[oó]n|est[oó]mago|o[ií]do interno/i, 'hospital'],
-  [/comida|alimento|fruta|manzana|cocina|cocin|sabor|verdura|az[uú]car|\bmiel\b|\bpan\b|queso|chocolate|supermercado|nevera|refrigerador|huevo|arroz|leche/i, 'cocina'],
+  [/comida|alimento|fruta|manzana|cocina|cocin|sabor|verdura|az[uú]car|\bmiel\b|\bpan\b|queso|chocolate|supermercado|nevera|refrigerador|arroz|leche|huevo frito|huevos? de gallina/i, 'cocina'],
   [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa/i, 'fondoMarino'],
   [/tr[aá]fico|atasco|carretera|autopista|\bcoches?\b|\bcarros?\b|conductor|veh[ií]culo|cami[oó]n|sem[aá]foro/i, 'carretera'],
   [/\bcasa\b|hogar|sof[aá]|dormitorio|\bcama\b|ba[ñn]o|ducha|televisor|lavadora|microondas|mueble/i, 'salaCasa'],
@@ -183,6 +185,8 @@ const MUNDOS = [
   [/desierto|duna|sahara/i, 'desierto'],
   [/ciudad|calle|edificio|rascacielos|multitud|avenida/i, 'ciudadDia'],
   [/libro|biblioteca|escuela|universidad|estudiante|profesor/i, 'biblioteca'],
+  [/acantilad|\bnidos?\b|aves? marin|gaviota|ping[uü]ino|\bcosta\b|playa|\barao/i, 'acantilado'],
+  [/animal|especie|mam[ií]fero|insecto|hormiga|abeja|mariposa|\bperros?\b|\bgatos?\b|\bvacas?\b|caballo|oveja|cerdo|granja|le[oó]n|tigre|elefante|jirafa|\bmonos?\b|serpiente|\branas?\b|tortuga|conejo|ardilla|zorro|\blobos?\b|\bosos?\b|naturaleza|\bplantas?\b|\bflor(es)?\b|[aá]rbol/i, 'campo'],
 ];
 /** REPARTO DEL VIDEO (12 dic 2026): un PROTAGONISTA fijo para toda la historia y gente comun para las reacciones.
  *  Policias, detectives, guardias, jueces, soldados, marineros, exploradores, medicos o ladrones solo salen si la frase los nombra. */

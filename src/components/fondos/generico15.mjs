@@ -158,7 +158,44 @@ export const cielo = (g, t) => {
   for (let i = 0; i < 12; i++) { const x = hs(i, 6) * W, y = (hs(i, 7) * H - t * 900 * (0.6 + hs(i, 8))) % H; g.rect(x, y < 0 ? y + H : y, 2, 60, [255, 255, 255], 0.25); }
 };
 
+/** CAMPO de dia: colinas verdes, arboles redondos, flores y pajaros lejanos (animales, naturaleza, granja, insectos). */
+export const campo = (g, t) => {
+  g.degradado(0, 520, R('#5aa0e0', '#86bdec', '#bcdcf4', '#e8f2f8'));
+  lamp(g, 90, 110, 200, [255, 248, 220], 0.3); g.disco(90, 110, 24, 24, [255, 252, 236]);
+  for (let i = 0; i < 4; i++) { const x = ((hs(i, 3) * W + t * 12 * (1 + i % 2)) % (W + 160)) - 80, y = 90 + hs(i, 4) * 150; for (let k = 0; k < 3; k++) g.disco(x + k * 30, y + (k % 2) * 6, 34, 16, [255, 255, 255], 0.85); }
+  // colinas lejanas y cercanas
+  poli(g, [[0, 470], [90, 420], [200, 450], [330, 400], [450, 440], [W, 415], [W, 560], [0, 560]], [126, 176, 110]);
+  poli(g, [[0, 520], [140, 490], [300, 515], [420, 480], [W, 505], [W, H], [0, H]], [96, 158, 76]);
+  g.rect(0, 600, W, H - 600, [84, 142, 66]);
+  // arboles redondos
+  for (let i = 0; i < 6; i++) { const x = 30 + i * 95 + hs(i, 6) * 30, y = 470 + hs(i, 7) * 40, r = 34 + hs(i, 8) * 16; g.rect(x - 4, y, 8, 40, [104, 72, 44]); g.disco(x, y - 6, r, r * 0.9, [60, 120, 56]); g.disco(x - r * 0.3, y - r * 0.3, r * 0.5, r * 0.45, [84, 150, 70], 0.8); }
+  // flores y hierba que se mece
+  for (let i = 0; i < 40; i++) { const x = hs(i, 9) * W, y = 610 + hs(i, 10) * 330, m = Math.sin(t * 2 + i) * 2; if (y > 725 && y < 805) continue; g.rect(x + m, y, 3, 10, [70, 130, 56]); if (i % 3 === 0) g.disco(x + m, y - 2, 4, 4, i % 2 ? [250, 220, 80] : [240, 120, 140]); }
+  // pajaros lejanos
+  for (let i = 0; i < 3; i++) { const x = ((t * 40 + i * 170) % (W + 60)) - 30, y = 200 + i * 30 + Math.sin(t * 3 + i) * 6, a = Math.sin(t * 8 + i) * 4; g.rect(x - 8, y - a, 8, 2, [50, 50, 60]); g.rect(x, y - a, 8, 2, [50, 50, 60]); }
+};
+
+/** ACANTILADO junto al mar, de dia: pared de roca con repisas y nidos, olas abajo y aves marinas (aves, nidos, costa, huevos de aves). */
+export const acantilado = (g, t) => {
+  g.degradado(0, 560, R('#4c8cd4', '#7cb0e2', '#b4d4ee', '#dceaf4'));
+  for (let i = 0; i < 3; i++) { const x = ((hs(i, 2) * W + t * 10) % (W + 160)) - 80; for (let k = 0; k < 3; k++) g.disco(x + k * 32, 120 + i * 60 + (k % 2) * 6, 36, 15, [255, 255, 255], 0.8); }
+  // mar abajo con olas
+  g.degradado(560, H, R('#2a78b0', '#1e5e92', '#164a76'));
+  for (let i = 0; i < 18; i++) { const y = 580 + (i % 6) * 60, x = ((hs(i, 4) * W + t * 30 * (i % 2 ? 1 : -1)) % W + W) % W; if (y > 725 && y < 805) continue; g.rect(x, y, 40, 4, [220, 240, 250], 0.6); }
+  // pared de roca a la izquierda, con capas y repisas
+  poli(g, [[0, 0], [230, 0], [250, 120], [220, 260], [260, 420], [230, 600], [250, 760], [270, H], [0, H]], [120, 104, 92]);
+  for (let y = 40; y < H; y += 46) { const ancho = 200 + Math.sin(y) * 30; g.rect(0, y, ancho, 6, [90, 78, 70], 0.8); }
+  // repisas con nidos y huevos
+  for (const [x, y] of [[150, 230], [120, 400], [170, 560]]) { g.rect(x - 70, y, 140, 12, [100, 88, 78]); g.disco(x, y - 4, 26, 9, [150, 120, 80]); poli(g, [[x - 8, y - 12], [x + 10, y - 18], [x + 14, y - 8], [x - 4, y - 4]], [236, 232, 214]); }
+  // espuma al pie de la roca
+  for (let k = 0; k < 6; k++) g.disco(240 + k * 14, 600 + Math.sin(t * 3 + k) * 6, 16, 8, [240, 248, 252], 0.7);
+  // aves marinas que planean
+  for (let i = 0; i < 4; i++) { const x = 280 + ((t * 35 + i * 70) % 260), y = 160 + i * 55 + Math.sin(t * 2 + i) * 10, a = Math.sin(t * 6 + i) * 5; g.rect(x - 12, y - a, 12, 3, [250, 250, 250]); g.rect(x, y - a, 12, 3, [250, 250, 250]); g.rect(x - 2, y - 1, 5, 4, [40, 40, 48]); }
+};
+
 export const PIEZAS_VIRALES = {
+  campo: {tipo: 'fondo', ayuda: 'campo verde de dia con colinas, arboles, flores y pajaros (animales, naturaleza, granja, insectos)', f: (g, t) => campo(g, t)},
+  acantilado: {tipo: 'fondo', ayuda: 'acantilado de roca junto al mar, de dia, con nidos y aves marinas (aves, nidos, huevos de aves, costa)', f: (g, t) => acantilado(g, t)},
   cielo: {tipo: 'fondo', ayuda: 'cielo azul de dia visto desde muy alto, con nubes que suben y el suelo lejano abajo (salto, caida libre, paracaidas, avion, vuelo, altura)', f: (g, t) => cielo(g, t)},
   hospital: {tipo: 'fondo', ayuda: 'habitacion de hospital con monitor de latidos, cama y ventana (cuerpo humano, dolor, salud, medicina, parto, cerebro)', f: (g, t) => hospital(g, t)},
   cocina: {tipo: 'fondo', ayuda: 'cocina de casa con nevera, estufa, olla con vapor y frutas (comida, alimentos, frutas, cocinar, supermercado)', f: (g, t) => cocina(g, t)},
@@ -169,4 +206,4 @@ export const PIEZAS_VIRALES = {
   cerebro: {tipo: 'prop', ayuda: 'cerebro humano rosado que late (mente, memoria, dolor, nervios, olvidar) (x,y,w,h)', f: (g, t, p) => cerebro(g, t, p.x ?? 150, p.y ?? 220, p.w ?? 240, p.h ?? 220)},
   manzana: {tipo: 'prop', ayuda: 'manzana roja brillante (fruta, comida, cera, alimentos) (x,y,w,h)', f: (g, t, p) => manzana(g, t, p.x ?? 170, p.y ?? 220, p.w ?? 200, p.h ?? 220)},
 };
-export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo'];
+export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo', 'campo', 'acantilado'];
