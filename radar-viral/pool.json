@@ -1685,7 +1685,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:26:29.956Z",
+   "cambiado": "2026-12-12T05:26:29.956Z"
   },
   {
    "id": "EqjyjoHKXj4",
@@ -1996,8 +1999,9 @@
     "busqueda": "why are eggs egg shaped",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "huevo-que-gira-en-circulo-perfecto-sobre-acantil-c6a4",
+   "cambiado": "2026-12-12T05:26:41.356Z"
   },
   {
    "id": "7VOeeUphqXQ",
