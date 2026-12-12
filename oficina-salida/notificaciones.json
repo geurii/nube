@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxk4t637u1ul",
+    "fecha": "2026-12-12T08:07:10.099Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 127 rechazados y 216 errores. Próximo ciclo en 16 h."
+  },
+  {
     "id": "mxk1xs9jh3w9",
     "fecha": "2026-12-12T06:46:46.615Z",
     "canal": "lqns",
@@ -679,14 +688,5 @@
     "tipo": "alerta",
     "titulo": "Llevan más de 36 horas sin publicar",
     "texto": "El último video público salió hace 45 horas. La meta exige constancia."
-  },
-  {
-    "id": "mwzhcc1212nx",
-    "fecha": "2026-11-27T21:14:49.958Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 1 video(s) en YouTube, 1 en Facebook, 1 en Instagram, 1 en TikTok. Pendiente: Llevan más de 36 horas sin publicar"
   }
 ]
