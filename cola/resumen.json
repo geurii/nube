@@ -1,16 +1,22 @@
 {
-  "fecha": "2026-12-11T18:38:14.336Z",
+  "fecha": "2026-12-12T05:37:56.219Z",
   "pendiente": 0,
   "dibujando": 0,
-  "revisado": 1,
+  "revisado": 0,
   "publicado": 14,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "huevo-que-gira-en-circulo-perfecto-sobre-acantil-c6a4",
+      "titulo": "Huevo que gira en círculo perfecto sobre acantilado",
+      "estado": "reemplazado",
+      "motivo": "no se publica: gancho sin relacion con el titulo (fotos de huevos), relleno (\"real verdadero\") y \"gallina\" en una historia de aves de acantilado"
+    },
+    {
       "slug": "persona-salta-39-km-y-alcanza-1357-km-h-a262",
       "titulo": "Persona salta 39 km y alcanza 1357 km/h",
-      "estado": "revisado",
-      "motivo": ""
+      "estado": "reemplazado",
+      "motivo": "no se publica: español con errores (gancho sin sujeto, 'drag' en inglés, frase telegráfica 'Secreto: 28 km temperatura es...') e imágenes que no muestran el salto"
     },
     {
       "slug": "el-misterio-de-la-mina-perdida-4552",
@@ -57,12 +63,6 @@
     {
       "slug": "escapismo-y-misterio-del-protagonista-6f98",
       "titulo": "Escapismo y misterio del protagonista",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "oro-fantasma-engano-total-ca93",
-      "titulo": "¿ORO FANTASMA?\n¿ENGAÑO TOTAL?",
       "estado": "publicado",
       "motivo": ""
     }
