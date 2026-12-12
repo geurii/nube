@@ -1,10 +1,10 @@
 // FUENTES DE LOS HECHOS (sin Wikipedia): el tema ya viene de un Short viral; aquí solo se COMPRUEBA en la web lo que se va a contar.
-//   1. Buscador web (Ollama web search con llave, DuckDuckGo o Bing) con 3 variantes de la consulta, y lectura de las páginas
+//   1. Buscador web (Ollama web search con llave, Mwmbl, DuckDuckGo o Bing) con 3 variantes de la consulta, y lectura de las páginas
 //      (directa; si GitHub no la deja abrir, con el lector externo r.jina.ai). Wikipedia, videos y redes sociales se excluyen.
 //   2. Si no alcanza: Gemini con la Búsqueda de Google (grounding), que devuelve el resumen y las páginas que lo respaldan.
 //      Si las fuentes dicen que el hecho viral es FALSO o EXAGERADO, el tema se descarta (no repetimos mitos virales).
 // Devuelve {titulo, texto, url, urls, extra, soloWeb} o {descartar, motivo} o null. Nunca lanza.
-import {buscarOllama, buscarDuckDuckGo, buscarDuckDuckGoLite, buscarBing} from './investigar-web.mjs';
+import {buscarOllama, buscarDuckDuckGo, buscarDuckDuckGoLite, buscarBing, buscarMwmbl} from './investigar-web.mjs';
 import {modelosGemini} from './gemini-modelos.mjs';
 
 const WIKI = /wiki(pedia|media|wand|data)|dbpedia/i;
@@ -52,7 +52,7 @@ const leerPagina = async (res) => {
 };
 
 const PALABRAS_VACIAS = ['does', 'what', 'when', 'where', 'which', 'with', 'that', 'this', 'from', 'have', 'they', 'their', 'there', 'about', 'into', 'than', 'then', 'them', 'were', 'been', 'only', 'still', 'today', 'explained', 'facts', 'true', 'story', 'really', 'much', 'many', 'some', 'most', 'very'];
-const MOTORES = [['Ollama', buscarOllama], ['DuckDuckGo', buscarDuckDuckGo], ['DuckDuckGo lite', buscarDuckDuckGoLite], ['Bing', buscarBing]];
+const MOTORES = [['Ollama', buscarOllama], ['Mwmbl', buscarMwmbl], ['DuckDuckGo', buscarDuckDuckGo], ['DuckDuckGo lite', buscarDuckDuckGoLite], ['Bing', buscarBing]];
 /** Resultados de varios buscadores que mencionan el tema en su título o resumen (Bing a veces devuelve basura a los robots: se filtra). */
 const candidatosDe = async (consulta, claves) => {
   const vistos = new Map();

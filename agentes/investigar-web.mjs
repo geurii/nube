@@ -71,6 +71,24 @@ export const buscarDuckDuckGoLite = async (consulta, max = 6) => {
   return salida;
 };
 
+// Mwmbl (12 dic 2026): buscador abierto sin fines de lucro con API JSON gratis y sin llave. Desde servidores devuelve
+// resultados reales (DuckDuckGo responde 202 sin resultados a los robots y Bing da resultados genericos).
+const textoMwmbl = (partes) => (Array.isArray(partes) ? partes.map((x) => x?.value ?? '').join('') : String(partes ?? '')).replace(/\s+/g, ' ').trim();
+export const buscarMwmbl = async (consulta, max = 10) => {
+  const r = await fetch(`https://api.mwmbl.org/search?s=${encodeURIComponent(consulta)}`, {headers: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', Accept: 'application/json'}, redirect: 'follow', signal: AbortSignal.timeout(25000)});
+  if (!r.ok) throw new Error('mwmbl ' + r.status);
+  const d = await r.json().catch(() => []), salida = [];
+  for (const x of Array.isArray(d) ? d : []) {
+    const url = String(x?.url ?? '');
+    if (!/^https?:/.test(url) || SIN_WIKI.test(hostDe(url))) continue;
+    const titulo = textoMwmbl(x.title);
+    if (!titulo) continue;
+    salida.push({titulo: titulo.slice(0, 160), url, texto: textoMwmbl(x.extract).slice(0, 500), host: hostDe(url)});
+    if (salida.length >= max) break;
+  }
+  return salida;
+};
+
 // Buscador alternativo: DuckDuckGo puede limitar IPs de GitHub Actions (429/403).
 // Bing se consulta de forma independiente para que una caída del primero no agote la selección editorial.
 // Bing entrega enlaces de seguimiento (bing.com/ck/a?...&u=a1<base64>): se decodifica la dirección real de la página.
