@@ -231,6 +231,117 @@ export const ballena = (g, t, x, y, w, h) => {
   if (ch < 0.6) for (let k = 0; k < 7; k++) g.disco(cx - rx * 0.3 + (k - 3) * 7 * ch * 2, cy - ry - ch * h * 0.4 + Math.abs(k - 3) * 6, 6, 6, [230, 246, 255], 0.75 - ch);
 };
 
+/** MONO MACACO sentado (13 dic 2026): pelo pardo, cara rosada, cola que se mueve, parpadea y mueve la cabeza (monos, simios, primates, evolucion, selva). (x,y,w,h) */
+export const mono = (g, t, x, y, w, h) => {
+  const cx = x + w * 0.5, base = y + h * 0.96, s = Math.min(w / 220, h / 260);
+  const pelo = [138, 104, 72], peloOsc = [104, 76, 50], peloClaro = [176, 142, 104], cara = [226, 150, 140], caraOsc = [196, 118, 110];
+  const cab = Math.sin(t * 1.6) * 4 * s, cola = Math.sin(t * 2.2) * 18 * s;
+  // cola enroscada detras
+  for (let k = 0; k < 14; k++) { const u = k / 13; g.disco(cx + 60 * s + u * 50 * s + Math.sin(u * 3 + t * 2.2) * 8 * s, base - 30 * s - u * 70 * s + cola * u, 9 * s, 9 * s, peloOsc); }
+  // cuerpo y piernas dobladas
+  g.disco(cx, base - 78 * s, 62 * s, 74 * s, pelo);
+  g.disco(cx, base - 66 * s, 40 * s, 52 * s, peloClaro);
+  g.disco(cx - 46 * s, base - 22 * s, 34 * s, 24 * s, peloOsc); g.disco(cx + 46 * s, base - 22 * s, 34 * s, 24 * s, peloOsc);
+  g.disco(cx - 66 * s, base - 8 * s, 18 * s, 9 * s, caraOsc); g.disco(cx + 66 * s, base - 8 * s, 18 * s, 9 * s, caraOsc);
+  // brazos: uno apoyado y otro que se rasca la cabeza
+  g.linea(cx - 50 * s, base - 110 * s, cx - 40 * s, base - 30 * s, peloOsc, 18 * s); g.disco(cx - 38 * s, base - 28 * s, 12 * s, 9 * s, caraOsc);
+  const rasca = Math.sin(t * 7) * 5 * s;
+  g.linea(cx + 50 * s, base - 110 * s, cx + 78 * s, base - 160 * s, peloOsc, 18 * s); g.linea(cx + 78 * s, base - 160 * s, cx + 46 * s + rasca, base - 205 * s + cab, peloOsc, 16 * s); g.disco(cx + 44 * s + rasca, base - 206 * s + cab, 11 * s, 10 * s, caraOsc);
+  // cabeza
+  const hy = base - 170 * s + cab;
+  g.disco(cx - 46 * s, hy - 4 * s, 15 * s, 17 * s, peloOsc); g.disco(cx + 46 * s, hy - 4 * s, 15 * s, 17 * s, peloOsc);
+  g.disco(cx - 46 * s, hy - 4 * s, 8 * s, 10 * s, cara); g.disco(cx + 46 * s, hy - 4 * s, 8 * s, 10 * s, cara);
+  g.disco(cx, hy - 6 * s, 44 * s, 42 * s, pelo);
+  g.disco(cx, hy + 4 * s, 32 * s, 30 * s, cara);
+  g.disco(cx, hy + 18 * s, 20 * s, 13 * s, caraOsc);
+  g.rect(cx - 5 * s, hy + 14 * s, 3 * s, 3 * s, [90, 50, 50]); g.rect(cx + 2 * s, hy + 14 * s, 3 * s, 3 * s, [90, 50, 50]);
+  g.linea(cx - 9 * s, hy + 24 * s, cx + 9 * s, hy + 24 * s, [110, 60, 60], 2);
+  // cejas oscuras y ojos que parpadean
+  g.rect(cx - 24 * s, hy - 16 * s, 16 * s, 4 * s, [60, 40, 28]); g.rect(cx + 8 * s, hy - 16 * s, 16 * s, 4 * s, [60, 40, 28]);
+  const abierto = (t * 0.7) % 1 > 0.07;
+  for (const d of [-14, 14]) { if (abierto) { g.disco(cx + d * s, hy - 4 * s, 7 * s, 7 * s, [250, 240, 230]); g.disco(cx + d * s + 1, hy - 4 * s, 4 * s, 4 * s, [40, 28, 20]); } else g.rect(cx + d * s - 7 * s, hy - 4 * s, 14 * s, 2, [80, 50, 40]); }
+};
+
+/** ADN: doble helice que gira, con peldaños de colores (ADN, genes, genetica, genoma, herencia). (x,y,w,h) */
+export const adn = (g, t, x, y, w, h) => {
+  const cx = x + w / 2, n = 22, paso = h / n, amp = w * 0.36;
+  const col = [[240, 90, 90], [250, 200, 70], [90, 180, 240], [120, 210, 120]];
+  g.luz(cx, y + h / 2, Math.max(w, h) * 0.6, [140, 200, 255], 0.18);
+  for (let i = 0; i <= n; i++) {
+    const yy = y + i * paso, a = i * 0.55 + t * 2.2, x1 = cx + Math.sin(a) * amp, x2 = cx - Math.sin(a) * amp, z = Math.cos(a);
+    g.linea(x1, yy, x2, yy, col[i % 4], 4);
+    const atras = z < 0;
+    g.disco(atras ? x1 : x2, yy, 8, 8, atras ? [70, 110, 170] : [80, 130, 200]);
+    g.disco(atras ? x2 : x1, yy, 10, 10, [150, 200, 255]);
+    g.disco((atras ? x2 : x1) - 3, yy - 3, 3, 3, [235, 248, 255]);
+  }
+};
+
+/** ESCALERA FALSA de la evolucion: pez -> lagarto -> mono -> humano, aparecen uno tras otro con flechas (la idea equivocada de la evolucion en linea recta).
+ *  Caja ancha (con personas): fila arriba. Caja alta (toma sin personas): una escalera de verdad, en diagonal y con figuras grandes. (x,y,w,h) */
+export const escaleraEvolucion = (g, t, x, y, w, h) => {
+  const diag = h > w * 0.7, k = diag ? Math.min(w / 300, h / 330) : Math.min(w / 480, h / 200);
+  const vis = Math.min(4, Math.floor((t % 6) / 0.7) + 1);
+  const pos = (i) => (diag ? [x + w * (0.13 + i * 0.25), y + h * (0.78 - i * 0.2)] : [x + (w / 4) * (i + 0.5), y + h * 0.6]);
+  if (diag) for (let i = 0; i < 4; i++) { const [px, py] = pos(i), top = py + 42 * k; g.rect(px - w * 0.125, top, w * 0.25, y + h - top, [112, 92, 72], 0.92); g.rect(px - w * 0.125, top, w * 0.25, 6, [176, 150, 118]); }
+  const sil = [
+    (px, cy) => { g.disco(px, cy, 30 * k, 15 * k, [90, 150, 200]); poli(g, [[px + 26 * k, cy], [px + 46 * k, cy - 16 * k], [px + 46 * k, cy + 16 * k]], [70, 130, 180]); g.disco(px - 16 * k, cy - 4 * k, 4 * k, 4 * k, [20, 30, 40]); },
+    (px, cy) => { g.disco(px, cy + 4 * k, 34 * k, 11 * k, [110, 160, 80]); g.disco(px - 34 * k, cy - 2 * k, 12 * k, 9 * k, [110, 160, 80]); g.linea(px + 30 * k, cy + 6 * k, px + 54 * k, cy + 14 * k, [100, 150, 70], 6 * k); for (const d of [-18, 16]) g.linea(px + d * k, cy + 10 * k, px + (d - 6) * k, cy + 26 * k, [90, 140, 64], 5 * k); g.disco(px - 38 * k, cy - 5 * k, 3 * k, 3 * k, [20, 30, 20]); },
+    (px, cy) => { g.disco(px, cy, 20 * k, 28 * k, [138, 104, 72]); g.disco(px, cy - 36 * k, 16 * k, 15 * k, [138, 104, 72]); g.disco(px, cy - 32 * k, 10 * k, 9 * k, [226, 150, 140]); g.linea(px - 16 * k, cy - 6 * k, px - 26 * k, cy + 28 * k, [104, 76, 50], 8 * k); g.linea(px + 16 * k, cy - 6 * k, px + 26 * k, cy + 28 * k, [104, 76, 50], 8 * k); g.linea(px + 18 * k, cy + 20 * k, px + 40 * k, cy + 2 * k, [104, 76, 50], 5 * k); },
+    (px, cy) => { g.disco(px, cy - 52 * k, 15 * k, 16 * k, [214, 168, 130]); g.rect(px - 9 * k, cy - 68 * k, 18 * k, 6 * k, [50, 34, 24]); g.rect(px - 16 * k, cy - 36 * k, 32 * k, 44 * k, [70, 110, 170]); g.rect(px - 15 * k, cy + 8 * k, 12 * k, 34 * k, [50, 56, 70]); g.rect(px + 3 * k, cy + 8 * k, 12 * k, 34 * k, [50, 56, 70]); },
+  ];
+  for (let i = 0; i < vis; i++) {
+    const [px, cy] = pos(i);
+    g.disco(px, cy + 44 * k, 34 * k, 7 * k, [0, 0, 0], 0.25);
+    sil[i](px, cy);
+    if (i < vis - 1) {
+      const [nx, ny] = pos(i + 1), ax = px + (nx - px) * 0.3, ay = (diag ? cy + (ny - cy) * 0.3 - 30 * k : cy + 60 * k), bx = px + (nx - px) * 0.7, by = (diag ? cy + (ny - cy) * 0.7 - 30 * k : cy + 60 * k);
+      g.linea(ax, ay, bx, by, [255, 255, 255], 4 * Math.max(1, k * 0.8));
+      const ang = Math.atan2(by - ay, bx - ax), L = 14 * k;
+      poli(g, [[bx + Math.cos(ang) * L * 0.6, by + Math.sin(ang) * L * 0.6], [bx + Math.cos(ang + 2.4) * L, by + Math.sin(ang + 2.4) * L], [bx + Math.cos(ang - 2.4) * L, by + Math.sin(ang - 2.4) * L]], [255, 255, 255]);
+    }
+  }
+};
+
+/** DOS RAMAS de un ancestro comun: un tronco que se divide en dos, con un mono en una rama y una persona en la otra (ancestro comun, evolucion en ramas, parientes, primos). (x,y,w,h) */
+export const ramasAncestro = (g, t, x, y, w, h) => {
+  const cx = x + w / 2, base = y + h, crece = Math.min(1, (t % 8) / 2.2);
+  const tronco = [118, 84, 52];
+  g.linea(cx, base, cx, base - h * 0.42, tronco, 22);
+  g.disco(cx, base - h * 0.42, 22, 22, [150, 110, 70]);
+  g.disco(cx, base - h * 0.42, 12, 12, [250, 220, 120], 0.5 + 0.4 * Math.sin(t * 3));
+  const fin = [[x + w * 0.16, y + h * 0.12], [x + w * 0.84, y + h * 0.12]];
+  for (const [fx, fy] of fin) {
+    const ex = cx + (fx - cx) * crece, ey = base - h * 0.42 + (fy - (base - h * 0.42)) * crece;
+    g.linea(cx, base - h * 0.42, ex, ey, tronco, 16);
+    for (let k = 1; k < 4; k++) { const u = k / 4 * crece; g.disco(cx + (fx - cx) * u + 14, base - h * 0.42 + (fy - (base - h * 0.42)) * u, 14, 9, [80, 150, 70], 0.9); }
+  }
+  if (crece >= 1) {
+    const [mx, my] = fin[0]; g.disco(mx, my, 42, 42, [250, 250, 245], 0.9); g.disco(mx, my - 4, 26, 24, [138, 104, 72]); g.disco(mx, my + 2, 17, 16, [226, 150, 140]); g.disco(mx - 26, my - 4, 8, 10, [104, 76, 50]); g.disco(mx + 26, my - 4, 8, 10, [104, 76, 50]); g.rect(mx - 9, my - 4, 4, 4, [40, 28, 20]); g.rect(mx + 5, my - 4, 4, 4, [40, 28, 20]);
+    const [hx, hy] = fin[1]; g.disco(hx, hy, 42, 42, [250, 250, 245], 0.9); g.disco(hx, hy + 2, 22, 24, [214, 168, 130]); g.rect(hx - 22, hy - 24, 44, 12, [50, 34, 24]); g.rect(hx - 13, hy - 6, 9, 3, [40, 30, 24]); g.rect(hx + 4, hy - 6, 9, 3, [40, 30, 24]); g.rect(hx - 8, hy, 4, 4, [40, 28, 20]); g.rect(hx + 5, hy, 4, 4, [40, 28, 20]); g.linea(hx - 6, hy + 14, hx + 6, hy + 14, [140, 80, 70], 2);
+  }
+};
+
+/** SELVA de dia: arboles enormes, lianas que se mecen, hojas grandes, rayos de luz y un mono colgado a lo lejos (selva, monos, primates, animales salvajes, Amazonas, jungla). */
+export const selva = (g, t) => {
+  g.degradado(0, H, R('#9fd08a', '#5f9e58', '#3c7440', '#2a5432', '#1e3f26'));
+  for (let i = 0; i < 5; i++) { const x = 60 + i * 110; for (let y = 0; y < 700; y += 4) { const a = 0.08 * (1 - y / 700); g.rect(x - 30 + y * 0.13, y, 60, 4, [255, 250, 200], a); } }
+  // troncos lejanos y cercanos
+  for (let i = 0; i < 7; i++) { const x = hs(i, 11) * W, ancho = 18 + hs(i, 12) * 16; g.rect(x, 0, ancho, H, [52, 70, 44], 0.7); }
+  for (const [x, ancho] of [[30, 54], [470, 62]]) { g.rect(x, 0, ancho, H, [78, 58, 40]); g.rect(x + ancho * 0.6, 0, ancho * 0.18, H, [100, 76, 52]); }
+  // copa: hojas grandes arriba
+  for (let i = 0; i < 26; i++) { const x = hs(i, 13) * W, y = hs(i, 14) * 190, m = Math.sin(t * 1.2 + i) * 3; g.disco(x + m, y, 40 + hs(i, 15) * 30, 20 + hs(i, 16) * 12, i % 3 ? [46, 110, 52] : [70, 140, 64], 0.95); }
+  // lianas que se mecen
+  for (let i = 0; i < 6; i++) { const x0 = 70 + i * 80 + hs(i, 17) * 30, largo = 260 + hs(i, 18) * 260, mec = Math.sin(t * 1.4 + i) * 10; for (let k = 0; k < largo; k += 6) { const u = k / largo; g.rect(x0 + Math.sin(u * 3.1) * 6 + mec * u, 120 + k, 4, 6, [60, 96, 44]); if (k % 48 === 0) g.disco(x0 + mec * u + 6, 120 + k, 8, 4, [80, 150, 70]); } }
+  // mono lejano colgado de una liana, balanceandose
+  { const a = Math.sin(t * 1.8) * 0.5, px = 360 + Math.sin(a) * 120, py = 150 + Math.cos(a) * 120; g.linea(360, 150, px, py, [60, 96, 44], 3); g.disco(px, py + 14, 11, 14, [110, 80, 54]); g.disco(px, py, 9, 8, [110, 80, 54]); g.disco(px, py + 2, 5, 4, [210, 140, 130]); g.linea(px, py + 26, px + 12, py + 40, [90, 66, 44], 3); }
+  // helechos y hojas grandes abajo
+  for (let i = 0; i < 14; i++) { const x = hs(i, 19) * W, y = 830 + hs(i, 20) * 120, m = Math.sin(t * 1.6 + i) * 4; poli(g, [[x, y], [x - 50 + m, y - 70], [x - 10, y - 20], [x + 10, y - 80 + m], [x + 20, y - 18], [x + 60 + m, y - 60], [x + 8, y]], i % 2 ? [40, 104, 48] : [58, 128, 58]); }
+  for (let i = 0; i < 9; i++) { const x = hs(i, 21) * W, y = 610 + hs(i, 22) * 100, m = Math.sin(t * 1.3 + i) * 3; g.disco(x + m, y, 46, 18, [44, 100, 50], 0.9); }
+  // mariposas
+  for (let i = 0; i < 3; i++) { const x = ((t * 30 + i * 180) % (W + 40)) - 20, y = 420 + i * 60 + Math.sin(t * 3 + i) * 20, a = Math.abs(Math.sin(t * 12 + i)) * 7; g.disco(x - 4, y, 5, a + 1, [250, 200, 60]); g.disco(x + 4, y, 5, a + 1, [250, 200, 60]); }
+};
+
 export const PIEZAS_VIRALES = {
   campo: {tipo: 'fondo', ayuda: 'campo verde de dia con colinas, arboles, flores y pajaros (animales, naturaleza, granja, insectos)', f: (g, t) => campo(g, t)},
   acantilado: {tipo: 'fondo', ayuda: 'acantilado de roca junto al mar, de dia, con nidos y aves marinas (aves, nidos, huevos de aves, costa)', f: (g, t) => acantilado(g, t)},
@@ -246,5 +357,10 @@ export const PIEZAS_VIRALES = {
   ondas: {tipo: 'prop', ayuda: 'ondas de sonido saliendo de un altavoz (sonido, ruido, voz, grabacion, eco, cantos) (x,y,w,h)', f: (g, t, p) => ondas(g, t, p.x ?? 110, p.y ?? 200, p.w ?? 320, p.h ?? 200)},
   iceberg: {tipo: 'prop', ayuda: 'iceberg blanco flotando, con la parte grande bajo el agua (hielo, glaciar, Antartida, frio extremo) (x,y,w,h)', f: (g, t, p) => iceberg(g, t, p.x ?? 120, p.y ?? 190, p.w ?? 300, p.h ?? 250)},
   ballena: {tipo: 'prop', ayuda: 'ballena grande que nada y lanza su chorro (ballenas, animales marinos, cantos) (x,y,w,h)', f: (g, t, p) => ballena(g, t, p.x ?? 90, p.y ?? 190, p.w ?? 360, p.h ?? 220)},
+  mono: {tipo: 'prop', ayuda: 'mono macaco sentado que se rasca la cabeza y parpadea (monos, simios, primates, evolucion) (x,y,w,h)', f: (g, t, p) => mono(g, t, p.x ?? 150, p.y ?? 200, p.w ?? 240, p.h ?? 280)},
+  adn: {tipo: 'prop', ayuda: 'doble helice de ADN que gira (ADN, genes, genetica, genoma, herencia) (x,y,w,h)', f: (g, t, p) => adn(g, t, p.x ?? 190, p.y ?? 170, p.w ?? 160, p.h ?? 330)},
+  escaleraEvolucion: {tipo: 'prop', ayuda: 'pez, lagarto, mono y humano en fila con flechas: la idea equivocada de la evolucion en linea recta (x,y,w,h)', f: (g, t, p) => escaleraEvolucion(g, t, p.x ?? 30, p.y ?? 110, p.w ?? 480, p.h ?? 200)},
+  ramasAncestro: {tipo: 'prop', ayuda: 'tronco que se divide en dos ramas, con un mono en una y una persona en la otra (ancestro comun, evolucion en ramas, parientes) (x,y,w,h)', f: (g, t, p) => ramasAncestro(g, t, p.x ?? 70, p.y ?? 100, p.w ?? 400, p.h ?? 300)},
+  selva: {tipo: 'fondo', ayuda: 'selva de dia con arboles enormes, lianas, hojas grandes, rayos de luz y un mono colgado a lo lejos (selva, jungla, monos, primates, animales salvajes)', f: (g, t) => selva(g, t)},
 };
-export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo', 'campo', 'acantilado'];
+export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo', 'campo', 'acantilado', 'selva'];

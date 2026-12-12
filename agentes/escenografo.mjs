@@ -58,7 +58,7 @@ const NUEVAS_GEN = [
   [/ventana|cristal|vidrio|romp(i[oó]|e|en|ieron|er) (la|el|una|un|las|los) (ventana|vitrina|cristal|vidrio|puerta|cerradura)/i, {fondo: 'oficinaModerna', props: [{tipo: 'ventanaRota', x: 110, y: 120, w: 320, h: 380}]}],
   [/tesoro|cofre|enterrad|oro hall|hallazgo|descubri[oó] un/i, {fondo: 'cueva', props: [{tipo: 'cofre', x: 300, y: 660, s: 300}, {tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
   [/cueva|caverna|subterr|gruta/i, {fondo: 'cueva', props: [{tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
-  [/bosque|selva|monte|sendero|desapareci/i, {fondo: 'bosque'}],
+  [/bosque|monte|sendero|desapareci/i, {fondo: 'bosque'}],
   [/desierto|dunas|arena|sed\b|expedici/i, {fondo: 'desierto'}],
   [/barco|naufrag|oc[eé]ano|isla\b|navega|tripula|buque|traves[ií]a|\bmar\b/i, {fondo: 'mar', props: [{tipo: 'barco', x: 270, y: 560, s: 400}]}],
   [/huella|evidencia|pista|rastro|identific/i, {fondo: 'laboratorio', props: [{tipo: 'huellaDactilar', x: 270, y: 330, s: 300}]}],
@@ -74,10 +74,15 @@ const NUEVAS_GEN = [
   [/misterio|se pregunt|duda|nadie sabe|sin resolver|enigma/i, {accion: 'pensando'}],
   [/linterna|busc[oó]|b[uú]squeda|rastre/i, {fondo: 'callejon', props: [{tipo: 'linterna', x: 90, y: 640, s: 640}]}],
 ];
-const OBJETO_FUERTE = new Set(['cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
+const OBJETO_FUERTE = new Set(['mono', 'adn', 'escaleraEvolucion', 'ramasAncestro', 'cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
 const REGLAS_GEN = [
   // OBJETOS QUE MUESTRAN LO QUE SE DICE (12 dic 2026): el Bloop salio con 31 tomas de caras bajo el agua y ningun objeto.
   // "tambien" = objetos que la IA puede elegir y se CONSERVAN si la frase dice esas palabras (el resto se quita).
+  // EVOLUCION Y ANIMALES (13 dic 2026): el video de los monos salio sin ningun mono en pantalla; ahora la frase pide su dibujo.
+  [/escalera|en l[ií]nea recta|se vuelve (lagarto|mono|humano)|\bpez\b.{0,40}\blagarto/i, {props: [{tipo: 'escaleraEvolucion'}]}],
+  [/ancestro|antepasado|\bramas?\b|\bprimos?\b|parientes?\b|se separaron|se dividi[oó]/i, {props: [{tipo: 'ramasAncestro'}]}],
+  [/\badn\b|gen[eé]tic|genoma|\bgenes\b|cromosoma/i, {fondo: 'laboratorio', props: [{tipo: 'adn'}]}],
+  [/\bmonos?\b|macaco|chimpanc|\bsimios?\b|gorila|primate|orangut/i, {fondo: 'selva', props: [{tipo: 'mono'}]}],
   [/iceberg|hielo|glaciar|ant[aá]rtida|polo (sur|norte)|congelad/i, {fondo: 'mar', props: [{tipo: 'iceberg'}]}],
   [/ballena|cachalote|\borcas?\b|delf[ií]n/i, {props: [{tipo: 'ballena'}]}],
   [/sonido|ruido|escuch|grab(ó|o|ar|aci[oó]n|ado|aron)\b|\bo[ií]do\b|\bvoz\b|\bcanto|llamadas?\b|m[uú]sica|\beco\b|cuack|grito|retumb|zumbido/i, {props: [{tipo: 'ondas'}], tambien: ['microfono']}],
@@ -151,7 +156,7 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
     if (toma.fondo === prevFondo && !toma.props?.length) toma.fondo = ROTA[(i + idxEscena + 1) % ROTA.length]; // nunca dos fondos iguales seguidos
     prevFondo = toma.fondo;
     // reparto: 1 sujeto grande, o grupos de 2-3 en las tomas pares; si nada coincide, se rota por todo el elenco
-    const decor = toma.props?.some((p) => ['periodico', 'documento'].includes(p.tipo)) || (toma.props?.some((p) => p.tipo === 'torreEiffel') && i % 2 === 0); // la torre sola en tomas pares, con gente delante en las impares
+    const decor = toma.props?.some((p) => ['periodico', 'documento', 'escaleraEvolucion'].includes(p.tipo)) || (toma.props?.some((p) => p.tipo === 'torreEiffel') && i % 2 === 0); // la torre sola en tomas pares, con gente delante en las impares
     if (ids.length && !decor) {
       const regla = REP.find(([re]) => re.test(f));
       let pool = (regla?.[1] ?? []).filter((k) => fichas[k]);
@@ -162,6 +167,7 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
       const elegidos = sinOficio ? [reparto.protagonista] : []; for (let k = 0; elegidos.length < cuantos && k < resto.length * 2 + pool.length; k++) { const id = (k < pool.length ? pool : resto)[(i + idxEscena + k) % (k < pool.length ? pool.length : resto.length)]; if (!elegidos.includes(id)) elegidos.push(id); }
       toma.sujetos = elegidos.map((id, k) => ({ficha: id, ...POSICIONES[elegidos.length][k], y: 400, mira: (k - (elegidos.length - 1) / 2) * -0.5, ...(i % 4 === 3 && k === 0 ? {gesto: 'sorpresa'} : {})}));
     }
+    if (!toma.sujetos?.length) for (const q of toma.props ?? []) if (q.tipo === 'escaleraEvolucion' && q.y === undefined) Object.assign(q, {x: 30, y: 200, w: 480, h: 500});
     // lote 15: lo que le pasa al personaje (amarrado, esposado, llorando...) viene de cualquier regla que encaje con la frase; con un objeto grande en pantalla,
     // el personaje va mas chico y a un lado para que el objeto SE VEA (la historia se cuenta con la imagen, no solo con caras).
     const accion = reglas.map(([, v]) => v.accion).find(Boolean);
@@ -190,14 +196,15 @@ const MUNDOS = [
   [/\bcasa\b|hogar|sof[aá]|dormitorio|\bcama\b|ba[ñn]o|ducha|televisor|lavadora|microondas|mueble/i, 'salaCasa'],
   [/f[oó]sil|dinosaur|arqueol[oó]g|excavaci|tumba|pir[aá]mide|momia|ruinas/i, 'excavacion'],
   [/museo|pintura|obra de arte|escultura|exposici[oó]n/i, 'museo'],
-  [/laboratorio|cient[ií]fic|experimento|qu[ií]mic|microscop|bacteria|virus|c[eé]lula/i, 'laboratorio'],
+  [/laboratorio|cient[ií]fic|experimento|qu[ií]mic|microscop|bacteria|virus|c[eé]lula|\badn\b|gen[eé]tic|genoma|\bgenes\b/i, 'laboratorio'],
   [/juicio|tribunal|\bjuez|abogado|demand[oó]|condena/i, 'tribunal'],
   [/empresa|banco|inversi[oó]n|inversor|negocio|dinero|d[oó]lares|fraude|millonari|billete|moneda|sueldo|salario/i, 'oficinaModerna'],
   [/barco|buque|puerto|naveg|marinero|\bisla\b|crucero/i, 'puerto'],
   [/iceberg|hielo|glaciar|ant[aá]rtida|polo (sur|norte)|alta mar|mar abierto|\bolas?\b|tormenta en el mar|naufrag/i, 'mar'],
   [/c[aá]rcel|prisi[oó]n|preso|celda|recluso/i, 'celda'],
   [/cueva|caverna|gruta|\bmina\b|t[uú]nel/i, 'cueva'],
-  [/bosque|selva|jungla/i, 'bosque'],
+  [/selva|jungla|amazon[ií]a|\bmonos?\b|macaco|chimpanc|\bsimios?\b|gorila|primate|orangut/i, 'selva'],
+  [/bosque/i, 'bosque'],
   [/desierto|duna|sahara/i, 'desierto'],
   [/ciudad|calle|edificio|rascacielos|multitud|avenida/i, 'ciudadDia'],
   [/libro|biblioteca|escuela|universidad|estudiante|profesor/i, 'biblioteca'],
@@ -233,7 +240,7 @@ export const fondosDelTema = (titulo, escenas, contexto = 'generico') => {
   if (mundo.length === 1 && COMPANERO[mundo[0]]) mundo.push(COMPANERO[mundo[0]]);
   return mundo;
 };
-const COMPANERO = {fondoMarino: 'mar', mar: 'fondoMarino', puerto: 'mar', espacio: 'cielo', cielo: 'espacio', hospital: 'laboratorio', cocina: 'salaCasa', salaCasa: 'cocina', carretera: 'ciudadDia', ciudadDia: 'oficinaModerna', excavacion: 'museo', museo: 'excavacion', laboratorio: 'biblioteca', biblioteca: 'museo', tribunal: 'oficinaModerna', oficinaModerna: 'ciudadDia', celda: 'tribunal', cueva: 'bosque', bosque: 'campo', campo: 'bosque', desierto: 'excavacion', acantilado: 'cielo'};
+const COMPANERO = {selva: 'campo', fondoMarino: 'mar', mar: 'fondoMarino', puerto: 'mar', espacio: 'cielo', cielo: 'espacio', hospital: 'laboratorio', cocina: 'salaCasa', salaCasa: 'cocina', carretera: 'ciudadDia', ciudadDia: 'oficinaModerna', excavacion: 'museo', museo: 'excavacion', laboratorio: 'biblioteca', biblioteca: 'museo', tribunal: 'oficinaModerna', oficinaModerna: 'ciudadDia', celda: 'tribunal', cueva: 'bosque', bosque: 'campo', campo: 'bosque', desierto: 'excavacion', acantilado: 'cielo'};
 /** Con un mundo definido, una regla de la frase solo puede cambiar el fondo a uno del mundo o a uno que la frase NOMBRE con palabra fuerte. */
 const reglaPermitida = (f, mundo) => { const fu = fuertes(f); return ([, r]) => !r.fondo || !mundo.length || mundo.includes(r.fondo) || fu.has(r.fondo); };
 

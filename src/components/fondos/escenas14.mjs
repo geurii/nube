@@ -42,7 +42,7 @@ const SOLO_MANUAL = new Set(['contador']);
 // objetos de mano: si hay un sujeto, se achican y bajan para no tapar la cara. Valores por defecto [x, y, w, h].
 const MANO = {documento: [130, 300, 280, 360], pasaporte: [150, 280, 240, 330], periodico: [100, 200, 340, 440], celular: [170, 250, 200, 360], tele: [70, 240, 400, 300], lapida: [170, 300, 200, 280], selloRojo: [90, 420, 360, 110], sobreCarta: [140, 320, 260, 170], mapa: [110, 230, 320, 300], lupaGrande: [150, 260, 240, 300], manzana: [170, 220, 200, 220], cerebro: [150, 220, 240, 220]}; // manzana/cerebro (12 dic): tambien se bajan para no tapar caras
 // decorados grandes: con sujetos van DETRAS de ellos
-const DECORADO = new Set(['ondas', 'iceberg', 'ballena', 'torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj', 'vitrina', 'cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'antorcha', 'linterna', 'balanza', 'mazo', 'cofre', 'sombraLadron', 'sacoDinero', 'llave']);
+const DECORADO = new Set(['ondas', 'iceberg', 'ballena', 'mono', 'adn', 'escaleraEvolucion', 'ramasAncestro', 'torreEiffel', 'trenNoche', 'patrulla', 'carro', 'avion', 'moto', 'bandera', 'boveda', 'candado', 'vinilo', 'vela', 'corazon', 'cinta', 'reloj', 'vitrina', 'cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'antorcha', 'linterna', 'balanza', 'mazo', 'cofre', 'sombraLadron', 'sacoDinero', 'llave']);
 const BANDA = [735, 800]; // zona de subtitulos
 const CAMARAS = [0, 1, 3, 2, 4, 5];
 
