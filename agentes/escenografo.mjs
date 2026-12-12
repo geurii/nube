@@ -170,7 +170,7 @@ const MUNDOS = [
   [/cielo|nubes?\b|avi[oó]n|aviones|vuelo|volar|vol[oó]\b|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura|atm[oó]sfera|p[aá]jaro|aves?\b/i, 'cielo'],
   [/hospital|m[eé]dic|doctor|cirug|paciente|enfermedad|s[ií]ndrome|\bparto|cerebro|neurona|sangre|herida|vacuna|\bdolor|duele|ri[ñn][oó]n|pulm[oó]n|est[oó]mago|o[ií]do interno/i, 'hospital'],
   [/comida|alimento|fruta|manzana|cocina|cocin|sabor|verdura|az[uú]car|\bmiel\b|\bpan\b|queso|chocolate|supermercado|nevera|refrigerador|arroz|leche|huevo frito|huevos? de gallina/i, 'cocina'],
-  [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa/i, 'fondoMarino'],
+  [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa|\bmarin[oa]s?\b|iceberg|hidr[oó]fono/i, 'fondoMarino'],
   [/tr[aá]fico|atasco|carretera|autopista|\bcoches?\b|\bcarros?\b|conductor|veh[ií]culo|cami[oó]n|sem[aá]foro/i, 'carretera'],
   [/\bcasa\b|hogar|sof[aá]|dormitorio|\bcama\b|ba[ñn]o|ducha|televisor|lavadora|microondas|mueble/i, 'salaCasa'],
   [/f[oó]sil|dinosaur|arqueol[oó]g|excavaci|tumba|pir[aá]mide|momia|ruinas/i, 'excavacion'],
@@ -212,8 +212,12 @@ export const fondosDelTema = (titulo, escenas, contexto = 'generico') => {
     const veces = (todo.match(new RegExp(re.source, 'gi')) ?? []).length + (re.test(titulo) ? 3 : 0);
     if (veces) cuenta.set(fo, (cuenta.get(fo) ?? 0) + veces);
   }
-  return [...cuenta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([f]) => f);
+  const mundo = [...cuenta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([f]) => f);
+  // VARIEDAD (12 dic 2026): con un solo mundo (ej. "Bloop": solo fondo del mar) las 30 tomas tenian el mismo fondo; se suma un companero coherente
+  if (mundo.length === 1 && COMPANERO[mundo[0]]) mundo.push(COMPANERO[mundo[0]]);
+  return mundo;
 };
+const COMPANERO = {fondoMarino: 'puerto', puerto: 'fondoMarino', espacio: 'cielo', cielo: 'espacio', hospital: 'laboratorio', cocina: 'salaCasa', salaCasa: 'cocina', carretera: 'ciudadDia', ciudadDia: 'oficinaModerna', excavacion: 'museo', museo: 'excavacion', laboratorio: 'biblioteca', biblioteca: 'museo', tribunal: 'oficinaModerna', oficinaModerna: 'ciudadDia', celda: 'tribunal', cueva: 'bosque', bosque: 'campo', campo: 'bosque', desierto: 'excavacion', acantilado: 'cielo'};
 /** Con un mundo definido, una regla de la frase solo puede cambiar el fondo a uno del mundo o a uno que la frase NOMBRE con palabra fuerte. */
 const reglaPermitida = (f, mundo) => { const fu = fuertes(f); return ([, r]) => !r.fondo || !mundo.length || mundo.includes(r.fondo) || fu.has(r.fondo); };
 
