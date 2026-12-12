@@ -228,6 +228,18 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris', mundo = [], r
     const f = fr[Math.min(fr.length - 1, Math.floor((k * fr.length) / tomas.length))];
     const reglas = REG.filter(([re]) => re.test(f)).filter(reglaPermitida(f, mundo));
     if (reparto && t.sujetos?.some((su) => !oficioPedido(su.ficha, f, titulo))) { let j = 0; t = {...t, sujetos: t.sujetos.map((su, n) => (oficioPedido(su.ficha, f, titulo) ? su : {...su, ficha: n === 0 ? reparto.protagonista : reparto.civiles[(k + j++) % reparto.civiles.length]}))}; corregidas++; }
+    // OBJETOS, ACCIONES Y EFECTOS JUSTIFICADOS (12 dic 2026): en los temas generales la IA ponia una caja fuerte y al protagonista
+    // AMARRADO para "lo mantiene seguro", y discos de vinilo para "ruedan en circulos". Ahora solo queda lo que la frase pide por sus
+    // palabras (reglas) y las reacciones neutras (pensar, idea, susto); lo demas se quita y el control de calidad pone una reaccion.
+    if (reparto) {
+      const propsOk = new Set(reglas.flatMap(([, r]) => (r.props ?? []).map((q) => q.tipo)));
+      const efectosOk = new Set(['glitch', ...reglas.flatMap(([, r]) => r.efectos ?? [])]);
+      const accionesOk = new Set(['pensando', 'idea', 'asustado', ...reglas.map(([, r]) => r.accion).filter(Boolean)]);
+      const props = (t.props ?? []).filter((q) => propsOk.has(q.tipo));
+      const efectos = (t.efectos ?? []).filter((e) => efectosOk.has(e));
+      const sujetos = (t.sujetos ?? []).map((su) => (!su.accion || accionesOk.has(su.accion) ? su : (({accion, ...resto}) => resto)(su)));
+      if (props.length !== (t.props ?? []).length || efectos.length !== (t.efectos ?? []).length || sujetos.some((su, j) => su !== t.sujetos[j])) { t = {...t, props, efectos, sujetos}; corregidas++; }
+    }
     const fondoActual = t.fondo?.tipo ?? t.fondo;
     if (!reglas.filter(([, r]) => r.fondo).length) {
       if (mundo.length && fondoActual && !mundo.includes(fondoActual) && !fuertes(f).has(fondoActual)) { t = {...t, fondo: mundo[k % mundo.length], props: (t.props ?? []).filter((q) => !OBJETO_FUERTE.has(q.tipo))}; corregidas++; }
