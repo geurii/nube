@@ -224,6 +224,28 @@ const parecido = (tema, hechos) => {
 };
 
 /** Siembra UN tema nuevo en la cola, SOLO desde un Short viral verificado (o un tema pedido por el dueño). Devuelve el slug o null. */
+/** MISMO TEMA (12 dic 2026): el guion tiene que contar el hecho del Short viral, no otro caso que salio en las fuentes.
+ *  El tema "Soyuz 1 tuvo 203 fallas estructurales" acabo en un guion de un puente que se cae (estaba en el mismo articulo).
+ *  Se cuentan las raices (5 letras) de las palabras comunes del tema (no los nombres propios: el guion no nombra personas) y sus cifras. */
+const VACIAS_TEMA = new Set(['porque', 'cuando', 'donde', 'sobre', 'entre', 'desde', 'hasta', 'antes', 'despues', 'puede', 'pueden', 'tiene', 'tienen', 'hacer', 'fueron', 'estaba', 'estan', 'todos', 'todas', 'mucho', 'muchos', 'muchas', 'otros', 'otras', 'veces', 'segun', 'mientras', 'aunque', 'tambien', 'siempre', 'nunca', 'parte', 'cerca', 'dentro', 'fuera', 'mismo', 'misma', 'tanto', 'tanta', 'cierto', 'ciertas', 'diferentes', 'durante', 'personas', 'persona', 'hombre', 'mujer', 'alguien', 'algunos', 'varios', 'cuales', 'cientos', 'miles', 'millones']);
+export const fueraDeTema = (tema, g) => {
+  const palabras = String(tema ?? '').replace(/[“”"«»]/g, ' ').split(/\s+/).filter(Boolean);
+  const raices = new Set();
+  palabras.forEach((w, i) => {
+    const limpia = w.replace(/[^\p{L}\p{N}.,]/gu, '');
+    if (/^\d[\d.,]*\d$|^\d{2,}$/.test(limpia)) { raices.add(limpia.replace(/[.,]/g, '')); return; }
+    const n = norm(limpia).replace(/[^a-z]/g, '');
+    if (n.length < 5 || VACIAS_TEMA.has(n)) return;
+    if (i > 0 && /^[A-ZÁÉÍÓÚÑ]/.test(limpia)) return; // nombre propio: puede ser una persona (no se nombra en el guion)
+    raices.add(n.slice(0, 5));
+  });
+  if (!raices.size) return null;
+  const txt = ' ' + norm(`${g?.titulo ?? ''} ${(g?.escenas ?? []).join(' ')}`).replace(/[^a-z0-9]+/g, ' ');
+  const txtNum = txt.replace(/(\d) (?=\d)/g, '$1');
+  const hay = [...raices].filter((r) => (/^\d+$/.test(r) ? txtNum.includes(r) : txt.includes(' ' + r)));
+  return hay.length >= Math.min(2, raices.size) ? null : `el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte ${hay.length} de ${raices.size} palabras clave: ${[...raices].join(', ')})`;
+};
+
 export const sembrar = async ({intentos = 3, prueba = false} = {}) => {
   try { await actualizarRadar(); } catch (e) { console.log('Radar viral: ' + String(e.message ?? e)); }
   const hechos = temasYaHechos();
@@ -249,6 +271,7 @@ export const sembrar = async ({intentos = 3, prueba = false} = {}) => {
     if (r.error) { if (/ningún proveedor/.test(r.error)) { console.log('  ' + r.error + ' (el tema queda libre para la próxima)'); break; } aplazar(r.error); continue; }
     const g = r.guion;
     { const k = yaPublicado(`${g.titulo} ${g.escenas.join(' ')} ${(g.hashtags ?? []).join(' ')}`); if (k) { descartar(`el guion cuenta un tema ya publicado en el canal (${k})`); continue; } }
+    { const fuera = fueraDeTema(tema, g); if (fuera) { aplazar(fuera); continue; } }
     const slug = slugDe(g.titulo) + '-' + crypto.createHash('sha1').update(c.id ?? tema).digest('hex').slice(0, 4);
     const respaldoViral = c.pedido ? null : {url: c.url, titulo: c.titulo, canal: c.canal, vistas: c.vistas, likes: c.likes, comentarios: c.comentarios, publicado: c.publicado, suscriptoresCanal: c.suscriptores, vistasPorDia: c.vistasPorDia, consultado: c.consultado};
     const guion = {slug, serie: 'lqns', titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, hashtags: g.hashtags, tema, respaldoViral, pedidoPorElDueno: !!c.pedido, fuentes: f.urls, notas_verificacion: `Tema tomado de ${respaldoViral ? `un Short viral (${respaldoViral.vistas.toLocaleString('es')} vistas, ${respaldoViral.url})` : 'un pedido del dueño'}; datos comprobados en ${f.extra.join(', ')} y verificados contra ese texto (${r.verificadoPor}). Sin Wikipedia.${f.nota ? ' ' + f.nota : ''}`, escenas: g.escenas};

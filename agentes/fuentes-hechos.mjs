@@ -69,8 +69,12 @@ const candidatosDe = async (consulta, claves) => {
 };
 
 /** Páginas web legibles que de verdad hablan del tema (la mitad de las palabras clave de la búsqueda, como mínimo). Sin Wikipedia, sin videos ni redes. */
+/** ANCLAS (12 dic 2026): los nombres propios de la busqueda (Soyuz, Chile, LEGO, Earth...). Una pagina que no nombra NINGUNO no habla del hecho:
+ *  "Soyuz 1 203 structural failures" trajo un articulo de "grandes fallas estructurales" y dos textos de leyes, y el guion salio de un puente. */
+export const anclasDe = (busqueda) => [...new Set((String(busqueda ?? '').match(/\b[A-Z][A-Za-z0-9'-]{2,}/g) ?? []).map(norm).filter((w) => !PALABRAS_VACIAS.includes(w) && !['why', 'how', 'the', 'man', 'woman'].includes(w)))];
 export const paginasDelHecho = async (busqueda, max = 4) => {
   const claves = [...new Set(norm(busqueda).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !PALABRAS_VACIAS.includes(w)))];
+  const anclas = anclasDe(busqueda);
   const vistos = new Set(), probados = new Set(), salida = [];
   for (const consulta of [busqueda, `${busqueda} explained`, `${busqueda} facts`]) {
     for (const x of await candidatosDe(consulta, claves)) {
@@ -82,6 +86,7 @@ export const paginasDelHecho = async (busqueda, max = 4) => {
       const coinciden = claves.filter((w) => t.includes(w)).length;
       if (p.texto.length < 300) { console.log(`    ${dominio}: no se pudo leer (${p.motivo})`); continue; }
       if (claves.length && coinciden < Math.ceil(claves.length / 2)) { console.log(`    ${dominio}: no habla del tema (${coinciden}/${claves.length} palabras clave)`); continue; }
+      if (anclas.length && !anclas.some((w) => new RegExp('\\b' + w.replace(/[^a-z0-9]/g, '') + '\\b').test(t))) { console.log(`    ${dominio}: no nombra ${anclas.join(' / ')}: no habla de este hecho`); continue; }
       vistos.add(dominio); salida.push({dominio, url: x.url, texto: p.texto.slice(0, 2600)});
       console.log(`    ${dominio}: sirve (${p.via}, ${p.texto.length} letras)`);
       if (salida.length >= max) break;
