@@ -66,7 +66,8 @@ def rotulos(d, t, f):
         a = proy.get(str(f), {}).get(r['ancla']); col = COL.get(r.get('color', 'azul'), COL['azul'])
         if a and a[2] and 0.03 < a[0] < 0.97 and 0.05 < a[1] < 0.95:
             ax, ay = a[0] * W, a[1] * H
-            cx = W * (0.27 if ax > W / 2 else 0.73); cy = min(H * 0.84, max(H * 0.42, ay + H * (0.10 + 0.08 * n)))
+            # la pildora queda cerca de su objeto (abajo y hacia el centro), sin cruzar el cuadro ni chocar con otra
+            cx = min(W * 0.8, max(W * 0.2, ax + W * (-0.14 if ax > W / 2 else 0.14))); cy = min(H * 0.86, max(H * 0.42, ay + H * (0.11 + 0.07 * n)))
             d.line([(cx, cy), (ax, ay)], fill=col + (al,), width=max(1, int(H * 0.0022)))
             r_ = H * 0.005; d.ellipse([ax - r_, ay - r_, ax + r_, ay + r_], fill=col + (al,), outline=(255, 255, 255, al))
         else:
@@ -82,16 +83,16 @@ def particulas(d, t):
         d.ellipse([px - r, py - r, px + r, py + r], fill=(255, 246, 210, a))
 
 def bloom(im):
-    br = im.convert('L').point(lambda v: 255 if v > 205 else 0)
-    glow = Image.composite(im, Image.new('RGB', im.size), br).filter(ImageFilter.GaussianBlur(H * 0.012))
-    return ImageChops.add(im, glow.point(lambda v: v * 0.55))
+    br = im.convert('L').point(lambda v: 255 if v > 238 else 0)  # solo lo que de verdad brilla (luces, ADN)
+    glow = Image.composite(im, Image.new('RGB', im.size), br).filter(ImageFilter.GaussianBlur(H * 0.008))
+    return ImageChops.add(im, glow.point(lambda v: v * 0.3))
 
 tmp = MP4 + '.cuadros'; os.makedirs(tmp, exist_ok=True); prev = None; difs = []
 for fp in files:
     f = int(os.path.basename(fp)[2:7]); t = (f - 1) / FPS
     im = bloom(Image.open(fp).convert('RGB'))
     sm = im.resize((54, 96)).convert('L')
-    if prev is not None: difs.append(sum(abs(a - b) for a, b in zip(sm.getdata(), prev.getdata())) / (54 * 96))
+    if prev is not None: difs.append(sum(abs(a - b) for a, b in zip(sm.tobytes(), prev.tobytes())) / (54 * 96))
     prev = sm
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     particulas(d, t); rotulos(d, t, f); cifras(d, t); subtitulo(d, t)

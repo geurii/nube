@@ -9,7 +9,7 @@ const texto = T.frases.map((f) => f.texto).join(' ').toLowerCase();
 // catalogo del kit: palabra clave -> pieza, rotulo y color
 const KIT = [
   {re: /\b(macacos?|monos?|simios?|primates?|chimpanc\w*|gorilas?)\b/, pieza: 'mono', ancla: 'cabeza', color: 'cafe', en: 'asiento', accion: 'rascar'},
-  {re: /\b(adn|genétic\w*|genoma|genes?)\b/, pieza: 'adn', ancla: 'centro', color: 'azul', pos: [1.9, 0.6, 0.9]},
+  {re: /\b(adn|genétic\w*|genoma|genes?)\b/, pieza: 'adn', ancla: 'centro', color: 'azul', pos: [1.55, 0.5, 0.9]},
 ];
 const MUNDOS = [{re: /selva|jungla|monos?|macaco|primate|simio/, mundo: 'selva'}];
 const mundo = MUNDOS.find((m) => m.re.test(texto))?.mundo;
@@ -34,7 +34,7 @@ T.frases.forEach((f, i) => {
 // tomas: un cambio de plano cada ~3,2 s como en las referencias; la camara siempre se mueve (acercarse, rodear, revelar)
 const CAMARAS = [
   {de: [1.2, -10.5, 3.4], a: [0.7, -7.2, 2.6], mira: [0.6, 0.3, 1.6], mira2: [0.7, 0.3, 1.7], lente: 38, fstop: 2.2},
-  {de: [-1.7, -4.6, 2.3], a: [-1.0, -4.0, 2.2], mira: [0.2, 0.2, 1.85], mira2: [0.4, 0.3, 1.9], lente: 42, fstop: 2.0},
+  {de: [-1.4, -5.4, 2.4], a: [-0.7, -4.8, 2.3], mira: [0.75, 0.3, 1.85], mira2: [0.85, 0.3, 1.9], lente: 38, fstop: 2.2},
   {de: [4.2, -5.5, 2.8], a: [3.2, -4.8, 2.4], mira: [1.4, 0.4, 1.8], mira2: [1.0, 0.3, 1.7], lente: 40, fstop: 2.4},
   {de: [-3.5, -7.5, 4.5], a: [-2.2, -6.8, 3.6], mira: [0.4, 0.3, 1.4], mira2: [0.6, 0.3, 1.6], lente: 36, fstop: 2.6},
 ];

@@ -93,7 +93,7 @@ def luces(sol_energia=3.2, sol_color=(1.0, 0.86, 0.66), rot=(52, 8, 38)):
     s.data.energy = sol_energia; s.data.color = sol_color; s.data.angle = math.radians(8)
     s.rotation_euler = tuple(math.radians(a) for a in rot)
     bpy.ops.object.light_add(type='AREA', location=(-4, -6, 6)); f = bpy.context.object
-    f.data.energy = 600; f.data.size = 8; f.data.color = (0.75, 0.85, 1.0)
+    f.data.energy = 350; f.data.size = 8; f.data.color = (0.75, 0.85, 1.0)
     f.rotation_euler = (math.radians(50), 0, math.radians(-35))
     return s
 
@@ -108,7 +108,7 @@ def arbol_silueta(x, y, alto, m_tronco, m_copa, rnd):
 
 def mundo_selva(rnd):
     cielo(arriba=(0.35, 0.62, 0.95), horizonte=(1.0, 0.72, 0.38), fuerza=1.0)
-    luces(3.4, (1.0, 0.9, 0.7))
+    luces(2.5, (1.0, 0.88, 0.68))
     suelo = mat('musgo', (0.09, 0.26, 0.04), 0.85)
     bpy.ops.mesh.primitive_circle_add(vertices=64, radius=40, fill_type='NGON'); o = bpy.context.object; _poner(o, suelo)
     tronco = mat('tronco', (0.2, 0.11, 0.05), 0.8)
@@ -188,7 +188,7 @@ class Mono(Pieza):
         for k, (p, x0) in enumerate(self.cola):
             p.location.x = x0 + 0.03 * k * math.sin(t * 2.2 - k * 0.5)
         self.raiz.location.z = self.base_z + 0.015 * math.sin(t * 2.2)  # respira
-        self.anclas['cabeza'] = self.raiz.matrix_world @ (self.cabeza.matrix_local @ Vector((0, -0.05, 0.4)))
+        self.anclas['cabeza'] = self.raiz.matrix_world @ (self.cabeza.matrix_local @ Vector((0.43, -0.02, 0.38)))  # la oreja: la linea nunca cruza la cara
         self.anclas['cuerpo'] = self.raiz.matrix_world @ Vector((0, -0.2, 0.8))
 
 
