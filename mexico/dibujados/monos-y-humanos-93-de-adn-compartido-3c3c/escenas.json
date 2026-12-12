@@ -5,621 +5,22 @@
   {
    "tomas": [
     {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 450,
-       "s": 190,
-       "gesto": "pensando",
-       "accion": "idea"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      {
-       "texto": "¿SABÍAS QUE?",
-       "y": 150
-      }
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 150,
-       "y": 450,
-       "s": 130,
-       "mira": "derecha",
-       "accion": "pensando"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 390,
-       "y": 450,
-       "s": 130,
-       "mira": "izquierda"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      {
-       "texto": "COMPARTIMOS",
-       "y": 850
-      }
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 400,
-       "s": 210,
-       "gesto": "asustado"
-      }
-     ],
-     "efectos": [
-      "glitch"
-     ],
-     "textos": [
-      {
-       "texto": "UN 93%",
-       "y": 150
-      }
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 480,
-       "s": 180,
-       "accion": "idea"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      {
-       "texto": "DE ADN",
-       "y": 850
-      }
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 450,
-       "s": 190,
-       "gesto": "idea",
-       "accion": "asustado"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      {
-       "texto": "CON LOS",
-       "y": 150
-      }
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 480,
-       "s": 200,
-       "gesto": "pensando",
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      {
-       "texto": "MONOS?",
-       "y": 850
-      }
-     ]
-    }
-   ],
-   "origen": "Gemini/gemini-3-flash-preview"
-  },
-  {
-   "tomas": [
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 420,
-       "s": 180,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "ANCESTRO COMÚN"
-     ],
-     "props": []
-    },
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "cientifico-gen",
-       "x": 250,
-       "y": 380,
-       "s": 200,
-       "accion": "idea"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "DNA PRIMATE"
-     ],
-     "props": []
-    },
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 150,
-       "y": 400,
-       "s": 130,
-       "accion": "idea"
-      },
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 400,
-       "y": 420,
-       "s": 130
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "FÓSIL VIVO"
-     ],
-     "props": []
-    },
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 200,
-       "y": 380,
-       "s": 130,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "HACE 25M"
-     ],
-     "props": []
-    },
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 180,
-       "y": 410,
-       "s": 140,
-       "accion": "asustado"
-      },
-      {
-       "ficha": "hombre-traje-gen",
-       "x": 420,
-       "y": 410,
-       "s": 140
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "EVOLUCIÓN"
-     ],
-     "props": []
-    },
-    {
-     "fondo": "espacio",
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 260,
-       "y": 420,
-       "s": 180,
-       "accion": "idea"
-      },
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 460,
-       "y": 420,
-       "s": 180
-      }
-     ],
-     "efectos": [
-      "glitch"
-     ],
-     "textos": [
-      "COMUNIDAD"
-     ],
-     "props": []
-    }
-   ],
-   "origen": "Groq/openai/gpt-oss-120b"
-  },
-  {
-   "tomas": [
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 250,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 350,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
      "fondo": {
-      "tipo": "espacio"
+      "tipo": "laboratorio"
      },
-     "props": [],
-     "sujetos": [
+     "props": [
       {
-       "ficha": "joven-moreno-gen",
-       "x": 290,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 190,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
+       "tipo": "adn"
       }
      ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
      "sujetos": [
       {
        "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 250,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 350,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 250,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 350,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 270,
-       "y": 400,
-       "s": 190,
-       "mira": 0,
-       "gesto": 0,
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": []
-    }
-   ],
-   "origen": "Groq/openai/gpt-oss-20b"
-  },
-  {
-   "tomas": [
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 380,
-       "y": 420,
-       "s": 150,
+       "x": 135,
+       "y": 470,
+       "s": 118,
        "mira": "derecha",
-       "gesto": "serio",
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "EVOLUCIÓN SIN META"
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "cientifico-gen",
-       "x": 260,
-       "y": 420,
-       "s": 180,
-       "mira": "derecha",
-       "gesto": "serio",
-       "accion": "idea"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "FAVORITA LO FUNCIONAL"
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 250,
-       "y": 430,
-       "s": 130,
-       "mira": "centro",
-       "gesto": "serio",
-       "accion": "pensando"
-      },
-      {
-       "ficha": "hombre-casual-gen",
-       "x": 380,
-       "y": 430,
-       "s": 130,
-       "mira": "centro",
-       "gesto": "atento"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "ADAPTACIÓN"
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "hombre-traje-gen",
-       "x": 360,
-       "y": 420,
-       "s": 170,
-       "mira": "izquierda",
-       "gesto": "serio",
-       "accion": "pensando"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "ELEGIR EL MÁS ADECUADO"
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 200,
-       "y": 440,
-       "s": 130,
-       "mira": "derecha",
-       "gesto": "serio",
-       "accion": "idea"
-      },
-      {
-       "ficha": "hombre-traje-gen",
-       "x": 420,
-       "y": 440,
-       "s": 130,
-       "mira": "izquierda",
-       "gesto": "tenso"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "SELECCIÓN NATURAL"
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 180,
-       "y": 460,
-       "s": 110,
-       "mira": "derecha",
-       "gesto": "asombrado",
-       "accion": "asustado"
-      },
-      {
-       "ficha": "cientifico-gen",
-       "x": 420,
-       "y": 460,
-       "s": 110,
-       "mira": "izquierda",
-       "gesto": "serio"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "RECOMPENSA"
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 300,
-       "y": 460,
-       "s": 150,
-       "mira": "centro",
-       "gesto": "pensando"
-      }
-     ],
-     "efectos": [
-      "glitch"
-     ],
-     "textos": [
-      "EVOLUCIÓN CONTINUA"
-     ]
-    }
-   ],
-   "origen": "Cerebras/gpt-oss-120b"
-  },
-  {
-   "tomas": [
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 380,
-       "y": 420,
-       "s": 150,
+       "gesto": "neutral",
        "accion": "pensando"
       }
      ],
@@ -629,20 +30,729 @@
      ]
     },
     {
-     "fondo": "campo",
-     "props": [],
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "adn",
+       "x": 250,
+       "y": 300,
+       "s": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "fila": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTES"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "laboratorio"
+     },
+     "props": [
+      {
+       "tipo": "adn"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "centro",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GENÉTICA"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "adn"
+      }
+     ],
      "sujetos": [
       {
        "ficha": "cientifico-gen",
-       "x": 250,
-       "y": 380,
-       "s": 150,
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
        "accion": "idea"
       }
      ],
      "efectos": [],
      "textos": [
-      "IGUALES?"
+      "SIMILITUD"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "laboratorio"
+     },
+     "props": [
+      {
+       "tipo": "adn"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "centro",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "EVOLUCIÓN"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "adn"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "centro",
+       "gesto": "neutral",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿CÓMO?"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 420,
+       "y": 220,
+       "s": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿POR QUÉ?"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 460,
+       "y": 180,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 150,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MONOS EN ÁRBOLES"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ADN 93%"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "INVESTIGAR"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EVIDENCIA"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 460,
+       "y": 190,
+       "s": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 150,
+       "y": 410,
+       "s": 130,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿ENTENDIDO?"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "escaleraEvolucion"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "explicando",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EVOLUCIÓN COMO ESCALERA"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "escaleraEvolucion"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "izquierda",
+       "gesto": "mirando",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PEZ SE VUELVE LAGARTO"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "escaleraEvolucion"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "izquierda",
+       "gesto": "apunta",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LAGARTO SE VUELVE MONO"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 140,
+       "y": 520,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "sonriente",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MONO SE VUELVE HUMANO"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 220,
+       "y": 520,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "izquierda",
+       "gesto": "explicando",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SI FUERE ASÍ"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "mono",
+       "x": 200,
+       "y": 520,
+       "w": 130,
+       "h": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "sorprendido",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "YA NO QUEDARÁ NINGÚN MONO"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "NUNCA FUIMOS MONOS",
+       "x": 270,
+       "y": 100,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro",
+       "x": 200,
+       "y": 300,
+       "w": 300,
+       "h": 300
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MISMO ANCESTRO",
+       "x": 270,
+       "y": 120,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "25 MILLONES AÑOS",
+       "x": 270,
+       "y": 80,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "EVIDENCIA",
+       "x": 270,
+       "y": 110,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      {
+       "texto": "GENÉTICA COMPARTIDA",
+       "x": 270,
+       "y": 90,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "RUTA EVOLUTIVA",
+       "x": 270,
+       "y": 100,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ANCIANO COMÚN",
+       "x": 270,
+       "y": 80,
+       "size": 60
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "93% ADN"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 405,
+       "y": 470,
+       "s": 118,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTE"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [
+      {
+       "tipo": "ramasAncestro"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 135,
+       "y": 470,
+       "s": 118,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AMIGO"
+     ]
+    },
+    {
+     "fondo": "campo",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 80,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PRIMO?"
+     ]
+    },
+    {
+     "fondo": "selva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 80,
+       "y": 420,
+       "s": 150,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EXTRAÑO?"
      ]
     },
     {
@@ -653,77 +763,13 @@
        "ficha": "joven-moreno-gen",
        "x": 200,
        "y": 420,
-       "s": 130,
-       "accion": "pensando"
-      },
-      {
-       "ficha": "hombre-casual-gen",
-       "x": 380,
-       "y": 420,
-       "s": 130
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "COMPARTE"
-     ]
-    },
-    {
-     "fondo": "espacio",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 150,
-       "y": 440,
-       "s": 120,
-       "accion": "asustado"
-      }
-     ],
-     "efectos": [],
-     "textos": [
-      "AMIGO?"
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 220,
-       "y": 380,
-       "s": 150
-      },
-      {
-       "ficha": "mujer-ejecutiva-gen",
-       "x": 420,
-       "y": 380,
-       "s": 150
-      }
-     ],
-     "efectos": [
-      "glitch"
-     ],
-     "textos": [
-      "SIGUEME"
-     ]
-    },
-    {
-     "fondo": "campo",
-     "props": [],
-     "sujetos": [
-      {
-       "ficha": "joven-moreno-gen",
-       "x": 260,
-       "y": 420,
-       "s": 130,
+       "s": 190,
        "accion": "idea"
       }
      ],
      "efectos": [],
      "textos": [
-      "FIN"
+      "SÍGUEME"
      ]
     }
    ],
@@ -731,19 +777,19 @@
   }
  ],
  "qa": {
-  "total": 33,
-  "sinRepresentacion": 11,
-  "noCumplian": 0,
-  "repetidas": 1,
+  "total": 31,
+  "sinRepresentacion": 0,
+  "noCumplian": 13,
+  "repetidas": 0,
   "rotas": 0,
   "irreparables": 0,
-  "reparadas": 11,
+  "reparadas": 13,
   "fallos": [],
   "cobertura": 1,
   "ok": true
  },
  "origenes": [
-  "Gemini/gemini-3-flash-preview",
+  "Groq/openai/gpt-oss-120b",
   "Groq/openai/gpt-oss-120b",
   "Groq/openai/gpt-oss-20b",
   "Cerebras/gpt-oss-120b",

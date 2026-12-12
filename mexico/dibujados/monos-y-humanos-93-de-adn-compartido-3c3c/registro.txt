@@ -1,6 +1,4 @@
 indices listos
-Gemini/gemini-flash-latest: 429 · [{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on 
-Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -15,41 +13,44 @@ Gemini/gemini-flash-latest: The operation was aborted due to timeout
 Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-escenas de monos-y-humanos-93-de-adn-compartido-3c3c listas · origen por escena: Gemini/gemini-3-flash-preview | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 6+6+8+7+6 tomas · 5 personajes distintos · 2 fondos distintos
-CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 11/33 · irreparables 0
+escenas de monos-y-humanos-93-de-adn-compartido-3c3c listas · origen por escena: Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 6+6+6+7+6 tomas · 4 personajes distintos · 3 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 13/31 · irreparables 0
 avisos:
- - escena 1: 10 de 6 tomas no encajaban con la frase y se corrigieron
- - escena 2: 16 de 6 tomas no encajaban con la frase y se corrigieron
- - escena 3: 8 de 8 tomas no encajaban con la frase y se corrigieron
- - escena 4: 15 de 7 tomas no encajaban con la frase y se corrigieron
- - escena 5: 10 de 6 tomas no encajaban con la frase y se corrigieron
- - control de calidad: 11 de 33 tomas reparadas (sin objeto/acción 11, no cumplían su frase 0, repetidas 1, rotas 0)
-guion dibujado listo: 6 6 8 7 6 planos animados
+ - escena 1: 13 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 10 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 11 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 14 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 11 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 13 de 31 tomas reparadas (sin objeto/acción 0, no cumplían su frase 13, repetidas 0, rotas 0)
+ - escena 1: personaje "undefined" sin ficha aprobada: se omite
+avisos del pintor:
+ - escena 1: personaje "undefined" sin ficha aprobada: se omite
+guion dibujado listo: 6 6 6 7 6 planos animados
 indices listos
 
 ===== lqns-monos-y-humanos-93-de-adn-compartido-3c3c =====
 Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
-  escena 1/5 (edge)... 4.7 s, 10 palabras
-  escena 2/5 (edge)... 8.3 s, 21 palabras
-  escena 3/5 (edge)... 10.3 s, 24 palabras
-  escena 4/5 (edge)... 4.7 s, 13 palabras
-  escena 5/5 (edge)... 8.6 s, 21 palabras
+  escena 1/5 (edge)... 5.3 s, 13 palabras
+  escena 2/5 (edge)... 6.5 s, 19 palabras
+  escena 3/5 (edge)... 11.3 s, 35 palabras
+  escena 4/5 (edge)... 6.5 s, 15 palabras
+  escena 5/5 (edge)... 9.1 s, 23 palabras
 
-Audio: public/audio/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.wav (39.0 s)
-Tiempos: guion/palabras.json (89 palabras alineadas)
-  voz: 39.0 s fuera de rango -> regrabo a velocidad -10%
+Audio: public/audio/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.wav (41.0 s)
+Tiempos: guion/palabras.json (105 palabras alineadas)
+  voz: 41.0 s fuera de rango -> regrabo a velocidad -10%
 Voz: es-MX-JorgeNeural · velocidad -10% · tono -6 Hz
-  escena 1/5 (edge)... 5.7 s, 10 palabras
-  escena 2/5 (edge)... 10.1 s, 21 palabras
-  escena 3/5 (edge)... 12.6 s, 24 palabras
-  escena 4/5 (edge)... 5.7 s, 13 palabras
-  escena 5/5 (edge)... 10.5 s, 21 palabras
+  escena 1/5 (edge)... 6.4 s, 13 palabras
+  escena 2/5 (edge)... 8.0 s, 19 palabras
+  escena 3/5 (edge)... 13.8 s, 35 palabras
+  escena 4/5 (edge)... 8.0 s, 15 palabras
+  escena 5/5 (edge)... 11.0 s, 23 palabras
 
-Audio: public/audio/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.wav (47.0 s)
-Tiempos: guion/palabras.json (89 palabras alineadas)
-  voz: 47.0 s; la velocidad ya esta al limite (-10%)
+Audio: public/audio/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.wav (49.5 s)
+Tiempos: guion/palabras.json (105 palabras alineadas)
+  voz: 49.5 s; la velocidad ya esta al limite (-10%)
 
-Lo Que No Sabías · "Monos y humanos: 93% de ADN compartido" · short · youtube
+Lo Que No Sabías · "Un mono macaco con el 93% de tu ADN" · short · youtube
 Empaquetando...
 Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
 Customize this behavior by adding a onBrowserDownload function to selectComposition().
@@ -66,17 +67,17 @@ Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
 Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
 Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
 
-Duración: 47.6 s  (2857 frames a 60 fps)
+Duración: 50.1 s  (3007 frames a 60 fps)
 Escenas:
-    0.0s →   5.5s    0%  hook       6 fondos               ¿Sabías que compartimos un 93% de ADN con los mo…
-    5.5s →  16.0s   12%  historia   6 fondos               Los monos no evolucionaron para convertirse en h…
-   16.0s →  29.1s   34%  historia   8 fondos               Además, los monos están perfectamente adaptados …
-   29.1s →  35.6s   61%  revelacion 7 fondos               La evolución no tiene meta; solo favorece lo que…
-   35.6s →  47.6s   75%  veredicto  6 fondos               ¿El 93% de ADN nos hace iguales o solo parientes…
+    0.0s →   6.2s    0%  hook       6 fondos               ¿Sabías que compartes cerca del 93% de tu ADN co…
+    6.2s →  14.5s   12%  historia   6 fondos               Entonces, si de verdad venimos de los monos, ¿po…
+   14.5s →  28.8s   29%  historia   6 fondos               Mucha gente imagina la evolución como una escale…
+   28.8s →  37.6s   58%  revelacion 7 fondos               Pero nunca fuimos monos: ellos y nosotros salimo…
+   37.6s →  50.1s   75%  veredicto  6 fondos               ¿Con ese 93%, el macaco es tu primo lejano o un …
 
 Avisos:
-  ⚠ El hook termina en 4.8 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
-  ⚠ La revelación empieza al 61% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El hook termina en 5.5 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+  ⚠ La revelación empieza al 58% (ideal 65-75%). Mueve texto entre historia y revelación.
 
 Renderizando → out/serie/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.mp4  (RAM 16 GB, hilos: auto)
   0%
@@ -93,7 +94,7 @@ Renderizando → out/serie/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.mp4  (
 Ampliando a 1080x1920 en pixel real...
 
 ✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-monos-y-humanos-93-de-adn-compartido-3c3c.mp4
-  compresión 1555 kbps → 9.37 MB
-  ✔ out/serie/lqns-monos-y-humanos-93-de-adn-compartido-3c3c-subida.mp4 (9.37 MB)
+  compresión 1472 kbps → 9.38 MB
+  ✔ out/serie/lqns-monos-y-humanos-93-de-adn-compartido-3c3c-subida.mp4 (9.38 MB)
 
 Lote terminado.
