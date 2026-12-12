@@ -1,0 +1,97 @@
+indices listos
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+escenas de bloop-el-sonido-de-un-iceberg-a-5000-km-36cf listas · origen por escena: Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 5+6+7+7+6 tomas · 5 personajes distintos · 1 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 17/31 · irreparables 0
+avisos:
+ - escena 1: 5 de 5 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 6 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 7 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 16 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 7 de 6 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 17 de 31 tomas reparadas (sin objeto/acción 9, no cumplían su frase 1, repetidas 0, rotas 0)
+guion dibujado listo: 5 6 7 7 6 planos animados
+indices listos
+
+===== lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 4.1 s, 9 palabras
+  escena 2/5 (edge)... 8.3 s, 23 palabras
+  escena 3/5 (edge)... 9.5 s, 24 palabras
+  escena 4/5 (edge)... 4.8 s, 13 palabras
+  escena 5/5 (edge)... 7.0 s, 17 palabras
+
+Audio: public/audio/lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf.wav (36.0 s)
+Tiempos: guion/palabras.json (86 palabras alineadas)
+  voz: 36.0 s fuera de rango -> regrabo a velocidad -10%
+Voz: es-MX-JorgeNeural · velocidad -10% · tono -6 Hz
+  escena 1/5 (edge)... 5.0 s, 9 palabras
+  escena 2/5 (edge)... 10.1 s, 23 palabras
+  escena 3/5 (edge)... 11.6 s, 24 palabras
+  escena 4/5 (edge)... 5.9 s, 13 palabras
+  escena 5/5 (edge)... 8.5 s, 17 palabras
+
+Audio: public/audio/lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf.wav (43.5 s)
+Tiempos: guion/palabras.json (86 palabras alineadas)
+  voz: 43.5 s; la velocidad ya esta al limite (-10%)
+
+Lo Que No Sabías · "Bloop: el sonido de un iceberg a 5000 km" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 44.1 s  (2644 frames a 60 fps)
+Escenas:
+    0.0s →   4.8s    0%  hook       5 fondos               ¿Sabías que el sonido Bloop se escuchó a 5000 km…
+    4.8s →  15.2s   11%  historia   6 fondos               En 1997 el NOAA registró el Bloop, un sonido ult…
+   15.2s →  27.4s   35%  historia   7 fondos               El sonido llamado Bio‑Duck, grabado en los años …
+   27.4s →  34.1s   62%  revelacion 7 fondos               El Bloop fue un iceberg fracturándose, no el gri…
+   34.1s →  44.1s   77%  veredicto  6 fondos               ¿Truco natural o monstruo marino invisible? Comp…
+
+Avisos:
+  ⚠ La revelación empieza al 62% (ideal 65-75%). Mueve texto entre historia y revelación.
+  ⚠ El veredicto dura 10.0 s (ideal 10-15 s finales).
+
+Renderizando → out/serie/lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf.mp4
+  compresión 1688 kbps → 9.37 MB
+  ✔ out/serie/lqns-bloop-el-sonido-de-un-iceberg-a-5000-km-36cf-subida.mp4 (9.37 MB)
+
+Lote terminado.

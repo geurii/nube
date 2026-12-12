@@ -1,0 +1,639 @@
+{
+ "slug": "bloop-el-sonido-de-un-iceberg-a-5000-km-36cf",
+ "nombre": "ufbloopelsonidod",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 350,
+       "y": 420,
+       "s": 190,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿SABÍAS QUE",
+       "y": 100
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 120,
+       "y": 400,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "EL SONIDO",
+       "y": 120
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 80,
+       "y": 380,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SE ESCUCHÓ",
+       "y": 140
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 100,
+       "y": 380,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "A 5000 KM",
+       "y": 160
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 80,
+       "y": 380,
+       "s": 120,
+       "mira": "derecha",
+       "gesto": "neutral",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¡INCREÍBLE!",
+       "y": 180
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "1997"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NOAA"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "BLOOP"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ULTRA"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "5000 KM"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "OCEANO"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 350,
+       "y": 400,
+       "s": 120,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "BIO‑DUCK",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 420,
+       "y": 380,
+       "s": 150,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "GRABADO",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 460,
+       "y": 380,
+       "s": 120,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AÑOS 60",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ANÁLISIS",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 440,
+       "y": 380,
+       "s": 120,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CUACK",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 430,
+       "y": 380,
+       "s": 120,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "BALLENAS",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "anciano-gen",
+       "x": 380,
+       "y": 400,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ANTÁRTICAS",
+       "y": 660
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 320,
+       "y": 420,
+       "s": 180,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EL BLOOP"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ICEBERG"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 120,
+       "y": 440,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 420,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FRACCIÓN"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 320,
+       "y": 420,
+       "s": 150,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NO GRITO"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 250,
+       "y": 380,
+       "s": 140,
+       "accion": "idea"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 380,
+       "s": 140
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ICEBERG"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 200,
+       "y": 440,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 380,
+       "y": 440,
+       "s": 130
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "DESCUBRIR"
+     ]
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 320,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VERDAD"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 380,
+       "y": 420,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 420,
+       "s": 150,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 460,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 420,
+       "s": 170,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 260,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "fondoMarino",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 240,
+       "y": 420,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 31,
+  "sinRepresentacion": 9,
+  "noCumplian": 1,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 17,
+  "fallos": [],
+  "oficios": 7,
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
