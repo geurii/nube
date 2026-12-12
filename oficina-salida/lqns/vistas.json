@@ -1,32 +1,32 @@
 {
-  "fecha": "2026-12-11T16:10:12.142Z",
+  "fecha": "2026-12-12T03:53:49.620Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 588,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 622,
+  "ganadasDesdeElUltimoCiclo": 34,
   "videos": [
     {
       "id": "UTQ07KVw9-k",
       "titulo": "Los misterios de las joyas reales",
       "publicado": "2026-12-11T13:36:15+00:00",
-      "vistas": 13
+      "vistas": 34
     },
     {
       "id": "bQwJuTgrwQU",
       "titulo": "5 secretos de robos legendarios que dejaron millones sin rastro",
       "publicado": "2026-12-11T08:26:37+00:00",
-      "vistas": 6
+      "vistas": 11
     },
     {
       "id": "bsv0ErlvX5o",
       "titulo": "El misterio del Swindle",
       "publicado": "2026-12-10T16:22:23+00:00",
-      "vistas": 34
+      "vistas": 35
     },
     {
       "id": "zJWP7BAfinE",
       "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
       "publicado": "2026-12-10T10:16:41+00:00",
-      "vistas": 1
+      "vistas": 0
     },
     {
       "id": "QypZr-2rjfE",
@@ -38,7 +38,7 @@
       "id": "6InBhwhRP-E",
       "titulo": "El escándalo que cambió la industria",
       "publicado": "2026-12-10T04:58:37+00:00",
-      "vistas": 1
+      "vistas": 0
     },
     {
       "id": "Ujte2rh55lY",
@@ -50,7 +50,7 @@
       "id": "m4vfNlQIYqU",
       "titulo": "El atraco que inspiró una película",
       "publicado": "2026-12-09T18:56:29+00:00",
-      "vistas": 449
+      "vistas": 458
     },
     {
       "id": "EnSFAwie3t4",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T12:31:47.780Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T13:16:33.379Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-11T16:10:12.142Z",
       "total": 588
+    },
+    {
+      "fecha": "2026-12-12T03:53:49.620Z",
+      "total": 622
     }
   ]
 }

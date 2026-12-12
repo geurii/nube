@@ -1,6 +1,6 @@
 {
   "idioma": "en",
-  "titulo": "🌋 Laki: El volcán que cambió el clima de Europa",
+  "titulo": "🔥 14 km³ Lava Flood: Iceland’s 1783 Starvation Disaster 🌋",
   "formato": "short",
   "plataforma": "youtube",
   "canal": "lqns",
@@ -11,66 +11,102 @@
   "personaje": {
     "visible": false
   },
-  "creado": "2026-12-11T04:03:42.872Z",
+  "creado": "2026-12-12T03:56:01.844Z",
   "estilo": "gancho",
-  "ganchoTexto": "¿¿Qué ocurrió cuando Laki lanzó una nube que oscureció todo…?",
+  "ganchoTexto": "¿How did one eruption leave Iceland without enough food?",
   "publicacion": {
-    "titulo": "🌋 Laki: El volcán que cambió el clima de Europa",
-    "descripcion": "In 1783 a massive fissure erupted in Iceland, releasing lava and deadly gases. The fallout reshaped climate and caused a tragic famine.\n\nSend this video to a friend who would do the same, follow me.\n\n#Laki #IcelandVolcano #1783Eruption #VolcanicFamine #HistoryMystery"
+    "titulo": "🔥 14 km³ Lava Flood: Iceland’s 1783 Starvation Disaster 🌋",
+    "descripcion": "Laki’s 1783 eruption unleashed 14 km³ of basalt, killing 80% of sheep and 20% of Iceland’s people (~8,000). The ash cloud spread 8 M t of fluorine and 120 M t of SO₂, darkening Europe for months. Discover how a volcano can starve a nation.\n\nSend this video to a friend who would do the same, follow me.\n\n#LakiEruption #IcelandHistory #VolcanoFamine #1783Disaster #ScienceFacts",
+    "titulosAlternativos": [
+      "🔥 14 km³ Lava Flood: Iceland’s 1783 Starvation Disaster 🌋",
+      "💥 1,400‑m Lava Fountains & 8 M t Fluorine: How Iceland Starved 😱",
+      "⚡ 80% Sheep Lost: The 1783 Laki Eruption That Killed 8,000 People 🐑",
+      "🌋 130 Vents, 25 km Fissure: The Volcanic Horror That Darkened Europe 🌑",
+      "🧭 20% of Iceland Gone: The Laki Eruption That Changed a Nation 📉"
+    ],
+    "comentarioFijado": "¿Crees que una erupción hoy podría causar una hambruna similar?",
+    "miniatura": {
+      "texto": "LAVA Y HAMBRUNA",
+      "idea": "Una vista aérea del paisaje cubierto de lava rojiza con sombras que forman la silueta de ovejas desaparecidas, sobre un fondo oscuro que sugiere la nube de ceni"
+    }
   },
   "estado": "rechazado-necesita-revision",
   "editor": {
-    "puntaje": 6,
-    "critica": "El gancho es débil y no genera curiosidad inmediata. La historia está sobrecargada de datos y pierde ritmo. Falta una transición fluida antes del veredicto."
+    "puntaje": 5,
+    "critica": "El gancho promete explicar ocho meses, pero el guion apenas desarrolla la erupción y la hambruna. La revelación sobre la bruma europea es vaga y no explica qué cambió; además, el cierre no conserva la frase obligatoria exacta. Panel: [Garantía de publicación activa] 3 de 8 aprobaron el guion, 8 pasaron los primeros 3 segundos, 3 lo compartirían. Retención estimada: 62% (mínimo 55%)."
   },
-  "retencionEstimada": null,
+  "retencionEstimada": 62,
   "escenas": [
     {
       "tipo": "hook",
-      "texto": "¿Qué ocurrió cuando Laki lanzó una nube que oscureció todo Europa?",
+      "texto": "How did one eruption leave Iceland without enough food?",
+      "fondo": [
+        "pixelmisterio",
+        "pixelcifra:4 MILLONES|DE CLIENTES|ORO"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "On June 8, 1783, a 25-kilometer fissure opened, spewing lava from more than 130 vents.",
+      "fondo": [
+        "pixelcifra:25 KILOMETROS|DE FISURA|ROJO"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "In the first weeks, violent blasts gave way to steady Hawaiian-style lava flows.",
+      "fondo": [
+        "pixelcifra:130 VENTILACIONES|DE LAVA|AZUL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "Within five months, 14 cubic kilometers of basalt lava had flooded the land.",
+      "fondo": [
+        "pixelcifra:5 MESES|DE FLOOD|TEAL"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "Lava fountains soared as high as 1400 meters.",
+      "fondo": [
+        "pixelcifra:1 FONTE|DE LAVA|ORO"
+      ]
+    },
+    {
+      "tipo": "historia",
+      "texto": "The ash cloud carried 8 million tonnes of fluorine and 120 million tonnes of sulfur dioxide northward.",
       "fondo": [
         "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "Del 8 de junio al 7 de febrero de 1784, una fisura de 25 kilometers abrió 130 ventas, expulsando 14 kilometers³ de lava y gases a 15 kilometers de altura.",
+      "texto": "Iceland’s pastures turned yellow, killing about 80 percent of its sheep and half its cattle and horses.",
       "fondo": [
         "pixelmisterio"
       ]
     },
     {
       "tipo": "historia",
-      "texto": "El 80 percent de ovejas, la mitad del ganado y caballos murieron por fluoruro; la leche se redujo a la mitad y 8000 personas fallecieron.",
+      "texto": "The resulting famine claimed roughly 20 percent of the island’s people—about 8000 lives.",
       "fondo": [
-        "pixelmisterio"
-      ]
-    },
-    {
-      "tipo": "historia",
-      "texto": "El cielo europeo se volvió amarillento; 120 millones de toneladas de SO₂ se dispersaron, enfriando cosechas a miles de kilómetros.",
-      "fondo": [
-        "pixelmisterio"
+        "pixelcifra:8000 VIVAS|DE POBLACION|ROJO"
       ]
     },
     {
       "tipo": "revelacion",
-      "texto": "Pero lo que no sabías: la erupción provocó una crisis mortal de fluoruro en el ganado islandés.",
+      "texto": "The eruption also created a haze that darkened Europe for months.",
       "fondo": [
-        "pixelmisterio"
-      ]
-    },
-    {
-      "tipo": "historia",
-      "texto": "La nube de ceniza permaneció años, alterando patrones climáticos en todo el continente.",
-      "fondo": [
+        "pixelcifra:1 HAZE|DE LAVA|TEAL",
         "pixelmisterio"
       ]
     },
     {
       "tipo": "veredicto",
-      "texto": "¿Qué harías si el aire que respiras se vuelve tóxico de repente? Share this video with a friend who would do the same, follow me.",
+      "texto": "A volcanic eruption could devastate food supplies far beyond the lava fields. What would you do if a volcano could starve a nation? Share this video with a friend who would do the same, follow me.",
       "fondo": [
+        "pixelcifra:1 NACION|DE ALIMENTOS|AZUL",
         "pixelmisterio"
       ]
     }
