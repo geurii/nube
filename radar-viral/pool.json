@@ -511,7 +511,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T18:22:34.178Z",
+   "cambiado": "2026-12-12T06:22:34.178Z"
   },
   {
    "id": "BLzmfaeRn30",
@@ -579,7 +582,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T18:22:36.743Z",
+   "cambiado": "2026-12-12T06:22:36.743Z"
   },
   {
    "id": "E2S1OBP7uAg",
@@ -984,8 +990,9 @@
     "busqueda": "Soyuz 1 203 structural failures",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b",
+   "cambiado": "2026-12-12T06:22:50.226Z"
   },
   {
    "id": "YJ3dD856hdY",
