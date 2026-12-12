@@ -1,2 +1,34 @@
-Urban Files: todavia no es la primera hora de hoy (9:00 RD)
-tema=
+Urban Files: mas virales: Romeo Santos (21), Natti Natasha (15), Yailin La Más Viral (9), Prince Royce (8), Bad Bunny (99)
+Urban Files: probando con Romeo Santos
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+  verificador: Colaboración reciente de Romeo Santos con Prince Royce en un tema explosivo según Billboard
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  guion rechazado: el guion tiene 68 palabras: deben ser unas 105 (cada escena unas 21)
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  verificador: Romeo Santos colaboró con Prince Royce en su sencillo
+  verificador: [object Object]
+  no salio un guion verificado
+Urban Files: probando con Natti Natasha
+  guion rechazado: faltan las 5 escenas
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+  verificador: Natti Natasha celebró sus 40 años rodeada de familia, agradeciendo el amor que recibe
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"25b3f30e391d240fe625ac2739436b32" }
+OVHcloud/Qwen3.6-27B: The operation was aborted due to timeout
+OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+  verificador: Celebración del 40.º cumpleaños de Natti Natasha en diciembre de 2026
+  guion rechazado: frase cortada que termina en "con"
+  no salio un guion verificado
+Urban Files: probando con Yailin La Más Viral
+  sin fuentes suficientes
+Urban Files: probando con Prince Royce
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+tema=uf-prince-royce-f0458
+revision: APROBADO (28.9 s)
+[ntfy] Aviso aceptado por ntfy (intento 1).
+entrega lista: uf-prince-royce-f0458

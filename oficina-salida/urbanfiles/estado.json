@@ -89,6 +89,15 @@
       "turno": "2026-12-11-21",
       "estado": "listo",
       "fecha": "2026-12-12T01:16:55.513Z"
+    },
+    {
+      "slug": "uf-prince-royce-f0458",
+      "titulo": "Prince Royce y Romeo Santos: colaboración explosiva",
+      "texto": "¿Sabías que Prince Royce y Romeo Santos colaboraron? La canción se lanzó recientemente y ya está rompiendo récords en Billboard. Según Billboard, la colaboración alcanzó la posición número uno en las listas tropicales, demostrando la fuerza combinada de ambos artistas. La canción mezcla bachata y ritmos urbanos, creando un sonido fresco que ha capturado la atención de fans en todo el mundo. Los dos artistas celebraron el éxito en una entrevista exclusiva, destacando la química creativa que surgió durante la producción. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Prince Royce",
+      "turno": "2026-12-12-9",
+      "estado": "listo",
+      "fecha": "2026-12-12T13:06:43.101Z"
     }
   ],
   "slots": {
@@ -125,6 +134,10 @@
       "hecho": true
     },
     "2026-12-11-21": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-12-9": {
       "intentos": 1,
       "hecho": true
     }
@@ -168,6 +181,8 @@
     "Shakira en Costa Rica: Así es como los fans podrán hacer la caminata con la cantante en su concierto - La Nación Costa Rica",
     "Shakira confiesa como se sintió después de cantar en el Mundial 2026: ¿qué fue diferente a las ocasiones anteriores? - Prensa Libre",
     "VIDEO: “Nadie me la encargó”: Shakira revela cómo surgió la canción del Mundial 2026 - Tv Azteca Guatemala",
-    "Shakira no iba a tener la canción oficial del Mundial 2026: así convenció a la FIFA - LOS40 USA"
+    "Shakira no iba a tener la canción oficial del Mundial 2026: así convenció a la FIFA - LOS40 USA",
+    "Romeo Santos y Prince Royce finalmente colaboraron, y los resultados fueron tremendos: ‘Ha sido una bendición’ - Billboard",
+    "Municipio y Provincia realizarán un operativo de ordenamiento en el Kempes por la presentación de Romeo Santos y Prince Royce - Municipalidad de Córdoba."
   ]
 }
