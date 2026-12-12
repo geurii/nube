@@ -1,7 +1,7 @@
 # Guía de una página · la fábrica de videos
 
 ## Qué hace la máquina
-Cada hora, GitHub mira `config/fabrica.json`. Si es una hora de producción: elige un tema real de Wikipedia, escribe un guion de 5 escenas usando **solo** lo que dice la fuente, lo verifica contra el texto, dibuja el video en pixel art, lo narra, lo renderiza (~10 min) y lo revisa (imagen, sonido, duración, coherencia). Si pasa, queda "listo esperando tu aprobación" y te llega un aviso al celular. **No publica nada solo** mientras `publicarAuto` esté apagado.
+Cada hora, GitHub mira `config/fabrica.json`. Si es una hora de producción: toma un tema de un **Short viral verificado** de YouTube (mínimo 500.000 vistas), busca los datos en **al menos 2 páginas web**, escribe un guion de 5 escenas usando **solo** lo que dicen esas páginas, lo verifica, dibuja el video en pixel art (fondos y objetos que muestran lo que se dice), lo narra, lo renderiza (~10 min) y lo revisa (imagen, sonido, duración, coherencia). **Nunca repite un tema ya publicado** (lista en `config/temas-hechos.json`). Con `publicarAuto` encendido, lo que pasa la revisión se publica solo en YouTube, Facebook, Instagram y TikTok; si no, queda esperando tu aprobación. Te llega un aviso al celular en palabras simples.
 
 ## Cómo se cambia el horario
 Panel (https://geurii.github.io/nube/) → "Horario y videos por día": escribe las horas de República Dominicana (ej. `10, 18`) y los videos por día → "Aplicar" → en GitHub pulsa **Submit new issue**. En menos de un minuto Jules confirma. (Alternativa: editar `config/fabrica.json`; horas en UTC = hora RD + 4.)
@@ -9,7 +9,8 @@ Pausar / reanudar: botones del mismo panel. Publicación automática: botones Ap
 
 ## Qué hacer si algo falla
 1. **Te llega "Un video falló y se saltó"**: no hagas nada; la fábrica sigue con el siguiente. El motivo está en el panel (sección Videos).
-2. **"No se pudo escribir un guion verificado"**: se acabaron las cuotas gratis del día o Wikipedia no respondió. Se reintenta solo a la próxima hora.
+2. **"Fábrica sin video por ahora"**: ningún tema viral dio un guion que pase las reglas (faltaron páginas web o las IA gratuitas estaban llenas). Se reintenta solo; no hagas nada.
+2b. **"Video apartado: no se publica"**: el guion era flojo o el tema ya estaba publicado. No hagas nada.
 3. **3 fallos seguidos**: la fábrica se pausa sola y avisa. Pide ayuda (a Jules en el panel o a Claude) y manda el motivo.
 4. **No llega ningún video en un día**: mira la pestaña Actions del repositorio → "Fabrica - produccion automatica" → la última corrida; el paso en rojo dice dónde falló.
 5. Ver cuotas de IA: panel → "Cuotas de IA de hoy". Cambiar topes: `config/cuotas.json`.

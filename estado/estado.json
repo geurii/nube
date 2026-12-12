@@ -1,22 +1,27 @@
 {
- "actualizado": "2026-12-12T05:40Z",
- "temas": "Solo Shorts virales verificados de YouTube (agentes/radar-viral.mjs, minimo 500.000 vistas). Wikipedia no elige temas.",
- "fuentes_de_datos": "Paginas web reales: Mwmbl (buscador abierto, primera opcion desde el 12 dic), DuckDuckGo, DuckDuckGo lite y Bing; lectura directa, copia del Internet Archive o lector externo. Gemini con Google cuando tiene cuota. Minimo 2 sitios distintos.",
- "si_falla_una_fuente": "El tema se aparta 12 h y se reintenta; a los 3 fallos se descarta.",
- "produccion": "4 Shorts al dia (config/fabrica.json), publicacion automatica activa (publicarAuto=true) solo si pasa la revision tecnica.",
- "panel": "https://geurii.github.io/nube/ (GitHub Pages activo desde el 11 dic)",
- "aun_usan_wikipedia": [
-  "Urban Files (datos de artistas)",
-  "Oficina antigua (documentales)",
-  "Jules (respuestas del chat)"
- ],
- "pendiente": [
-  "Instagram y TikTok no se pueden leer sin iniciar sesion",
-  "Revision de relevancia imagen-guion por vision (hoy por reglas)",
-  "Fondos para animales y naturaleza mas variados"
- ],
- "guion": "Se rechaza si trae ingles, frases cortadas, etiquetas tipo 'Secreto:', escenas en minuscula o gancho de menos de 8 palabras; el verificador revisa hechos y espanol (12 dic).",
- "imagenes": "Mundo del video: fondos que pide el tema entero (cielo, espacio, cocina, hospital, mar...); protagonista fijo y gente comun; oficios solo si la frase los nombra; nada tapa las caras (12 dic).",
- "publicacion": "Si la subida falla (como el 11 dic por un 403 de apt), la fabrica la reintenta sola hasta 3 veces en 72 h sin volver a dibujar; tras 3 fallos avisa una vez al telefono.",
- "ia_descartada": "GitHub Models (12 dic): la API responde 'OK' vacio en este repositorio; no sirve como respaldo."
+  "actualizado": "2026-12-12T06:05Z",
+  "temas": "Solo Shorts virales verificados de YouTube (agentes/radar-viral.mjs, minimo 500.000 vistas). Wikipedia no elige temas.",
+  "fuentes_de_datos": "Paginas web reales: Mwmbl (buscador abierto, primera opcion desde el 12 dic), DuckDuckGo, DuckDuckGo lite y Bing; lectura directa, copia del Internet Archive o lector externo. Gemini con Google cuando tiene cuota. Minimo 2 sitios distintos.",
+  "si_falla_una_fuente": "El tema se aparta 12 h y se reintenta; a los 3 fallos se descarta.",
+  "produccion": "4 Shorts al dia (config/fabrica.json), publicacion automatica activa (publicarAuto=true) solo si pasa la revision tecnica.",
+  "panel": "https://geurii.github.io/nube/ (GitHub Pages activo desde el 11 dic)",
+  "aun_usan_wikipedia": [
+    "Urban Files (datos de artistas)",
+    "Oficina antigua (documentales)",
+    "Jules (respuestas del chat)"
+  ],
+  "pendiente": [
+    "Instagram y TikTok no se pueden leer sin iniciar sesion",
+    "Revision de relevancia imagen-guion por vision (hoy por reglas)",
+    "Fondos para animales y naturaleza mas variados"
+  ],
+  "guion": "Se rechaza si trae ingles, frases cortadas, etiquetas, escenas en minuscula, gancho de menos de 8 palabras, relleno o una escena que salta a OTRO caso distinto del titulo. Si el titulo cuenta el giro, pasa a ser el gancho sin 'Sabias que'. Hashtags genericos (#misterio, #secreto, #curiosidades) no se aceptan (12 dic).",
+  "imagenes": "Mundo del video: 2 fondos del tema (si solo hay uno, se suma un companero: mar <-> fondo del mar, espacio <-> cielo...). Objetos que muestran lo que se dice: ondas de sonido, iceberg, ballena (nuevos, dibujados por codigo), reloj, dinero, periodico, celular, tele, carta, documento, barco, corazon, mapa. Protagonista fijo; oficios solo si la frase los nombra; nada tapa las caras (12 dic).",
+  "publicacion": "Si la subida falla (como el 11 dic por un 403 de apt), la fabrica la reintenta sola hasta 3 veces en 72 h sin volver a dibujar; tras 3 fallos avisa una vez al telefono.",
+  "ia_descartada": "GitHub Models (12 dic): la API responde 'OK' vacio en este repositorio; no sirve como respaldo.",
+  "temas_repetidos": "Nunca se repite un tema ya publicado: config/temas-hechos.json tiene titulos y 73 claves (bloop, mary celeste, lituya...). Se revisan en el tema viral, se prohiben en el prompt, se revisan en el guion terminado y otra vez en la revision tecnica (12 dic, tras el Bloop que salio a dibujarse siendo repetido; no se publico).",
+  "ia": "Si todas las IA gratuitas estan en su limite por minuto, la fabrica espera (max. 75 s) y reintenta hasta 2 veces en vez de rendirse (12 dic).",
+  "turnos": "Un video fallido o apartado no ocupa el turno del dia ni frena la separacion de 5 h; como mucho maxPorDia + 3 intentos al dia (12 dic).",
+  "avisos": "Avisos al celular en palabras simples: 'Video listo: se publica ahora', 'Video apartado: no se publica', 'Video publicado', 'Un video fallo y se salto' (12 dic).",
+  "ultima_publicacion_youtube": "11 dic 13:35 UTC (sistema anterior). Del motor nuevo aun no se publico ninguno: el 12 dic se apartaron 3 (salto 39 km, huevo, Bloop) por guion flojo o tema repetido."
 }
