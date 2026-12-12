@@ -86,7 +86,18 @@ if (cmd === 'plan') {
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
   else if (!forzado && todos.filter((x) => x.slotDia === hoy).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length)) motivo = 'ya se produjo lo que tocaba hasta ahora';
   else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) < 6 * 3600_000) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa 6 h desde el último fallo (se reanuda sola)`;
-  if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
+  // REINTENTO DE PUBLICACION (12 dic 2026): un video del motor nuevo (con respaldo viral) que paso la revision tecnica pero no se
+  // pudo publicar (fallo pasajero de GitHub, YouTube o la red) se vuelve a publicar solo: max. 3 intentos, el primero 1 h despues
+  // de terminar el video (para no pisar la publicacion normal) y luego cada 30 min. No vuelve a dibujar nada.
+  const porPublicar = c.publicarAuto && c.activo !== false ? todos.filter((x) => x.estado === 'revisado' && x.respaldoViral && (x.intentosPublicar ?? 0) < 3
+    && Date.now() - (Date.parse(x.creado ?? '') || 0) < 72 * 3600_000
+    && Date.now() - (Date.parse(x.ultimoIntentoPublicar ?? '') || 0) > 30 * 60_000
+    && Date.now() - (Date.parse(x.actualizado ?? '') || 0) > 60 * 60_000).sort((x, y) => (x.creado ?? '').localeCompare(y.creado ?? ''))[0] : null;
+  if (porPublicar) {
+    porPublicar.intentosPublicar = (porPublicar.intentosPublicar ?? 0) + 1; porPublicar.ultimoIntentoPublicar = ahora(); guardar(porPublicar);
+    console.log(`Reintento de publicación ${porPublicar.intentosPublicar}/3: ${porPublicar.titulo}`);
+    salida('temas', JSON.stringify([porPublicar.slug])); salida('motivo', 'reintento de publicación'); salida('solo_publicar', '1');
+  } else if (motivo) { console.log('No se produce: ' + motivo); salida('temas', '[]'); salida('motivo', motivo); }
   else {
     let pendiente = todos.find((x) => x.estado === 'pendiente' && (x.intentos ?? 0) < 2);
     // DESCANSO DE CUOTAS: si hace poco no hubo forma de escribir un guion, no se vuelve a gastar IA en cada latido (cada 15 min); se espera 50 min
@@ -97,7 +108,7 @@ if (cmd === 'plan') {
     if (!pendiente) {
       const aviso = leer(SIN, {});
       // un solo aviso cada 6 h, y solo si ya pasaron 8 h sin video
-      if (!espera && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000 && Date.now() - (Date.parse(aviso.avisado ?? '') || 0) > 6 * 3600_000) { avisarTelefono('alerta', 'Fábrica sin tema', 'No hubo un Short viral verificado con fuentes suficientes (o las IA gratuitas estaban saturadas). Sin respaldo viral no se produce. La fábrica reintenta sola cada hora.'); fs.writeFileSync(SIN, JSON.stringify({...aviso, avisado: new Date().toISOString()}, null, 1)); }
+      if (!espera && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) > 8 * 3600_000 && Date.now() - (Date.parse(aviso.avisado ?? '') || 0) > 6 * 3600_000) { avisarTelefono('alerta', 'Fábrica sin video por ahora', `Probé ${leer('estado/ultimo-sembrado.json', {}).probados ?? 'varios'} temas virales y ninguno dio un guion que pase las reglas (faltaron fuentes web o la IA escribió algo que no cumple). No se publica nada malo. La fábrica reintenta sola; este aviso se repite como mucho cada 6 h.`); fs.writeFileSync(SIN, JSON.stringify({...aviso, avisado: new Date().toISOString()}, null, 1)); }
       salida('temas', '[]'); salida('motivo', espera ? 'descanso de cuotas' : 'sin tema');
     }
     else { pendiente.slotDia = hoy; pendiente.slotAt = ahora(); guardar(pendiente); salida('temas', JSON.stringify([pendiente.slug])); salida('motivo', 'ok'); }

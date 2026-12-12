@@ -52,9 +52,9 @@ export const pinturaSana = (toma, fichas, t = 0.8) => {
  * spec.escenas[i].tomas se repara EN SITIO. textos[i] = texto de la escena i. reglas = lista [regex, {fondo,props,accion,efectos}].
  * frases = funcion que parte un texto en frases. Devuelve el informe.
  */
-export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = [], pintar = true}) => {
+export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = [], pintar = true, mundo = [], protagonista = null}) => {
   const rep = {total: 0, sinRepresentacion: 0, noCumplian: 0, repetidas: 0, rotas: 0, irreparables: 0, reparadas: 0, fallos: []};
-  const ficha0 = Object.keys(fichas)[0];
+  const ficha0 = protagonista && fichas[protagonista] ? protagonista : Object.keys(fichas)[0];
   let giro = 0;
   spec.escenas.forEach((esc, ei) => {
     const fr = frases(textos[ei] ?? '');
@@ -65,7 +65,7 @@ export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = 
       const primera = match.find(([, r]) => r.fondo || r.props?.length || r.efectos?.length)?.[1];
       const accion = match.map(([, r]) => r.accion).find(Boolean);
       const rolLista = (reparto.find(([re]) => re.test(f))?.[1] ?? []).filter((k) => fichas[k]); // oficio que nombra la frase (guardia, juez, medico...)
-      const rol = rolLista.length ? rolLista[(ei * 5 + k) % rolLista.length] : null; // rota entre las variantes del oficio: nunca la misma cara una y otra vez
+      const rol = rolLista.length ? rolLista[(ei * 5 + k) % rolLista.length] : (protagonista && fichas[protagonista] ? protagonista : null); // rota entre las variantes del oficio: nunca la misma cara una y otra vez
       let reparada = false;
       // 1) relevancia: lo que la frase pide
       if ((primera && !cumple(t, primera, null)) || (accion && !cumple(t, {}, accion))) { rep.noCumplian++; t = aplicar(t, primera ?? {}, fichas, rol); if (accion) t = aplicar(t, {accion}, fichas, rol); reparada = true; }
@@ -75,16 +75,16 @@ export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = 
         if (t.sujetos?.length) t = aplicar(t, {accion: GENERICAS[giro++ % GENERICAS.length]}, fichas, rol);
         else t = {...t, props: [{tipo: 'lupaGrande'}]};
       }
-      if (rolLista.length && t.sujetos?.length && !t.sujetos.some((s) => rolLista.includes(s.ficha))) { t = {...t, sujetos: t.sujetos.map((s, j) => (j === 0 ? {...s, ficha: rol} : s))}; rep.oficios = (rep.oficios ?? 0) + 1; reparada = true; }
+      if (rolLista.length && rol && t.sujetos?.length && !t.sujetos.some((s) => rolLista.includes(s.ficha))) { t = {...t, sujetos: t.sujetos.map((s, j) => (j === 0 ? {...s, ficha: rol} : s))}; rep.oficios = (rep.oficios ?? 0) + 1; reparada = true; }
       if (reparada) rep.reparadas++;
       return t;
     });
     // 3) variedad: dos tomas iguales seguidas -> se espeja y rota el fondo
-    const ALT = ['museo', 'ciudadNoche', 'biblioteca', 'callejon', 'oficinaModerna', 'laboratorio'];
+    const ALT = mundo.length ? mundo : ['museo', 'ciudadNoche', 'biblioteca', 'callejon', 'oficinaModerna', 'laboratorio']; // con mundo del tema, la variedad se queda dentro de el
     for (let k = 1; k < esc.tomas.length; k++) if (firma(esc.tomas[k]) === firma(esc.tomas[k - 1])) {
       rep.repetidas++; const t = clon(esc.tomas[k]);
       t.sujetos = (t.sujetos ?? []).map((s) => ({...s, x: 540 - (s.x ?? 270), mira: -(s.mira ?? 0)}));
-      if (!t.props?.length) t.fondo = {tipo: ALT[(ei + k) % ALT.length]};
+      if (!t.props?.length) { const otro = ALT.filter((x) => x !== fondoDe(t)); if (otro.length) t.fondo = {tipo: otro[(ei + k) % otro.length]}; }
       esc.tomas[k] = t;
     }
     // 4) pintura real: ninguna toma rota, negra o vacia
@@ -92,7 +92,7 @@ export const controlYReparo = ({spec, textos, fichas, reglas, frases, reparto = 
       let r = pinturaSana(t, fichas);
       if (r.ok) return t;
       rep.rotas++; rep.fallos.push(`escena ${ei + 1}: toma ${r.motivo}`);
-      const seguro = {fondo: {tipo: 'ciudadNoche'}, props: [{tipo: 'lupaGrande'}], sujetos: ficha0 ? [{ficha: ficha0, x: 270, s: 170, y: 400, mira: 0, accion: 'pensando'}] : []};
+      const seguro = {fondo: {tipo: mundo[0] ?? 'ciudadNoche'}, props: mundo.length ? [] : [{tipo: 'lupaGrande'}], sujetos: ficha0 ? [{ficha: ficha0, x: 270, s: 170, y: 400, mira: 0, accion: 'pensando'}] : []};
       r = pinturaSana(seguro, fichas);
       if (r.ok) { rep.reparadas++; return seguro; }
       rep.irreparables++; rep.fallos.push(`escena ${ei + 1}: ni el reemplazo seguro se pinta (${r.motivo})`); return t;

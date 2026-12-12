@@ -140,7 +140,26 @@ export const manzana = (g, t, x, y, w, h) => {
   g.rect(cx - 3, cy - r * 1.05, 6, r * 0.3, [90, 60, 30]); g.disco(cx + r * 0.22, cy - r * 0.95, r * 0.22, r * 0.1, [80, 170, 60]);
 };
 
+/** CIELO de dia visto desde muy alto, con nubes que SUBEN (sensacion de caida) y el suelo lejano abajo: saltos, caidas, aviones, vuelo. */
+export const cielo = (g, t) => {
+  g.degradado(0, H, R('#2a62b8', '#4a86d0', '#7eb2e4', '#b8d8f2', '#e4f0f8'));
+  lamp(g, 430, 110, 220, [255, 248, 220], 0.35); g.disco(430, 110, 26, 26, [255, 252, 236]);
+  // suelo muy lejano: campos y un rio, visto desde arriba (abajo de la franja de subtitulos)
+  g.rect(0, 830, W, H - 830, [118, 150, 92]);
+  for (let i = 0; i < 14; i++) g.rect(hs(i, 7) * W, 830 + hs(i, 8) * 110, 30 + hs(i, 9) * 70, 14 + hs(i, 4) * 20, hs(i, 5) > 0.5 ? [150, 170, 96] : [96, 128, 78], 0.8);
+  poli(g, [[0, 900], [140, 880], [300, 910], [W, 870], [W, 884], [300, 924], [140, 894], [0, 914]], [120, 170, 210]);
+  g.rect(0, 826, W, 8, [200, 222, 236], 0.6);
+  // nubes que suben: el que mira esta cayendo
+  for (let i = 0; i < 9; i++) {
+    const v = (hs(i, 2) + t * 0.18) % 1, y = 840 - v * 900, x = hs(i, 1) * (W + 120) - 60, a = 0.55 + 0.35 * hs(i, 3);
+    for (let k = 0; k < 4; k++) g.disco(x + k * 34 - 50, y + (k % 2) * 10, 46 + k * 6, 22 + (k % 3) * 6, [255, 255, 255], a);
+  }
+  // lineas de velocidad
+  for (let i = 0; i < 12; i++) { const x = hs(i, 6) * W, y = (hs(i, 7) * H - t * 900 * (0.6 + hs(i, 8))) % H; g.rect(x, y < 0 ? y + H : y, 2, 60, [255, 255, 255], 0.25); }
+};
+
 export const PIEZAS_VIRALES = {
+  cielo: {tipo: 'fondo', ayuda: 'cielo azul de dia visto desde muy alto, con nubes que suben y el suelo lejano abajo (salto, caida libre, paracaidas, avion, vuelo, altura)', f: (g, t) => cielo(g, t)},
   hospital: {tipo: 'fondo', ayuda: 'habitacion de hospital con monitor de latidos, cama y ventana (cuerpo humano, dolor, salud, medicina, parto, cerebro)', f: (g, t) => hospital(g, t)},
   cocina: {tipo: 'fondo', ayuda: 'cocina de casa con nevera, estufa, olla con vapor y frutas (comida, alimentos, frutas, cocinar, supermercado)', f: (g, t) => cocina(g, t)},
   espacio: {tipo: 'fondo', ayuda: 'el espacio negro con estrellas y la curva de la Tierra abajo (espacio, estratosfera, astronautas, satelites, planeta, salto desde muy alto)', f: (g, t) => espacio(g, t)},
@@ -150,4 +169,4 @@ export const PIEZAS_VIRALES = {
   cerebro: {tipo: 'prop', ayuda: 'cerebro humano rosado que late (mente, memoria, dolor, nervios, olvidar) (x,y,w,h)', f: (g, t, p) => cerebro(g, t, p.x ?? 150, p.y ?? 220, p.w ?? 240, p.h ?? 220)},
   manzana: {tipo: 'prop', ayuda: 'manzana roja brillante (fruta, comida, cera, alimentos) (x,y,w,h)', f: (g, t, p) => manzana(g, t, p.x ?? 170, p.y ?? 220, p.w ?? 200, p.h ?? 220)},
 };
-export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa'];
+export const FONDOS_VIRALES = ['hospital', 'cocina', 'espacio', 'fondoMarino', 'carretera', 'salaCasa', 'cielo'];

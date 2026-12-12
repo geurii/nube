@@ -55,7 +55,7 @@ const NUEVAS_GEN = [
   [/cuadro|pintur|obra de arte|lienzo|retrato|museo/i, {fondo: 'museo', props: [{tipo: 'cuadroArte', x: 130, y: 150, w: 280, h: 340}]}],
   [/rob[oó]|robar|robaron|ladr[oó]n|ladrones|hurt|sustra|se llev/i, {fondo: 'callejon', props: [{tipo: 'sombraLadron', x: 380, y: 720, s: 520}]}],
   [/puerta|forz|irrump|allan|se col[oó]|entraron|entr[oó] por/i, {fondo: 'ciudadNoche', props: [{tipo: 'puertaForzada', x: 150, y: 120, w: 240, h: 520}]}],
-  [/ventana|cristal|vidrio|romp/i, {fondo: 'oficinaModerna', props: [{tipo: 'ventanaRota', x: 110, y: 120, w: 320, h: 380}]}],
+  [/ventana|cristal|vidrio|romp(i[oó]|e|en|ieron|er) (la|el|una|un|las|los) (ventana|vitrina|cristal|vidrio|puerta|cerradura)/i, {fondo: 'oficinaModerna', props: [{tipo: 'ventanaRota', x: 110, y: 120, w: 320, h: 380}]}],
   [/tesoro|cofre|enterrad|oro hall|hallazgo|descubri[oó] un/i, {fondo: 'cueva', props: [{tipo: 'cofre', x: 300, y: 660, s: 300}, {tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
   [/cueva|caverna|subterr|gruta/i, {fondo: 'cueva', props: [{tipo: 'antorcha', x: 110, y: 640, s: 300}]}],
   [/bosque|selva|monte|sendero|desapareci/i, {fondo: 'bosque'}],
@@ -64,23 +64,24 @@ const NUEVAS_GEN = [
   [/huella|evidencia|pista|rastro|identific/i, {fondo: 'laboratorio', props: [{tipo: 'huellaDactilar', x: 270, y: 330, s: 300}]}],
   [/juez|juicio|sentencia|tribunal|condena|veredicto|justicia/i, {fondo: 'tribunal', props: [{tipo: 'balanza', x: 270, y: 300, s: 300}, {tipo: 'mazo', x: 270, y: 640, s: 260}]}],
   [/llave|cerradura|candado|secreto guardado/i, {fondo: 'oficinaModerna', props: [{tipo: 'llave', x: 270, y: 300, s: 260}]}],
-  [/dinero|fortuna|bot[ií]n|millon|d[oó]lares|riqueza|pag[oó] /i, {fondo: 'oficinaModerna', props: [{tipo: 'sacoDinero', x: 270, y: 480, s: 230}]}],
+  [/dinero|fortuna|bot[ií]n|millonari|d[oó]lares|euros|riqueza|pag[oó] /i, {fondo: 'oficinaModerna', props: [{tipo: 'sacoDinero', x: 270, y: 480, s: 230}]}],
   [/incendi|fuego|llamas|quem[oó]/i, {fondo: 'ciudadNoche', efectos: ['fuego']}],
   [/explo|estall|bomba|detonaci/i, {fondo: 'ciudadNoche', efectos: ['explosion']}],
   [/tormenta|rayo|relámpago|relampago|tempestad/i, {fondo: 'mar', efectos: ['relampago']}],
   [/llor|tristeza|dolor|perdi[oó] todo|lament/i, {accion: 'llorando'}],
   [/miedo|asust|terror|p[aá]nico|huy[oó]|escap/i, {accion: 'asustado'}],
   [/idea|se le ocurri|truco|plan\b|ingenio|descubri[oó] que|genial/i, {accion: 'idea'}],
-  [/misterio|se pregunt|duda|nadie sabe|sin resolver|enigma|\?/i, {accion: 'pensando'}],
+  [/misterio|se pregunt|duda|nadie sabe|sin resolver|enigma/i, {accion: 'pensando'}],
   [/linterna|busc[oó]|b[uú]squeda|rastre/i, {fondo: 'callejon', props: [{tipo: 'linterna', x: 90, y: 640, s: 640}]}],
 ];
 const OBJETO_FUERTE = new Set(['cuadroVacio', 'cuadroArte', 'cajaFuerte', 'puertaForzada', 'ventanaRota', 'huellaDactilar', 'barco', 'cofre', 'balanza', 'sombraLadron', 'sacoDinero', 'llave', 'patrulla']);
 const REGLAS_GEN = [
   // temas de los Shorts virales (fondos de src/components/fondos/generico15.mjs)
   [/cerebro|memoria|olvid|neuron|nervio|mente\b/i, {fondo: 'hospital', props: [{tipo: 'cerebro', x: 150, y: 220, w: 240, h: 200}]}],
-  [/cuerpo|piel|dolor|duele|herida|sangre|parto|dar a luz|beb[eé]|m[eé]dic|hospital|enfermedad|s[ií]ndrome|amputa|extremidad|gemel/i, {fondo: 'hospital'}],
+  [/dolor|duele|herida|sangre|parto|dar a luz|beb[eé]|m[eé]dic|hospital|enfermedad|s[ií]ndrome|amputa|extremidad|gemel|cirug|paciente/i, {fondo: 'hospital'}],
   [/comida|alimento|fruta|manzana|cera\b|cocina|cocin|sabor|comer|verdura|az[uú]car|supermercado|miel/i, {fondo: 'cocina', props: [{tipo: 'manzana', x: 170, y: 200, w: 200, h: 220}]}],
   [/espacio|estratosfera|[oó]rbita|astronaut|sat[eé]lite|planeta|cohete|nave espacial|gravedad|velocidad del sonido|campo magn[eé]tico|n[uú]cleo de la tierra/i, {fondo: 'espacio'}],
+  [/cielo|nubes?\b|avi[oó]n|vuelo|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura/i, {fondo: 'cielo'}],
   [/oc[eé]ano profundo|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|profundidad|sonido del oc[eé]ano|sonidos del mar|bucea/i, {fondo: 'fondoMarino'}],
   [/tr[aá]fico|atasco|carretera|autopista|coche|carro|auto\b|conductor|frena|veh[ií]culo|camino/i, {fondo: 'carretera'}],
   [/casa|hogar|sala|sof[aá]|familia|objeto de casa|cada d[ií]a|vida diaria/i, {fondo: 'salaCasa'}],
@@ -90,7 +91,7 @@ const REGLAS_GEN = [
   [/cient[ií]fic|an[aá]lisis|prueba|laboratorio|ex[aá]men|evidencia|dataci[oó]n|qu[ií]mic|descubri[oó] que|resultado/i, {fondo: 'laboratorio'}],
   [/libro|registro|archivo|estudi|investig|document|publicó|public/i, {fondo: 'biblioteca'}],
   [/juicio|tribunal|condena|ley|acus|demand|culpable/i, {fondo: 'tribunal'}],
-  [/empresa|inversi|negocio|dinero|millon|banco|fraude|acciones/i, {fondo: 'oficinaModerna'}],
+  [/empresa|inversi|negocio|dinero|millonari|banco|fraude|acciones/i, {fondo: 'oficinaModerna'}],
   [/mapa|ruta|tesoro|isla|viaje|barco|mar|puerto|naveg/i, {fondo: 'puerto', props: [{tipo: 'mapa'}]}],
   [/periódico|periodico|noticia|prensa|p[uú]blico|gente|multitud|ciudad|calle/i, {fondo: 'ciudadDia'}],
   [/pista|sospech|investigador|detective|descubrimiento|caso/i, {fondo: 'biblioteca', props: [{tipo: 'lupaGrande'}]}],
@@ -99,26 +100,26 @@ const REGLAS_GEN = [
 ];
 const REPARTO_GEN = [
   // OFICIOS: quien sale en pantalla debe VESTIR como lo que dice la frase (un guardia lleva uniforme y gorra, no una sudadera).
-  [/guardia|vigilante|seguridad|centinela|custodi/i, ['guardia-gen', 'guardia-b-gen', 'guardia-c-gen']],
+  [/guardia|vigilante|(guardias?|agentes?|personal) de seguridad|centinela|custodi/i, ['guardia-gen', 'guardia-b-gen', 'guardia-c-gen']],
   [/\bjuez\b|jueza|jurado|fiscal|abogado|tribunal|magistrad/i, ['juez-gen', 'juez-b-gen', 'juez-c-gen']],
   [/m[eé]dic|doctor|hospital|enferm|cirug|paciente/i, ['medico-gen', 'medico-b-gen', 'medico-c-gen']],
-  [/soldad|militar|ej[eé]rcito|guerra|batall|general\b/i, ['soldado-gen', 'soldado-b-gen', 'soldado-c-gen']],
+  [/soldad|militar|ej[eé]rcito|guerra|batall|\bel general\b/i, ['soldado-gen', 'soldado-b-gen', 'soldado-c-gen']],
   [/marinero|capit[aá]n|tripula|naufrag|pirata|barco|buque/i, ['marinero-gen', 'marinero-b-gen', 'marinero-c-gen']],
-  [/detective|investigador|inspector|sabueso/i, ['detective-gen', 'detective-b-gen', 'detective-c-gen', 'agente-gen']],
+  [/detective|investigador privado|inspector|sabueso/i, ['detective-gen', 'detective-b-gen', 'detective-c-gen', 'agente-gen']],
   [/ladr[oó]n|ladrones|criminal|asaltante|intruso|bandido|rob[oó]/i, ['ladron-gen', 'ladron-b-gen', 'ladron-c-gen']],
   [/explorador|arque[oó]log|expedici|excav|tesoro|cueva/i, ['explorador-gen', 'explorador-b-gen', 'explorador-c-gen', 'cientifico-gen']],
   [/cient[ií]fic|an[aá]lisis|prueba|laboratorio|fósil|fosil|cr[aá]neo|datac/i, ['cientifico-gen', 'mujer-ejecutiva-gen', 'hombre-traje-gen']],
-  [/polic[ií]a|arrest|sospech|investigad/i, ['agente-gen', 'hombre-oscuro-gen']],
+  [/polic[ií]a|arrest|sospechos/i, ['agente-gen', 'hombre-oscuro-gen']],
   [/empresa|inversi|dinero|negocio|fraude|banco/i, ['hombre-traje-gen', 'mujer-ejecutiva-gen', 'hombre-oscuro-gen']],
   [/periódico|periodico|noticia|p[uú]blico|gente/i, ['joven-moreno-gen', 'mujer-morena-gen', 'hombre-casual-gen']],
-  [/anciano|mayor|d[eé]cadas|a[nñ]os despu[eé]s/i, ['anciano-gen', 'cientifico-gen']],
+  [/anciano|abuel|persona mayor|adulto mayor|d[eé]cadas despu[eé]s|a[nñ]os despu[eé]s/i, ['anciano-gen', 'cientifico-gen']],
 ];
 const POSICIONES = {1: [{x: 270, s: 190}], 2: [{x: 150, s: 140}, {x: 390, s: 140}], 3: [{x: 100, s: 110}, {x: 270, s: 110}, {x: 440, s: 110}]};
 const FONDOS_ROTA = ['parisNoche', 'cafeParis', 'hotelLujo', 'oficinaMinisterio', 'estacionTren'];
 const frases = (texto) => texto.split(/(?<=[.!?¿…])\s+/).map((s) => s.trim()).filter((s) => s.length > 3);
 
-export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto = 'paris') => {
-  const REG = contexto === 'paris' ? REGLAS : REGLAS_GEN, REP = contexto === 'paris' ? REPARTO : REPARTO_GEN, ROTA = contexto === 'paris' ? FONDOS_ROTA : ['museo', 'ciudadDia', 'biblioteca', 'laboratorio', 'excavacion', 'oficinaModerna', 'puerto', 'tribunal'];
+export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto = 'paris', mundo = [], reparto = null) => {
+  const REG = contexto === 'paris' ? REGLAS : REGLAS_GEN, REP = contexto === 'paris' ? REPARTO : REPARTO_GEN, ROTA = contexto === 'paris' ? FONDOS_ROTA : mundo.length ? mundo : ['ciudadDia', 'salaCasa', 'laboratorio', 'museo'];
   const ids = Object.keys(fichas);
   const fr = frases(texto);
   const n = Math.max(6, Math.min(8, fr.length * 2));
@@ -126,7 +127,7 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
   let prevFondo = null;
   for (let i = 0; i < n; i++) {
     const f = fr[i % Math.max(1, fr.length)] ?? texto;
-    const reglas = REG.filter(([re]) => re.test(f));
+    const reglas = REG.filter(([re]) => re.test(f)).filter(reglaPermitida(f, contexto === 'paris' ? [] : mundo));
     const r = reglas[(Math.floor(i / Math.max(1, fr.length))) % Math.max(1, reglas.length)];
     const toma = r ? JSON.parse(JSON.stringify(r[1])) : {fondo: ROTA[(i + idxEscena) % ROTA.length]};
     if (!toma.fondo) toma.fondo = ROTA[(i + idxEscena) % ROTA.length]; // reglas que solo dan una accion o un efecto: el fondo rota
@@ -137,9 +138,11 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
     if (ids.length && !decor) {
       const regla = REP.find(([re]) => re.test(f));
       let pool = (regla?.[1] ?? []).filter((k) => fichas[k]);
-      if (!pool.length) pool = ids;
+      const sinOficio = !pool.length && reparto;
+      if (!pool.length) pool = reparto ? reparto.civiles : ids;
+      const resto = reparto ? reparto.civiles : ids;
       const cuantos = i % 3 === 2 ? Math.min(3, pool.length > 1 ? 3 : 1) : i % 3 === 1 ? Math.min(2, pool.length) : 1;
-      const elegidos = []; for (let k = 0; elegidos.length < cuantos && k < ids.length * 2; k++) { const id = (k < pool.length ? pool : ids)[(i + idxEscena + k) % (k < pool.length ? pool.length : ids.length)]; if (!elegidos.includes(id)) elegidos.push(id); }
+      const elegidos = sinOficio ? [reparto.protagonista] : []; for (let k = 0; elegidos.length < cuantos && k < resto.length * 2 + pool.length; k++) { const id = (k < pool.length ? pool : resto)[(i + idxEscena + k) % (k < pool.length ? pool.length : resto.length)]; if (!elegidos.includes(id)) elegidos.push(id); }
       toma.sujetos = elegidos.map((id, k) => ({ficha: id, ...POSICIONES[elegidos.length][k], y: 400, mira: (k - (elegidos.length - 1) / 2) * -0.5, ...(i % 4 === 3 && k === 0 ? {gesto: 'sorpresa'} : {})}));
     }
     // lote 15: lo que le pasa al personaje (amarrado, esposado, llorando...) viene de cualquier regla que encaje con la frase; con un objeto grande en pantalla,
@@ -157,18 +160,75 @@ export const respaldoEscena = (texto, fichas, primera, idxEscena = 0, contexto =
   return {tomas};
 };
 
+/** MUNDO DEL VIDEO (12 dic 2026): los fondos que pide el TEMA entero. Solo cuentan palabras fuertes (lugares y temas claros, no verbos
+ *  sueltos como "romper" o "descubrir"). Las frases sin lugar claro usan este mundo en vez de rotar por museo/biblioteca/tribunal:
+ *  asi un salto desde la estratosfera no sale en una discoteca, un hospital o un tribunal. */
+const MUNDOS = [
+  [/espacio|estratosfera|[oó]rbita|astronaut|sat[eé]lite|planeta|cohete|nave espacial|barrera del sonido|velocidad del sonido|\bluna\b|marte|galaxia|campo magn[eé]tico|n[uú]cleo de la tierra|gravedad/i, 'espacio'],
+  [/cielo|nubes?\b|avi[oó]n|aviones|vuelo|volar|vol[oó]\b|paraca[ií]d|ca[ií]da libre|globo (aerost[aá]tico|de helio)|salt(a|ó|o|ar|aron) (desde |de )?(\d|lo alto|un avi)|de altura|atm[oó]sfera|p[aá]jaro|aves?\b/i, 'cielo'],
+  [/hospital|m[eé]dic|doctor|cirug|paciente|enfermedad|s[ií]ndrome|\bparto|cerebro|neurona|sangre|herida|vacuna|\bdolor|duele|ri[ñn][oó]n|pulm[oó]n|est[oó]mago|o[ií]do interno/i, 'hospital'],
+  [/comida|alimento|fruta|manzana|cocina|cocin|sabor|verdura|az[uú]car|\bmiel\b|\bpan\b|queso|chocolate|supermercado|nevera|refrigerador|huevo|arroz|leche/i, 'cocina'],
+  [/oc[eé]ano|fondo del mar|bajo el agua|submarin|ballena|tibur[oó]n|\bpez\b|peces|bucea|coral|pulpo|medusa/i, 'fondoMarino'],
+  [/tr[aá]fico|atasco|carretera|autopista|\bcoches?\b|\bcarros?\b|conductor|veh[ií]culo|cami[oó]n|sem[aá]foro/i, 'carretera'],
+  [/\bcasa\b|hogar|sof[aá]|dormitorio|\bcama\b|ba[ñn]o|ducha|televisor|lavadora|microondas|mueble/i, 'salaCasa'],
+  [/f[oó]sil|dinosaur|arqueol[oó]g|excavaci|tumba|pir[aá]mide|momia|ruinas/i, 'excavacion'],
+  [/museo|pintura|obra de arte|escultura|exposici[oó]n/i, 'museo'],
+  [/laboratorio|cient[ií]fic|experimento|qu[ií]mic|microscop|bacteria|virus|c[eé]lula/i, 'laboratorio'],
+  [/juicio|tribunal|\bjuez|abogado|demand[oó]|condena/i, 'tribunal'],
+  [/empresa|banco|inversi[oó]n|inversor|negocio|dinero|d[oó]lares|fraude|millonari|billete|moneda|sueldo|salario/i, 'oficinaModerna'],
+  [/barco|buque|puerto|naveg|marinero|\bisla\b|crucero/i, 'puerto'],
+  [/c[aá]rcel|prisi[oó]n|preso|celda|recluso/i, 'celda'],
+  [/cueva|caverna|gruta|\bmina\b|t[uú]nel/i, 'cueva'],
+  [/bosque|selva|jungla/i, 'bosque'],
+  [/desierto|duna|sahara/i, 'desierto'],
+  [/ciudad|calle|edificio|rascacielos|multitud|avenida/i, 'ciudadDia'],
+  [/libro|biblioteca|escuela|universidad|estudiante|profesor/i, 'biblioteca'],
+];
+/** REPARTO DEL VIDEO (12 dic 2026): un PROTAGONISTA fijo para toda la historia y gente comun para las reacciones.
+ *  Policias, detectives, guardias, jueces, soldados, marineros, exploradores, medicos o ladrones solo salen si la frase los nombra. */
+const OFICIOS = /^(agente|detective|explorador|guardia|juez|ladron|marinero|medico|soldado)(-[a-z])?-gen$/;
+export const repartoDelTema = (titulo, escenas, fichas, slug = '') => {
+  const ids = Object.keys(fichas), todo = [titulo, ...escenas].join(' ');
+  const civiles = ids.filter((id) => /-gen$/.test(id) && !OFICIOS.test(id));
+  const mujer = /\buna (mujer|se[ñn]ora|chica|ni[ñn]a|abuela|madre|joven|cient[ií]fica|doctora|piloto)\b|\bella\b/i.test(todo);
+  const regla = REPARTO_GEN.find(([re]) => re.test(titulo));
+  const pref = (regla?.[1] ?? (mujer ? ['mujer-morena-gen', 'mujer-ejecutiva-gen'] : ['hombre-casual-gen', 'joven-moreno-gen', 'hombre-oscuro-gen', 'hombre-traje-gen'])).filter((id) => fichas[id]);
+  let h = 0; for (const ch of slug || titulo || 'x') h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const protagonista = pref.length ? pref[h % pref.length] : (civiles[0] ?? ids[0]);
+  return {protagonista, civiles: civiles.length ? civiles : ids};
+};
+/** ¿La frase (o el titulo) pide ese oficio? */
+const oficioPedido = (ficha, f, titulo = '') => !OFICIOS.test(ficha) || REPARTO_GEN.some(([re, lista]) => lista.includes(ficha) && (re.test(f) || re.test(titulo)));
+
+const fuertes = (f) => new Set(MUNDOS.filter(([re]) => re.test(f)).map(([, fo]) => fo));
+export const fondosDelTema = (titulo, escenas, contexto = 'generico') => {
+  if (contexto === 'paris') return [];
+  const todo = [titulo, ...escenas].join(' '), cuenta = new Map();
+  for (const [re, fo] of MUNDOS) {
+    const veces = (todo.match(new RegExp(re.source, 'gi')) ?? []).length + (re.test(titulo) ? 3 : 0);
+    if (veces) cuenta.set(fo, (cuenta.get(fo) ?? 0) + veces);
+  }
+  return [...cuenta.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([f]) => f);
+};
+/** Con un mundo definido, una regla de la frase solo puede cambiar el fondo a uno del mundo o a uno que la frase NOMBRE con palabra fuerte. */
+const reglaPermitida = (f, mundo) => { const fu = fuertes(f); return ([, r]) => !r.fondo || !mundo.length || mundo.includes(r.fondo) || fu.has(r.fondo); };
+
 /** RELEVANCIA imagen-frase: cada toma se empareja con la frase que suena en ese momento (reparto proporcional). Si la frase pide
  *  un lugar/objeto claro (reglas por palabras clave) y el fondo de la toma no es ninguno de los que esa frase pide, se corrige
  *  con el de la regla. Nunca rechaza: arregla y cuenta. Devuelve {tomas, corregidas, total}. */
-export const alinearConFrases = (texto, tomas, contexto = 'paris') => {
+export const alinearConFrases = (texto, tomas, contexto = 'paris', mundo = [], reparto = null, titulo = '') => {
   const REG = contexto === 'paris' ? REGLAS : REGLAS_GEN;
   const fr = frases(texto); let corregidas = 0;
   if (!fr.length || !tomas.length) return {tomas, corregidas, total: tomas.length};
   const nuevas = tomas.map((t, k) => {
     const f = fr[Math.min(fr.length - 1, Math.floor((k * fr.length) / tomas.length))];
-    const reglas = REG.filter(([re]) => re.test(f));
+    const reglas = REG.filter(([re]) => re.test(f)).filter(reglaPermitida(f, mundo));
+    if (reparto && t.sujetos?.some((su) => !oficioPedido(su.ficha, f, titulo))) { let j = 0; t = {...t, sujetos: t.sujetos.map((su, n) => (oficioPedido(su.ficha, f, titulo) ? su : {...su, ficha: n === 0 ? reparto.protagonista : reparto.civiles[(k + j++) % reparto.civiles.length]}))}; corregidas++; }
     const fondoActual = t.fondo?.tipo ?? t.fondo;
-    if (!reglas.length) return t;
+    if (!reglas.filter(([, r]) => r.fondo).length) {
+      if (mundo.length && fondoActual && !mundo.includes(fondoActual) && !fuertes(f).has(fondoActual)) { t = {...t, fondo: mundo[k % mundo.length], props: (t.props ?? []).filter((q) => !OBJETO_FUERTE.has(q.tipo))}; corregidas++; }
+      if (!reglas.length) return t;
+    }
     let out = t, cambio = false;
     // 1) fondo: si la frase pide un lugar claro y el de la toma no es ninguno de los que pide, se corrige
     const conFondo = reglas.filter(([, r]) => r.fondo);
@@ -188,15 +248,17 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris') => {
 };
 
 // ---- LLM: una llamada pequeña por escena ---------------------------------------------------------------------------------
-const PROMPT = (titulo, escenas, i, fichas, usado, contexto) => [
+const PROMPT = (titulo, escenas, i, fichas, usado, contexto, mundo = [], reparto = null) => [
   {role: 'system', content: 'Eres escenografo de videos verticales en pixel art. Conviertes UNA escena de un guion en tomas dibujables usando SOLO el catalogo dado. Respondes UNICAMENTE con JSON valido y corto.'},
-  {role: 'user', content: `${catalogoParaLLM(fichas, contexto)}\n\nTITULO DEL VIDEO: ${titulo}\nESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n${usado.fondos.length ? `YA USADO EN ESCENAS ANTERIORES (varia, no repitas igual): fondos ${usado.fondos.join(', ')}; personajes ${usado.fichas.join(', ')}.\n` : ''}\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 6 a 8 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Usa muchos personajes distintos (grupos de 2-3 en varias tomas) y un fondo distinto en cada toma seguida. REGLA DE ORO: cada toma debe MOSTRAR lo que dice la frase con un objeto, un escenario o una ACCION del personaje del catalogo (si los atan: accion "amarrado"; si los arrestan: "esposado"; si roban un cuadro: props "cuadroVacio"; si hay un barco: fondo "mar" y props "barco"; si abren una caja fuerte: "cajaFuerte"; si buscan de noche: "linterna"). Nunca pongas solo caras sin contexto: toda toma lleva al menos un objeto o una accion que represente la frase. Cuando hay un objeto grande, el personaje va chico (s 110-130) a un lado. Sin texto fuera del JSON.`},
+  {role: 'user', content: `${catalogoParaLLM(fichas, contexto)}\n\nTITULO DEL VIDEO: ${titulo}\n${mundo.length ? `FONDOS DEL TEMA (usalos salvo que la frase nombre otro lugar concreto): ${mundo.join(', ')}\n` : ''}${reparto ? `PROTAGONISTA DE LA HISTORIA (siempre esta ficha): ${reparto.protagonista}. Policias, detectives, guardias, jueces, soldados, marineros, exploradores, medicos y ladrones SOLO si la frase los nombra.\n` : ''}ESCENA ${i + 1} DE ${escenas.length} (voz, ~12 s): ${escenas[i]}\n${usado.fondos.length ? `YA USADO EN ESCENAS ANTERIORES (varia, no repitas igual): fondos ${usado.fondos.join(', ')}; personajes ${usado.fichas.join(', ')}.\n` : ''}\nDevuelve {"tomas":[{"fondo":"...","props":[{"tipo":"..."}],"sujetos":[{"ficha":"...","x":270,"y":400,"s":190}],"efectos":[],"textos":[]}]} con 6 a 8 tomas, en el orden en que la voz lo dice. Cada toma muestra lo que se dice en ese instante. Usa muchos personajes distintos (grupos de 2-3 en varias tomas) y un fondo distinto en cada toma seguida. REGLA DE ORO: cada toma debe MOSTRAR lo que dice la frase con un objeto, un escenario o una ACCION del personaje del catalogo (si los atan: accion "amarrado"; si los arrestan: "esposado"; si roban un cuadro: props "cuadroVacio"; si hay un barco: fondo "mar" y props "barco"; si abren una caja fuerte: "cajaFuerte"; si buscan de noche: "linterna"). Nunca pongas solo caras sin contexto: toda toma lleva al menos un objeto o una accion que represente la frase. Cuando hay un objeto grande, el personaje va chico (s 110-130) a un lado. Sin texto fuera del JSON.`},
 ];
 const resumen = (tomas) => ({fondos: [...new Set(tomas.map((t) => t.fondo?.tipo ?? t.fondo).filter(Boolean))], fichas: [...new Set(tomas.flatMap((t) => (t.sujetos ?? []).map((s) => s.ficha)))]});
 
 export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true}) => {
   const contexto = esParis([titulo, ...escenas].join(' ')) ? 'paris' : 'generico';
   const fichas = cargarFichas('personajes', contexto);
+  const mundo = fondosDelTema(titulo, escenas, contexto);
+  const reparto = contexto === 'paris' ? null : repartoDelTema(titulo, escenas, fichas, slug);
   const clave = crypto.createHash('sha1').update(JSON.stringify([titulo, escenas, Object.keys(fichas), contexto, 'v4'])).digest('hex').slice(0, 16);
   const cache = `mexico/auto/.cache/${clave}.json`;
   const spec = {slug, nombre: nombre ?? 'uf' + slug.replace(/[^a-z0-9]/g, '').slice(0, 14), escenas: []};
@@ -207,14 +269,14 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
   for (let i = 0; i < escenas.length; i++) {
     let esc = crudo.escenas[i] ?? null, origen = esc ? 'cache' : null;
     if (!esc && !sinLLM) {
-      const r = await chatAlternativo(PROMPT(titulo, escenas, i, fichas, usado, contexto), {maxTokens: 1500, temperatura: 0.6, json: true}).catch(() => null);
+      const r = await chatAlternativo(PROMPT(titulo, escenas, i, fichas, usado, contexto, mundo, reparto), {maxTokens: 1500, temperatura: 0.6, json: true}).catch(() => null);
       if (!r) sinLLM = true; // sin LLM disponible: no se insiste, el resto va con el respaldo
       else { try { const t = r.texto; esc = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); origen = `${r.proveedor}/${r.modelo}`; } catch { esc = null; } }
     }
     const utiles = (esc?.tomas ?? []).filter((t) => t && typeof t === 'object' && (validarToma(t, {fichas}).toma.sujetos.length || validarToma(t, {fichas}).toma.props.length));
     if (utiles.length >= 4) { crudo.escenas[i] = esc; esc = {tomas: utiles}; }
-    else { if (esc) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo`); esc = respaldoEscena(escenas[i], fichas, i === 0, i, contexto); origen = 'respaldo'; }
-    if (origen !== 'respaldo') { const al = alinearConFrases(escenas[i], esc.tomas, contexto); esc = {...esc, tomas: al.tomas}; if (al.corregidas) avisos.push(`escena ${i + 1}: ${al.corregidas} de ${al.total} tomas no encajaban con la frase y se corrigieron`); }
+    else { if (esc) avisos.push(`escena ${i + 1}: el LLM no dio tomas útiles; entra el respaldo`); esc = respaldoEscena(escenas[i], fichas, i === 0, i, contexto, mundo, reparto); origen = 'respaldo'; }
+    if (origen !== 'respaldo') { const al = alinearConFrases(escenas[i], esc.tomas, contexto, mundo, reparto, titulo); esc = {...esc, tomas: al.tomas}; if (al.corregidas) avisos.push(`escena ${i + 1}: ${al.corregidas} de ${al.total} tomas no encajaban con la frase y se corrigieron`); }
     esc = {...esc, tomas: esc.tomas.map((t, k) => sanear(t, contexto, i + k))};
     origenes.push(origen);
     const r2 = resumen(esc.tomas); usado.fondos.push(...r2.fondos); usado.fichas.push(...r2.fichas);
@@ -222,7 +284,8 @@ export const escenografo = async ({slug, titulo, escenas, nombre, usarLLM = true
   }
   if (crudo.escenas.some(Boolean)) { fs.mkdirSync('mexico/auto/.cache', {recursive: true}); fs.writeFileSync(cache, JSON.stringify(crudo)); }
   // CONTROL DE CALIDAD VISUAL (agentes/qa-escenas.mjs): cada toma debe mostrar lo que dice la frase, sin tomas iguales seguidas ni rotas. Repara solo.
-  spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: contexto === 'paris' ? REGLAS : REGLAS_GEN, reparto: contexto === 'paris' ? [] : REPARTO_GEN, frases});
+  const reglasQA = contexto === 'paris' ? REGLAS : REGLAS_GEN.map(([re, r]) => [{test: (f) => re.test(f) && reglaPermitida(f, mundo)([re, r])}, r]);
+  spec.qa = controlYReparo({spec, textos: escenas, fichas, reglas: reglasQA, reparto: contexto === 'paris' ? [] : REPARTO_GEN, frases, mundo, protagonista: reparto?.protagonista});
   if (spec.qa.reparadas) avisos.push(`control de calidad: ${spec.qa.reparadas} de ${spec.qa.total} tomas reparadas (sin objeto/acción ${spec.qa.sinRepresentacion}, no cumplían su frase ${spec.qa.noCumplian}, repetidas ${spec.qa.repetidas}, rotas ${spec.qa.rotas})`);
   { const su = aplicarSucesos({spec, textos: escenas}); if (su.cambiadas) avisos.push(`sucesos a pantalla completa: ${su.cambiadas} tomas (${su.detalle.join(' | ')})`); }
   spec.origenes = origenes; spec.contexto = contexto;
