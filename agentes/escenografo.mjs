@@ -284,6 +284,9 @@ export const alinearConFrases = (texto, tomas, contexto = 'paris', mundo = [], r
     // 4) efecto (fuego, explosion, relampago)
     const efecto = reglas.map(([, r]) => r.efectos).find((x) => x?.length);
     if (efecto && !out.efectos?.length) { out = {...out, efectos: efecto}; cambio = true; }
+    // 5) (12 dic 2026) con un objeto grande en pantalla (mono, ADN, escalera, caja fuerte...) la persona va chica y a un lado, como en el respaldo:
+    //    si no, el objeto queda escondido detras de la cara y la imagen no cuenta lo que dice la voz.
+    if (out.props?.some((q) => OBJETO_FUERTE.has(q.tipo)) && out.sujetos?.length && !(out.sujetos.length === 1 && out.sujetos[0].s <= 130)) { const lado = k % 2 ? 1 : -1; out = {...out, sujetos: out.sujetos.slice(0, 1).map((su) => ({...su, x: 270 + lado * 135, s: 118, y: 470}))}; cambio = true; }
     if (cambio) corregidas++;
     return out;
   });
