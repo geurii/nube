@@ -1,3 +1,56 @@
 publicar=1
-temas=["monos-y-humanos-93-de-adn-compartido-3c3c"]
+Radar viral: lista de hace 19.2 h, no se gasta cuota.
+Probando tema: Por qué el parto es tan doloroso
+  respaldo viral: 31.525.862 vistas · Data_Gen · https://www.youtube.com/shorts/gwBzkkcT7hY
+  Mwmbl (why does giving birth hurt so much): 10 resultados, 1 relevantes
+  DuckDuckGo (why does giving birth hurt so much): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why does giving birth hurt so much): 9 resultados, 5 relevantes
+    reason.com: no habla del tema (1/3 palabras clave)
+    healthline.com: sirve (directo, 11760 letras)
+    unplannedpregnancy.com: sirve (directo, 8936 letras)
+    hbmag.com: sirve (directo, 10699 letras)
+    easybabylife.com: sirve (directo, 6799 letras)
+  páginas útiles: 4 (healthline.com, unplannedpregnancy.com, hbmag.com, easybabylife.com)
+  fuentes: healthline.com, unplannedpregnancy.com, hbmag.com, easybabylife.com
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)
+Probando tema: Por qué los cortes de papel duelen tanto
+  respaldo viral: 18.648.445 vistas · In Plain Motion · https://www.youtube.com/shorts/nSLHbsGNtRM
+  Mwmbl (why paper cuts hurt so badly): 5 resultados, 5 relevantes
+  DuckDuckGo (why paper cuts hurt so badly): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why paper cuts hurt so badly): 9 resultados, 9 relevantes
+    popsci.com: sirve (directo, 3819 letras)
+    livescience.com: sirve (directo, 173929 letras)
+    scientificamerican.com: sirve (directo, 25722 letras)
+    businessinsider.com: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    health.osu.edu: sirve (directo, 4161 letras)
+  páginas útiles: 4 (popsci.com, livescience.com, scientificamerican.com, health.osu.edu)
+  fuentes: popsci.com, livescience.com, scientificamerican.com, health.osu.edu
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)
+Probando tema: Luke Aikins saltó de un avión a 7.600 metros sin paracaídas en 2016
+  respaldo viral: 21.149.635 vistas · A vida é uma maravilha · https://www.youtube.com/shorts/-cKEv0Dqi0o
+  Mwmbl (Luke Aikins 7600 meters jump without parachute 2016): 9 resultados, 9 relevantes
+    npr.org: sirve (lector, 4028 letras)
+    usmagazine.com: sirve (directo, 2565 letras)
+    nationalgeographic.com: sirve (directo, 13418 letras)
+    q13fox.com: sirve (directo, 1459 letras)
+  páginas útiles: 4 (npr.org, usmagazine.com, nationalgeographic.com, q13fox.com)
+  fuentes: npr.org, usmagazine.com, nationalgeographic.com, q13fox.com
+  título cambiado porque contaba el giro antes de tiempo ("Saltador sin paracaídas desde 7620 metros aterriza en red" → "Alguien saltó desde 7620 metros sin paracaídas")
+Tema listo: alguien-salto-desde-7620-metros-sin-paracaidas-4365
+temas=["alguien-salto-desde-7620-metros-sin-paracaidas-4365"]
 motivo=ok

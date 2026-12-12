@@ -352,10 +352,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T11:27:07.647Z",
-   "cambiado": "2026-12-11T23:27:07.647Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-12T23:48:02.843Z",
+   "cambiado": "2026-12-12T11:48:02.843Z"
   },
   {
    "id": "nSLHbsGNtRM",
@@ -389,10 +389,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 3 termina en una palabra suelta (\"…en tu.\"): complétala",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T11:29:02.778Z",
-   "cambiado": "2026-12-11T23:29:02.777Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-12T23:48:17.717Z",
+   "cambiado": "2026-12-12T11:48:17.717Z"
   },
   {
    "id": "-cKEv0Dqi0o",
@@ -438,11 +438,11 @@
     "busqueda": "Luke Aikins 7600 meters jump without parachute 2016",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "estado": "usado",
+   "motivoEstado": "alguien-salto-desde-7620-metros-sin-paracaidas-4365",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T11:29:04.095Z",
-   "cambiado": "2026-12-11T23:29:04.095Z"
+   "cambiado": "2026-12-12T11:48:32.703Z"
   },
   {
    "id": "WLhhQABtAks",
