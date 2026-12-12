@@ -1,16 +1,22 @@
 {
-  "fecha": "2026-12-12T06:19:54.430Z",
-  "pendiente": 0,
+  "fecha": "2026-12-12T06:33:58.354Z",
+  "pendiente": 1,
   "dibujando": 0,
   "revisado": 0,
   "publicado": 14,
   "fallido": 0,
   "ultimos": [
     {
-      "slug": "monos-y-humanos-93-de-adn-compartido-3c3c",
-      "titulo": "Monos y humanos: 93% de ADN compartido",
+      "slug": "puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b",
+      "titulo": "Puente colgante de una milla colapsa con 40 mph de viento",
       "estado": "reemplazado",
-      "motivo": "no se publica: el guion dice que los monos están optimizados para vivir en cualquier entorno natural (falso) y tiene relleno (del planeta Tierra); se corrige el texto y se vuelve a hacer"
+      "motivo": "no se publica: el Short viral que lo respalda habla de otra cosa (un hombre que cayó desde el espacio), dos de las tres fuentes son textos de leyes que no hablan del puente y el guion dice que cayó en segundos (tardó más de una hora)"
+    },
+    {
+      "slug": "monos-y-humanos-93-de-adn-compartido-3c3c",
+      "titulo": "Un mono macaco con el 93% de tu ADN",
+      "estado": "pendiente",
+      "motivo": ""
     },
     {
       "slug": "bloop-el-sonido-de-un-iceberg-a-5000-km-36cf",
@@ -57,12 +63,6 @@
     {
       "slug": "el-escandalo-que-cambio-la-industria-4cb1",
       "titulo": "El escándalo que cambió la industria",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "la-tulipomania-mito-o-realidad-9667",
-      "titulo": "La Tulipomanía: mito o realidad",
       "estado": "publicado",
       "motivo": ""
     }
