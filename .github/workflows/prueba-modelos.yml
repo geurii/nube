@@ -1,0 +1,26 @@
+name: Prueba - IA gratuita de GitHub Models
+# Prueba aislada (12 dic 2026): comprueba si el permiso del repositorio deja usar la IA gratuita de GitHub (sin llave nueva).
+# No toca la fabrica ni publica nada. Se dispara cambiando pruebas/modelos.txt en mexico-prueba.
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['pruebas/modelos.txt']
+permissions:
+  contents: read
+  models: read
+jobs:
+  probar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Catalogo y una respuesta corta
+        env:
+          GITHUB_MODELS_TOKEN: ${{ github.token }}
+        run: |
+          curl -s -o cat.json -w "catalogo %{http_code}\n" -H "Authorization: Bearer $GITHUB_MODELS_TOKEN" https://models.github.ai/catalog/models
+          python3 -c "import json;d=json.load(open('cat.json'));print(len(d),'modelos:',', '.join(x.get('id','?') for x in d[:60]))" || head -c 300 cat.json
+          for m in openai/gpt-4.1-mini openai/gpt-4o-mini meta/Llama-3.3-70B-Instruct; do
+            printf '{"model":"%s","messages":[{"role":"user","content":"Responde solo con este JSON: {\\"ok\\": true}"}],"max_tokens":20,"response_format":{"type":"json_object"}}' "$m" > pedido.json
+            curl -s -o r.json -w "$m %{http_code}\n" -H "Authorization: Bearer $GITHUB_MODELS_TOKEN" -H "Content-Type: application/json" https://models.github.ai/inference/chat/completions -d @pedido.json
+            head -c 400 r.json; echo
+          done
