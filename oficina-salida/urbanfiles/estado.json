@@ -80,6 +80,15 @@
       "turno": "2026-12-11-15",
       "estado": "listo",
       "fecha": "2026-12-11T19:19:37.812Z"
+    },
+    {
+      "slug": "uf-shakira-43eae",
+      "titulo": "Shakira y el tema del Mundial 2026",
+      "texto": "¿Sabías que esto es lo nuevo que se cuenta de Shakira? ¿Sabías que Shakira sorprendió al mundo al presentar su canción oficial del Mundial 2026, ‘Dai Dai’, en la ceremonia global inaugural? Según La Nación Costa Rica, los fans podrán caminar junto a ella durante el concierto, una experiencia interactiva inédita en la región. Según Prensa Libre, Shakira confesó que cantar en el Mundial 2026 le hizo sentir una energía única, distinta a sus presentaciones anteriores. Según LOS40 USA, la canción ‘Dai Dai’ no estaba planificada; ella convenció a la FIFA contactando directamente a Gianni Infantino. Según Tv Azteca Guatemala, confirmó concierto en Guatemala para enero, con sorpresas. . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Shakira",
+      "turno": "2026-12-11-21",
+      "estado": "listo",
+      "fecha": "2026-12-12T01:16:55.513Z"
     }
   ],
   "slots": {
@@ -112,6 +121,10 @@
       "hecho": true
     },
     "2026-12-11-15": {
+      "intentos": 1,
+      "hecho": true
+    },
+    "2026-12-11-21": {
       "intentos": 1,
       "hecho": true
     }
@@ -151,6 +164,10 @@
     "¿A qué hora cantan Juan Luis Guerra, Don Omar y Katy Perry en el Festival Presidente? Horarios - Revista Mercado",
     "Juan Luis Guerra, Katy Perry, Don Omar y Calvin Harris encabezan el regreso del Festival Presidente - La Propuesta Digital",
     "Festival Presidente vuelve desde hoy con Juan Luis Guerra, Don Omar y Katy Perry - DiarioDigitalRD",
-    "El Festival Presidente regresa con Juan Luis Guerra, Calvin Harris, Don Omar y Katy Perry - www.abc.com.py"
+    "El Festival Presidente regresa con Juan Luis Guerra, Calvin Harris, Don Omar y Katy Perry - www.abc.com.py",
+    "Shakira en Costa Rica: Así es como los fans podrán hacer la caminata con la cantante en su concierto - La Nación Costa Rica",
+    "Shakira confiesa como se sintió después de cantar en el Mundial 2026: ¿qué fue diferente a las ocasiones anteriores? - Prensa Libre",
+    "VIDEO: “Nadie me la encargó”: Shakira revela cómo surgió la canción del Mundial 2026 - Tv Azteca Guatemala",
+    "Shakira no iba a tener la canción oficial del Mundial 2026: así convenció a la FIFA - LOS40 USA"
   ]
 }

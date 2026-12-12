@@ -1,0 +1,47 @@
+{
+  "nombre": "Shakira",
+  "slug": "shakira",
+  "fecha": "2026-12-12T01:16:53.575Z",
+  "fuentes": [],
+  "avisos": [
+    "Wikipedia no tiene foto principal de este artista",
+    "no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)"
+  ],
+  "origenRasgos": "neutro",
+  "pielDibujadaDistancia": 40,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": null,
+    "pelo": "corto",
+    "peloColor": "#1a1410",
+    "barba": "nada",
+    "gafas": "no",
+    "gorra": "no",
+    "gorraColor": "#202830",
+    "capucha": false,
+    "aretes": "no",
+    "aros": false,
+    "tatuajesCuello": false,
+    "tatuajesCara": false,
+    "tatuajesBrazos": false,
+    "cadena": "no",
+    "metal": "oro",
+    "colgante": false,
+    "simbolo": "ninguno",
+    "nariz": "normal",
+    "cejas": "normales",
+    "ojos": "normales",
+    "separacionOjos": "normal",
+    "ojosColor": null,
+    "ropa": "#2a3040",
+    "cara": "normal",
+    "mandibula": "normal",
+    "confianza": 0.1
+  },
+  "pielFinal": "#b9825a",
+  "confianza": 0.1,
+  "fallos": [
+    "sin descripcion de la foto: dibujo generico, hay que reintentar"
+  ],
+  "ok": false
+}

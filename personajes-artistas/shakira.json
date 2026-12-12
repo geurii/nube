@@ -1,0 +1,61 @@
+{
+ "slug": "shakira",
+ "descripcion": "Shakira en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#302217",
+   "#553c29",
+   "#825b3f",
+   "#ae7a55",
+   "#c79875",
+   "#d5ae90"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#090b0e",
+   "#13161d",
+   "#1e232e",
+   "#2a3040",
+   "#363d52"
+  ],
+  "peloColor": [
+   "#080605",
+   "#100c0a",
+   "#1a1410",
+   "#5a5653"
+  ],
+  "cara": {
+   "ancho": 0.9690980392156863,
+   "alto": 0.99516,
+   "mandibula": 0.4882823529411765,
+   "ojo": 0.9513039215686273,
+   "sep": 1.0085882352941176,
+   "nariz": 0.9494117647058823,
+   "ceja": 1.0288235294117647
+  },
+  "cejaColor": [
+   16,
+   12,
+   10
+  ]
+ }
+}
