@@ -2081,7 +2081,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:43:10.410Z",
+   "cambiado": "2026-12-12T05:43:10.410Z"
   },
   {
    "id": "4ubEDZ4w4Qs",
@@ -2115,7 +2118,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:43:33.760Z",
+   "cambiado": "2026-12-12T05:43:33.760Z"
   },
   {
    "id": "G8trohWCmEE",
@@ -2162,7 +2168,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-12T17:43:36.867Z",
+   "cambiado": "2026-12-12T05:43:36.867Z"
   },
   {
    "id": "e6SQ4JmFzaM",
