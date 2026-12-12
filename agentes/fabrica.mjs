@@ -85,9 +85,10 @@ if (cmd === 'plan') {
   // separación mínima entre videos (config minHorasEntre): evita dos publicaciones seguidas cuando la fábrica "se pone al día"
   // (12 dic 2026) un video FALLIDO o APARTADO no ocupa hueco: no se publico, asi que ni frena la separacion entre videos ni cuenta para el maximo del dia.
   // Para no entrar en un bucle, como mucho maxPorDia + 3 intentos al dia.
-  else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.filter((x) => !NO_CUENTA.has(x.estado)).map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
+  else if (!forzado && c.minHorasEntre && Date.now() - Math.max(0, ...todos.filter((x) => !NO_CUENTA.has(x.estado) && x.estado !== 'pendiente').map((x) => Date.parse(x.slotAt ?? '') || 0)) < c.minHorasEntre * 3600_000) motivo = `esperando: el último video salió hace menos de ${c.minHorasEntre} h`;
   // si GitHub retrasa el cron, la producción pendiente de una hora ya pasada se recupera en la siguiente corrida del mismo día
-  else if (!forzado && (todos.filter((x) => x.slotDia === hoy && !NO_CUENTA.has(x.estado)).length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length) || todos.filter((x) => x.slotDia === hoy).length >= c.maxPorDia + 3)) motivo = 'ya se produjo lo que tocaba hasta ahora';
+  // (12 dic 2026) un tema PENDIENTE (devuelto a la cola para rehacerlo) todavia no se produjo: no ocupa el turno que lo va a producir
+  else if (!forzado && (todos.filter((x) => x.slotDia === hoy && !NO_CUENTA.has(x.estado) && x.estado !== 'pendiente').length >= Math.min(c.maxPorDia, c.horasUTC.filter((x) => x <= hora).length) || todos.filter((x) => x.slotDia === hoy).length >= c.maxPorDia + 3)) motivo = 'ya se produjo lo que tocaba hasta ahora';
   else if (!forzado && fallosSeguidos >= c.maxFallosSeguidos && Date.now() - (Date.parse(hechos[0]?.actualizado ?? '') || 0) < 6 * 3600_000) motivo = `${c.maxFallosSeguidos} fallos seguidos: fábrica en pausa 6 h desde el último fallo (se reanuda sola)`;
   // REINTENTO DE PUBLICACION (12 dic 2026): un video del motor nuevo (con respaldo viral) que paso la revision tecnica pero no se
   // pudo publicar (fallo pasajero de GitHub, YouTube o la red) se vuelve a publicar solo: max. 3 intentos, el primero 1 h despues
