@@ -16,8 +16,9 @@ Pausar / reanudar: botones del mismo panel. Publicación automática: botones Ap
 
 ## Lo que aún no está hecho (honesto)
 - **Temas**: desde el 11 dic salen solo de Shorts virales verificados de YouTube (`radar-viral/pool.json`). Instagram y TikTok no se pueden leer sin iniciar sesión, así que hoy no aportan temas.
-- **Fuentes de los datos**: se buscan en la web (DuckDuckGo/Bing y un lector externo). Si una página no se deja leer, el tema se aparta 12 h; a los 3 fallos se descarta. Gemini con búsqueda de Google se usa cuando tiene cuota.
+- **Fuentes de los datos**: se buscan en la web (Mwmbl primero desde el 12 dic; luego DuckDuckGo/Bing y un lector externo). Si una página no se deja leer, el tema se aparta 12 h; a los 3 fallos se descarta. Gemini con búsqueda de Google se usa cuando tiene cuota.
 - Revisión con Gemini (relevancia imagen-guion por visión): no conectada; hoy la coherencia se comprueba por reglas.
-- Fichas y fondos genéricos son un primer catálogo; un tema nuevo (océano, espacio, animales) puede pedir piezas que no existen todavía.
+- Fichas y fondos genéricos: ya hay cielo, espacio, mar, cocina, hospital, carretera y sala; cada video usa los fondos de su tema y un protagonista fijo (12 dic). Animales y naturaleza aún tienen pocas piezas.
+- Si un video revisado no se puede subir, la fábrica lo reintenta sola (3 veces en 72 h) y solo avisa si falla las 3.
 - Urban Files y la Oficina antigua todavía consultan Wikipedia para datos de artistas y documentales (no se tocaron).
 - Versión en inglés y flujo de nuevas fichas con fotos reales: pendientes.
