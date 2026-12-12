@@ -1,0 +1,748 @@
+{
+ "slug": "puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b",
+ "nombre": "ufpuentecolgante",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 0
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "PUENTE COLAPSÓ"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "VIENTO 40 MPH"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "INGENIEROS"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "TEMBLOR"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "SORPRESA"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "RIESGO"
+     ]
+    },
+    {
+     "fondo": {
+      "tipo": "evDerrumbe",
+      "liquido": "agua",
+      "conLiquido": false,
+      "fase": 1
+     },
+     "props": [],
+     "sujetos": [],
+     "efectos": [],
+     "textos": [
+      "FIN"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LONGITUD"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "TERCER"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "LARGO"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 200,
+       "y": 500,
+       "w": 200,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "200 MIL MILLONES"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COSTO"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "billetes",
+       "x": 250,
+       "y": 500,
+       "w": 200,
+       "h": 100
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "200 MILLONES"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ARMADURAS REEMPLAZADAS"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 200,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "VIGAS DE PLACA"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ALTURA REDUCIDA"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUENTE FLEXIBLE"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SOLUCIÓN"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PLACAS LISTAS"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUENTE CAIDO"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ELECCIÓN ECONÓMICA"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 400,
+       "s": 130,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 400,
+       "s": 130,
+       "mira": "frente",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FLEXIBILIDAD FATAL"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 400,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "serio"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 400,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUENTE COLAPSA"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 150,
+       "mira": "frente",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EN SEGUNDOS"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 400,
+       "s": 130,
+       "mira": "frente",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "40 MPH VIENTO"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 180,
+       "mira": "frente",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DECISIÓN FINAL"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 130,
+       "mira": "frente",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PUENTE CAÍDO"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DISEÑO BARATO"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 420,
+       "s": 150,
+       "mira": 0,
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ARROGANCIA HUMANA"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 340,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "sonriente",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTE"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 210,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "sigiloso",
+       "accion": "idea"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 340,
+       "y": 420,
+       "s": 130,
+       "mira": 0,
+       "gesto": "atento",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CON AMIGO"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SÍGUEME"
+     ]
+    },
+    {
+     "fondo": "ciudadDia",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 410,
+       "s": 150,
+       "mira": 0,
+       "gesto": "pensativo",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "¿QUÉ PIENSAS?"
+     ]
+    },
+    {
+     "fondo": "oficinaModerna",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 400,
+       "s": 190,
+       "mira": 0,
+       "gesto": "sonriente",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 400,
+       "s": 130,
+       "mira": 0,
+       "gesto": "entusiasmado",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GRACIAS"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 34,
+  "sinRepresentacion": 10,
+  "noCumplian": 10,
+  "repetidas": 5,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 20,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}

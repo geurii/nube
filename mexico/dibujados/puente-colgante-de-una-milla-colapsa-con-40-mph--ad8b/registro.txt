@@ -1,0 +1,97 @@
+indices listos
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+escenas de puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b listas · origen por escena: Groq/openai/gpt-oss-120b | Groq/openai/gpt-oss-20b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b | Cerebras/gpt-oss-120b · 7+6+7+7+7 tomas · 4 personajes distintos · 3 fondos distintos
+CONTROL DE CALIDAD VISUAL: APROBADO · cobertura 100 % · reparadas 20/34 · irreparables 0
+avisos:
+ - escena 1: 10 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 2: 9 de 6 tomas no encajaban con la frase y se corrigieron
+ - escena 3: 9 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 4: 18 de 7 tomas no encajaban con la frase y se corrigieron
+ - escena 5: 9 de 7 tomas no encajaban con la frase y se corrigieron
+ - control de calidad: 20 de 34 tomas reparadas (sin objeto/acción 10, no cumplían su frase 10, repetidas 5, rotas 0)
+ - sucesos a pantalla completa: 7 tomas (escena 1: evDerrumbe)
+guion dibujado listo: 7 6 7 7 7 planos animados
+indices listos
+
+===== lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b =====
+Voz: es-MX-JorgeNeural · velocidad 10% · tono -6 Hz
+  escena 1/5 (edge)... 9.0 s, 21 palabras
+  escena 2/5 (edge)... 8.4 s, 22 palabras
+  escena 3/5 (edge)... 9.3 s, 24 palabras
+  escena 4/5 (edge)... 5.2 s, 13 palabras
+  escena 5/5 (edge)... 7.3 s, 18 palabras
+
+Audio: public/audio/lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b.wav (41.6 s)
+Tiempos: guion/palabras.json (98 palabras alineadas)
+  voz: 41.6 s fuera de rango -> regrabo a velocidad -10%
+Voz: es-MX-JorgeNeural · velocidad -10% · tono -6 Hz
+  escena 1/5 (edge)... 11.0 s, 21 palabras
+  escena 2/5 (edge)... 10.3 s, 22 palabras
+  escena 3/5 (edge)... 11.4 s, 24 palabras
+  escena 4/5 (edge)... 6.3 s, 13 palabras
+  escena 5/5 (edge)... 8.9 s, 18 palabras
+
+Audio: public/audio/lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b.wav (50.3 s)
+Tiempos: guion/palabras.json (98 palabras alineadas)
+  voz: 50.3 s (dentro de 50-55.5)
+
+Lo Que No Sabías · "Puente colgante de una milla colapsa con 40 mph de viento" · short · youtube
+Empaquetando...
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to selectComposition().
+Downloading from: https://remotion.media/chromium-headless-shell-linux-x64-158.0.8127.2.zip?clear
+Downloading Chrome Headless Shell - 9.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/102.5 Mb
+Downloading Chrome Headless Shell - 102.5 Mb/102.5 Mb
+
+Duración: 50.9 s  (3053 frames a 60 fps)
+Escenas:
+    0.0s →  10.8s    0%  hook       7 fondos               ¿Sabías que el puente colapsó con solo 40 mph de…
+   10.8s →  21.4s   21%  historia   6 fondos               Con una longitud cercana a una milla, era el ter…
+   21.4s →  33.4s   42%  historia   7 fondos               Al sustituir las armaduras originales por vigas …
+   33.4s →  40.5s   66%  revelacion 7 fondos               La elección económica provocó la flexibilidad fa…
+   40.5s →  50.9s   80%  veredicto  7 fondos               ¿Diseño barato o arrogancia humana del siglo? Co…
+
+Avisos:
+  ⚠ El hook termina en 10.1 s; debería caber en los primeros 3-4 s. Acorta la primera frase.
+
+Renderizando → out/serie/lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b.mp4  (RAM 15 GB, hilos: auto)
+  0%
+  10%
+  20%
+  30%
+  40%
+  50%
+  60%
+  70%
+  80%
+  90%
+  100%
+Ampliando a 1080x1920 en pixel real...
+
+✔ Listo: /home/runner/work/nube/nube/out/serie/lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b.mp4
+  compresión 1449 kbps → 9.41 MB
+  ✔ out/serie/lqns-puente-colgante-de-una-milla-colapsa-con-40-mph--ad8b-subida.mp4 (9.41 MB)
+
+Lote terminado.
