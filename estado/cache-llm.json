@@ -1,64 +1,4 @@
 {
- "103fbdefd0f6ddb7889b": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"discoteca\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80 },\n        { \"tipo\": \"selloRojo\", \"x\": 85, \"y\": 380, \"w\": 110, \"h\": 80, \"desde\": 1 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 400, \"s\": 190, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"idea\" }\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [{ \"texto\": \"REVELA\", \"y\": 650 }]\n    },\n    {\n      \"fondo\": \"biblioteca\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80 },\n        { \"tipo\": \"selloRojo\", \"x\": 85, \"y\": 380, \"w\": 110, \"h\": 80, \"desde\": 2 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 150, \"y\": 400, \"s\": 130, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"asustado\" },\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 380, \"y\": 400, \"s\": 130, \"mira\": 180, \"gesto\": \"triste\", \"accion\": \"llorando\" }\n      ],\n      \"efectos\": [\"lluviaFina\"],\n      \"textos\": [{ \"texto\": \"MATA\", \"y\": 660 }]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"linterna\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 400, \"s\": 170, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [{ \"texto\": \"OBSESIÓN\", \"y\": 640 }]\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [\n        { \"tipo\": \"pistola\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 400, \"s\": 180, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"asustado\" }\n      ],\n      \"efectos\": [\"explosion\"],\n      \"textos\": [{ \"texto\": \"VIOLENTA\", \"y\": 650 }]\n    },\n    {\n      \"fondo\": \"ciudadDia\",\n      \"props\": [\n        { \"tipo\": \"cajaFuerte\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80, \"abierta\": true }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 150, \"y\": 400, \"s\": 130, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"asustado\" },\n        { \"ficha\": \"guardia-gen\", \"x\": 380, \"y\": 400, \"s\": 130, \"mira\": 180, \"gesto\": \"alarmado\", \"accion\": \"esposado\" }\n      ],\n      \"efectos\": [\"explosion\", \"flash\"],\n      \"textos\": [{ \"texto\": \"CAOS\", \"y\": 660 }]\n    },\n    {\n      \"fondo\": \"museo\",\n      \"props\": [\n        { \"tipo\": \"cuadroVacio\", \"x\": 80, \"y\": 380, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 400, \"s\": 180, \"mira\": 0, \"gesto\": \"serio\", \"accion\": \"idea\" }\n      ],\n      \"efectos\": [\"confeti\"],\n      \"textos\": [{ \"texto\": \"LETAL\", \"y\": 640 }]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796842014843
- },
- "f803bfe3b606b422c413": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"celda\",\n      \"props\": [\n        {\"tipo\":\"documento\",\"x\":100,\"y\":650,\"w\":120,\"h\":80}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"ladron-gen\",\"x\":270,\"y\":420,\"s\":190,\"accion\":\"esposado\"},\n        {\"ficha\":\"hombre-traje-gen\",\"x\":420,\"y\":420,\"s\":130}\n      ],\n      \"efectos\": [],\n      \"textos\": [{\"y\":650,\"txt\":\"LIBERAR\"}]\n    },\n    {\n      \"fondo\": \"callejon\",\n      \"props\": [\n        {\"tipo\":\"cinta\",\"y\":730}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"agente-gen\",\"x\":250,\"y\":440,\"s\":150},\n        {\"ficha\":\"ladron-gen\",\"x\":340,\"y\":440,\"s\":150,\"accion\":\"amarrado\"}\n      ],\n      \"efectos\": [\"sirena\"],\n      \"textos\": [{\"y\":660,\"txt\":\"ENTREGA\"}]\n    },\n    {\n      \"fondo\": \"ciudadNoche\",\n      \"props\": [\n        {\"tipo\":\"linterna\",\"x\":300,\"y\":500,\"s\":200,\"ang\":1.57}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"detective-gen\",\"x\":260,\"y\":380,\"s\":150,\"accion\":\"pensando\"},\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":380,\"y\":380,\"s\":150}\n      ],\n      \"efectos\": [],\n      \"textos\": [{\"y\":620,\"txt\":\"¿JUSTICIA?\"}]\n    },\n    {\n      \"fondo\": \"barrioNoche\",\n      \"props\": [\n        {\"tipo\":\"celular\",\"x\":200,\"y\":660,\"w\":80,\"h\":150}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"mujer-morena-gen\",\"x\":300,\"y\":400,\"s\":150},\n        {\"ficha\":\"hombre-casual-gen\",\"x\":420,\"y\":400,\"s\":150}\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [{\"y\":680,\"txt\":\"COMPARTE\"}]\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [\n        {\"tipo\":\"selloRojo\",\"x\":250,\"y\":300,\"w\":100,\"h\":100,\"desde\":0.5}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-traje-gen\",\"x\":340,\"y\":420,\"s\":150,\"accion\":\"idea\"},\n        {\"ficha\":\"detective-gen\",\"x\":460,\"y\":420,\"s\":150}\n      ],\n      \"efectos\": [\"confeti\"],\n      \"textos\": [{\"y\":660,\"txt\":\"SIGUEME\"}]\n    },\n    {\n      \"fondo\": \"ufRedes\",\n      \"props\": [\n        {\"tipo\":\"telefono\",\"x\":300,\"y\":600,\"w\":120,\"h\":200}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"agente-gen\",\"x\":260,\"y\":380,\"s\":150},\n        {\"ficha\":\"ladron-gen\",\"x\":380,\"y\":380,\"s\":150}\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [{\"y\":720,\"txt\":\"VIRAL\"}]\n    }\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796842024121
- },
- "d427ffdabb11058b2e34": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Se exhibió en la iglesia de Lirey, pero el obispo de Troyes la denunció como falsificación en 1389, acusando a un artista desconocido de crearla para atraer peregrinos y financiar sus arcas del monasterio.\"\n  ],\n  \"nombres_de_personas\": [\n    \"McCrone\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796859837932
- },
- "fa51a64c10595d0a49d9": {
-  "texto": "{\"titulo\":\"El enigma de la Sábana Santa\",\"ganchoTexto\":\"¿MISTERIO\\nSAGRADO?\",\"descripcion\":\"Descubre los hechos que rodean la famosa tela de Turín. Entre ciencia y fe, el debate sigue abierto. #SábanaDeTurín #HistoriaMisteriosa #Radiocarbono #FotografíaNegativa #ArteMedieval\",\"escenas\":[\"¿Sabías que en 1354 la tela empezó a mostrarse en Lirey?\",\"En 1898, el fotógrafo Secondo Pia reveló un negativo en blanco y negro que mostraba la figura con mayor claridad, un hallazgo que despertó una devoción católica al rostro sagrado de Jesús.\",\"En 1988, pruebas de datación por radiocarbono indicaron que la tela data entre 1260 y 1390, situándola en la Edad Media; sin embargo, defensores alegan contaminación o reparaciones posteriores, manteniendo viva la disputa sobre el origen del enigmático reliquia sagrado.\",\"Un estudio microscópico reveló que la imagen estaba compuesta de óxido rojo y vermellón, sugiriendo una posible pintura medieval intencional.\",\"¿Obra divina o ingenio artístico? La respuesta sigue oculta entre hilos y mitos. ¿Estafador o genio? Muy pronto, Comparte este video con un amigo que haría lo mismo, sígueme en tu red\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796859851479
- },
- "fce44b42e32c6d8a0e9b": {
-  "texto": "{\n  \"titulo\":\"El engaño del impostor\",\n  \"ganchoTexto\":\"¿MISTERIOSO ESTAFADOR?\\n¿REAL O FICCIÓN?\",\n  \"descripcion\":\"Descubre la verdadera historia detrás de un famoso estafador que se hizo pasar por piloto y médico. Analizamos los hechos reales y las mentiras que alimentaron su leyenda. #FrankAbagnale #Estafas #HistoriaReal #Crimen #SeguridadFinanciera\",\n  \"escenas\":[\n    \"¿Sabías que en 1969 fue arrestado en Francia por robo?\",\n    \"Un estafador juvenil, tras varias detenciones, fingió ser piloto de una aerolínea y médico, usando cheques falsos para financiar sus viajes por EE. UU. y Europa sin dudar, y sin remordimientos en cada paso.\",\n    \"Durante su fuga, cruzó el Atlántico y se infiltró en universidades, donde se hacía pasar por profesor y reclutaba a estudiantes para supuestos programas de azafatas, mientras cobraba cheques que imitaban nóminas de una gran aerolínea, internacionales y lucrativas, en total al riesgo.\",\n    \"Lo sorprendente es que, pese a su historial criminal, hoy dirige una firma de consultoría en seguridad para bancos.\",\n    \"¿Genio del engaño o simple impostor? Decide tú. Comparte este video con un amigo que haría lo mismo, sígueme y aprende de sus trucos para protegerte de futuros fraudes hoy.\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796859863516
- },
- "2c1c6115363db23dea93": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"cobraba cheques que imitaban nóminas de una gran aerolínea, internacionales y lucrativas, en total al riesgo\"\n  ],\n  \"nombres_de_personas\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796859867404
- },
- "293114900beb7832d309": {
-  "texto": "{\n  \"titulo\": \"El engaño de Frank\",\n  \"ganchoTexto\": \"¿ENGAÑO REAL?\\n¿MITO O VERDAD?\",\n  \"descripcion\": \"Descubre la verdadera historia detrás de un famoso estafador. Su vida pasó de la cárcel a la consultoría de seguridad. #fraude #historia #consultoria #seguridad #misterio\",\n  \"escenas\": [\n    \"¿Sabías que en 1965 Frank fue arrestado por robar un Mustang?\",\n    \"A los dieciséis se alistó en la Marina, pero fue expulsado en meses. Luego se hizo pasar por oficial de policía y fue detenido con una pistola de juguete, iniciando fraudes y siguió engañando a todos.\",\n    \"Durante 1965 y 1966 viajó por EE. UU. con cheques en blanco robados, llegando a afirmar que era piloto de Pan Am. Fue capturado en Nueva York tras intentar cobrar diez cheques falsos en diferentes estados del país.\",\n    \"Años después, en lugar de seguir escapando, fundó una firma de consultoría que enseña a bancos a detectar fraudes activos.\",\n    \"Su vida pasó de la cárcel a la consultoría, convirtiéndose en figura polémica para seguridad financiera. ¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796859879120
- },
- "c863bc292d6fc404a70e": {
-  "texto": "{\n  \"titulo\":\"EL ENIGMA DEL FRAUDERO\",\n  \"ganchoTexto\":\"¿MUNDO DE MENTIRAS?\\n¿REAL O FICCIÓN?\",\n  \"descripcion\":\"Descubre la verdad detrás del famoso estafador que engañó al mundo con cheques falsos. Su historia real es más sorprendente que la película. #Fraude #HistoriaReal #Engaño #Seguridad #Investigación\",\n  \"escenas\":[\n    \"¿Sabías que en 1965 un joven ya falsificaba cheques y se escapó?\",\n    \"Después de robar un Mustang, cruzó el país con cheques en blanco, se hizo pasar por piloto de una aerolínea y fue detenido en Nueva York por falsificación del FBI nacional.\",\n    \"En 1969 fue capturado en Francia tras robar un coche y defraudar a familias, pasó meses en prisión francesa, luego fue extraditado a Suecia, donde también cumplió condena por fraude y fue expulsado del gobierno sueco por orden justicia.\",\n    \"Sin embargo, investigaciones demostraron que la mayor parte de sus historias eran inventadas, y pasó parte del tiempo en cárceles.\",\n    \"Hoy dirige una consultora de seguridad, enseñando a bancos a detectar fraudes. ¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme en las redes sociales\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796859892921
- },
- "fe72eb6f9c9b3d9ddb38": {
-  "texto": "{\"no_respaldadas\":[\"En 1965 un joven ya falsificaba cheques y se escapó\",\"Fue detenido en Nueva York por falsificación del FBI nacional\"],\"nombres_de_personas\":[\"Frank William Abagnale Jr.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1796859899430
- },
- "5b287bf3c1dc1ca3d7dd": {
-  "texto": "{\n  \"titulo\": \"Tulipomanía: La Burbuja Dorada\",\n  \"ganchoTexto\": \"¿BULBO DE ORO?\\n¿FUE TRAMPAS?\",\n  \"descripcion\": \"La tulipomanía marcó una época de locura financiera en el siglo XVII. Descubre cómo una flor cambió la historia del mercado. #Tulipomania #HistoriaEconómica #BurbujasFinancieras #SigloXVII #Curiosidades\",\n  \"escenas\": [\n    \"¿Sabías que en 1637 la tulipomanía estalló? Los comerciantes apostaban todo su capital por bulbos que costaban más que un año de trabajo de un artesano exclusivo.\",\n    \"En el apogeo, el bulbo Semper Augustus alcanzó los 10.000 florines, equivalentes a cerca de ciento treinta mil euros actuales, convirtiéndose en la joya codiciada del mercado de la época añadiendo.\",\n    \"Muchos creen que la extraña coloración era culpa de un virus que rompía el pigmento, pero también otras flores como el jacinto mostraron precios altos al inicio, solo para caer cuando se propagaron en los mercados posteriores holandeses.\",\n    \"Sin embargo, estudios cuestionan la catástrofe descrita, sugiriendo que la crisis fue menos devastadora de lo que relata la historia.\",\n    \"¿Fue una burbuja efímera o el inicio de la especulación financiera moderna? ¿Qué opinas del legado? para la historia Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1796859911914
- },
  "937df1cf1482a4fdd102": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"En 1637 la tulipomanía estalló y los comerciantes apostaban todo su capital por bulbos que costaban más que un año de trabajo de un artesano exclusivo.\"\n  ],\n  \"nombres_de_personas\": []\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1738,65 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797197475416
+ },
+ "d63fe12962fadad94478": {
+  "texto": "{\n  \"titulo\":\"El huevo de kiwi que pesa medio kilo y su extraña función\",\n  \"ganchoTexto\":\"HUEVO DE KIWI\\n0,5 KG\",\n  \"resumen\":\"Descubre por qué el huevo del kiwi es tan gigantesco y qué ventaja le brinda.\",\n  \"hashtags\":[\"#kiwi\",\"#huevo\",\"#aves\",\"#naturaleza\",\"#NuevaZelanda\"],\n  \"escenas\":[\n    \"¿Sabías que el huevo de kiwi pesa hasta 0,5 kg realmente?\",\n    \"Este huevo representa el 20 % del peso corporal de la hembra, una proporción imposible en cualquier ave y supera a la mayoría.\",\n    \"Además, su pico tiene fosas nasales en la punta, lo que le permite oler insectos bajo tierra mejor que un perro de caza en la oscuridad.\",\n    \"El enorme huevo permite que el polluelo nazca completamente desarrollado y totalmente autosuficiente.\",\n    \"¿Huevo de 0,5 kg o ave sin alas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797201033393
+ },
+ "e4e27df5fdc932b7a7b6": {
+  "texto": "{\"titulo\":\"Huevo de kiwi del tamaño de una pelota y su sorprendente peso\",\"ganchoTexto\":\"HUEVO DE KIWI\\n20% DEL PESO\",\"resumen\":\"Un huevo tan grande que representa el 20 % del peso de la hembra kiwi.\",\"hashtags\":[\"#kiwi\",\"#ave\",\"#huevo\",\"#nueva\",\"#zoología\"],\"escenas\":[\"¿Sabías que el huevo de kiwi representa el 20 % del peso de la hembra? Mide unos 12 cm y pesa dos kilos.\",\"Sus fosas nasales están en la punta del pico, lo que les permite oler insectos bajo tierra como ningún otro ave exactamente.\",\"El macho kiwi incuba el huevo durante setenta a ochenta días, más que cualquier otra ave, y el polluelo nace completamente desarrollado y listo.\",\"Ese huevo equivale a una mujer que da a luz a un niño.\",\"¿Huevo gigantesco o ave sin alas? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797201079022
+ },
+ "2bf50fb8a8b336fbc6d4": {
+  "texto": "{\n  \"titulo\":\"Huevo de kiwi pesa 20% del cuerpo y supera a un niño\",\n  \"ganchoTexto\":\"HUEVO DE KIWI\\nPESA 20%\",\n  \"resumen\":\"Un huevo tan grande que equivale a una mujer dando luz a un niño.\",\n  \"hashtags\":[\"kiwi\",\"huevo\",\"ave\",\"naturaleza\",\"NuevaZelanda\"],\n  \"escenas\":[\n    \"¿Sabías que el huevo de kiwi pesa hasta el 20% del cuerpo hembra?\",\n    \"Sus fosas nasales están en la punta del pico, lo que les permite oler insectos bajo tierra mejor que cualquier ave con.\",\n    \"El macho kiwi incuba el huevo durante setenta a ochenta días; al nacer, el polluelo está completamente emplumado y listo por buscar alimento inmediatamente.\",\n    \"Ese huevo equivale a una mujer que da a luz a un niño.\",\n    \"¿Huevo gigantesco o ave sin alas? Comparte este video con un amigo que haría lo mismo, sígueme también\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797201096300
+ },
+ "37ab599a9aca67e23ad1": {
+  "texto": "{\"titulo\":\"Huevo de kiwi: 20% del peso de la madre, el ave sin alas más grande\",\"ganchoTexto\":\"HUEVO DE KIWÍ\\n20% DEL PESO\",\"resumen\":\"Descubre cómo el kiwi, ave sin alas, guarda el huevo más grande del reino animal.\",\"hashtags\":[\"#kiwi\",\"#huevo\",\"#ave\",\"#masivo\",\"#naturaleza\"],\"escenas\":[\"¿Sabías que el huevo de kiwi alcanza el 20% del peso de madre?\",\"Al ser el mayor huevo relativo, el macho incubará durante 70 a 80 días, mientras la cría emerge completamente plumada y lista.\",\"Los kiwis, aves sin alas, usan su pico sensorial y olfato para localizar insectos en la oscuridad, convirtiendo su vuelo imposible en carrera terrestre.\",\"El huevo, enorme, es la única criatura que pesa más que su madre.\",\"¿Un gigante ovíparo o un ave sin alas? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797201114316
+ },
+ "fff11d1b66dc29a9413e": {
+  "texto": "{\"no_respaldadas\":[\"El huevo, enorme, es la única criatura que pesa más que su madre.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797201117843
+ },
+ "a2664bd048055f384462": {
+  "texto": "{\"titulo\":\"Anaconda gigante: 9 metros y 250 kg en el agua\",\"ganchoTexto\":\"ANACONDA 9 METROS\\n250 KG DE PODER\",\"resumen\":\"Una serpiente que desafía la lógica con su tamaño y fuerza.\",\"hashtags\":[\"#anaconda\",\"#tamaño\",\"#fuerza\",\"#tropical\",\"#reptil\"],\"escenas\":[\"¿Sabías que una anaconda puede medir más de 9 metros?\",\"Y pese más de 250 kilogramos, su cuerpo se asemeja a un coche de carga en el agua cuando se desplaza.\",\"En sus hábitats tropicales, se oculta entre los manglares, esperando a capibaras, caimanes y hasta jaguares para envolverlos con su fuerza inmensa.\",\"Su método es único: enrolla su masa musculosa alrededor del objetivo y aprieta hasta que el animal pierde el aliento, sin usar veneno inmediato.\",\"¿Te atreverías a nadar con criatura de ese tamaño? Comparte video con un amigo que haría mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797201158609
+ },
+ "fbd8ce746c1dc631f32e": {
+  "texto": "{\n  \"titulo\": \"Anaconda gigante: 5,21 metros y 70 kg devorando presas\",\n  \"ganchoTexto\": \"ANACONDA DE 5,21M\\nPESA 70KG\",\n  \"resumen\": \"Descubre cuán poderosa es la verdadera anaconda del Amazonas.\",\n  \"hashtags\": [\"#anaconda\", \"#serpiente\", \"#selva\", \"#caza\", \"#peso\"],\n  \"escenas\": [\n    \"¿Sabías que una anaconda puede medir hasta 5,21 metros y pesar 70 kilogramos?\",\n    \"En los pantanos del Amazonas, su cuerpo grueso de un metro de diámetro se desliza como un submarino en busca de presas.\",\n    \"Puede envolver a una capibara de 50 kilogramos, o incluso a un caimán de 150 kilogramos, y asfixiarlo en minutos sin dudar ningún esfuerzo.\",\n    \"A diferencia del mito, nunca se ha documentado que una anaconda devore humano.\",\n    \"¿Realmente es bestia imparable o serpiente gigante? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797201174989
+ },
+ "31fe70ca8f5375eee6c8": {
+  "texto": "{\n  \"titulo\": \"Anaconda verde: 5,21 m de longitud y 70 kg de peso\",\n  \"ganchoTexto\": \"ANACONDA GIGANTE\\n5,21 METROS\",\n  \"resumen\": \"Conoce el impresionante tamaño y la fuerza real de la anaconda verde.\",\n  \"hashtags\": [\"#anaconda\", \"#serpiente\", \"#Amazonas\", \"#peso\", \"#longitud\"],\n  \"escenas\": [\n    \"¿Sabías que una anaconda verde puede medir 5,21 metros y pesar hasta 70 kilogramos?\",\n    \"En los pantanos del Amazonas, su cuerpo llega a un metro de diámetro y se desliza como un submarino silencioso buscando presas.\",\n    \"Puede envolver a una capibara de 50 kilogramos o a un caimán de 70 kilogramos, asfixiándolos en pocos minutos sin dificultad para sobrevivir rápidamente.\",\n    \"A diferencia del mito, nunca se ha documentado que una anaconda devore humanos.\",\n    \"¿Es realmente bestia imparable o simple depredadora? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797201187219
+ },
+ "ca33369826978b87d2e2": {
+  "texto": "{\"no_respaldadas\":[\"cuerpo llega a un metro de diámetro\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797201192357
+ },
+ "d62222228ba7ef03b1cd": {
+  "texto": "{\"titulo\":\"Anaconda verde: 5,21 m de longitud y 70 kg de peso\",\"ganchoTexto\":\"5,21 m de largo\\n70 kg de peso\",\"resumen\":\"Una anaconda verde puede medir 5,21 m y pesar 70 kg, pero su verdadera fuerza radica en su dominio silencioso del agua.\",\"hashtags\":[\"#anaconda\",\"#verde\",\"#reptil\",\"#tropical\",\"#amazonia\"],\"escenas\":[\"¿Sabías que una anaconda verde mide 5,21 metros y pesa 70 kilogramos en Amazonas?\",\"En los pantanos del Amazonas, su cuerpo alcanza 30 centímetros de diámetro y se desliza como un submarino silencioso buscando presas tarde\",\"Puede envolver a una capibara de 70 kilogramos, asfixiándola en pocos minutos sin esfuerzo, dejando el agua intacta del pantano y sus presas esperando\",\"A diferencia del mito, nunca se ha registrado que devore humanos en la\",\"¿Estafador o depredador? Comparte este video con un amigo que haría lo mismo, sígueme y tú también hoy\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797201209196
  }
 }

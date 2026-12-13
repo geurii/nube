@@ -957,11 +957,11 @@
     "busqueda": "why do bears leave part of the salmon they catch",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T22:03:34.506Z",
-   "cambiado": "2026-12-13T10:03:34.506Z"
+   "cambiado": "2026-12-13T22:29:11.327Z"
   },
   {
    "id": "E2S1OBP7uAg",
@@ -2795,11 +2795,11 @@
     "busqueda": "weird facts about kiwi birds",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T22:05:31.994Z",
-   "cambiado": "2026-12-13T10:05:31.994Z"
+   "cambiado": "2026-12-13T22:31:57.847Z"
   },
   {
    "id": "fjwQpGVCvSM",
@@ -2950,10 +2950,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-13T22:05:47.132Z",
-   "cambiado": "2026-12-13T10:05:47.132Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…buscando presas tarde\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T10:33:29.201Z",
+   "cambiado": "2026-12-13T22:33:29.201Z"
   },
   {
    "id": "Fawj3z7qYMs",
