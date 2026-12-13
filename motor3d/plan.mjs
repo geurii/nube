@@ -51,8 +51,10 @@ const REGLAS_MUNDO = [
 ];
 const accionDe = (t) => (/\b(salt|brinc)/.test(t) ? 'saltar' : /\b(corr|huy|escap)/.test(t) ? 'correr' : /\b(camin|viaj|cruz|lleg)/.test(t) ? 'caminar'
   : /\b(imposible|nadie|sorpren|increibl|\?)/.test(t) ? 'sorpresa' : /\b(descubr|encontr|mir|ahi|este|esta)/.test(t) ? 'senalar' : 'hablar');
+// el escenario de rotacion menos usado hasta ahora (nunca el de la frase anterior): el video recorre todos los escenarios, no alterna dos
+const menosUsado = (rot, usados, ...evitar) => rot.filter((m) => !evitar.includes(m)).sort((x, y) => (usados[x] ?? 0) - (usados[y] ?? 0))[0];
 const porReglas = (frases) => {
-  let previo = null; const rot = ['ciudad', 'campo', 'casa', 'laboratorio'];
+  let previo = null; const rot = ['ciudad', 'campo', 'casa', 'laboratorio'], usados = {};
   return frases.map((f, i) => {
     const t = norm(f.texto);
     const piezas = [...new Set(REGLAS_PIEZA.filter(([re]) => re.test(t)).map(([, p]) => p))].slice(0, 2).map((tipo) => ({tipo}));
@@ -60,8 +62,8 @@ const porReglas = (frases) => {
     let mundo = REGLAS_MUNDO.find(([re]) => re.test(t))?.[1];
     const explicito = mundo && new RegExp(`\\b(${{selva: 'selva|jungla', espacio: 'espacio|galaxia', oceano: 'mar|oceano', cielo: 'cielo|nubes', desierto: 'desierto', montana: 'montana|nieve', laboratorio: 'laboratorio', ciudad: 'ciudad|calle', casa: 'casa|hogar', campo: 'granja|campo'}[mundo]})`).test(t);
     // la escena cambia en cada frase, salvo que la frase nombre su lugar a proposito
-    if (!mundo || (mundo === previo && !explicito)) mundo = rot.find((m) => m !== previo && m !== mundo) ?? 'ciudad';
-    previo = mundo; return {frase: i, mundo, piezas: piezas.slice(0, 3)};
+    if (!mundo || (mundo === previo && !explicito)) mundo = menosUsado(rot, usados, previo, mundo) ?? 'ciudad';
+    usados[mundo] = (usados[mundo] ?? 0) + 1; previo = mundo; return {frase: i, mundo, piezas: piezas.slice(0, 3)};
   });
 };
 
@@ -74,7 +76,7 @@ const porIA = async (frases) => {
 ESCENARIOS (usa solo estos nombres): ${Object.entries(MUNDOS).map(([k, v]) => `${k} = ${v}`).join('; ')}.
 PIEZAS (solo estos nombres): ${Object.entries(PIEZAS).map(([k, v]) => `${k} = ${v}`).join('; ')}.
 Reglas: la primera pieza es la protagonista; si la frase habla de una persona, usa "persona" con una accion (${ACCIONES.join(', ')}); nunca nombres reales;
-cambia de escenario entre frases seguidas siempre que tenga sentido; "rotulo" es UNA palabra que aparece tal cual en esa frase y nombra a esa pieza (o "" si ninguna).
+cada frase va en un escenario DISTINTO al de la frase anterior (las escenas cambian siempre; elige el mas cercano al tema); "rotulo" es UNA palabra que aparece tal cual en esa frase y nombra a esa pieza (o "" si ninguna).
 Frases:
 ${frases.map((f, i) => `${i}. ${f.texto}`).join('\n')}
 Responde: {"escenas":[{"frase":0,"mundo":"...","piezas":[{"tipo":"...","accion":"...","rotulo":"..."}]}]}`}];
@@ -101,7 +103,7 @@ const porReglasUF = (frases) => {
     [/\b(cancion|tema|album|disco|estudio|grabac|sencillo|colabor|remix|musica|lanz|letra|video)/, 'estudio'],
     [/\b(ciudad|calle|barrio|caserio)/, 'ciudad'], [/\b(casa|familia|hijo|hija|madre|padre|boda|bebe|novia|esposa)/, 'casa'],
     [/\b(avion|viaj|vuelo)/, 'cielo']];
-  const rot = ['escenario', 'estudio', 'ciudad', 'casa']; let previo = null;
+  const rot = ['escenario', 'estudio', 'ciudad', 'casa'], usados = {}; let previo = null;
   return frases.map((f, i) => {
     const t = norm(String(f.texto).replace(/seg[uú]n [^,]*,/gi, ' '));  // "Según De Último Minuto," es la fuente, no lo que pasa
     const quien = ARTISTAS.filter((a, k) => k === 0 || nombreEn(a, t)).slice(0, 2);
@@ -109,13 +111,25 @@ const porReglasUF = (frases) => {
     const extra = REGLAS_PIEZA.filter(([re]) => re.test(t)).map(([, p]) => p).find((p) => ['monedas', 'reloj', 'avion', 'auto', 'corazon', 'bombilla', 'cofre', 'globo'].includes(p));
     if (extra && piezas.length < 3) piezas.push({tipo: extra});
     let mundo = MUNDO_UF.find(([re]) => re.test(t))?.[1];
-    if (!mundo || mundo === previo) mundo = rot.find((m) => m !== previo && m !== mundo) ?? 'escenario';
-    previo = mundo; return {frase: i, mundo, piezas};
+    if (!mundo || mundo === previo) mundo = menosUsado(rot, usados, previo, mundo) ?? 'escenario';
+    usados[mundo] = (usados[mundo] ?? 0) + 1; previo = mundo; return {frase: i, mundo, piezas};
   });
 };
 let origen = 'reglas', elegido = UF && ARTISTAS.length ? porReglasUF(frases) : porReglas(frases);
 const ia = process.env.MOTOR3D_SIN_IA || (UF && ARTISTAS.length) ? null : await porIA(frases);
 if (ia) { const v = validar(ia.escenas, frases); if (v.every(Boolean)) { elegido = v; origen = ia.origen; } else if (v.some(Boolean)) { elegido = v.map((x, i) => x ?? elegido[i]); origen = ia.origen + ' + reglas'; } }
+
+// orden del dueno (13 dic 2026): las escenas cambian siempre. Si dos frases seguidas quedaron en el mismo escenario, la segunda pasa al
+// escenario vecino mas parecido (selva -> montana...), salvo que una pieza lo necesite (ballena, peces o tiburon en el oceano)
+const VECINOS = {selva: ['montana', 'campo'], campo: ['montana', 'selva'], montana: ['campo', 'desierto'], desierto: ['montana', 'campo'], oceano: ['cielo', 'desierto'],
+  cielo: ['espacio', 'campo'], espacio: ['cielo', 'laboratorio'], laboratorio: ['casa', 'espacio'], casa: ['ciudad', 'laboratorio'], ciudad: ['casa', 'campo'],
+  escenario: ['estudio', 'ciudad'], estudio: ['escenario', 'casa']};
+const NECESITA = {ballena: 'oceano', peces: 'oceano', tiburon: 'oceano'};
+for (let i = 1; i < elegido.length; i++) {
+  const e = elegido[i]; if (e.mundo !== elegido[i - 1].mundo || e.piezas.some((p) => NECESITA[p.tipo] === e.mundo)) continue;
+  const otro = (VECINOS[e.mundo] ?? ['ciudad', 'casa']).find((m) => MUNDOS[m] && m !== elegido[i + 1]?.mundo);
+  if (otro) elegido[i] = {...e, mundo: otro};
+}
 
 // rotulos de respaldo: la palabra de la frase que nombra a la pieza
 for (const e of elegido) for (const p of e.piezas) if (!p.rotulo) {
