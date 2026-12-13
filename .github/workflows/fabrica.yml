@@ -200,8 +200,13 @@ jobs:
           NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
           N=$(( (NF + 11) / 12 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
           echo "cuadros $A a $Z de $NF a ${W}x${H}"
-          python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+          for i in 1 2; do
+            python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+            test -f /tmp/cuadros/f_$(printf %05d $Z).png && test -f /tmp/cuadros/proy_${A}_${Z}.json && break
+            echo "La parte no termino: segundo intento (los cuadros ya dibujados se conservan)"
+          done
           test -f /tmp/cuadros/f_$(printf %05d $Z).png
+          test -f /tmp/cuadros/proy_${A}_${Z}.json
       - uses: actions/upload-artifact@v4
         with:
           name: 'cuadros-${{ matrix.parte }}'

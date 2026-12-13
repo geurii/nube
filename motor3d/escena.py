@@ -87,6 +87,13 @@ def camara(toma, u):
     mira = C + Vector((0, 0, 0.05 * s)) if tipo != 'contra' else C + Vector((0, 0, 0.15 * s))
     return pos, mira, lente, fst
 
+def png_completo(fp):
+    try:
+        with open(fp, 'rb') as h:
+            h.seek(-12, 2); return h.read()[4:8] == b'IEND'
+    except OSError:
+        return False
+
 proy = {}; ultimo = None
 for f in range(F0, F1 + 1):
     t = (f - 1) / FPS
@@ -109,6 +116,8 @@ for f in range(F0, F1 + 1):
         for nom, v in o.anclas.items():
             q = world_to_camera_view(sc, cam, v); pr[f"{toma['set']}.{pid}.{nom}"] = [round(q.x, 4), round(1 - q.y, 4), q.z > 0]
     proy[f] = pr
-    sc.render.filepath = os.path.join(OUT, f'f_{f:05d}.png'); bpy.ops.render.render(write_still=True)
+    fp = os.path.join(OUT, f'f_{f:05d}.png')
+    if not png_completo(fp):  # en un reintento, los cuadros ya dibujados y completos no se repiten
+        sc.render.filepath = fp; bpy.ops.render.render(write_still=True)
 json.dump(proy, open(os.path.join(OUT, f'proy_{F0}_{F1}.json'), 'w'))
 print('escena ok', F0, F1)
