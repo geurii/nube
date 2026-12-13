@@ -1,66 +1,61 @@
 Urban Files: mas virales: Juan Luis Guerra (46), Natti Natasha (12), Yailin La Más Viral (11), El Alfa (6), Tokischa (5)
 Urban Files: probando con Juan Luis Guerra
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
 NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-  verificador: Juan Luis Guerra sorprendió al Festival Presidente con una colaboración inesperada
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: el guion tiene 73 palabras: deben ser unas 105 (cada escena unas 21)
-  verificador: Diario Versión Final reportó que la noche fue electrizante y celebró la unión de dos leyendas.
+  verificador: Festival Presidente 2026
+  guion rechazado: el guion tiene 71 palabras: deben ser unas 105 (cada escena unas 21)
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  verificador: Juan Luis Guerra revolucionó el Festival Presidente 2026 con Fernandito Villalona
+  verificador: Juan Luis Guerra compartió el escenario con Fernandito Villalona en el Festival Presidente 2026
+  verificador: Juan Luis Guerra volvió a encender el Festival Presidente en 2026.
   no salio un guion verificado
 Urban Files: probando con Natti Natasha
-  verificador: Natti Natasha celebró sus 40 años rodeada de familia
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-  verificador: Natti Natasha celebró sus 40 años rodeada de familia en domingo
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"495c4f151f56ce4b080c9b1067907269" }
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"fa4c947dec20c96773b4507a3393ec38" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"b496ff2625df6009e37503561cf93009" }
 OVHcloud/Qwen3.8-27B: JSON roto (vacío)
-OVHcloud/Qwen3.6-27B: JSON roto (vacío)
-  verificador: Natti Natasha celebró su 40.º cumpleaños en diciembre de 2026
-  verificador: Raphy Pina aclaró que su frase fue tomada fuera de contexto y pidió respeto a la artista (según Telemundo)
+  verificador: Natti Natasha celebró sus 40 años rodeada de su familia, según TVN Panamá.
+  guion rechazado: el guion tiene 56 palabras: deben ser unas 105 (cada escena unas 21)
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"760211258559ff2d19dcd115f899e442" }
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 39s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+Todas las IA están en su límite por minuto: se espera 23 s y se reintenta (ronda 2 de 3).
+  verificador: Natti Natasha cumplió 40 años el 11 de diciembre de 2026.
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Todas las IA están en su límite por minuto: se espera 17 s y se reintenta (ronda 2 de 3).
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Todas las IA están en su límite por minuto: se espera 5 s y se reintenta (ronda 2 de 3).
+  verificador: [object Object]
   no salio un guion verificado
 Urban Files: probando con Yailin La Más Viral
   sin fuentes suficientes
 Urban Files: probando con El Alfa
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: el guion tiene 67 palabras: deben ser unas 105 (cada escena unas 21)
-  verificador: El Alfa Romeo 1900C Touring de 1955 está en subasta
-  verificador: El Alfa celebró el 50.º aniversario del Alfa Romeo Sprint
   guion rechazado: prohibido hablar de "fallecio": solo musica y trayectoria
+  verificador: El Alfa Romeo 1900C Touring de 1955 está a la venta en subasta, según Motor16 (13 Dec 2026)
+  guion rechazado: prohibido hablar de "muerte": solo musica y trayectoria
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Todas las IA están en su límite por minuto: se espera 12 s y se reintenta (ronda 2 de 3).
+  guion rechazado: el guion tiene 51 palabras: deben ser unas 105 (cada escena unas 21)
   no salio un guion verificado
 Urban Files: probando con Tokischa
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  verificador: Tokischa será parte del lineup de Bahidorá 2027 y tocará en diciembre.
-  verificador: Tokischa será una de las estrellas de Bahidorá 2027 según El Sol de México.
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  verificador: Tokischa será una de las estrellas confirmadas para Bahidorá 2027 (según El Sol de México).
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"79770d32a24ed048b82b127dd7e1612b" }
-OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"500eec16d9aead3aad0792558bcb167a" }
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 13s, 
+  verificador: De Tokischa a Avalon Emerson: Estos son los artistas confirmados para Bahidorá 2027 - El Sol de México (Sun, 13 Dec 2026
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 38s, 
 Pollinations: limite gratis por IP; descansa 1 minuto.
-Todas las IA están en su límite por minuto: se espera 8 s y se reintenta (ronda 2 de 3).
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  verificador: El Sol de México informó que el festival Bahidorá 2027 tendrá lugar el 13 de diciembre de 2026.
-  no salio un guion verificado
-Urban Files: probando con Bad Bunny
+Todas las IA están en su límite por minuto: se espera 9 s y se reintenta (ronda 2 de 3).
+  guion rechazado: el guion tiene 70 palabras: deben ser unas 105 (cada escena unas 21)
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Todas las IA están en su límite por minuto: se espera 19 s y se reintenta (ronda 2 de 3).
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  guion rechazado: frase cortada que termina en "para"
+Todas las IA están en su límite por minuto: se espera 11 s y se reintenta (ronda 2 de 3).
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Todas las IA están en su límite por minuto: se espera 5 s y se reintenta (ronda 2 de 3).
-Todas las IA están en su límite por minuto: se espera 2 s y se reintenta (ronda 3 de 3).
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Todas las IA están en su límite por minuto: se espera 17 s y se reintenta (ronda 2 de 3).
-  verificador: Bad Bunny fue nombrado Ícono del Año por la revista Time en 2026.
-  verificador: Bad Bunny fue elegido ícono del año por la revista Time (según El Tiempo, 13 de diciembre de 2026).
-  verificador: Bad Bunny fue nombrado ícono del año por la revista Time
-  no salio un guion verificado
-Urban Files: no se logro preparar ningun video en este turno; se reintenta
-tema=
+Todas las IA están en su límite por minuto: se espera 14 s y se reintenta (ronda 2 de 3).
+tema=uf-tokischa-eb276
+revision: APROBADO (27.5 s)
+[ntfy] Aviso aceptado por ntfy (intento 1).
+entrega lista: uf-tokischa-eb276

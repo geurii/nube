@@ -116,6 +116,15 @@
       "turno": "2026-12-12-21",
       "estado": "listo",
       "fecha": "2026-12-13T01:26:46.267Z"
+    },
+    {
+      "slug": "uf-tokischa-eb276",
+      "titulo": "Tokischa en la polémica de Bahidorá 2027",
+      "texto": "¿Sabías que Tokischa encabezará el lineup de Bahidorá 2027? Según El Sol de México, la artista dominicana se une a artistas como Thundercat y Mochakk, provocando debate entre seguidores. Según Quién, Tokischa y Mochakk encabezan los XV años del festival, generando expectación y controversia en la comunidad musical. Tokischa, conocida por su imagen provocativa, ha sido descrita como liberadora y controvertida, lo que alimenta la polémica en redes y medios. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Tokischa",
+      "turno": "2026-12-13-9",
+      "estado": "listo",
+      "fecha": "2026-12-13T14:00:52.787Z"
     }
   ],
   "slots": {
@@ -168,7 +177,8 @@
       "hecho": true
     },
     "2026-12-13-9": {
-      "intentos": 1
+      "intentos": 2,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
@@ -220,6 +230,10 @@
     "Jhonny Rivera subió foto inédita con Karol G y contó detalle inesperado que pocos sabían: “Parece mentira” - Revista Semana",
     "“Ella me pidió la foto”: Jhonny Rivera desempolvó recuerdo con Karol G | Q´HUBO Medellín - Qhubo Medellín",
     "Karol G se despide de Bogotá con su último concierto: ¿quiénes serán los invitados sorpresa? - Minuto60",
-    "Así recuperan la gramilla de El Campín tras los conciertos de Karol G y antes de la gran final del fútbol colombiano - Howl.Link"
+    "Así recuperan la gramilla de El Campín tras los conciertos de Karol G y antes de la gran final del fútbol colombiano - Howl.Link",
+    "De Tokischa a Avalon Emerson: Estos son los artistas confirmados para Bahidorá 2027 - El Sol de México",
+    "Tokischa, Maluma, Farruko y Wisin marcan los estrenos latinos de la semana - El Seis - Canal 6",
+    "Bahidorá 2027 revela su lineup por día: Thundercat, Mochakk y Tokischa encabezan los XV años del festival - Quién",
+    "La dominicana Tokischa coloca su álbum debut entre los diez mejores discos latinos de 2026 para Rolling Stone - Infobae"
   ]
 }
