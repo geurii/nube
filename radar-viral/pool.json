@@ -808,7 +808,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T07:30:25.122Z",
+   "cambiado": "2026-12-13T19:30:25.122Z"
   },
   {
    "id": "BLzmfaeRn30",
@@ -881,7 +884,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la revelación empieza al 61 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T07:31:15.362Z",
+   "cambiado": "2026-12-13T19:31:15.362Z"
   },
   {
    "id": "aQvq4ajH_oM",
@@ -7749,7 +7755,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T07:30:10.696Z",
+   "cambiado": "2026-12-13T19:30:10.695Z"
   },
   {
    "id": "VmMB3Yvzdw4",
