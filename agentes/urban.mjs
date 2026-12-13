@@ -198,8 +198,15 @@ const planear = async () => {
   const grupo = (a) => (horas(a) <= 48 ? 0 : horas(a) < Infinity ? 10 : 20) + puesto(a);
   const artistas = conNoticias.sort((a, b) => grupo(a) - grupo(b) || b.n.viral - a.n.viral || ultimo(a.nombre) - ultimo(b.nombre));
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
-  for (const a of artistas.slice(0, 6)) {
+  for (const a of artistas.slice(0, cfg.motor === '3d' ? 10 : 6)) {  // en 3D se prueban mas: los que aun no tienen ficha se saltan
     console.log('Urban Files: probando con ' + a.nombre);
+    // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
+    const as = slugDe(a.nombre);
+    let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
+    if (pedido?.foto || pedido?.detalles || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
+    if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
+    // estilo 3D: el artista sale hecho con SU ficha (piel, pelo, barba, gorra...). Sin ficha se pasa a otro artista (antes de gastar cuota de YouTube)
+    if (!ficha && cfg.motor === '3d' && !pedido) { console.log('  en 3D el artista sale con su ficha y no la tiene: se pasa a otro artista'); continue; }
     // TEMA: un video que YA es viral sobre el artista (nunca Wikipedia). Un pedido del dueno trae su propio tema.
     const vir = pedido ? null : await viralDeArtista(a.nombre, e.viralesUsados ?? [], cfg.viral ?? {});
     if (!pedido && !vir) { console.log('  sin un video viral reciente que lo nombre: se pasa a otro artista'); continue; }
@@ -217,11 +224,6 @@ const planear = async () => {
     }
     if (a.n.limpias.length) art.texto += '\n\nNOTICIAS RECIENTES (titulares y su medio):\n' + a.n.limpias.map((x) => `- ${x.titulo} (medio: ${x.medio}; ${x.fecha.slice(0, 16)})`).join('\n');
     for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, 2400); if (limpio.length > 300) art.texto += `\n\n[OTRA FUENTE: ${p.dominio}]\n${limpio}`; }
-    // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
-    const as = slugDe(a.nombre);
-    let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
-    if (pedido?.foto || pedido?.detalles || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
-    if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
     const g = pedido?.escenas ? {titulo: (pedido.tema || a.nombre).slice(0, 90), ganchoTexto: (pedido.tema || a.nombre).split(' ').slice(0, 6).join(' '), descripcion: pedido.escenas.slice(0, 2).join(' ').slice(0, 280) + ' #' + a.nombre.replace(/[^A-Za-z0-9]/g, '') + ' #UrbanFiles #Reggaeton #MusicaUrbana #Latino', escenas: pedido.escenas} : await escribir(art, vir ? `EL TEMA VIRAL ("${vir.titulo}"): cuenta lo que dicen las fuentes sobre eso (que es, cuando salio, cifras, con quien) y por que la gente lo esta viendo` : pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length], !!vir);
