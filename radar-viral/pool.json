@@ -274,11 +274,11 @@
     "busqueda": "how is Earth magnetic field generated",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T20:15:17.605Z",
-   "cambiado": "2026-12-13T08:15:17.605Z"
+   "cambiado": "2026-12-13T21:29:04.900Z"
   },
   {
    "id": "nXwZJnFdX68",
@@ -921,7 +921,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T09:29:08.651Z",
+   "cambiado": "2026-12-13T21:29:08.651Z"
   },
   {
    "id": "ulkPy4wCKjE",
@@ -2749,7 +2752,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"el\": complétala",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T09:31:15.421Z",
+   "cambiado": "2026-12-13T21:31:15.421Z"
   },
   {
    "id": "EqjyjoHKXj4",
