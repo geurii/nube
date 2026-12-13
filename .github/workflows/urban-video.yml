@@ -51,7 +51,14 @@ jobs:
           node agentes/urban.mjs uplan 2>&1 | tee estado/ultimo-urban-video.log
       - name: Estilo (config/urbanfiles.json motor "3d" o "pixel"; sin la clave, el dibujo de siempre)
         id: m
-        run: echo "motor=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('config/urbanfiles.json','utf8')).motor||'pixel')}catch{console.log('pixel')}")" >> "$GITHUB_OUTPUT"
+        # seguro: si el video 3D anterior fallo (estado/urban-3d.json), este se hace con el dibujo anterior y el siguiente vuelve al 3D
+        run: |
+          m=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('config/urbanfiles.json','utf8')).motor||'pixel')}catch{console.log('pixel')}")
+          if [ "$m" = "3d" ] && grep -q '"fallo"' estado/urban-3d.json 2>/dev/null; then
+            m=pixel; git rm -q --cached estado/urban-3d.json 2>/dev/null || true; rm -f estado/urban-3d.json
+            echo "El video 3D anterior fallo: este usa el dibujo anterior" | tee -a estado/ultimo-urban-video.log
+          fi
+          echo "motor=$m" >> "$GITHUB_OUTPUT"
       - name: Dibujar, renderizar y revisar
         id: r
         if: steps.p.outputs.tema != '' && steps.m.outputs.motor != '3d'
@@ -179,7 +186,8 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p estado out/serie
-          if [ "${{ needs.render3d.result }}" != "success" ]; then echo "Urban Files 3D: el render no terminó" | tee -a estado/ultimo-urban-video.log; exit 1; fi
+          trap 'echo "{\"fallo\": \"$(date -u +%FT%TZ)\"}" > estado/urban-3d.json' ERR
+          if [ "${{ needs.render3d.result }}" != "success" ]; then echo "Urban Files 3D: el render no terminó" | tee -a estado/ultimo-urban-video.log; echo "{\"fallo\": \"$(date -u +%FT%TZ)\"}" > estado/urban-3d.json; exit 1; fi
           mp4=out/serie/lqns-$TEMA-subida.mp4
           python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $mp4 public/musica/firma-canal.mp3 2>&1 | tail -5
           node agentes/urban.mjs urevisar $TEMA 2>&1 | tee -a estado/ultimo-urban-video.log
@@ -188,11 +196,12 @@ jobs:
           dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $d/$TEMA.mp4)
           ffmpeg -v error -y -i $d/$TEMA.mp4 -vf "fps=32/$dur,scale=270:480,tile=8x4" -frames:v 1 $d/hoja.jpg || true
           node agentes/urban.mjs uentregar $TEMA 2>&1 | tee -a estado/ultimo-urban-video.log
+          echo "{\"ok\": \"$(date -u +%FT%TZ)\"}" > estado/urban-3d.json
       - name: Guardar
         if: always()
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          for p in estado/urban-pedidos.json oficina-salida/urbanfiles estado/artistas estado/ultimo-urban-video.log mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          for p in estado/urban-pedidos.json oficina-salida/urbanfiles estado/artistas estado/ultimo-urban-video.log mexico/dibujados estado/urban-3d.json; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           git diff --cached --quiet && exit 0
           git commit -m "Urban Files 3D: video $TEMA"
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash -X theirs origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
