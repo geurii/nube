@@ -2,12 +2,9 @@ name: Oficina
 
 # Departamentos: los largos buscan documentales de 8+ minutos en canales establecidos y exigen 3 dominios web independientes; Wikipedia solo aporta contexto.
 # y el Escenógrafo elige los fondos. Resultado en oficina-salida/ (guion + informe + estado para la oficina 3D).
+# HORARIO APAGADO el 13 dic 2026 (orden del dueno: nada de Wikipedia; la Oficina elegia temas con Wikipedia y fallaba
+# desde el 2 dic gastando cuotas de IA). La fabrica de verdad es fabrica.yml. Se puede correr a mano (workflow_dispatch).
 on:
-  schedule:
-    - cron: '0 11 * * *'     # Short 1: 07:00 hora RD
-    - cron: '0 20 * * *'     # Short 2: 16:00 hora RD
-    - cron: '0 16 * * *'     # Video largo: 12:00 hora RD, YouTube + TikTok
-    - cron: '0 1 * * *'      # Short 3: 21:00 hora RD
   push:
     paths:
       - 'agentes/oficina.disparo'
