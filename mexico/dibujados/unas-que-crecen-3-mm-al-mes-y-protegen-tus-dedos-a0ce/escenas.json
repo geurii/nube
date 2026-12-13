@@ -1,0 +1,761 @@
+{
+ "slug": "unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce",
+ "nombre": "ufunasquecrecen3",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "UÑAS CRECIEN"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 430,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 430,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "3 MM/ MES"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SIN PARAR"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CRESCIMIENTO"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 420,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROTEGE DEDOS"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 190
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "¡IMPRESIONANTE!"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SABÍAS ESTO?"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 280,
+       "y": 410,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 430,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 410,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 280,
+       "y": 440,
+       "s": 190,
+       "mira": 1,
+       "gesto": 1,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": []
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 370,
+       "y": 420,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MATRIZ UNGUEAL",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 430,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "pensativo",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CELULAS SE ENDURECEN",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 420,
+       "s": 130,
+       "mira": "centro",
+       "gesto": "interesado",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "LÁMINA VISIBLE",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 430,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "seria",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "PROTEGE EL DEDO",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 420,
+       "s": 190,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 420,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "atento",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CÉLULAS EN ACCIÓN",
+       "y": 660
+      }
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 430,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "curioso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 210,
+       "y": 430,
+       "s": 130,
+       "mira": "centro",
+       "gesto": "serio",
+       "accion": ""
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CRECIMIENTO CONTINÚO",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 420,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "seguro",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "PROTECCIÓN NATURAL",
+       "y": 650
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ESCUDO UÑA"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "analitico",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROTEGE PUNTA"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 120,
+       "y": 410,
+       "s": 140,
+       "mira": "derecha",
+       "gesto": "confiante",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "EVITA LESIONES"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 380,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "asustado",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "INFECCIONES NO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 410,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "atento",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROTEGE"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130,
+       "mira": "derecha",
+       "gesto": "curioso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NUEVA ARMADURA"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 410,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 420,
+       "y": 410,
+       "s": 150,
+       "mira": "izquierda",
+       "gesto": "atento",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FIN"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 200,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PROTECCIÓN NATURAL"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 120,
+       "y": 380,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ADORNOS"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 400,
+       "s": 150,
+       "accion": "asustado"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 380,
+       "y": 400,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "COMPARTE"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 130,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-casual-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AMIGO"
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 180,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SÍGUEME"
+     ]
+    },
+    {
+     "fondo": "cueva",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 200,
+       "y": 380,
+       "s": 130,
+       "accion": "idea"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ELIGE"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 33,
+  "sinRepresentacion": 20,
+  "noCumplian": 0,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 20,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
