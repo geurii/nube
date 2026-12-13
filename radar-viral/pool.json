@@ -3396,11 +3396,11 @@
     "busqueda": "Brendon Grimshaw refused 50 million dollars island national park",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T20:13:17.499Z",
-   "cambiado": "2026-12-13T08:13:17.499Z"
+   "cambiado": "2026-12-13T20:28:27.969Z"
   },
   {
    "id": "PRl4m-xIdO8",
@@ -4882,11 +4882,11 @@
     "busqueda": "person built floating island",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T20:13:40.992Z",
-   "cambiado": "2026-12-13T08:13:40.992Z"
+   "cambiado": "2026-12-13T20:30:20.820Z"
   },
   {
    "id": "K-rDq5dpbFw",
@@ -7714,10 +7714,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-13T20:14:44.731Z",
-   "cambiado": "2026-12-13T08:14:44.731Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T08:30:42.508Z",
+   "cambiado": "2026-12-13T20:30:42.508Z"
   },
   {
    "id": "ONZiuI7l0Fw",
