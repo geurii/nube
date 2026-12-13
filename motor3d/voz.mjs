@@ -47,7 +47,14 @@ const generar = async () => {
   return {frases, total: dur(path.join(salida, 'narracion.mp3'))};
 };
 let {frases, total} = await generar();
-for (const v of [10, 18]) {  // un guion largo se lee un poco mas rapido en vez de fallar la revision por duracion
+if (process.env.VOZ_LARGO === '1') {  // video largo: 500-585 s (la revision del largo acepta 390-600), como agentes/largo-auto.mjs voz
+  const OBJ = 540, MIN = 500, MAX = 585;
+  for (let i = 0; i < 3 && (total < MIN || total > MAX); i++) {
+    const nueva = Math.max(-20, Math.min(25, Math.round(((1 + VEL / 100) * (total / OBJ) - 1) * 100)));
+    if (nueva === VEL) break;
+    console.log(`voz del largo de ${total.toFixed(1)} s: se repite a ${nueva}% de velocidad`); VEL = nueva; ({frases, total} = await generar());
+  }
+} else for (const v of [10, 18]) {  // un guion largo se lee un poco mas rapido en vez de fallar la revision por duracion
   if (rango || total <= 49.5) break;
   console.log(`voz de ${total.toFixed(1)} s: se repite a +${v}% de velocidad`); VEL = v; ({frases, total} = await generar());
 }

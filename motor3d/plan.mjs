@@ -68,7 +68,17 @@ const porReglas = (frases) => {
 };
 
 // ---- IA (gratis, con respaldo): elige escenario y piezas que expliquen lo que dice cada frase
+// el video largo tiene ~100 frases: se piden por lotes de 14 (cada lote conserva el numero real de la frase)
 const porIA = async (frases) => {
+  if (frases.length <= 14) return porIALote(frases, 0);
+  const escenas = []; let origen = null;
+  for (let a = 0; a < frases.length; a += 14) {
+    const r = await porIALote(frases.slice(a, a + 14), a);
+    if (r?.escenas) { escenas.push(...r.escenas); origen ??= r.origen; }
+  }
+  return escenas.length ? {escenas, origen} : null;
+};
+const porIALote = async (frases, base) => {
   let chatAlternativo;
   try { ({chatAlternativo} = await import('../agentes/llm.mjs')); } catch { return null; }
   const prompt = [{role: 'system', content: 'Eres director de arte de videos cortos de divulgacion en 3D. Respondes SOLO JSON valido.'},
@@ -78,9 +88,9 @@ PIEZAS (solo estos nombres): ${Object.entries(PIEZAS).map(([k, v]) => `${k} = ${
 Reglas: la primera pieza es la protagonista; si la frase habla de una persona, usa "persona" con una accion (${ACCIONES.join(', ')}); nunca nombres reales;
 cada frase va en un escenario DISTINTO al de la frase anterior (las escenas cambian siempre; elige el mas cercano al tema); "rotulo" es UNA palabra que aparece tal cual en esa frase y nombra a esa pieza (o "" si ninguna).
 Frases:
-${frases.map((f, i) => `${i}. ${f.texto}`).join('\n')}
-Responde: {"escenas":[{"frase":0,"mundo":"...","piezas":[{"tipo":"...","accion":"...","rotulo":"..."}]}]}`}];
-  const r = await chatAlternativo(prompt, {maxTokens: 1400, temperatura: 0.3, json: true}).catch(() => null);
+${frases.map((f, i) => `${base + i}. ${f.texto}`).join('\n')}
+Responde: {"escenas":[{"frase":${base},"mundo":"...","piezas":[{"tipo":"...","accion":"...","rotulo":"..."}]}]}`}];
+  const r = await chatAlternativo(prompt, {maxTokens: 1900, temperatura: 0.3, json: true}).catch(() => null);
   if (!r) return null;
   try { const t = r.texto; const j = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); return {escenas: j.escenas, origen: `${r.proveedor}/${r.modelo}`}; } catch { return null; }
 };

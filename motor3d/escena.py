@@ -19,18 +19,28 @@ sc.render.image_settings.file_format = 'PNG'
 sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
 SEP = 300.0  # distancia entre sets
 LUGARES = {'centro': (0, 0), 'derecha': (1.35, 0.9), 'izquierda': (-1.35, 1.0), 'fondo': (0.4, 2.6), 'delante': (0.7, -1.0)}  # el video es vertical: mejor en profundidad que a los lados
+if W > H:  # video largo horizontal (16:9): hay espacio a los lados
+    LUGARES.update({'derecha': (2.2, 0.5), 'izquierda': (-2.2, 0.6)})
+SW = 24 * W / H  # ancho del sensor (la camara fija el alto del sensor en 24): 13,5 en vertical, 42,7 en horizontal
+
+# cada parte arma SOLO los sets que va a dibujar (el video largo tiene ~100); cada set usa su propia semilla: se ve igual en todas las partes
+def toma_de(t): return next((k for k in plan['tomas'] if k['desde'] <= t < k['hasta']), plan['tomas'][-1])
+NECESARIOS = {toma_de((f - 1) / FPS)['set'] for f in range(F0, F1 + 1)}
 
 sets = {}
 for k, s in enumerate(plan['sets']):
+    if s['id'] not in NECESARIOS: continue
     col = bpy.data.collections.new(s['id']); sc.collection.children.link(col)
     bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection.children[s['id']]
     rnd = random.Random(plan.get('semilla', 7) + k)
+    random.seed(plan.get('semilla', 7) * 1000 + k * 10)  # lo que use el azar global (color del auto...) sale igual en todas las partes
     info = kit.MUNDOS[s['mundo']](rnd)
     O = Vector((k * SEP, 0, 0))
     for o in list(col.objects):
         if o.parent is None: o.location += O
     piezas = {}
-    for p in s['piezas']:
+    for j, p in enumerate(s['piezas']):
+        random.seed(plan.get('semilla', 7) * 1000 + k * 10 + j + 1)
         cls = kit.PIEZAS[p['tipo']]
         args = {x: p[x] for x in ('accion', 'variante') if x in p}
         if p.get('ficha') and p['tipo'] == 'persona':  # Urban Files: el artista se arma con su ficha (personajes/uf-*.json)
@@ -76,7 +86,7 @@ def camara(toma, u):
         ancho = max(abs(c.x - C.x) + p.alto * p.escala * 0.45 for c, p in zip(cs, piezas.values()))
         alto = max(abs(c.z - C.z) + p.alto * p.escala * 0.6 for c, p in zip(cs, piezas.values()))
         # distancia para que el ancho quepa en el angulo horizontal (lente 32, sensor vertical 24 -> 13,5 de ancho)
-        s = max(s, ancho * 2.15 * (32 / 13.5) / 3.3, alto * 2.2 * (32 / 24) / 3.3)
+        s = max(s, ancho * 2.15 * (32 / SW) / 3.3, alto * 2.2 * (32 / 24) / 3.3)
     if tipo == 'orbita':
         a = math.radians(-40 + 55 * u); pos = C + Vector((math.sin(a) * 2.3 * s, -math.cos(a) * 2.3 * s, 0.5 * s)); lente, fst = 36, 2.8
     else:
@@ -97,7 +107,7 @@ def png_completo(fp):
 proy = {}; ultimo = None
 for f in range(F0, F1 + 1):
     t = (f - 1) / FPS
-    toma = next((k for k in plan['tomas'] if k['desde'] <= t < k['hasta']), plan['tomas'][-1])
+    toma = toma_de(t)
     st = sets[toma['set']]
     if ultimo != toma['set']:
         for sid, x in sets.items(): x['col'].hide_render = sid != toma['set']

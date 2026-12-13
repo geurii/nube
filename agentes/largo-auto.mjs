@@ -213,7 +213,7 @@ if (esEjecucionDirecta && cmd === 'plan') {
   else if (!forzado && marca?.estado === 'fallido' && Date.now() - Date.parse(marca.actualizado) < 20 * 60_000) motivo = 'esperando 20 min para reintentar el largo (evita gastar los intentos del día en una racha de límites de IA)';
   else if (!forzado && (marca?.intentos ?? 0) >= l.maxIntentos) motivo = `el largo de hoy ya falló ${marca.intentos} veces: se reintenta mañana`;
   if (motivo) { console.log('No se produce el largo: ' + motivo); salida('producir', '0'); salida('motivo', motivo); }
-  else { guardarMarca(fecha, {estado: 'produciendo', intentos: (marca?.intentos ?? 0) + 1, motivo: ''}); salida('producir', '1'); salida('fecha', fecha); salida('motivo', 'ok'); }
+  else { guardarMarca(fecha, {estado: 'produciendo', intentos: (marca?.intentos ?? 0) + 1, motivo: '', motivoAnterior: marca?.motivo ?? ''}); salida('producir', '1'); salida('fecha', fecha); salida('motivo', 'ok'); }
 } else if (esEjecucionDirecta && cmd === 'guion') {
   const fecha = new Date().toISOString().slice(0, 10);
   const slug = `largo-${fecha}`;
@@ -259,7 +259,9 @@ if (esEjecucionDirecta && cmd === 'plan') {
   let acum = 0; const rev = escenas.findIndex((e) => { const ini = acum / totalP; acum += palabras(e.texto); return ini >= 0.68 && e.bloque !== 'outro'; });
   if (rev > 0) escenas[rev].tipo = 'revelacion';
   console.log(`Guion: ${totalP} palabras, ${escenas.length} escenas, revelación en la escena ${rev}`);
-  const {convertidas, porEscena, nFotos} = await fotosDelLargo({secciones, escenas, slug});
+  // estilo 3D (13 dic 2026): el largo no usa fotos; cada oracion tiene su escenario 3D (motor3d/largo.mjs). Asi ya no falla por "pocas fotos libres"
+  const motor3d = process.env.MOTOR_LARGO === '3d';
+  const {convertidas, porEscena, nFotos} = motor3d ? {convertidas: {}, porEscena: {}, nFotos: 0} : await fotosDelLargo({secciones, escenas, slug});
   // escenas sin foto: toman las del bloque vecino (mismo secreto); si no hay ninguna, fondo animado "misterio"
   const fondoDe = (i) => {
     if (convertidas[i]?.length) return convertidas[i];
@@ -268,8 +270,11 @@ if (esEjecucionDirecta && cmd === 'plan') {
     return ['misterio'];
   };
   const sinFoto = escenas.filter((_, i) => !convertidas[i]?.length).length;
-  console.log(`Fotos libres pixeladas: ${nFotos} en ${Object.keys(convertidas).length} de ${escenas.length} escenas (${sinFoto} escenas toman fotos vecinas o fondo animado)`);
-  if (nFotos < 15) fallar(`muy pocas fotos libres (${nFotos}): el video quedaría pobre; se reintenta`);
+  if (motor3d) console.log('Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).');
+  else {
+    console.log(`Fotos libres pixeladas: ${nFotos} en ${Object.keys(convertidas).length} de ${escenas.length} escenas (${sinFoto} escenas toman fotos vecinas o fondo animado)`);
+    if (nFotos < 15) fallar(`muy pocas fotos libres (${nFotos}): el video quedaría pobre; se reintenta`);
+  }
   // ---- fuentes y descripcion
   const urls = [...new Set(secciones.flatMap((s) => s.urls))];
   const creditos = creditosDe(porEscena);

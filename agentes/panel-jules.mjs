@@ -24,11 +24,15 @@ if (orden) {
     else { cfg.publicarAuto = !!c.activo; guardar('config/fabrica.json', cfg); cambio = true; respuesta = cfg.publicarAuto ? 'Publicación automática ACTIVADA: los videos que pasen la revisión se publicarán solos.' : 'Publicación automática APAGADA: nada se publica sin tu aprobación.'; }
   } else if (c.accion === 'estilo') {
     // ESTILO de los videos por canal: "3d" (diorama 3D aprobado el 13 dic 2026, motor3d/) o "pixel" (el dibujo anterior)
-    if (!['3d', 'pixel'].includes(c.motor) || !['lqns', 'urban'].includes(c.canal)) respuesta = 'Estilo no válido (canal lqns o urban; estilo 3d o pixel). No cambié nada.';
+    // canal "largo" = el video largo diario de Lo Que No Sabías (config/fabrica.json -> largo.motor)
+    if (!['3d', 'pixel'].includes(c.motor) || !['lqns', 'urban', 'largo'].includes(c.canal)) respuesta = 'Estilo no válido (canal lqns, largo o urban; estilo 3d o pixel). No cambié nada.';
     else {
-      const ruta = c.canal === 'lqns' ? 'config/fabrica.json' : 'config/urbanfiles.json';
-      const k = c.canal === 'lqns' ? cfg : leer(ruta, {}); k.motor = c.motor; guardar(ruta, k); cambio = true;
-      respuesta = `Listo: ${c.canal === 'lqns' ? 'Lo Que No Sabías' : 'Urban Files'} usará ${c.motor === '3d' ? 'el estilo 3D (diorama animado)' : 'el dibujo anterior'} desde el próximo video.`;
+      const ruta = c.canal === 'urban' ? 'config/urbanfiles.json' : 'config/fabrica.json';
+      const k = c.canal === 'urban' ? leer(ruta, {}) : cfg;
+      if (c.canal === 'largo') k.largo = {...(k.largo ?? {}), motor: c.motor}; else k.motor = c.motor;
+      guardar(ruta, k); cambio = true;
+      const nombre = {lqns: 'Lo Que No Sabías (Shorts)', largo: 'El video largo de Lo Que No Sabías', urban: 'Urban Files'}[c.canal];
+      respuesta = `Listo: ${nombre} usará ${c.motor === '3d' ? 'el estilo 3D (diorama animado)' : 'el dibujo anterior'} desde el próximo video.`;
     }
   } else if (c.accion === 'monetizacion') {
     if (!entero(c.suscriptores, 0, 1e9) || !entero(c.horasVistas, 0, 1e9)) respuesta = 'Los números deben ser enteros positivos. No cambié nada.';

@@ -79,6 +79,8 @@ jobs:
     outputs:
       ok: ${{ steps.rev.outputs.ok }}
       slug: ${{ steps.g.outputs.slug }}
+      motor: ${{ steps.mot.outputs.motor }}
+      voz3d: ${{ steps.v3.outputs.listo }}
     env:
       NODE_OPTIONS: --max-old-space-size=7168
     steps:
@@ -95,6 +97,11 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ] && [ "$(head -c 10 mexico/largo.txt 2>/dev/null)" = "solo-guion" ]; then solo=1; fi
           if [ "${{ github.event.inputs.solo_guion }}" = "true" ]; then solo=1; fi
           echo "solo=$solo" >> "$GITHUB_OUTPUT"
+      - name: Estilo del largo (3D o el anterior)
+        id: mot
+        # "3d" = diorama 3D aprobado por el dueno el 13 dic 2026 (config/fabrica.json -> largo.motor). Seguro: si el intento 3D anterior
+        # del dia fallo, este intento usa el camino anterior (motor3d/motor-elegido.mjs)
+        run: echo "motor=$(node motor3d/motor-elegido.mjs largo || echo pixel)" >> "$GITHUB_OUTPUT"
       - name: Preparar FFmpeg, Chrome y la voz
         run: |
           sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
@@ -111,17 +118,18 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          MOTOR_LARGO: ${{ steps.mot.outputs.motor }}
         run: |
           mkdir -p estado
           node agentes/largo-auto.mjs guion 2>&1 | tee estado/ultimo-largo.log
       - name: Grabar la voz
         id: voz
-        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1'
+        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1' && steps.mot.outputs.motor != '3d'
         shell: bash
         run: node agentes/largo-auto.mjs voz "${{ steps.g.outputs.slug }}" 2>&1 | tee -a estado/ultimo-largo.log
       - name: Renderizar el video horizontal
         id: render
-        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1'
+        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1' && steps.mot.outputs.motor != '3d'
         shell: bash
         run: |
           mkdir -p out/serie
@@ -132,11 +140,32 @@ jobs:
         if: steps.render.outcome == 'success'
         shell: bash
         run: node agentes/largo-auto.mjs revisar "${{ steps.g.outputs.slug }}" 2>&1 | tee -a estado/ultimo-largo.log
+      - name: Voz y plan de escenas 3D (estilo diorama)
+        id: v3
+        if: steps.g.outcome == 'success' && steps.modo.outputs.solo != '1' && steps.mot.outputs.motor == '3d'
+        shell: bash
+        run: |
+          slug="${{ steps.g.outputs.slug }}"
+          mkdir -p /tmp/t3d /tmp/voz3d
+          cp guion/serie/lqns-$slug.json /tmp/t3d/guion-largo.json
+          node motor3d/largo.mjs /tmp/t3d/guion-largo.json /tmp/t3d/guion.json 2>&1 | tee -a estado/ultimo-largo.log
+          for i in 1 2 3; do VOZ_LARGO=1 node motor3d/voz.mjs /tmp/t3d/guion.json /tmp/voz3d 2>&1 | tee -a estado/ultimo-largo.log && break; sleep 30; done
+          cp /tmp/voz3d/tiempos.json /tmp/voz3d/narracion.mp3 /tmp/t3d/
+          node motor3d/plan.mjs /tmp/t3d/guion.json /tmp/t3d/tiempos.json /tmp/t3d/plan.json $slug 2>&1 | tee -a estado/ultimo-largo.log
+          test -s /tmp/t3d/plan.json && test -s /tmp/t3d/narracion.mp3
+          echo "listo=1" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.v3.outputs.listo == '1'
+        with:
+          name: t3d-largo
+          path: /tmp/t3d
+          retention-days: 3
       - name: Marcar fallo si el render no termino
-        if: always() && (steps.voz.outcome == 'failure' || steps.render.outcome == 'failure' || steps.rev.outcome == 'failure')
+        if: always() && (steps.voz.outcome == 'failure' || steps.render.outcome == 'failure' || steps.rev.outcome == 'failure' || steps.v3.outcome == 'failure')
         run: |
           fecha=$(date -u +%F)
-          node agentes/largo-auto.mjs marcar "largo-$fecha" fallido "el proceso del largo no terminó: $(grep -iE 'error|fail|bloquead' estado/ultimo-largo.log 2>/dev/null | tail -n 1 | cut -c1-200)"
+          extra=""; if [ "${{ steps.v3.outcome }}" = "failure" ]; then extra="voz o plan 3D: "; fi
+          node agentes/largo-auto.mjs marcar "largo-$fecha" fallido "el proceso del largo no terminó: $extra$(grep -iE 'error|fail|bloquead' estado/ultimo-largo.log 2>/dev/null | tail -n 1 | cut -c1-200)"
       - name: Guardar el video para publicarlo
         if: steps.rev.outputs.ok == '1'
         uses: actions/upload-artifact@v4
@@ -157,11 +186,134 @@ jobs:
           git commit -m "Largo: resultado $(date -u +%F)"
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
           exit 1
+  render3d:
+    # ESTILO 3D: 20 maquinas a la vez dibujan cada una su parte (1280x720, Blender gratis) y montan su trozo de video 1920x1080
+    # con subtitulos, cifras y rotulos (motor3d/componer.py con SEGMENTO=1). Si una maquina se corta, lo intenta otra vez.
+    needs: [plan, largo]
+    if: needs.largo.outputs.motor == '3d' && needs.largo.outputs.voz3d == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: true
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/download-artifact@v4
+        with:
+          name: t3d-largo
+          path: /tmp/t3d
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Preparar Blender y FFmpeg
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq libegl1 libgl1-mesa-dri libegl-mesa0 ffmpeg && break; sleep 15; done
+          for i in 1 2 3; do pip install -q bpy==5.2.5 pillow && break; sleep 15; done
+      - name: Renderizar mi parte
+        run: |
+          W=1280; H=720; P=20
+          NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
+          N=$(( (NF + P - 1) / P )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          if [ $A -gt $NF ]; then echo "parte vacia ($A > $NF)"; exit 1; fi
+          echo "cuadros $A a $Z de $NF a ${W}x${H}"
+          for i in 1 2; do
+            python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+            test -f /tmp/cuadros/f_$(printf %05d $Z).png && test -f /tmp/cuadros/proy_${A}_${Z}.json && break
+            echo "La parte no termino: segundo intento (los cuadros ya dibujados se conservan)"
+          done
+          test -f /tmp/cuadros/f_$(printf %05d $Z).png
+          test -f /tmp/cuadros/proy_${A}_${Z}.json
+      - name: Montar mi trozo de video
+        run: |
+          mkdir -p /tmp/seg; t=/tmp/seg/seg_$(printf %02d ${{ matrix.parte }}).mp4
+          SEGMENTO=1 python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $t
+          test -s $t
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 'seg-${{ matrix.parte }}'
+          path: /tmp/seg
+          retention-days: 2
+  final3d:
+    # Une los 20 trozos sin recodificar, pone la voz y la musica del canal y hace la misma revision tecnica del largo.
+    needs: [plan, largo, render3d]
+    if: always() && needs.largo.outputs.motor == '3d' && needs.largo.outputs.voz3d == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      ok: ${{ steps.rev.outputs.ok }}
+    env:
+      SLUG: ${{ needs.largo.outputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: t3d-largo
+          path: /tmp/t3d
+      - uses: actions/download-artifact@v4
+        if: needs.render3d.result == 'success'
+        with:
+          pattern: 'seg-*'
+          merge-multiple: true
+          path: /tmp/seg
+      - name: Preparar FFmpeg
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done
+      - name: Unir los trozos, poner la voz y revisar
+        id: rev
+        shell: bash
+        run: |
+          case "$SLUG" in largo-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) echo "slug no valido"; exit 1;; esac
+          mkdir -p out/serie mexico/largos guion/serie estado
+          if [ "${{ needs.render3d.result }}" != "success" ]; then
+            node agentes/largo-auto.mjs marcar "$SLUG" fallido "el render 3D del largo no terminó (${{ needs.render3d.result }})"
+            echo "ok=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if ! python3 motor3d/unir.py /tmp/seg /tmp/t3d/narracion.mp3 out/serie/lqns-$SLUG.mp4 public/musica/firma-canal.mp3 20; then
+            node agentes/largo-auto.mjs marcar "$SLUG" fallido "la unión del video 3D del largo falló"
+            echo "ok=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          cp /tmp/t3d/guion-largo.json guion/serie/lqns-$SLUG.json
+          node agentes/largo-auto.mjs revisar "$SLUG" 2>&1 | tee -a estado/ultimo-largo.log
+          cp /tmp/t3d/plan.json mexico/largos/$SLUG.escenas3d.json
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/serie/lqns-$SLUG.mp4)
+          ffmpeg -v error -y -i out/serie/lqns-$SLUG.mp4 -vf "fps=32/$dur,scale=320:180,tile=8x4" -frames:v 1 mexico/largos/$SLUG.hoja.jpg || true
+      - name: Guardar el video para publicarlo
+        if: steps.rev.outputs.ok == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: largo-video
+          path: |
+            out/serie/lqns-${{ needs.largo.outputs.slug }}.mp4
+            guion/serie/lqns-${{ needs.largo.outputs.slug }}.json
+          retention-days: 3
+          if-no-files-found: error
+      - name: Guardar resultado en el repositorio
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          for p in cola/largos mexico/largos estado/ultimo-largo.log; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Largo 3D: resultado $(date -u +%F)"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
+          exit 1
   publicar:
     # Solo si publicarAuto=true y el largo paso la revision tecnica. Mismo camino de publicacion que los Shorts (subir.mjs + facebook.mjs):
     # los largos van a YouTube y a TikTok (Buffer); Facebook e Instagram reciben solo Shorts.
-    needs: [plan, largo]
-    if: always() && needs.plan.outputs.publicar == '1' && needs.largo.outputs.ok == '1' && github.event.inputs.solo_guion != 'true'
+    needs: [plan, largo, final3d]
+    if: always() && needs.plan.outputs.publicar == '1' && (needs.largo.outputs.ok == '1' || needs.final3d.outputs.ok == '1') && github.event.inputs.solo_guion != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     concurrency:
