@@ -53,6 +53,7 @@ const api = async (tk, ruta, params) => {
   if (!r.ok) throw new Error(`YouTube ${ruta} ${r.status}: ${String(j?.error?.message ?? '').slice(0, 160)}`);
   return j;
 };
+export {token as ytToken, api as ytApi}; // tambien los usa Urban Files (agentes/urban.mjs: el video viral de cada artista)
 
 /** Ya hechos: títulos y temas de la cola y de los guiones automáticos (para no repetir). */
 export const temasYaHechos = () => {

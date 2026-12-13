@@ -4,228 +4,190 @@
  "artistas": [
   {
    "nombre": "Ozuna",
-   "wikipedia": "Ozuna",
    "pais": "pr"
   },
   {
    "nombre": "Karol G",
-   "wikipedia": "Karol G",
    "pais": "latam"
   },
   {
    "nombre": "Daddy Yankee",
-   "wikipedia": "Daddy Yankee",
    "pais": "pr"
   },
   {
    "nombre": "Bad Bunny",
-   "wikipedia": "Bad Bunny",
    "pais": "pr"
   },
   {
    "nombre": "J Balvin",
-   "wikipedia": "J Balvin",
    "pais": "latam"
   },
   {
    "nombre": "Anuel AA",
-   "wikipedia": "Anuel AA",
    "pais": "pr"
   },
   {
    "nombre": "Arcángel",
-   "wikipedia": "Arcángel (cantante)",
    "pais": "pr"
   },
   {
    "nombre": "Farruko",
-   "wikipedia": "Farruko",
    "pais": "pr"
   },
   {
    "nombre": "Nicky Jam",
-   "wikipedia": "Nicky Jam",
    "pais": "pr"
   },
   {
    "nombre": "Rauw Alejandro",
-   "wikipedia": "Rauw Alejandro",
    "pais": "pr"
   },
   {
    "nombre": "Myke Towers",
-   "wikipedia": "Myke Towers",
    "pais": "pr"
   },
   {
    "nombre": "Natti Natasha",
-   "wikipedia": "Natti Natasha",
    "pais": "rd"
   },
   {
    "nombre": "Wisin",
-   "wikipedia": "Wisin",
    "pais": "pr"
   },
   {
    "nombre": "Don Omar",
-   "wikipedia": "Don Omar",
    "pais": "pr"
   },
   {
    "nombre": "Feid",
-   "wikipedia": "Feid",
    "pais": "latam"
   },
   {
    "nombre": "Romeo Santos",
-   "wikipedia": "Romeo Santos",
    "pais": "rd"
   },
   {
    "nombre": "Rochy RD",
-   "wikipedia": "Rochy RD",
    "pais": "rd"
   },
   {
    "nombre": "El Alfa",
-   "wikipedia": "El Alfa",
    "pais": "rd"
   },
   {
    "nombre": "Maluma",
-   "wikipedia": "Maluma",
    "pais": "latam"
   },
   {
    "nombre": "Eladio Carrión",
-   "wikipedia": "Eladio Carrión",
    "pais": "pr"
   },
   {
    "nombre": "Quevedo",
-   "wikipedia": "Quevedo (cantante)",
    "pais": "otro"
   },
   {
    "nombre": "Young Miko",
-   "wikipedia": "Young Miko",
    "pais": "pr"
   },
   {
    "nombre": "Peso Pluma",
-   "wikipedia": "Peso Pluma",
    "pais": "latam"
   },
   {
    "nombre": "Shakira",
-   "wikipedia": "Shakira",
    "pais": "latam"
   },
   {
    "nombre": "Jhayco",
-   "wikipedia": "Jhayco",
    "pais": "pr"
   },
   {
    "nombre": "Tokischa",
-   "wikipedia": "Tokischa",
    "pais": "rd"
   },
   {
    "nombre": "Chimbala",
-   "wikipedia": "Chimbala",
    "pais": "rd"
   },
   {
    "nombre": "Lápiz Conciente",
-   "wikipedia": "Lápiz Conciente",
    "pais": "rd"
   },
   {
    "nombre": "Ángel Dior",
-   "wikipedia": "Ángel Dior",
    "pais": "rd"
   },
   {
    "nombre": "Mozart La Para",
-   "wikipedia": "Mozart La Para",
    "pais": "rd"
   },
   {
    "nombre": "Juan Luis Guerra",
-   "wikipedia": "Juan Luis Guerra",
    "pais": "rd"
   },
   {
    "nombre": "Prince Royce",
-   "wikipedia": "Prince Royce",
    "pais": "rd"
   },
   {
    "nombre": "Yailin La Más Viral",
-   "wikipedia": "Yailin La Más Viral",
    "pais": "rd"
   },
   {
    "nombre": "Shelow Shaq",
-   "wikipedia": "Shelow Shaq",
    "pais": "rd"
   },
   {
    "nombre": "El Mayor Clásico",
-   "wikipedia": "El Mayor Clásico",
    "pais": "rd"
   },
   {
    "nombre": "La Perversa",
-   "wikipedia": "La Perversa",
    "pais": "rd"
   },
   {
    "nombre": "Drake",
-   "wikipedia": "Drake (músico)",
    "pais": "usa"
   },
   {
    "nombre": "Travis Scott",
-   "wikipedia": "Travis Scott",
    "pais": "usa"
   },
   {
    "nombre": "Cardi B",
-   "wikipedia": "Cardi B",
    "pais": "usa"
   },
   {
    "nombre": "Kendrick Lamar",
-   "wikipedia": "Kendrick Lamar",
    "pais": "usa"
   },
   {
    "nombre": "Taylor Swift",
-   "wikipedia": "Taylor Swift",
    "pais": "usa"
   },
   {
    "nombre": "Bruno Mars",
-   "wikipedia": "Bruno Mars",
    "pais": "usa"
   },
   {
    "nombre": "The Weeknd",
-   "wikipedia": "The Weeknd",
    "pais": "usa"
   },
   {
    "nombre": "Billie Eilish",
-   "wikipedia": "Billie Eilish",
    "pais": "usa"
   },
   {
    "nombre": "Young Chimi",
-   "wikipedia": "Young Chimi",
    "pais": "latam"
   }
- ]
+ ],
+ "viral": {
+  "nota": "El tema de cada video sale de un video que YA es viral sobre el artista (API oficial de YouTube, vistas reales). Nunca Wikipedia. minVistas = minimo de vistas; dias = antiguedad maxima; busquedasPorTurno y busquedasPorDia = topes de busquedas a YouTube (100 unidades de cuota cada una; la subida de videos usa la misma cuota). Lo encontrado se guarda 24 h por artista en estado/urban-virales.json.",
+  "minVistas": 100000,
+  "dias": 45,
+  "busquedasPorTurno": 2,
+  "busquedasPorDia": 6
+ }
 }

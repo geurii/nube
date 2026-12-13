@@ -45,6 +45,11 @@ jobs:
         id: p
         env:
           FORZAR: ${{ github.event_name == 'push' && '1' || '0' }}
+          # el tema sale de un video viral del artista (API oficial de YouTube; nunca Wikipedia)
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
         run: |
           set -o pipefail
           mkdir -p estado
@@ -99,7 +104,7 @@ jobs:
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
           # los cambios temporales del dibujado (Video.tsx, Fondo.tsx...) NO se guardan
-          for p in config/rasgos-confirmados.json estado/urban-pedidos.json oficina-salida/urbanfiles personajes personajes-artistas estado/artistas estado/ultimo-urban-video.log mexico/guion-auto mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          for p in config/rasgos-confirmados.json estado/urban-pedidos.json estado/urban-virales.json oficina-salida/urbanfiles personajes personajes-artistas estado/artistas estado/ultimo-urban-video.log mexico/guion-auto mexico/dibujados; do if [ -e "$p" ]; then git add -f "$p"; fi; done
           git reset -q personajes/index.json || true
           git diff --cached --quiet && exit 0
           git commit -m "Urban Files: video ${{ steps.p.outputs.tema }}"

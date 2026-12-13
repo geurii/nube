@@ -1,6 +1,7 @@
 // URBAN FILES AUTOMATICO: 3 videos al dia (9:00, 15:00 y 21:00 de Republica Dominicana) sobre la CARRERA MUSICAL de artistas urbanos.
 // POR SEGURIDAD (no hay nadie revisando): nada de delitos, juicios, muertes, drogas, armas, parejas, rumores ni peleas. Solo musica y trayectoria,
-// con hechos que esten en Wikipedia y verificados por una segunda IA. Ante la duda no se publica.
+// El TEMA sale de un video que YA es viral sobre el artista (API oficial de YouTube, vistas reales; orden del dueno 13 dic 2026:
+// nada de Wikipedia). Los hechos salen de paginas web (nunca Wikipedia) y noticias, y los verifica una segunda IA. Ante la duda no se publica.
 // Uso: node agentes/urban.mjs uplan | urevisar <slug> | uhecho <slug> <publicado|fallido>
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -20,14 +21,38 @@ export const esSensible = (t) => SENSIBLE.test(norm(t));
 const HORAS_RD = [9, 15, 21];
 const turno = () => { const rd = new Date(Date.now() - 4 * 3600_000), h = rd.getUTCHours(); const pasados = HORAS_RD.filter((x) => x <= h); return pasados.length ? `${rd.toISOString().slice(0, 10)}-${pasados.at(-1)}` : null; };
 
-const articulo = async (titulo) => {
-  const r = await fetch(`https://es.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(titulo)}`, {headers: {'User-Agent': 'UrbanFilesBot/1.0'}, signal: AbortSignal.timeout(20000)});
-  const p = Object.values((await r.json()).query?.pages ?? {})[0];
-  if (!p || p.missing !== undefined) return null;
-  // se quitan enteras las oraciones con temas delicados: el guionista ni las ve
-  const texto = String(p.extract ?? '').split(/\n==+ *(?:Véase también|Referencias|Notas|Enlaces externos|Controversias|Polémicas|Problemas legales|Vida personal)/i)[0]
-    .split(/(?<=[.!?])\s+|\n+/).filter((o) => o.trim() && !o.startsWith('=') && !esSensible(o)).join(' ').slice(0, 7000);
-  return texto.length >= 1200 ? {titulo: p.title, texto, url: 'https://es.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))} : null;
+// VIRAL: el video mas visto de las ultimas semanas que nombra al artista en su titulo (vistas oficiales de la API de YouTube).
+// Se guarda 24 h por artista (estado/urban-virales.json) y se hacen como mucho 3 busquedas por turno: la subida de videos usa la misma cuota.
+const RV = 'estado/urban-virales.json';
+let busquedasYT = 0;
+const RUIDO_TITULO = /\((?:[^)]*(?:video|oficial|official|visualizer|lyric|letra|audio|live|en vivo)[^)]*)\)|\[[^\]]*\]|#\S+|\b(?:official|oficial|video|videoclip|visualizer|lyrics?|letra|audio|music|musica|ft\.?|feat\.?|prod\.?|x)\b|[|_*~"“”«»]/gi;
+export const temaDelViral = (titulo, nombre) => {
+  const n = norm(nombre);
+  return norm(String(titulo).replace(RUIDO_TITULO, ' ')).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !n.split(' ').includes(w)).slice(0, 8).join(' ');
+};
+export const viralDeArtista = async (nombre, usados = [], c = {}) => {
+  const minVistas = c.minVistas ?? 100000, dias = c.dias ?? 45, maxBusquedas = c.busquedasPorTurno ?? 2, maxDia = c.busquedasPorDia ?? 6, k = norm(nombre);
+  const cache = leer(RV, {}), hoy = new Date().toISOString().slice(0, 10), cuenta = cache._cuenta?.dia === hoy ? cache._cuenta.n : 0;
+  let lista = cache[k] && Date.now() - (Date.parse(cache[k].fecha) || 0) < 24 * 3600_000 ? cache[k].videos : null;
+  if (!lista) {
+    if (busquedasYT >= maxBusquedas || cuenta >= maxDia) return null; // tope de cuota: el resto del dia se usa lo ya guardado
+    busquedasYT++; cache._cuenta = {dia: hoy, n: cuenta + 1};
+    try {
+      const {ytToken, ytApi, segundosDe} = await import('./radar-viral.mjs');
+      const tk = await ytToken();
+      const s = await ytApi(tk, 'search', {part: 'snippet', type: 'video', order: 'viewCount', maxResults: '25', q: nombre, relevanceLanguage: 'es', publishedAfter: new Date(Date.now() - dias * 86400_000).toISOString(), safeSearch: 'moderate'});
+      const ids = (s.items ?? []).map((it) => it?.id?.videoId).filter(Boolean);
+      const v = ids.length ? await ytApi(tk, 'videos', {part: 'snippet,statistics,contentDetails,status', id: ids.join(','), maxResults: '50'}) : {items: []};
+      lista = (v.items ?? []).map((x) => ({id: x.id, url: `https://www.youtube.com/watch?v=${x.id}`, titulo: String(x.snippet?.title ?? '').slice(0, 160), canal: String(x.snippet?.channelTitle ?? '').slice(0, 80), vistas: Number(x.statistics?.viewCount ?? 0), publicado: x.snippet?.publishedAt ?? '', duracionS: segundosDe(x.contentDetails?.duration), ninos: x.status?.madeForKids === true}));
+      cache[k] = {fecha: new Date().toISOString(), videos: lista};
+      for (const [q, x] of Object.entries(cache)) if (!q.startsWith('_') && Date.now() - (Date.parse(x.fecha) || 0) > 7 * 86400_000) delete cache[q];
+      fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RV, JSON.stringify(cache, null, 1) + '\n');
+    } catch (err) { fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RV, JSON.stringify(cache, null, 1) + '\n'); console.log('  YouTube (video viral): ' + String(err.message ?? err).slice(0, 160)); if (/quota/i.test(String(err.message ?? err))) busquedasYT = maxBusquedas; return null; }
+  }
+  const dias0 = (x) => Math.max(1, (Date.now() - (Date.parse(x.publicado) || Date.now())) / 86400_000);
+  const aptos = lista.filter((x) => x.vistas >= minVistas && !x.ninos && norm(x.titulo).includes(k) && !esSensible(x.titulo) && !usados.includes(x.id) && temaDelViral(x.titulo, nombre).length >= 3)
+    .sort((x, y) => y.vistas / Math.sqrt(dias0(y)) - x.vistas / Math.sqrt(dias0(x)));
+  return aptos[0] ? {...aptos[0], consultado: cache[k]?.fecha ?? new Date().toISOString()} : null;
 };
 // NOTICIAS: titulares recientes (Google Noticias, gratis y sin llave). Miden quien esta viral y dan datos frescos; los delicados se descartan.
 const desescapar = (s) => String(s).replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
@@ -40,6 +65,7 @@ export const noticias = async (nombre, usadas = []) => {
     return {viral: sobre.length, limpias: sobre.filter((x) => x.medio && !esSensible(x.titulo) && !usadas.some((u) => parecido(u, x.titulo) > 0.6)).sort((p, q) => (Date.parse(q.fecha) || 0) - (Date.parse(p.fecha) || 0)).slice(0, 12)};
   } catch { return {viral: 0, limpias: []}; }
 };
+const LETRAS = /letras\.|lyric|genius\.com|musixmatch|cifraclub|songtexte|letrasyacordes/i; // paginas de letras de canciones: fuera
 const sinDelicados = (texto) => String(texto).split(/(?<=[.!?])\s+|\n+/).filter((o) => o.trim() && !esSensible(o)).join(' ');
 
 const json = (r) => { try { return JSON.parse(r.texto.slice(r.texto.indexOf('{'), r.texto.lastIndexOf('}') + 1)); } catch { return null; } };
@@ -81,12 +107,12 @@ export const validarUrban = (g) => {
   return fallos;
 };
 
-const escribir = async (art, angulo) => {
+const escribir = async (art, angulo, viral = false) => {
   let correcciones = '';
   for (let i = 0; i < 4; i++) {
     const r = await pedir([
       {role: 'system', content: 'Eres guionista de videos verticales de 58 segundos del canal Urban Files (musica urbana). Escribes en español dominicano neutro. Respondes solo JSON valido.'},
-      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, violencia, abuso, menores, hijos y salud. Se PUEDEN contar polemicas recientes (parejas, ex, tiraeras, rumores) SOLO citando el medio ("segun ..."), sin afirmar como cierto lo que no este confirmado y sin insultos. NO inventes reacciones, preocupaciones ni polemica que el titular no diga. Nunca cites "YouTube" ni una red social como medio.\n- Exactamente 5 escenas. Video corto: cada escena entre 18 y 23 palabras (unas 105 en total). Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
+      {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. ${viral ? 'Usa las NOTICIAS RECIENTES solo si hablan de ese mismo tema viral; si las usas, di "segun <medio>".' : 'Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".'}\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- Nunca copies letras de canciones.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, violencia, abuso, menores, hijos y salud. Se PUEDEN contar polemicas recientes (parejas, ex, tiraeras, rumores) SOLO citando el medio ("segun ..."), sin afirmar como cierto lo que no este confirmado y sin insultos. NO inventes reacciones, preocupaciones ni polemica que el titular no diga. Nunca cites "YouTube" ni una red social como medio.\n- Exactamente 5 escenas. Video corto: cada escena entre 18 y 23 palabras (unas 105 en total). Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
     ], {maxTokens: 1800, temperatura: 0.5 + i * 0.1, json: true}).catch(() => null);
     if (!r) return null;
     const g = arreglar(json(r), art.titulo.replace(/\s*\(.*\)$/, ''), art.texto);
@@ -161,7 +187,7 @@ const planear = async () => {
   const ultimo = (a) => Math.max(-1, ...e.videos.map((v, i) => (v.artista === a ? i : -1)));
   // los que salieron en los ultimos 6 videos descansan; entre el resto, primero los mas virales en noticias de la semana
   const recientes = new Set(e.videos.slice(-6).map((v) => v.artista));
-  const libres = pedido ? [(cfg.artistas ?? []).find((a) => norm(a.nombre) === norm(pedido.artista)) ?? {nombre: pedido.artista, wikipedia: pedido.artista, pais: 'latam'}] : (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
+  const libres = pedido ? [(cfg.artistas ?? []).find((a) => norm(a.nombre) === norm(pedido.artista)) ?? {nombre: pedido.artista, pais: 'latam'}] : (cfg.artistas ?? []).filter((a) => !recientes.has(a.nombre));
   const conNoticias = [];
   for (const a of libres) conNoticias.push({...a, n: await noticias(a.nombre, e.noticiasUsadas ?? [])});
   // PRIORIDAD: Republica Dominicana, Puerto Rico y Latinoamerica (cada turno empieza por uno distinto). USA y otros solo si ellos no traen noticia.
@@ -174,16 +200,23 @@ const planear = async () => {
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
   for (const a of artistas.slice(0, 6)) {
     console.log('Urban Files: probando con ' + a.nombre);
-    let art = pedido?.escenas ? {titulo: a.nombre, texto: pedido.guion, url: ''} : await articulo(a.wikipedia).catch(() => null);
-    const web = pedido?.escenas ? [] : await paginasWeb(a.nombre + ' ' + (pedido?.tema || 'música'), art && !pedido?.tema ? 2 : 4);
+    // TEMA: un video que YA es viral sobre el artista (nunca Wikipedia). Un pedido del dueno trae su propio tema.
+    const vir = pedido ? null : await viralDeArtista(a.nombre, e.viralesUsados ?? [], cfg.viral ?? {});
+    if (!pedido && !vir) { console.log('  sin un video viral reciente que lo nombre: se pasa a otro artista'); continue; }
+    const tema = pedido ? (pedido.tema || 'música') : temaDelViral(vir.titulo, a.nombre);
+    if (vir) console.log(`  viral: "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas, ${vir.canal}) -> tema: ${tema}`);
+    let art = pedido?.escenas ? {titulo: a.nombre, texto: pedido.guion, url: ''} : null;
+    let web = pedido?.escenas ? [] : await paginasWeb(`${a.nombre} ${tema}`, 4);
+    if (!pedido?.escenas && web.length < 2) web = [...web, ...(await paginasWeb(`${a.nombre} ${tema.split(' ').slice(0, 2).join(' ')}`, 4))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 4);
+    web = web.filter((x) => !LETRAS.test(x.url ?? ''));
     if (pedido?.tema) { const extra = await noticias(`${a.nombre} ${pedido.tema}`); a.n = {viral: a.n.viral, limpias: [...extra.limpias, ...a.n.limpias].slice(0, 12)}; }
-    const urls = [...(art ? [art.url] : []), ...web.map((x) => x.url)].filter(Boolean);
+    const urls = web.map((x) => x.url).filter(Boolean);
     if (!art) {
       if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) { console.log('  sin fuentes suficientes'); continue; }
-      art = {titulo: a.nombre, texto: 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: web[0].url};
+      art = {titulo: a.nombre, texto: (vir ? `TEMA VIRAL (solo marca de que hablar; los datos salen de las fuentes de abajo): "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas)\n\n` : '') + 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: web[0].url};
     }
     if (a.n.limpias.length) art.texto += '\n\nNOTICIAS RECIENTES (titulares y su medio):\n' + a.n.limpias.map((x) => `- ${x.titulo} (medio: ${x.medio}; ${x.fecha.slice(0, 16)})`).join('\n');
-    for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, 1500); if (limpio.length > 300) art.texto += `\n\n[OTRA FUENTE: ${p.dominio}]\n${limpio}`; }
+    for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, 2400); if (limpio.length > 300) art.texto += `\n\n[OTRA FUENTE: ${p.dominio}]\n${limpio}`; }
     // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
     const as = slugDe(a.nombre);
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
@@ -191,10 +224,11 @@ const planear = async () => {
     if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
-    const g = pedido?.escenas ? {titulo: (pedido.tema || a.nombre).slice(0, 90), ganchoTexto: (pedido.tema || a.nombre).split(' ').slice(0, 6).join(' '), descripcion: pedido.escenas.slice(0, 2).join(' ').slice(0, 280) + ' #' + a.nombre.replace(/[^A-Za-z0-9]/g, '') + ' #UrbanFiles #Reggaeton #MusicaUrbana #Latino', escenas: pedido.escenas} : await escribir(art, pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length]);
+    const g = pedido?.escenas ? {titulo: (pedido.tema || a.nombre).slice(0, 90), ganchoTexto: (pedido.tema || a.nombre).split(' ').slice(0, 6).join(' '), descripcion: pedido.escenas.slice(0, 2).join(' ').slice(0, 280) + ' #' + a.nombre.replace(/[^A-Za-z0-9]/g, '') + ' #UrbanFiles #Reggaeton #MusicaUrbana #Latino', escenas: pedido.escenas} : await escribir(art, vir ? `EL TEMA VIRAL ("${vir.titulo}"): cuenta lo que dicen las fuentes sobre eso (que es, cuando salio, cifras, con quien) y por que la gente lo esta viendo` : pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length], !!vir);
     if (!g) { console.log('  no salio un guion verificado'); continue; }
     if (!pedido?.escenas && (hechos.some((h) => parecido(g.escenas.join(' '), h) > 0.55) || e.videos.some((v) => v.artista === a.nombre && parecido(v.titulo, g.titulo) > 0.6))) { console.log('  tema parecido a uno ya publicado; se pasa a otro'); continue; }
     e.noticiasUsadas = [...(e.noticiasUsadas ?? []), ...a.n.limpias.slice(0, 4).map((x) => x.titulo)].slice(-300);
+    if (vir) e.viralesUsados = [...(e.viralesUsados ?? []), vir.id].slice(-300);
     // quien mas se nombra en el guion tambien sale con SU cara (nunca una inventada)
     const otros = [];
     for (const o of cfg.artistas ?? []) {
@@ -211,7 +245,7 @@ const planear = async () => {
     fs.mkdirSync('personajes', {recursive: true});
     if (ficha) fs.writeFileSync(`personajes/uf-${as}.json`, JSON.stringify({...ficha, slug: `uf-${as}`, epoca: 'artista', aprobado: true}, null, 1) + '\n');
     fs.mkdirSync('mexico/guion-auto', {recursive: true});
-    fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, ficha: ficha ? `uf-${as}` : '', polemica: /polemic|rumor|\bex\b|pareja|tiraera|romance|novi|infidel|divorc/.test(norm(g.titulo + ' ' + g.escenas.join(' '))), titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
+    fs.writeFileSync(`mexico/guion-auto/${slug}.json`, JSON.stringify({slug, serie: 'urban-files', artista: a.nombre, respaldoViral: vir ? {url: vir.url, titulo: vir.titulo, canal: vir.canal, vistas: vir.vistas, publicado: vir.publicado, consultado: vir.consultado} : null, ficha: ficha ? `uf-${as}` : '', polemica: /polemic|rumor|\bex\b|pareja|tiraera|romance|novi|infidel|divorc/.test(norm(g.titulo + ' ' + g.escenas.join(' '))), titulo: g.titulo, ganchoTexto: g.ganchoTexto, descripcion: g.descripcion, otros, fuentes: urls, escenas: g.escenas}, null, 2) + '\n');
     if (pedido) { fs.writeFileSync(RP, JSON.stringify({pedidos: rp.pedidos.filter((p) => p !== pedido)}, null, 2) + '\n'); }
     e.videos.push({slug, titulo: g.titulo, texto: g.escenas.join(' '), artista: a.nombre, turno: turnoId, estado: 'pendiente', fecha: new Date().toISOString()}); guardar(e);
     return salida('tema', slug);
