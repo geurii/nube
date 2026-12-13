@@ -10,16 +10,10 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 ## Investigación (1 fuente(s) web)
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
+(GUION RECHAZADO: El Panel no pudo completar la evaluación: el panel devolvió 0 de 8 votos; evaluación incompleta, se requiere reintento. Se requiere una evaluación válida antes de producir.)
 ## Intento 1: RECHAZADO
-Editor (6/10): Las escenas son demasiado largas y rompen el ritmo; la revelación está bien ubicada pero el cierre supera el límite de palabras.
-- "So the time you see a gray sky, remember Iceland’s 1783 blaze that turned Europe’s into chill, a reminder that fury can rewrite history. Share this video with a friend who would do the same, follow me." → Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema.
-- "But here's what you didn't know: the eruption’s sulfur haze dropped temperatures by 1 °C." → El material menciona una disminución de temperaturas globales, pero no especifica la magnitud de 1 °C; no hay fuente que respalde esa cifra.
-- "(verificador)" → El Verificador no confirmó una aprobación explícita.
-
-## Intento 2: RECHAZADO
-Editor (8/10): El gancho es fuerte pero el cuerpo está demasiado denso; divide la información en fragmentos más breves. El cierre necesita una pregunta más directa antes del CTA.
-- "Even the sky turned red as Europe breathed a toxic haze that lowered crops and chilled winters." → La afirmación de que el cielo se volvió rojo no está respaldada por el material proporcionado.
-- "(verificador)" → El Verificador no confirmó una aprobación explícita.
+Editor (5/10): El guion original es demasiado extenso y la revelación llega demasiado temprano, rompiendo la retención. Necesitas dividir la información en fragmentos más cortos y dinámicos. Añade un gancho visual y una transición que posicione la revelación en el punto óptimo.
+- "(panel)" → El Panel no pudo completar la evaluación: el panel devolvió 0 de 8 votos; evaluación incompleta, se requiere reintento. Se requiere una evaluación válida antes de producir.
 
 ## ERROR
 Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.
