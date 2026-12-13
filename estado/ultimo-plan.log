@@ -1,4 +1,64 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 10 min.
-temas=[]
-motivo=descanso de cuotas
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Radar viral: 6 búsquedas (~608 unidades), 89 Shorts virales nuevos, 22 aptos.
+Probando tema: Los motores de jet usan un reversor de empuje para frenar
+  respaldo viral: 102.958.824 vistas · mechdesign98 · https://www.youtube.com/shorts/-W42mZbQsUU
+  Mwmbl (jet thrust reverser mechanism): 9 resultados, 9 relevantes
+    patents.google.com: sirve (lector, 34194 letras)
+    aviation.stackexchange.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    aviation.stackexchange.com: sirve (lector, 4517 letras)
+    halfbakery.com: sirve (directo, 5822 letras)
+    law.cornell.edu: sirve (lector, 1157 letras)
+  páginas útiles: 4 (patents.google.com, aviation.stackexchange.com, halfbakery.com, law.cornell.edu)
+  fuentes: patents.google.com, aviation.stackexchange.com, halfbakery.com, law.cornell.edu
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  título cambiado porque contaba el giro antes de tiempo ("Reversor de avión desvía 680 kg de aire para frenar" → "Un sistema de reversión pesa 680 kg en un motor")
+  título cambiado porque contaba el giro antes de tiempo ("Reversor de 680 kg frena un avión gigante" → "Un reversor de empuje pesa 680 kg en un motor")
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"db758b43068c433c4efd4e76056f4077" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"c9c19826d17e0d48c7841803aa714f38" }
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"d8417668b15b4742a3f46a42d43d1a12" }
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 37s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+Todas las IA están en su límite por minuto: se espera 4 s y se reintenta (ronda 2 de 3).
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la escena 2 termina a medias ("…pulgadas del motor"): escribe la frase completa y ciérrala con punto o signo
+Probando tema: La uña protege el dedo gracias a su estructura de queratina y al lecho ungueal que la nutre
+  respaldo viral: 2.065.790 vistas · IntraCuerpoTV · https://www.youtube.com/shorts/pgVxWHIf1GY
+  Mwmbl (how nails protect fingertips anatomy): 0 resultados, 0 relevantes
+  DuckDuckGo (how nails protect fingertips anatomy): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how nails protect fingertips anatomy): 9 resultados, 9 relevantes
+    my.clevelandclinic.org: sirve (directo, 6859 letras)
+    medicalnewstoday.com: sirve (directo, 2504 letras)
+    bio.libretexts.org: sirve (directo, 4217 letras)
+    health.com: no se pudo leer (directo 403; archivo 429; lector 451)
+    dermexplained.com: sirve (directo, 5471 letras)
+  páginas útiles: 4 (my.clevelandclinic.org, medicalnewstoday.com, bio.libretexts.org, dermexplained.com)
+  fuentes: my.clevelandclinic.org, medicalnewstoday.com, bio.libretexts.org, dermexplained.com
+  título cambiado porque contaba el giro antes de tiempo ("Uñas que crecen 3 mm al mes y forman escudos invisibles" → "Tus uñas crecen 3 milímetros cada mes")
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Todas las IA están en su límite por minuto: se espera 5 s y se reintenta (ronda 2 de 3).
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Todas las IA están en su límite por minuto: se espera 26 s y se reintenta (ronda 3 de 3).
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Todas las IA están en su límite por minuto: se espera 7 s y se reintenta (ronda 2 de 3).
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  título cambiado porque contaba el giro antes de tiempo ("Uñas que crecen 3 mm al mes y actúan como escudos" → "Las uñas de tus dedos crecen 3 milímetros cada mes")
+Tema listo: unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce
+temas=["unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce"]
+motivo=ok
