@@ -4610,7 +4610,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: relleno \"realmente?\": quita las palabras vacías y agrega otro dato verdadero del texto",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T06:29:53.287Z",
+   "cambiado": "2026-12-13T18:29:53.287Z"
   },
   {
    "id": "KimCoyLuPO8",
@@ -5658,7 +5661,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T06:30:09.512Z",
+   "cambiado": "2026-12-13T18:30:09.512Z"
   },
   {
    "id": "T5P9q5y0688",
@@ -7441,7 +7447,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…degradada en tu\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T06:30:54.475Z",
+   "cambiado": "2026-12-13T18:30:54.475Z"
   },
   {
    "id": "67jZ1cC4yBM",
