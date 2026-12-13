@@ -9,6 +9,18 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+  MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+  ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+  OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+  LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+  POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+  OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
 concurrency:
   group: motor3d-prueba
   cancel-in-progress: false
@@ -30,19 +42,20 @@ jobs:
         run: |
           tema=$(sed -n 1p motor3d/disparo.txt); frases=$(sed -n 2p motor3d/disparo.txt); alto=$(sed -n 3p motor3d/disparo.txt)
           case "$tema" in *[!a-z0-9-]*|'') echo "tema no valido"; exit 1;; esac
-          echo "tema=$tema" >> $GITHUB_OUTPUT; echo "alto=${alto:-640}" >> $GITHUB_OUTPUT
-          node motor3d/voz.mjs mexico/guion-auto/$tema.json /tmp/t3d "${frases:-0}"
-          node motor3d/plan.mjs mexico/guion-auto/$tema.json /tmp/t3d/tiempos.json /tmp/t3d/plan.json
+          echo "tema=$tema" >> $GITHUB_OUTPUT; echo "alto=${alto:-1280}" >> $GITHUB_OUTPUT
+          [ "$frases" = "todas" ] && frases=""
+          node motor3d/voz.mjs mexico/guion-auto/$tema.json /tmp/t3d $frases
+          node motor3d/plan.mjs mexico/guion-auto/$tema.json /tmp/t3d/tiempos.json /tmp/t3d/plan.json $tema
       - uses: actions/upload-artifact@v4
         with: { name: t3d, path: /tmp/t3d, retention-days: 2 }
   render:
     needs: preparar
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: true
       matrix:
-        parte: [0, 1, 2, 3]
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
         with: { ref: mexico-prueba }
@@ -56,7 +69,7 @@ jobs:
         run: |
           H=${{ needs.preparar.outputs.alto }}; W=$(( H * 9 / 16 ))
           NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
-          N=$(( (NF + 3) / 4 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          N=$(( (NF + 11) / 12 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
           echo "cuadros $A a $Z de $NF a ${W}x${H}"
           python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
           test -f /tmp/cuadros/f_$(printf %05d $Z).png
@@ -78,10 +91,12 @@ jobs:
       - name: Componer, revisar y guardar (sin publicar)
         run: |
           tema=${{ needs.preparar.outputs.tema }}; d=motor3d/salida/$tema; mkdir -p $d
-          python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $d/clip.mp4
+          python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $d/clip.mp4 public/musica/firma-canal.mp3
           rm -rf $d/clip.mp4.cuadros; cp /tmp/t3d/plan.json /tmp/t3d/tiempos.json $d/
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of default=nw=1 $d/clip.mp4 | tee $d/ficha.txt
-          ffmpeg -y -loglevel error -i $d/clip.mp4 -vf "fps=2,tile=7x2" -frames:v 1 $d/hoja.jpg
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $d/clip.mp4)
+          ffmpeg -y -loglevel error -i $d/clip.mp4 -vf "fps=24/$dur,scale=270:480,tile=8x3" -frames:v 1 $d/hoja.jpg
+          ffmpeg -hide_banner -i $d/clip.mp4 -af volumedetect -vn -f null - 2>&1 | grep -E "mean_volume|max_volume" | tee -a $d/ficha.txt
           git config user.name "fabrica"; git config user.email "fabrica@users.noreply.github.com"
           git add $d; git commit -m "Motor 3D: clip de prueba $tema (no se publica)" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done; exit 1

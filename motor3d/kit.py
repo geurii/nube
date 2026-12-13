@@ -1,14 +1,20 @@
-# MOTOR 3D de Lo Que No Sabias: kit de piezas 3D (Blender, gratis) en el estilo de las referencias del dueno
-# (piloto-lqns/FICHA-REFERENCIAS.md): diorama 3D estilizado, materiales lisos con brillo suave, luz calida,
-# fondo con siluetas de arboles, personajes/animales con volumen que se MUEVEN (no imagen fija con zoom).
-# Cada pieza devuelve un objeto con .animar(t) (t en segundos) y .anclas (puntos para las lineas de los rotulos).
+# MOTOR 3D de Lo Que No Sabias: kit de escenarios y piezas 3D (Blender, gratis) en el estilo de las referencias del dueno
+# (piloto-lqns/FICHA-REFERENCIAS.md): diorama 3D estilizado, materiales lisos con brillo suave, luz calida, fondos con
+# siluetas, personajes/animales/objetos con volumen que se MUEVEN (nunca una imagen fija con zoom).
+# Todo se arma en el origen y luego se coloca: cada escenario vive en su propio "set" (coleccion) lejos de los demas,
+# asi un video cambia de escenario en cada frase. Cada pieza tiene .animar(t), .anclas (para las lineas de los rotulos),
+# .alto (para encuadrar) y .centro().
 import bpy, math, random
 from mathutils import Vector
 
+_MATS = {}
+
 
 def mat(nombre, color, rough=0.5, emision=0.0, alpha=1.0, coat=0.0, metal=0.0):
-    m = bpy.data.materials.new(nombre)
-    m.use_nodes = True
+    clave = (nombre, tuple(round(c, 3) for c in color), rough, emision, alpha, coat, metal)
+    if clave in _MATS:
+        return _MATS[clave]
+    m = bpy.data.materials.new(nombre); m.use_nodes = True
     b = m.node_tree.nodes.get('Principled BSDF')
     b.inputs['Base Color'].default_value = (*color, 1)
     b.inputs['Roughness'].default_value = rough
@@ -21,6 +27,21 @@ def mat(nombre, color, rough=0.5, emision=0.0, alpha=1.0, coat=0.0, metal=0.0):
     if alpha < 1:
         b.inputs['Alpha'].default_value = alpha
         b.inputs['Transmission Weight'].default_value = 0.6
+    _MATS[clave] = m
+    return m
+
+
+def mat_ruido(nombre, c1, c2, escala=3.0, corte=0.5, rough=0.5, borde=0.02, coat=0.0):
+    """Material con manchas (Tierra, huevo moteado, arena...): ruido -> dos colores."""
+    m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree
+    b = nt.nodes.get('Principled BSDF'); b.inputs['Roughness'].default_value = rough
+    if coat:
+        b.inputs['Coat Weight'].default_value = coat
+    tx = nt.nodes.new('ShaderNodeTexNoise'); tx.inputs['Scale'].default_value = escala; tx.inputs['Detail'].default_value = 6
+    cr = nt.nodes.new('ShaderNodeValToRGB')
+    cr.color_ramp.elements[0].position = corte; cr.color_ramp.elements[0].color = (*c1, 1)
+    cr.color_ramp.elements[1].position = corte + borde; cr.color_ramp.elements[1].color = (*c2, 1)
+    nt.links.new(tx.outputs['Fac'], cr.inputs[0]); nt.links.new(cr.outputs[0], b.inputs['Base Color'])
     return m
 
 
@@ -28,8 +49,8 @@ def _poner(o, m):
     o.data.materials.clear(); o.data.materials.append(m); return o
 
 
-def esfera(r, loc, m, esc=(1, 1, 1), padre=None, seg=40):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=r, location=loc, segments=seg, ring_count=seg // 2)
+def esfera(r, loc, m, esc=(1, 1, 1), padre=None, seg=32):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=r, location=loc, segments=seg, ring_count=max(8, seg // 2))
     o = bpy.context.object; o.scale = esc; bpy.ops.object.shade_smooth(); _poner(o, m)
     if padre: emparentar(o, padre)
     return o
@@ -40,6 +61,24 @@ def cilindro(r, h, loc, m, rot=(0, 0, 0), padre=None, v=32, r2=None):
         bpy.ops.mesh.primitive_cylinder_add(radius=r, depth=h, location=loc, rotation=rot, vertices=v)
     else:
         bpy.ops.mesh.primitive_cone_add(radius1=r, radius2=r2, depth=h, location=loc, rotation=rot, vertices=v)
+    o = bpy.context.object; bpy.ops.object.shade_smooth(); _poner(o, m)
+    if padre: emparentar(o, padre)
+    return o
+
+
+def caja(dim, loc, m, padre=None, rot=(0, 0, 0), bisel=0.0):
+    bpy.ops.mesh.primitive_cube_add(location=loc, rotation=rot); o = bpy.context.object
+    o.scale = (dim[0] / 2, dim[1] / 2, dim[2] / 2); _poner(o, m)
+    if bisel:
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        mod = o.modifiers.new('bisel', 'BEVEL'); mod.width = bisel; mod.segments = 3
+        bpy.ops.object.shade_smooth()
+    if padre: emparentar(o, padre)
+    return o
+
+
+def toro(r1, r2, loc, m, rot=(0, 0, 0), padre=None):
+    bpy.ops.mesh.primitive_torus_add(major_radius=r1, minor_radius=r2, location=loc, rotation=rot, major_segments=40, minor_segments=14)
     o = bpy.context.object; bpy.ops.object.shade_smooth(); _poner(o, m)
     if padre: emparentar(o, padre)
     return o
@@ -59,95 +98,391 @@ def emparentar(o, padre):
 
 def capsula(p0, p1, r, m, padre=None):
     p0, p1 = Vector(p0), Vector(p1); d = p1 - p0
-    c = cilindro(r, d.length, (p0 + p1) / 2, m, padre=None)
+    c = cilindro(r, d.length, (p0 + p1) / 2, m)
     c.rotation_mode = 'QUATERNION'; c.rotation_quaternion = d.to_track_quat('Z', 'Y')
-    a = esfera(r, p0, m); b = esfera(r, p1, m)
+    a = esfera(r, p0, m, seg=20); b = esfera(r, p1, m, seg=20)
     for o in (c, a, b):
         if padre: emparentar(o, padre)
     return c, a, b
 
 
+def suave(x):
+    x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
+
+
 class Pieza:
+    alto = 1.5      # altura aproximada (para encuadrar)
+    flota = 0.0     # altura a la que flota sobre el suelo (objetos que no se apoyan)
+
     def __init__(self):
         self.anclas = {}
+
+    def colocar(self, loc, escala):
+        self.raiz.location = loc; self.raiz.scale = (escala,) * 3; self.escala = escala; self.base = Vector(loc)
+
+    def centro(self):
+        return self.raiz.matrix_world @ Vector((0, 0, self.alto * 0.55))
+
+    def ancla(self, nombre, local):
+        self.anclas[nombre] = self.raiz.matrix_world @ Vector(local)
 
     def animar(self, t):
         pass
 
 
-# ---------------------------------------------------------------- MUNDOS
-def cielo(arriba=(0.95, 0.78, 0.45), horizonte=(0.98, 0.55, 0.25), fuerza=0.9):
-    w = bpy.data.worlds.new('cielo'); bpy.context.scene.world = w; w.use_nodes = True
+# ---------------------------------------------------------------- CIELOS (uno por escenario)
+def cielo(arriba, horizonte, fuerza=0.55, estrellas=False):
+    w = bpy.data.worlds.new('cielo'); w.use_nodes = True
     nt = w.node_tree; n = nt.nodes; n.clear()
     tc = n.new('ShaderNodeTexCoord'); sep = n.new('ShaderNodeSeparateXYZ'); cr = n.new('ShaderNodeValToRGB')
     bg = n.new('ShaderNodeBackground'); out = n.new('ShaderNodeOutputWorld')
     nt.links.new(tc.outputs['Generated'], sep.inputs[0]); nt.links.new(sep.outputs['Z'], cr.inputs[0])
     cr.color_ramp.elements[0].position = 0.45; cr.color_ramp.elements[0].color = (*horizonte, 1)
     cr.color_ramp.elements[1].position = 0.75; cr.color_ramp.elements[1].color = (*arriba, 1)
-    nt.links.new(cr.outputs[0], bg.inputs['Color']); bg.inputs['Strength'].default_value = fuerza
+    col = cr.outputs[0]
+    if estrellas:  # puntos brillantes sobre el fondo oscuro
+        tx = n.new('ShaderNodeTexNoise'); tx.inputs['Scale'].default_value = 420; tx.inputs['Detail'].default_value = 2
+        st = n.new('ShaderNodeValToRGB'); st.color_ramp.elements[0].position = 0.72; st.color_ramp.elements[0].color = (0, 0, 0, 1)
+        st.color_ramp.elements[1].position = 0.76; st.color_ramp.elements[1].color = (1, 1, 1, 1)
+        mx = n.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.blend_type = 'ADD'; mx.inputs[0].default_value = 1.0
+        nt.links.new(tc.outputs['Generated'], tx.inputs['Vector']); nt.links.new(tx.outputs['Fac'], st.inputs[0])
+        nt.links.new(cr.outputs[0], mx.inputs[6]); nt.links.new(st.outputs[0], mx.inputs[7]); col = mx.outputs[2]
+    nt.links.new(col, bg.inputs['Color']); bg.inputs['Strength'].default_value = fuerza
     nt.links.new(bg.outputs[0], out.inputs[0])
+    return w
 
 
-def luces(sol_energia=3.2, sol_color=(1.0, 0.86, 0.66), rot=(52, 8, 38)):
-    bpy.ops.object.light_add(type='SUN'); s = bpy.context.object
-    s.data.energy = sol_energia; s.data.color = sol_color; s.data.angle = math.radians(8)
-    s.rotation_euler = tuple(math.radians(a) for a in rot)
-    bpy.ops.object.light_add(type='AREA', location=(-4, -6, 6)); f = bpy.context.object
-    f.data.energy = 350; f.data.size = 8; f.data.color = (0.75, 0.85, 1.0)
-    f.rotation_euler = (math.radians(50), 0, math.radians(-35))
-    return s
+def suelo(radio, m, z=0.0):
+    bpy.ops.mesh.primitive_circle_add(vertices=64, radius=radio, fill_type='NGON', location=(0, 0, z)); return _poner(bpy.context.object, m)
 
 
-def arbol_silueta(x, y, alto, m_tronco, m_copa, rnd):
-    cilindro(0.12 * alto / 4, alto, (x, y, alto / 2), m_tronco, v=12)
-    n = rnd.randint(3, 5)
-    for k in range(n):  # copa en capas como los pinos/helechos de la referencia
+def luz_relleno(loc=(-4, -6, 6), energia=350, color=(0.75, 0.85, 1.0)):
+    bpy.ops.object.light_add(type='AREA', location=loc); f = bpy.context.object
+    f.data.energy = energia; f.data.size = 8; f.data.color = color
+    f.rotation_euler = (math.radians(50), 0, math.radians(-35)); return f
+
+
+def pino(x, y, alto, m_tronco, m_copa, rnd):
+    cilindro(0.12 * alto / 4, alto, (x, y, alto / 2), m_tronco, v=10)
+    n = rnd.randint(3, 4)
+    for k in range(n):  # copa en capas, como los arboles de la referencia
         z = alto * (0.45 + 0.55 * k / n); r = alto * (0.42 - 0.3 * k / n)
         cilindro(r, alto * 0.28, (x, y, z), m_copa, v=10, r2=r * 0.15)
 
 
+def palmera(x, y, alto, m_tronco, m_hoja, rnd):
+    for k in range(6):
+        cilindro(0.16 - k * 0.012, alto / 6, (x + 0.05 * k, y, alto / 12 + k * alto / 6), m_tronco, v=10)
+    for k in range(7):
+        a = k / 7 * math.tau + rnd.uniform(0, 0.4)
+        o = esfera(0.9, (x + 0.3 + math.cos(a) * 0.75, y + math.sin(a) * 0.75, alto - 0.1), m_hoja, esc=(1.1, 0.28, 0.06), seg=16)
+        o.rotation_euler = (0.35, -0.45, a)
+
+
+def nube(x, y, z, m, rnd, tam=1.0):
+    for k in range(5):
+        esfera(tam * rnd.uniform(0.5, 0.9), (x + (k - 2) * 0.6 * tam, y + rnd.uniform(-0.3, 0.3), z + rnd.uniform(-0.1, 0.35) * tam), m, esc=(1.2, 1, 0.8), seg=20)
+
+
+def anillo(rnd, n, dmin, dmax, f, abanico=1.25):
+    for i in range(n):
+        a = rnd.uniform(-abanico, abanico) + math.pi / 2; d = rnd.uniform(dmin, dmax)
+        f(math.cos(a) * d, math.sin(a) * d)
+
+
+# ---------------------------------------------------------------- ESCENARIOS
+# cada funcion arma el escenario en el origen y devuelve: cielo, luz del sol (energia, color, giro) y la altura del suelo
 def mundo_selva(rnd):
-    cielo(arriba=(0.35, 0.62, 0.95), horizonte=(1.0, 0.72, 0.38), fuerza=1.0)
-    luces(2.5, (1.0, 0.88, 0.68))
-    suelo = mat('musgo', (0.09, 0.26, 0.04), 0.85)
-    bpy.ops.mesh.primitive_circle_add(vertices=64, radius=40, fill_type='NGON'); o = bpy.context.object; _poner(o, suelo)
+    w = cielo((0.35, 0.62, 0.95), (1.0, 0.72, 0.38))
+    suelo(40, mat('musgo', (0.09, 0.26, 0.04), 0.85))
     tronco = mat('tronco', (0.2, 0.11, 0.05), 0.8)
     copas = [mat(f'copa{i}', c, 0.7) for i, c in enumerate([(0.02, 0.09, 0.03), (0.03, 0.13, 0.04), (0.015, 0.07, 0.035)])]
-    for i in range(34):  # fondo: arboles en anillo, siluetas oscuras
-        a = rnd.uniform(-1.25, 1.25) + math.pi / 2; d = rnd.uniform(9, 22)
-        arbol_silueta(math.cos(a) * d, math.sin(a) * d, rnd.uniform(5, 10), tronco, rnd.choice(copas), rnd)
-    hoja = mat('hoja', (0.08, 0.38, 0.05), 0.45, coat=0.4)
-    for i in range(22):  # helechos en primer plano y a los lados (dan profundidad)
+    hp = mat('hojapalma', (0.05, 0.3, 0.06), 0.5)
+    anillo(rnd, 22, 9, 22, lambda x, y: pino(x, y, rnd.uniform(5, 10), tronco, rnd.choice(copas), rnd))
+    anillo(rnd, 8, 6, 12, lambda x, y: palmera(x, y, rnd.uniform(3.5, 5.5), tronco, hp, rnd))
+    helechos(rnd, mat('hoja', (0.08, 0.38, 0.05), 0.45, coat=0.4))
+    rocas(rnd, 5)
+    return {'cielo': w, 'sol': (2.6, (1.0, 0.88, 0.68), (52, 8, 38))}
+
+
+def helechos(rnd, hoja, n=18):
+    for i in range(n):
         x = rnd.uniform(-5, 5); y = rnd.uniform(-4.5, 3)
-        if abs(x) < 1.6 and -2.5 < y < 1.2:
+        if abs(x) < 2.2 and -2.8 < y < 1.5:
             continue
-        for k in range(7):
-            a = k / 7 * math.tau + rnd.uniform(0, .4)
-            esfera(0.5, (x + math.cos(a) * 0.45, y + math.sin(a) * 0.45, 0.25), hoja, esc=(1.2, 0.22, 0.06)).rotation_euler = (0.5, 0, a)
-    roca = mat('roca', (0.38, 0.36, 0.33), 0.9)
-    for i in range(6):
-        esfera(rnd.uniform(.3, .6), (rnd.uniform(-4, 4), rnd.uniform(-1, 4), 0.1), roca, esc=(1.3, 1, .6), seg=16)
-    # tronco caido con musgo donde se sienta el personaje
-    cilindro(0.42, 4.2, (0, 0.2, 0.36), tronco, rot=(0, math.pi / 2, 0.12))
-    return {'asiento': (0, 0.2, 0.8)}
+        for k in range(6):
+            a = k / 6 * math.tau + rnd.uniform(0, .4)
+            esfera(0.5, (x + math.cos(a) * 0.45, y + math.sin(a) * 0.45, 0.25), hoja, esc=(1.2, 0.22, 0.06), seg=14).rotation_euler = (0.5, 0, a)
 
 
-MUNDOS = {'selva': mundo_selva}
+def rocas(rnd, n, color=(0.38, 0.36, 0.33)):
+    roca = mat('roca', color, 0.9)
+    for i in range(n):
+        x, y = rnd.uniform(-4.5, 4.5), rnd.uniform(-1, 4)
+        if abs(x) < 2.0 and y < 1.5:
+            continue
+        esfera(rnd.uniform(.3, .6), (x, y, 0.1), roca, esc=(1.3, 1, .6), seg=14)
 
 
-# ---------------------------------------------------------------- PERSONAJES Y OBJETOS
-class Mono(Pieza):
-    """Macaco sentado: se rasca la cabeza, parpadea, mueve la cola y gira la cabeza."""
+def mundo_campo(rnd):
+    w = cielo((0.32, 0.6, 0.95), (0.85, 0.92, 1.0))
+    suelo(40, mat('pasto', (0.18, 0.5, 0.08), 0.85))
+    madera = mat('valla', (0.5, 0.3, 0.14), 0.7)
+    for k in range(-7, 8):  # valla de madera al fondo (como la granja de la referencia)
+        caja((0.12, 0.12, 1.0), (k * 0.9, 3.2, 0.5), madera)
+    for z in (0.45, 0.8):
+        caja((13.5, 0.08, 0.12), (0, 3.15, z), madera)
+    colinas = mat('colina', (0.22, 0.55, 0.12), 0.9)
+    for k in range(6):
+        esfera(rnd.uniform(5, 9), (rnd.uniform(-18, 18), rnd.uniform(16, 26), -2.5), colinas, esc=(1.6, 1, 0.55), seg=24)
+    blanco = mat('nube', (1, 1, 1), 0.9)
+    for k in range(5):
+        nube(rnd.uniform(-12, 12), rnd.uniform(18, 28), rnd.uniform(6, 10), blanco, rnd, rnd.uniform(1.2, 2.0))
+    copas = [mat('copacampo', (0.1, 0.35, 0.08), 0.7)]
+    anillo(rnd, 6, 12, 18, lambda x, y: pino(x, y, rnd.uniform(4, 6), mat('tronco', (0.2, 0.11, 0.05), 0.8), copas[0], rnd))
+    return {'cielo': w, 'sol': (2.2, (1.0, 0.95, 0.85), (50, 6, 30))}
 
-    def __init__(self, loc=(0, 0, 0), escala=1.0, accion='rascar'):
+
+def mundo_ciudad(rnd):
+    w = cielo((0.35, 0.6, 0.92), (0.95, 0.82, 0.7))
+    suelo(40, mat('acera', (0.55, 0.55, 0.56), 0.8))
+    caja((60, 3.2, 0.02), (0, 1.6, 0.01), mat('asfalto', (0.12, 0.12, 0.13), 0.7))
+    linea = mat('linea', (1, 0.9, 0.3), 0.5)
+    for k in range(-10, 11):
+        caja((1.0, 0.12, 0.025), (k * 2.4, 1.6, 0.02), linea)
+    colores = [(0.85, 0.55, 0.4), (0.55, 0.7, 0.85), (0.9, 0.82, 0.6), (0.6, 0.55, 0.75), (0.75, 0.8, 0.82), (0.85, 0.45, 0.4)]
+    vidrio = mat('ventana', (0.75, 0.88, 1.0), 0.1, emision=0.25, coat=1)
+    for k in range(-6, 7):  # fila de edificios con ventanas
+        alto = rnd.uniform(4, 14); x = k * 3.3 + rnd.uniform(-0.3, 0.3); y = rnd.uniform(5.5, 8)
+        caja((2.8, 2.8, alto), (x, y, alto / 2), mat('edificio', rnd.choice(colores), 0.7), bisel=0.08)
+        for fz in range(1, int(alto / 1.3)):
+            for fx in (-0.7, 0, 0.7):
+                caja((0.42, 0.05, 0.6), (x + fx, y - 1.42, fz * 1.3), vidrio)
+    poste = mat('poste', (0.2, 0.22, 0.25), 0.4, metal=0.6); foco = mat('farol', (1, 0.9, 0.6), 0.3, emision=3)
+    for k in range(-3, 4):
+        cilindro(0.06, 3, (k * 4.5, 3.6, 1.5), poste, v=10); esfera(0.18, (k * 4.5, 3.6, 3.05), foco, seg=14)
+    arboles = mat('arbolciudad', (0.15, 0.45, 0.12), 0.7)
+    for k in range(-4, 5):
+        cilindro(0.08, 1.2, (k * 3.6 + 1.8, 4.2, 0.6), mat('tronco', (0.2, 0.11, 0.05), 0.8), v=10); esfera(0.65, (k * 3.6 + 1.8, 4.2, 1.6), arboles, seg=16)
+    return {'cielo': w, 'sol': (2.2, (1.0, 0.9, 0.78), (48, 10, 25))}
+
+
+def mundo_laboratorio(rnd):
+    w = cielo((0.85, 0.9, 0.95), (0.85, 0.9, 0.95), 0.9)
+    suelo(30, mat('baldosa', (0.62, 0.66, 0.7), 0.35, coat=0.5))
+    pared = mat('pared', (0.38, 0.58, 0.7), 0.8)
+    caja((24, 0.3, 9), (0, 4.0, 4.5), pared); caja((0.3, 14, 9), (-7.5, -1, 4.5), pared)
+    mesa = mat('mesa', (0.92, 0.93, 0.95), 0.3, coat=0.6); pata = mat('pata', (0.3, 0.32, 0.36), 0.3, metal=0.7)
+    for x0 in (-4.2, 4.2):
+        caja((2.8, 1.2, 0.1), (x0, 2.6, 1.0), mesa, bisel=0.03)
+        for dx in (-1.3, 1.3):
+            caja((0.08, 0.08, 1.0), (x0 + dx, 2.6, 0.5), pata)
+        for k, c in enumerate([(0.2, 0.9, 0.5), (0.95, 0.35, 0.6), (0.3, 0.6, 1.0)]):
+            liq = mat('liquido', c, 0.1, emision=1.5)
+            cilindro(0.16, 0.42, (x0 - 0.8 + k * 0.8, 2.6, 1.26), mat('vidrio', (0.9, 0.95, 1.0), 0.05, alpha=0.35), v=20)
+            cilindro(0.14, 0.24, (x0 - 0.8 + k * 0.8, 2.6, 1.17), liq, v=20)
+    estante = mat('estante', (0.85, 0.86, 0.9), 0.5)
+    for z in (3.2, 4.2):
+        caja((5, 0.5, 0.08), (0, 3.7, z), estante)
+        for k in range(6):
+            cilindro(0.15, 0.5, (-2 + k * 0.8, 3.7, z + 0.29), mat('frasco', rnd.choice([(0.3, 0.6, 1.0), (0.95, 0.6, 0.2), (0.4, 0.85, 0.5)]), 0.2, emision=0.6), v=16)
+    luz = mat('lampara', (1, 1, 1), 0.2, emision=4)
+    for x in (-3, 0, 3):
+        caja((1.8, 0.5, 0.06), (x, 1, 6.2), luz)
+    return {'cielo': w, 'sol': (1.4, (1.0, 0.98, 0.95), (40, 5, 20))}
+
+
+def mundo_espacio(rnd):
+    w = cielo((0.01, 0.01, 0.04), (0.04, 0.02, 0.1), 1.0, estrellas=True)
+    tierra = mat_ruido('planetaLejano', (0.15, 0.35, 0.85), (0.25, 0.6, 0.25), escala=2.5, corte=0.52)
+    esfera(9, (-16, 30, -6), tierra, seg=48)
+    esfera(2.2, (14, 26, 8), mat_ruido('luna', (0.6, 0.6, 0.62), (0.45, 0.45, 0.48), escala=6, corte=0.5), seg=32)
+    esfera(1.2, (-9, 22, 12), mat('planetaRojo', (0.85, 0.35, 0.2), 0.6), seg=24)
+    toro(2.1, 0.06, (-9, 22, 12), mat('anillo', (0.9, 0.8, 0.6), 0.6), rot=(1.2, 0.2, 0))
+    return {'cielo': w, 'sol': (3.5, (1.0, 0.97, 0.92), (35, 20, 60)), 'sin_suelo': True}
+
+
+def mundo_oceano(rnd):
+    w = cielo((0.1, 0.45, 0.75), (0.02, 0.12, 0.3), 0.8)
+    suelo(40, mat_ruido('arenaMar', (0.55, 0.5, 0.38), (0.48, 0.44, 0.32), escala=4, corte=0.5, rough=0.9))
+    alga = mat('alga', (0.1, 0.55, 0.3), 0.6); coral = [mat('coral', c, 0.6) for c in [(1, 0.45, 0.4), (1, 0.7, 0.3), (0.85, 0.4, 0.8)]]
+    for k in range(26):
+        x, y = rnd.uniform(-8, 8), rnd.uniform(-2, 7)
+        if abs(x) < 2.2 and y < 2:
+            continue
+        for s in range(rnd.randint(3, 6)):
+            esfera(0.18, (x + 0.05 * math.sin(s), y, 0.25 + s * 0.32), alga, esc=(0.6, 0.35, 1.2), seg=12)
+    for k in range(10):
+        x, y = rnd.uniform(-7, 7), rnd.uniform(0, 6)
+        if abs(x) < 2.2 and y < 2:
+            continue
+        esfera(rnd.uniform(0.3, 0.6), (x, y, 0.25), rnd.choice(coral), esc=(1, 1, 1.3), seg=14)
+    rocas(rnd, 6, (0.3, 0.33, 0.36))
+    return {'cielo': w, 'sol': (1.6, (0.7, 0.9, 1.0), (60, 5, 20))}
+
+
+def mundo_cielo(rnd):
+    w = cielo((0.12, 0.38, 0.85), (0.55, 0.75, 0.98))
+    blanco = mat('nube', (0.92, 0.94, 0.97), 0.9)
+    for k in range(16):
+        nube(rnd.uniform(-14, 14), rnd.uniform(-2, 20), rnd.uniform(-3.5, -1.2), blanco, rnd, rnd.uniform(1.2, 2.6))
+    for k in range(6):
+        nube(rnd.uniform(-14, 14), rnd.uniform(10, 24), rnd.uniform(2, 6), blanco, rnd, rnd.uniform(1, 1.8))
+    return {'cielo': w, 'sol': (2.0, (1.0, 0.96, 0.88), (45, 10, 30)), 'sin_suelo': True}
+
+
+def mundo_desierto(rnd):
+    w = cielo((0.95, 0.55, 0.3), (1.0, 0.72, 0.42))
+    arena = mat_ruido('arena', (0.85, 0.58, 0.3), (0.78, 0.5, 0.25), escala=3, corte=0.5, rough=0.9)
+    suelo(40, arena)
+    for k in range(10):
+        esfera(rnd.uniform(4, 8), (rnd.uniform(-20, 20), rnd.uniform(10, 26), -2.8), arena, esc=(1.8, 1, 0.5), seg=24)
+    cactus = mat('cactus', (0.25, 0.55, 0.22), 0.6)
+    for k in range(7):
+        x, y = rnd.uniform(-7, 7), rnd.uniform(1.5, 8)
+        if abs(x) < 2.2 and y < 2.5:
+            continue
+        cilindro(0.22, 1.8, (x, y, 0.9), cactus, v=14); esfera(0.22, (x, y, 1.8), cactus, seg=14)
+        capsula((x + 0.2, y, 1.0), (x + 0.55, y, 1.4), 0.12, cactus)
+    rocas(rnd, 5, (0.65, 0.45, 0.32))
+    return {'cielo': w, 'sol': (2.0, (1.0, 0.85, 0.6), (35, 10, 40))}
+
+
+def mundo_montana(rnd):
+    w = cielo((0.3, 0.55, 0.95), (0.85, 0.92, 1.0))
+    nieve = mat('nieve', (0.95, 0.97, 1.0), 0.5)
+    suelo(40, mat('nieveSuelo', (0.78, 0.82, 0.88), 0.6))
+    roca = mat('montana', (0.42, 0.42, 0.48), 0.8)
+    for k in range(7):
+        x = rnd.uniform(-22, 22); y = rnd.uniform(14, 28); h = rnd.uniform(8, 16)
+        cilindro(h * 0.7, h, (x, y, h / 2 - 0.5), roca, v=8, r2=0.2)
+        cilindro(h * 0.27, h * 0.38, (x, y, h * 0.81 - 0.5), nieve, v=8, r2=0.1)
+    copa = mat('pinonieve', (0.05, 0.25, 0.12), 0.7)
+    anillo(rnd, 16, 7, 14, lambda x, y: pino(x, y, rnd.uniform(3, 6), mat('tronco', (0.2, 0.11, 0.05), 0.8), copa, rnd))
+    return {'cielo': w, 'sol': (1.6, (1.0, 0.97, 0.92), (40, 10, 30))}
+
+
+def mundo_casa(rnd):
+    w = cielo((0.95, 0.9, 0.82), (0.95, 0.9, 0.82), 0.8)
+    suelo(30, mat_ruido('madera', (0.55, 0.34, 0.18), (0.5, 0.3, 0.16), escala=8, corte=0.5, rough=0.5))
+    pared = mat('paredCasa', (0.8, 0.62, 0.45), 0.85)
+    caja((24, 0.3, 8), (0, 4.0, 4), pared); caja((0.3, 14, 8), (-7.5, -1, 4), pared)
+    caja((2.6, 0.1, 2.2), (3.2, 3.84, 3.0), mat('ventanaLuz', (1, 0.95, 0.8), 0.3, emision=2.5))
+    marco = mat('marco', (1, 1, 1), 0.5)
+    caja((2.8, 0.14, 0.12), (3.2, 3.8, 4.15), marco); caja((2.8, 0.14, 0.12), (3.2, 3.8, 1.85), marco)
+    sofa = mat('sofa', (0.3, 0.45, 0.7), 0.8)
+    caja((3.4, 1.1, 0.6), (-3.5, 3.0, 0.45), sofa, bisel=0.15); caja((3.4, 0.35, 0.9), (-3.5, 3.45, 1.1), sofa, bisel=0.15)
+    caja((1.6, 0.9, 0.08), (-3.5, 1.6, 0.55), mat('mesita', (0.4, 0.25, 0.14), 0.5), bisel=0.03)
+    caja((5, 3, 0.02), (0, 0.5, 0.012), mat('alfombra', (0.75, 0.35, 0.3), 0.9))
+    cilindro(0.05, 1.8, (5.5, 3.0, 0.9), mat('pie', (0.2, 0.2, 0.2), 0.4, metal=0.5), v=10)
+    cilindro(0.35, 0.4, (5.5, 3.0, 1.9), mat('pantalla', (1, 0.9, 0.7), 0.4, emision=2), v=20, r2=0.2)
+    planta = mat('planta', (0.15, 0.5, 0.15), 0.6)
+    cilindro(0.3, 0.5, (-6.4, 2.8, 0.25), mat('maceta', (0.8, 0.45, 0.3), 0.6), v=16)
+    for k in range(6):
+        esfera(0.45, (-6.4 + 0.25 * math.cos(k), 2.8 + 0.25 * math.sin(k), 0.9 + 0.12 * k), planta, esc=(0.5, 0.25, 1), seg=12).rotation_euler = (0.4, 0, k)
+    return {'cielo': w, 'sol': (1.5, (1.0, 0.9, 0.75), (45, 8, 25))}
+
+
+MUNDOS = {'selva': mundo_selva, 'campo': mundo_campo, 'ciudad': mundo_ciudad, 'laboratorio': mundo_laboratorio, 'espacio': mundo_espacio,
+          'oceano': mundo_oceano, 'cielo': mundo_cielo, 'desierto': mundo_desierto, 'montana': mundo_montana, 'casa': mundo_casa}
+
+
+# ---------------------------------------------------------------- PERSONAJES
+PIELES = [(0.93, 0.72, 0.58), (0.78, 0.55, 0.38), (0.55, 0.36, 0.22), (0.98, 0.8, 0.68)]
+ROPAS = [(0.2, 0.45, 0.85), (0.85, 0.3, 0.3), (0.25, 0.65, 0.4), (0.95, 0.7, 0.2), (0.55, 0.35, 0.75), (0.2, 0.2, 0.25), (0.95, 0.95, 0.95)]
+PELOS = [(0.08, 0.05, 0.03), (0.25, 0.14, 0.06), (0.05, 0.05, 0.05), (0.45, 0.3, 0.15)]
+
+
+class Persona(Pieza):
+    """Persona estilizada (sin parecido con nadie real). Acciones: hablar, caminar, senalar, sorpresa, saltar, correr.
+    Cejas oscuras SIEMPRE; nada le tapa la cara."""
+    alto = 1.95
+
+    def __init__(self, accion='hablar', variante=0, traje=None, rnd=None):
         super().__init__(); self.accion = accion
-        piel = mat('pelo', (0.42, 0.27, 0.15), 0.75); pecho = mat('pecho', (0.72, 0.55, 0.4), 0.8)
-        cara = mat('cara', (0.86, 0.52, 0.47), 0.45, coat=0.2); ojo = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        rr = random.Random(variante)
+        piel = mat('piel', PIELES[variante % len(PIELES)], 0.55, coat=0.15)
+        ropa = mat('ropa', traje or ROPAS[rr.randrange(len(ROPAS))], 0.7); pant = mat('pantalon', rr.choice([(0.15, 0.2, 0.35), (0.25, 0.25, 0.28), (0.35, 0.28, 0.2)]), 0.75)
+        pelo = mat('pelo', PELOS[rr.randrange(len(PELOS))], 0.6); negro = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        brillo = mat('brillo', (1, 1, 1), 0.2, emision=2.0); ceja = mat('cejaOscura', (0.06, 0.04, 0.03), 0.7); zap = mat('zapato', (0.12, 0.1, 0.1), 0.5)
+        self.raiz = vacio((0, 0, 0), nombre='persona'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0.9), r, 'cuerpo'); c = self.cuerpo
+        capsula((0, 0, 0.98), (0, 0, 1.32), 0.25, ropa, c)
+        self.piernas = []
+        for sx in (-1, 1):
+            h = vacio((sx * 0.13, 0, 0.88), r, 'cadera')
+            capsula((sx * 0.13, 0, 0.86), (sx * 0.13, 0, 0.16), 0.095, pant, h)
+            esfera(0.11, (sx * 0.13, -0.07, 0.07), zap, (1, 1.6, 0.7), h, seg=16)
+            self.piernas.append(h)
+        self.cabeza = vacio((0, 0, 1.5), c, 'cabeza'); k = self.cabeza
+        cilindro(0.08, 0.14, (0, 0, 1.52), piel, padre=k, v=14)
+        esfera(0.28, (0, 0, 1.76), piel, padre=k)
+        esfera(0.295, (0, 0.05, 1.82), pelo, (1.02, 1.0, 0.82), k)  # pelo: cubre arriba y atras, la cara queda libre
+        self.ojos = []
+        blanco_ojo = mat('blancoOjo', (0.97, 0.97, 0.97), 0.2, coat=0.6)
+        for sx in (-1, 1):
+            esfera(0.065, (sx * 0.1, -0.235, 1.77), blanco_ojo, (1, 0.5, 1.15), k, seg=16)
+            o = esfera(0.04, (sx * 0.1, -0.268, 1.765), negro, padre=k, seg=16); self.ojos.append(o)
+            esfera(0.012, (sx * 0.1 + 0.014, -0.305, 1.785), brillo, padre=k, seg=10)
+            esfera(0.055, (sx * 0.1, -0.25, 1.86), ceja, (1.3, 0.35, 0.3), k, seg=12)
+        esfera(0.04, (0, -0.28, 1.71), piel, padre=k, seg=14)
+        self.boca = esfera(0.045, (0, -0.255, 1.635), mat('boca', (0.35, 0.08, 0.08), 0.4), (1.3, 0.4, 0.35), k, seg=14)
+        self.brazos = []
+        for sx in (-1, 1):
+            h = vacio((sx * 0.31, 0, 1.3), c, 'hombro')
+            capsula((sx * 0.31, 0, 1.3), (sx * 0.37, 0, 0.86), 0.075, ropa, h)
+            esfera(0.08, (sx * 0.38, 0, 0.8), piel, padre=h, seg=16)
+            self.brazos.append((h, sx))
+
+    def brazo(self, i, arriba, adelante=0.0):
+        h, sx = self.brazos[i]
+        h.rotation_euler = (-adelante, -sx * arriba, 0)  # sube por fuera (hacia el lado): nunca cruza la cara
+
+    def animar(self, t):
+        a = self.accion; habla = a in ('hablar', 'senalar')
+        self.cabeza.rotation_euler = (0.05 * math.sin(t * 1.7), 0, 0.12 * math.sin(t * 0.8))
+        self.boca.scale = (1.3, 0.4, 0.35 + (0.5 * abs(math.sin(t * 9)) if habla else 0.0) + (0.9 if a == 'sorpresa' else 0))
+        parp = (t % 3.1) < 0.12
+        for o in self.ojos:
+            o.scale = (1, 1, 0.15 if parp else 1)
+        z = 0.0; y = 0.0
+        if a in ('caminar', 'correr'):
+            v = 7 if a == 'correr' else 4.5; amp = 0.6 if a == 'correr' else 0.4
+            for i, (h, sx) in enumerate(self.brazos):
+                h.rotation_euler = (amp * math.sin(t * v + i * math.pi), -sx * 0.08, 0)
+            for i, h in enumerate(self.piernas):
+                h.rotation_euler = (-amp * math.sin(t * v + i * math.pi), 0, 0)
+            z = 0.04 * abs(math.sin(t * v)); y = -0.25 * t * (1.8 if a == 'correr' else 1)
+        elif a == 'sorpresa':
+            for i in range(2):
+                self.brazo(i, 2.5 * suave(t / 0.5))
+            z = 0.12 * abs(math.sin(t * 3))
+        elif a == 'saltar':
+            for i in range(2):
+                self.brazo(i, 2.6)
+            z = 0.55 * abs(math.sin(t * 2.6))
+        elif a == 'senalar':
+            self.brazo(1, 1.5 * suave((t - 0.3) / 0.5), 0.5); self.brazo(0, 0.15 + 0.05 * math.sin(t * 2))
+        else:  # hablar: gesto con una mano
+            self.brazo(0, 0.12); self.brazo(1, 0.6 + 0.35 * math.sin(t * 2.3), 0.4)
+        self.cuerpo.rotation_euler = (0, 0.03 * math.sin(t * 1.4), 0)
+        self.raiz.location = self.base + Vector((0, y * self.escala, z * self.escala))
+        self.ancla('cabeza', (0.3, 0, 1.85)); self.ancla('cuerpo', (0.2, -0.2, 1.1))
+
+
+class Mono(Pieza):
+    """Macaco sentado: se rasca la cabeza, parpadea, mueve la cola y respira."""
+    alto = 2.1
+
+    def __init__(self, accion='rascar', **_):
+        super().__init__(); self.accion = accion
+        piel = mat('pelomono', (0.42, 0.27, 0.15), 0.75); pecho = mat('pecho', (0.72, 0.55, 0.4), 0.8)
+        cara = mat('caramono', (0.86, 0.52, 0.47), 0.45, coat=0.2); ojo = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
         brillo = mat('brillo', (1, 1, 1), 0.2, emision=2.0); ceja = mat('ceja', (0.12, 0.07, 0.04), 0.7)
-        self.raiz = vacio((0, 0, 0), nombre='mono'); r = self.raiz  # se arma en el origen y luego se coloca
+        self.raiz = vacio((0, 0, 0), nombre='mono'); r = self.raiz
         esfera(0.55, (0, 0, 0.75), piel, (1, 0.85, 1.15), r)
         esfera(0.4, (0, -0.25, 0.7), pecho, (0.95, 0.6, 1.1), r)
-        for sx in (-1, 1):  # patas dobladas (sentado)
+        for sx in (-1, 1):
             esfera(0.3, (sx * 0.32, -0.25, 0.32), piel, (1, 1.4, 0.8), r)
             esfera(0.14, (sx * 0.3, -0.62, 0.15), cara, (1, 1.5, 0.6), r)
         self.cabeza = vacio((0, -0.05, 1.38), r, 'cabeza'); c = self.cabeza
@@ -159,8 +494,8 @@ class Mono(Pieza):
         for sx in (-1, 1):
             o = esfera(0.07, (sx * 0.12, -0.5, 1.74), ojo, padre=c); self.ojos.append(o)
             esfera(0.022, (sx * 0.12 + 0.03, -0.565, 1.77), brillo, padre=c)
-            esfera(0.09, (sx * 0.13, -0.47, 1.85), ceja, (1.1, 0.35, 0.3), c)  # cejas oscuras SIEMPRE
-            esfera(0.13, (sx * 0.43, -0.02, 1.76), cara, (0.45, 1, 1), c)  # orejas
+            esfera(0.09, (sx * 0.13, -0.47, 1.85), ceja, (1.1, 0.35, 0.3), c)
+            esfera(0.13, (sx * 0.43, -0.02, 1.76), cara, (0.45, 1, 1), c)
         self.brazos = []
         for sx in (-1, 1):
             h = vacio((sx * 0.46, -0.08, 1.15), r, 'hombro')
@@ -171,50 +506,437 @@ class Mono(Pieza):
         for k in range(6):
             p = vacio((0, 0.45 + k * 0.12, 0.35 + k * 0.05), r, 'cola'); esfera(0.08 - k * 0.006, (0, 0.45 + k * 0.12, 0.35 + k * 0.05), piel, padre=p)
             self.cola.append((p, p.location.x))
-        r.location = loc; r.scale = (escala,) * 3
 
     def animar(self, t):
-        sx_cab = 0.18 * math.sin(t * 1.3)
-        self.cabeza.rotation_euler = (0.08 * math.sin(t * 0.9), 0, sx_cab)
-        der = self.brazos[0]
-        if self.accion == 'rascar':
-            sube = min(1, max(0, (t - 0.6) / 0.8))  # el brazo sube a la cabeza y rasca
-            sube = sube * sube * (3 - 2 * sube)
-            der.rotation_euler = (0, 2.9 * sube + 0.12 * sube * math.sin(t * 14), 0)  # sube por fuera: nunca tapa la cara
+        self.cabeza.rotation_euler = (0.08 * math.sin(t * 0.9), 0, 0.18 * math.sin(t * 1.3))
+        sube = suave((t - 0.6) / 0.8) if self.accion == 'rascar' else 0
+        self.brazos[0].rotation_euler = (0, 2.9 * sube + 0.12 * sube * math.sin(t * 14), 0)
         self.brazos[1].rotation_euler = (0.1 * math.sin(t * 1.1), 0, 0)
         parp = (t % 2.7) < 0.12
         for o in self.ojos:
             o.scale = (1, 1, 0.12 if parp else 1)
         for k, (p, x0) in enumerate(self.cola):
             p.location.x = x0 + 0.03 * k * math.sin(t * 2.2 - k * 0.5)
-        self.raiz.location.z = self.base_z + 0.015 * math.sin(t * 2.2)  # respira
-        self.anclas['cabeza'] = self.raiz.matrix_world @ (self.cabeza.matrix_local @ Vector((0.43, -0.02, 0.38)))  # la oreja: la linea nunca cruza la cara
-        self.anclas['cuerpo'] = self.raiz.matrix_world @ Vector((0, -0.2, 0.8))
+        self.raiz.location = self.base + Vector((0, 0, 0.015 * math.sin(t * 2.2)))
+        self.ancla('cabeza', (0.43, -0.07, 1.76)); self.ancla('cuerpo', (0, -0.2, 0.8))
 
 
+class Gallina(Pieza):
+    """Gallina que picotea el suelo y mueve la cola."""
+    alto = 1.3
+
+    def __init__(self, **_):
+        super().__init__()
+        blanco = mat('plumas', (0.97, 0.95, 0.92), 0.7); rojo = mat('cresta', (0.9, 0.12, 0.1), 0.5); ama = mat('pico', (1, 0.7, 0.1), 0.4)
+        ojo = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='gallina'); r = self.raiz
+        for sx in (-1, 1):
+            cilindro(0.03, 0.4, (sx * 0.12, 0, 0.2), ama, padre=r, v=8)
+        self.cuerpo = vacio((0, 0, 0.6), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.42, (0, 0.05, 0.65), blanco, (0.85, 1.15, 0.85), c)
+        self.cola = esfera(0.25, (0, 0.5, 0.85), blanco, (0.5, 0.6, 1.1), c)
+        self.cabeza = vacio((0, -0.3, 0.85), c, 'cabeza'); k = self.cabeza
+        esfera(0.2, (0, -0.38, 1.05), blanco, padre=k)
+        for z, s in ((1.27, 0.08), (1.25, 0.07)):
+            esfera(s, (0, -0.38 + (z - 1.26) * 3, z), rojo, padre=k, seg=14)
+        esfera(0.06, (0, -0.42, 1.28), rojo, padre=k, seg=14)
+        cilindro(0.06, 0.15, (0, -0.6, 1.02), ama, rot=(math.pi / 2, 0, 0), padre=k, v=12, r2=0.0)
+        esfera(0.05, (0, -0.52, 0.93), rojo, (0.7, 0.7, 1.2), k, seg=12)
+        for sx in (-1, 1):
+            esfera(0.03, (sx * 0.14, -0.5, 1.1), ojo, padre=k, seg=12)
+
+    def animar(self, t):
+        pico = max(0, math.sin(t * 2.4)) ** 3
+        self.cuerpo.rotation_euler = (0.45 * pico, 0, 0)
+        self.cabeza.rotation_euler = (0.5 * pico, 0, 0.2 * math.sin(t * 1.3))
+        self.cola.rotation_euler = (0, 0, 0.2 * math.sin(t * 5))
+        self.raiz.location = self.base
+        self.ancla('cabeza', (0.15, -0.4, 1.25)); self.ancla('cuerpo', (0.3, 0, 0.7))
+
+
+class Dinosaurio(Pieza):
+    """Dinosaurio de cuello largo que baja la cabeza (como en la referencia)."""
+    alto = 4.2
+
+    def __init__(self, **_):
+        super().__init__()
+        verde = mat_ruido('piel_dino', (0.28, 0.42, 0.18), (0.22, 0.34, 0.14), escala=6, corte=0.5, rough=0.7); claro = mat('vientre', (0.55, 0.62, 0.35), 0.7)
+        ojo = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='dino'); r = self.raiz
+        esfera(1.0, (0, 0.6, 1.9), verde, (0.8, 1.5, 0.75), r)
+        esfera(0.8, (0, 0.45, 1.6), claro, (0.7, 1.2, 0.55), r)
+        for sx in (-1, 1):
+            for sy in (-0.3, 1.4):
+                cilindro(0.22, 1.5, (sx * 0.45, sy, 0.75), verde, padre=r, v=14)
+        cilindro(0.45, 2.6, (0, 2.6, 1.6), verde, rot=(-1.25, 0, 0), padre=r, v=16, r2=0.05)
+        self.cuello = []
+        padre = r; p = Vector((0, -0.4, 2.3))
+        for k in range(6):
+            piv = vacio(tuple(p), padre, 'cuello'); self.cuello.append(piv)
+            esfera(0.3 - k * 0.025, tuple(p + Vector((0, -0.1, 0.32))), verde, padre=piv, seg=18)
+            padre = piv; p = p + Vector((0, -0.12, 0.38))
+        self.cabeza = vacio(tuple(p), padre, 'cabeza')
+        esfera(0.3, tuple(p + Vector((0, -0.15, 0.15))), verde, (0.8, 1.4, 0.7), self.cabeza)
+        for sx in (-1, 1):
+            esfera(0.05, tuple(p + Vector((sx * 0.2, -0.2, 0.25))), ojo, padre=self.cabeza, seg=12)
+
+    def animar(self, t):
+        baja = 0.5 + 0.5 * math.sin(t * 0.9 - 1.2)
+        for k, piv in enumerate(self.cuello):
+            piv.rotation_euler = (0.12 * baja + 0.03 * math.sin(t * 1.5), 0, 0.03 * math.sin(t * 0.7))
+        self.raiz.location = self.base
+        self.anclas['cabeza'] = self.cabeza.matrix_world @ Vector((0, -0.1, 0.35)); self.ancla('cuerpo', (0.8, 0.6, 2.0))
+
+
+class Ballena(Pieza):
+    """Ballena que nada: la cola sube y baja, avanza despacio."""
+    alto = 3.6; flota = 1.6
+
+    def __init__(self, **_):
+        super().__init__()
+        lomo = mat('ballena', (0.22, 0.32, 0.45), 0.4, coat=0.5); panza = mat('panza', (0.82, 0.85, 0.88), 0.5)
+        ojo = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='ballena'); r = self.raiz
+        esfera(1.0, (0, 0, 0), lomo, (2.4, 0.95, 0.85), r, seg=40)
+        esfera(0.9, (0.2, 0, -0.22), panza, (2.1, 0.8, 0.55), r, seg=32)
+        for sy in (-1, 1):
+            esfera(0.08, (-1.6, sy * 0.72, 0.15), ojo, padre=r, seg=12)
+            esfera(0.5, (-0.6, sy * 0.95, -0.35), lomo, (0.9, 0.25, 0.12), r, seg=16).rotation_euler = (sy * 0.5, 0.4, 0)
+        self.cola = vacio((2.1, 0, 0), r, 'cola')
+        esfera(0.45, (2.6, 0, 0.05), lomo, (1.2, 0.5, 0.4), self.cola, seg=20)
+        for sy in (-1, 1):
+            esfera(0.55, (3.3, sy * 0.45, 0.1), lomo, (0.6, 0.9, 0.1), self.cola, seg=20)
+
+    def animar(self, t):
+        self.cola.rotation_euler = (0, 0.35 * math.sin(t * 2.2), 0)
+        self.raiz.rotation_euler = (0, 0.06 * math.sin(t * 2.2 + 1), 0)
+        self.raiz.location = self.base + Vector((-0.25 * t * self.escala, 0, 0.15 * math.sin(t * 1.1)))
+        self.ancla('cabeza', (-1.8, -0.5, 0.6)); self.ancla('cuerpo', (0, -0.8, 0.5))
+
+    def centro(self):
+        return self.raiz.matrix_world @ Vector((0.4, 0, 0))
+
+
+class Peces(Pieza):
+    """Cardumen de peces de colores que gira."""
+    alto = 1.4; flota = 1.4
+
+    def __init__(self, **_):
+        super().__init__()
+        self.raiz = vacio((0, 0, 0), nombre='peces'); self.peces = []
+        cols = [(1, 0.55, 0.15), (0.2, 0.7, 1), (1, 0.85, 0.2), (0.95, 0.4, 0.6)]
+        for k in range(9):
+            p = vacio((0, 0, 0), self.raiz, 'pez'); m = mat('pez', cols[k % 4], 0.35, coat=0.8)
+            esfera(0.18, (0, 0, 0), m, (1.5, 0.55, 0.8), p, seg=18)
+            cilindro(0.14, 0.2, (0.3, 0, 0), m, rot=(0, math.pi / 2, 0), padre=p, v=3, r2=0.0)
+            self.peces.append((p, k))
+
+    def animar(self, t):
+        for p, k in self.peces:
+            a = t * 0.8 + k * 0.7; rad = 0.9 + 0.25 * (k % 3)
+            p.location = (math.cos(a) * rad, math.sin(a) * rad * 0.6, 0.25 * math.sin(a * 2 + k))
+            p.rotation_euler = (0, 0, a + math.pi / 2 + math.pi)
+        self.raiz.location = self.base
+        self.ancla('cuerpo', (0, 0, 0.3))
+
+    def centro(self):
+        return self.raiz.matrix_world @ Vector((0, 0, 0))
+
+
+# ---------------------------------------------------------------- OBJETOS
 class ADN(Pieza):
     """Doble helice que gira y brilla."""
+    alto = 2.6; flota = 0.9
 
-    def __init__(self, loc=(1.6, 0.3, 1.0), alto=2.6, escala=1.0):
+    def __init__(self, **_):
         super().__init__()
-        self.raiz = vacio(loc, nombre='adn'); self.raiz.scale = (escala,) * 3
+        self.raiz = vacio((0, 0, 0), nombre='adn')
         a = mat('adnA', (0.15, 0.55, 1.0), 0.25, emision=1.2, coat=1); b = mat('adnB', (1.0, 0.3, 0.65), 0.25, emision=1.2, coat=1)
         p1 = mat('parA', (1.0, 0.85, 0.2), 0.3, emision=0.8); p2 = mat('parB', (0.3, 1.0, 0.6), 0.3, emision=0.8)
-        n = 26; R = 0.42
+        n = 24; R = 0.42
         for k in range(n):
-            z = k / (n - 1) * alto; ang = k * 0.52
-            pa = (math.cos(ang) * R + loc[0], math.sin(ang) * R + loc[1], z + loc[2])
-            pb = (math.cos(ang + math.pi) * R + loc[0], math.sin(ang + math.pi) * R + loc[1], z + loc[2])
-            esfera(0.09, pa, a, padre=self.raiz, seg=20); esfera(0.09, pb, b, padre=self.raiz, seg=20)
+            z = k / (n - 1) * self.alto; ang = k * 0.52
+            pa = (math.cos(ang) * R, math.sin(ang) * R, z); pb = (math.cos(ang + math.pi) * R, math.sin(ang + math.pi) * R, z)
+            esfera(0.09, pa, a, padre=self.raiz, seg=16); esfera(0.09, pb, b, padre=self.raiz, seg=16)
             if k % 2 == 0:
                 mid = tuple((pa[i] + pb[i]) / 2 for i in range(3))
                 capsula(pa, mid, 0.035, p1 if k % 4 == 0 else p2, self.raiz); capsula(mid, pb, 0.035, p2 if k % 4 == 0 else p1, self.raiz)
-        self.alto = alto; self.loc = loc
 
     def animar(self, t):
         self.raiz.rotation_euler = (0, 0, t * 0.9)
-        self.raiz.location.z = self.base_z + 0.08 * math.sin(t * 1.5)
-        self.anclas['centro'] = self.raiz.matrix_world @ Vector((0, 0, self.alto * 0.55))
+        self.raiz.location = self.base + Vector((0, 0, 0.08 * math.sin(t * 1.5)))
+        self.anclas['centro'] = self.raiz.location + Vector((0, 0, self.alto * 0.55 * self.escala))
 
 
-PIEZAS = {'mono': Mono, 'adn': ADN}
+class Globo(Pieza):
+    """La Tierra girando, con nubes."""
+    alto = 2.2; flota = 0.6
+
+    def __init__(self, **_):
+        super().__init__()
+        self.raiz = vacio((0, 0, 0), nombre='tierra')
+        self.esfera = esfera(1.0, (0, 0, 1.1), mat_ruido('tierra', (0.1, 0.35, 0.85), (0.25, 0.62, 0.22), escala=2.2, corte=0.55, rough=0.4, coat=0.6), padre=self.raiz, seg=64)
+        esfera(1.04, (0, 0, 1.1), mat('atmosfera', (0.6, 0.85, 1.0), 0.2, alpha=0.18), padre=self.raiz, seg=48)
+        self.esfera.rotation_euler = (0.4, 0, 0)
+
+    def animar(self, t):
+        self.esfera.rotation_euler = (0.4, 0, t * 0.5)
+        self.raiz.location = self.base + Vector((0, 0, 0.05 * math.sin(t * 1.3)))
+        self.ancla('centro', (0.7, -0.4, 1.7))
+
+
+class Reloj(Pieza):
+    """Reloj de pared con las agujas corriendo (el tiempo pasa)."""
+    alto = 2.0; flota = 0.6
+
+    def __init__(self, **_):
+        super().__init__()
+        self.raiz = vacio((0, 0, 0), nombre='reloj'); r = self.raiz
+        cilindro(1.0, 0.16, (0, 0, 1.0), mat('aro', (0.85, 0.25, 0.2), 0.3, coat=0.8), rot=(math.pi / 2, 0, 0), padre=r, v=48)
+        cilindro(0.9, 0.18, (0, -0.01, 1.0), mat('esfera', (0.98, 0.97, 0.94), 0.4), rot=(math.pi / 2, 0, 0), padre=r, v=48)
+        negro = mat('marca', (0.1, 0.1, 0.12), 0.4)
+        for k in range(12):
+            a = k / 12 * math.tau
+            caja((0.06, 0.04, 0.16 if k % 3 == 0 else 0.1), (math.sin(a) * 0.75, -0.11, 1.0 + math.cos(a) * 0.75), negro, padre=r, rot=(0, a, 0))
+        self.hora = vacio((0, -0.12, 1.0), r, 'hora'); caja((0.07, 0.03, 0.45), (0, -0.12, 1.2), negro, padre=self.hora)
+        self.minuto = vacio((0, -0.13, 1.0), r, 'minuto'); caja((0.05, 0.03, 0.68), (0, -0.13, 1.32), mat('minutero', (0.9, 0.2, 0.15), 0.4), padre=self.minuto)
+        esfera(0.06, (0, -0.15, 1.0), negro, padre=r, seg=12)
+
+    def animar(self, t):
+        self.minuto.rotation_euler = (0, t * 4.0, 0); self.hora.rotation_euler = (0, t * 0.35, 0)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.75, -0.1, 1.6))
+
+
+class Cohete(Pieza):
+    """Cohete que despega con fuego y humo."""
+    alto = 3.0
+
+    def __init__(self, **_):
+        super().__init__()
+        blanco = mat('fuselaje', (0.95, 0.95, 0.97), 0.3, coat=0.8); rojo = mat('punta', (0.9, 0.2, 0.15), 0.3, coat=0.8)
+        self.raiz = vacio((0, 0, 0), nombre='cohete'); r = self.raiz
+        cilindro(0.42, 1.9, (0, 0, 1.25), blanco, padre=r, v=32)
+        cilindro(0.42, 0.9, (0, 0, 2.65), rojo, padre=r, v=32, r2=0.0)
+        cilindro(0.2, 0.06, (0, -0.4, 1.7), mat('ventanilla', (0.4, 0.75, 1), 0.1, emision=0.6), rot=(math.pi / 2, 0, 0), padre=r, v=24)
+        for k in range(3):
+            a = k / 3 * math.tau
+            caja((0.08, 0.5, 0.7), (math.cos(a) * 0.5, math.sin(a) * 0.5, 0.55), rojo, padre=r, rot=(0, 0, a + math.pi / 2))
+        self.fuego = cilindro(0.3, 0.9, (0, 0, -0.1), mat('fuego', (1, 0.55, 0.1), 0.3, emision=6), rot=(math.pi, 0, 0), padre=r, v=20, r2=0.0)
+        self.humo = [esfera(0.35, (0, 0, 0), mat('humo', (0.85, 0.85, 0.85), 0.9), seg=14) for _ in range(8)]
+
+    def animar(self, t):
+        sube = max(0, t - 0.8) ** 2 * 0.35
+        self.raiz.location = self.base + Vector((0, 0, sube * self.escala))
+        self.fuego.scale = (1, 1, 0.8 + 0.3 * math.sin(t * 30))
+        for k, h in enumerate(self.humo):
+            ph = (t * 0.7 + k / 8) % 1
+            h.location = self.base + Vector((math.cos(k * 2.3) * ph * 1.5, math.sin(k * 2.3) * ph * 0.8, 0.2 + sube * 0.2 * self.escala))
+            h.scale = (0.25 + ph * 0.6,) * 3
+        self.ancla('centro', (0.4, -0.2, 2.6))
+
+
+class Avion(Pieza):
+    """Avion que vuela de lado a lado."""
+    alto = 4.0; flota = 1.8
+
+    def __init__(self, **_):
+        super().__init__()
+        blanco = mat('avion', (0.95, 0.96, 0.98), 0.3, coat=0.8); azul = mat('franja', (0.15, 0.4, 0.85), 0.3)
+        self.raiz = vacio((0, 0, 0), nombre='avion'); r = self.raiz
+        capsula((-1.6, 0, 0), (1.6, 0, 0), 0.38, blanco, r)
+        caja((0.9, 4.2, 0.08), (0.1, 0, -0.05), blanco, padre=r, bisel=0.03)
+        caja((0.5, 1.6, 0.06), (1.7, 0, 0.15), blanco, padre=r)
+        caja((0.6, 0.06, 0.8), (1.7, 0, 0.5), azul, padre=r)
+        for k in range(8):
+            esfera(0.08, (-1.2 + k * 0.32, -0.36, 0.12), mat('ventanilla', (0.4, 0.75, 1), 0.1, emision=0.6), padre=r, seg=10)
+        for sy in (-1, 1):
+            cilindro(0.16, 0.6, (0.1, sy * 1.1, -0.25), azul, rot=(0, math.pi / 2, 0), padre=r, v=16)
+
+    def animar(self, t):
+        self.raiz.location = self.base + Vector((-0.8 * t * self.escala + 1.5, 0, 0.15 * math.sin(t * 1.5)))
+        self.raiz.rotation_euler = (0.12 * math.sin(t * 1.2), 0, 0)
+        self.ancla('centro', (-1.2, -0.3, 0.3))
+
+    def centro(self):
+        return self.raiz.matrix_world @ Vector((0, 0, 0))
+
+
+class Cerebro(Pieza):
+    """Cerebro con pliegues y chispas de neuronas que recorren su superficie."""
+    alto = 1.8; flota = 0.8
+
+    def __init__(self, **_):
+        super().__init__()
+        rosa = mat('cerebro', (0.95, 0.58, 0.62), 0.45, coat=0.5)
+        tex = bpy.data.textures.new('pliegues', 'CLOUDS'); tex.noise_scale = 0.12
+        self.raiz = vacio((0, 0, 0), nombre='cerebro')
+        for sx in (-1, 1):
+            o = esfera(0.55, (sx * 0.29, 0, 0.9), rosa, (0.9, 1.25, 0.85), self.raiz, seg=64)
+            d = o.modifiers.new('pliegues', 'DISPLACE'); d.texture = tex; d.strength = 0.09
+        self.chispas = [esfera(0.035, (0, 0, 0), mat('chispa', (0.6, 0.9, 1), 0.2, emision=8), seg=10) for _ in range(10)]
+
+    def animar(self, t):
+        self.raiz.rotation_euler = (0, 0, 0.4 * math.sin(t * 0.6))
+        self.raiz.location = self.base + Vector((0, 0, 0.05 * math.sin(t * 1.4)))
+        for k, c in enumerate(self.chispas):
+            a = t * 1.8 + k * 0.9; b = k * 1.3
+            c.location = self.raiz.matrix_world @ Vector((0.58 * math.cos(a) * math.cos(b), 0.72 * math.sin(a), 0.9 + 0.48 * math.cos(a) * math.sin(b)))
+        self.ancla('centro', (0.5, -0.3, 1.3))
+
+
+class Corazon(Pieza):
+    """Corazon que late."""
+    alto = 1.6; flota = 0.7
+
+    def __init__(self, **_):
+        super().__init__()
+        rojo = mat('corazon', (0.85, 0.1, 0.15), 0.3, coat=0.8)
+        self.raiz = vacio((0, 0, 0), nombre='corazon'); self.cuerpo = vacio((0, 0, 0.8), self.raiz, 'latido')
+        for sx in (-1, 1):
+            esfera(0.42, (sx * 0.3, 0, 1.05), rojo, padre=self.cuerpo, seg=32)
+        cilindro(0.66, 0.85, (0, 0, 0.62), rojo, rot=(math.pi, 0, 0), padre=self.cuerpo, v=32, r2=0.03)
+
+    def animar(self, t):
+        lat = 1 + 0.08 * max(0, math.sin(t * 7.5)) ** 8 + 0.05 * max(0, math.sin(t * 7.5 - 0.6)) ** 8
+        self.cuerpo.scale = (lat,) * 3; self.raiz.rotation_euler = (0, 0, 0.3 * math.sin(t * 0.7))
+        self.raiz.location = self.base
+        self.ancla('centro', (0.5, -0.3, 1.2))
+
+
+class Monedas(Pieza):
+    """Pilas de monedas de oro y una moneda que gira (dinero, precio, fortuna)."""
+    alto = 1.4
+
+    def __init__(self, **_):
+        super().__init__()
+        oro = mat('oro', (1.0, 0.75, 0.25), 0.25, metal=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='monedas')
+        for x, n in ((-0.6, 7), (0.0, 11), (0.55, 5)):
+            for k in range(n):
+                cilindro(0.3, 0.07, (x + 0.01 * math.sin(k), 0.01 * math.cos(k * 2), 0.04 + k * 0.075), oro, padre=self.raiz, v=28)
+        self.giro = vacio((0.1, -0.7, 1.2), self.raiz, 'giro')
+        cilindro(0.35, 0.08, (0.1, -0.7, 1.2), oro, rot=(math.pi / 2, 0, 0), padre=self.giro, v=36)
+
+    def animar(self, t):
+        self.giro.rotation_euler = (0, 0, t * 4); self.giro.location.z = 1.2 + 0.1 * math.sin(t * 2)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.4, -0.2, 0.9))
+
+
+class Cofre(Pieza):
+    """Cofre que se abre y deja salir un brillo dorado (tesoro, hallazgo)."""
+    alto = 1.4
+
+    def __init__(self, **_):
+        super().__init__()
+        madera = mat('cofre', (0.45, 0.26, 0.12), 0.6); oro = mat('herraje', (1.0, 0.75, 0.25), 0.3, metal=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='cofre'); r = self.raiz
+        caja((1.4, 0.9, 0.7), (0, 0, 0.35), madera, padre=r, bisel=0.04)
+        for x in (-0.55, 0.55):
+            caja((0.1, 0.94, 0.74), (x, 0, 0.35), oro, padre=r)
+        esfera(0.42, (0, 0, 0.62), mat('brilloTesoro', (1, 0.85, 0.3), 0.2, emision=5), (1.4, 0.9, 0.3), r)
+        self.tapa = vacio((0, 0.45, 0.7), r, 'tapa')
+        cilindro(0.45, 1.4, (0, 0, 0.7), madera, rot=(0, math.pi / 2, 0), padre=self.tapa, v=24)
+        caja((0.14, 0.05, 0.2), (0, -0.47, 0.72), oro, padre=self.tapa)
+
+    def animar(self, t):
+        self.tapa.rotation_euler = (-1.6 * suave((t - 0.4) / 1.0), 0, 0)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.6, -0.3, 0.9))
+
+
+class Auto(Pieza):
+    """Auto que avanza con las ruedas girando."""
+    alto = 1.4
+
+    def __init__(self, **_):
+        super().__init__()
+        pint = mat('auto', random.choice([(0.85, 0.15, 0.15), (0.15, 0.4, 0.85), (0.95, 0.75, 0.15)]), 0.25, coat=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='auto'); r = self.raiz
+        caja((3.2, 1.5, 0.7), (0, 0, 0.65), pint, padre=r, bisel=0.18)
+        caja((1.8, 1.35, 0.6), (0.15, 0, 1.2), pint, padre=r, bisel=0.18)
+        caja((1.6, 1.4, 0.45), (0.15, 0, 1.2), mat('vidrioAuto', (0.4, 0.6, 0.8), 0.05, coat=1), padre=r, bisel=0.12)
+        self.ruedas = []
+        for x in (-1.0, 1.0):
+            for y in (-0.75, 0.75):
+                w = cilindro(0.38, 0.28, (x, y, 0.38), mat('llanta', (0.08, 0.08, 0.08), 0.6), rot=(math.pi / 2, 0, 0), padre=r, v=24)
+                cilindro(0.18, 0.3, (x, y, 0.38), mat('rin', (0.8, 0.8, 0.82), 0.2, metal=1), rot=(math.pi / 2, 0, 0), padre=w, v=6)
+                self.ruedas.append(w)
+        for y in (-0.5, 0.5):
+            esfera(0.12, (-1.6, y, 0.75), mat('faro', (1, 0.95, 0.7), 0.2, emision=4), padre=r, seg=12)
+
+    def animar(self, t):
+        self.raiz.location = self.base + Vector((-0.9 * t * self.escala + 1.2, 0, 0))
+        for w in self.ruedas:
+            w.rotation_euler = (math.pi / 2, t * 2.4, 0)
+        self.ancla('centro', (-0.5, -0.6, 1.4))
+
+
+class Volcan(Pieza):
+    """Volcan con lava brillante y humo que sube."""
+    alto = 3.2
+
+    def __init__(self, **_):
+        super().__init__()
+        self.raiz = vacio((0, 0, 0), nombre='volcan')
+        cilindro(2.4, 2.8, (0, 0, 1.4), mat('roca_volcan', (0.3, 0.22, 0.18), 0.85), padre=self.raiz, v=24, r2=0.7)
+        esfera(0.65, (0, 0, 2.8), mat('lava', (1, 0.35, 0.05), 0.3, emision=6), (1, 1, 0.3), self.raiz, seg=24)
+        for k in range(5):
+            a = k * 1.25
+            esfera(0.18, (math.cos(a) * 1.4, math.sin(a) * 1.4 - 0.3, 1.4 - k * 0.15), mat('lava', (1, 0.35, 0.05), 0.3, emision=6), (1, 1, 3), self.raiz, seg=12)
+        self.humo = [esfera(0.5, (0, 0, 3), mat('humoOscuro', (0.35, 0.33, 0.33), 0.9), seg=14) for _ in range(7)]
+
+    def animar(self, t):
+        self.raiz.location = self.base
+        for k, h in enumerate(self.humo):
+            ph = (t * 0.25 + k / 7) % 1
+            h.location = self.raiz.matrix_world @ Vector((0.6 * math.sin(k * 2 + ph * 3), 0.3 * ph, 3 + ph * 3.5))
+            h.scale = (0.5 + ph * 1.6,) * 3
+        self.ancla('centro', (0.5, -0.6, 2.8))
+
+
+class Bombilla(Pieza):
+    """Bombilla que se enciende (idea, invento, descubrimiento)."""
+    alto = 1.8; flota = 0.5
+
+    def __init__(self, **_):
+        super().__init__()
+        self.raiz = vacio((0, 0, 0), nombre='bombilla')
+        self.vidrio_m = mat('vidrioBombilla', (1, 0.92, 0.6), 0.1, emision=0.01)
+        esfera(0.55, (0, 0, 1.2), self.vidrio_m, padre=self.raiz, seg=40)
+        cilindro(0.28, 0.45, (0, 0, 0.55), mat('rosca', (0.7, 0.72, 0.75), 0.25, metal=1.0), padre=self.raiz, v=24)
+
+    def animar(self, t):
+        b = self.vidrio_m.node_tree.nodes.get('Principled BSDF')
+        b.inputs['Emission Strength'].default_value = 0.05 + 6 * suave((t - 0.5) / 0.4) * (0.92 + 0.08 * math.sin(t * 20))
+        self.raiz.location = self.base + Vector((0, 0, 0.05 * math.sin(t * 1.5)))
+        self.ancla('centro', (0.5, -0.2, 1.5))
+
+
+class Huevo(Pieza):
+    """Huevos moteados en un nido de paja (como en la referencia); uno se mueve."""
+    alto = 1.2
+
+    def __init__(self, **_):
+        super().__init__()
+        mot = mat_ruido('huevo', (0.95, 0.93, 0.88), (0.45, 0.35, 0.28), escala=14, corte=0.68, borde=0.01, rough=0.45)
+        paja = mat('paja', (0.85, 0.65, 0.3), 0.8)
+        self.raiz = vacio((0, 0, 0), nombre='nido')
+        toro(0.85, 0.22, (0, 0, 0.2), paja, padre=self.raiz)
+        for k in range(14):
+            a = k / 14 * math.tau
+            cilindro(0.02, 1.2, (math.cos(a) * 0.8, math.sin(a) * 0.8, 0.25), paja, rot=(0.3, 1.3, a), padre=self.raiz, v=6)
+        self.huevos = []
+        for k, (x, y) in enumerate([(-0.3, 0.1), (0.3, 0.1), (0, -0.25), (0, 0.4)]):
+            p = vacio((x, y, 0.2), self.raiz, 'huevo'); esfera(0.3, (x, y, 0.5), mot, (0.8, 0.8, 1.05), p, seg=32); self.huevos.append(p)
+
+    def animar(self, t):
+        self.huevos[2].rotation_euler = (0.15 * math.sin(t * 9) * (math.sin(t * 1.3) > 0.4), 0, 0)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.4, -0.3, 0.75))
+
+
+PIEZAS = {'persona': Persona, 'mono': Mono, 'gallina': Gallina, 'dinosaurio': Dinosaurio, 'ballena': Ballena, 'peces': Peces,
+          'adn': ADN, 'globo': Globo, 'reloj': Reloj, 'cohete': Cohete, 'avion': Avion, 'cerebro': Cerebro, 'corazon': Corazon,
+          'monedas': Monedas, 'cofre': Cofre, 'auto': Auto, 'volcan': Volcan, 'bombilla': Bombilla, 'huevo': Huevo}

@@ -1,4 +1,6 @@
-# MOTOR 3D: arma el diorama del plan y renderiza los cuadros (EEVEE, CPU). Tambien guarda donde cae cada ancla en pantalla.
+# MOTOR 3D: arma TODOS los escenarios del plan (uno por frase, cada uno en su set, lejos de los demas), y renderiza
+# los cuadros pedidos con EEVEE (CPU). En cada cuadro solo se ve el set de la toma activa; la camara siempre se mueve.
+# Guarda tambien donde cae cada ancla en pantalla (para las lineas de los rotulos).
 # Uso: python escena.py -- <plan.json> <salida_dir> <cuadro_ini> <cuadro_fin> <ancho> <alto>
 import bpy, sys, os, json, math, random
 from bpy_extras.object_utils import world_to_camera_view
@@ -11,41 +13,96 @@ FPS = plan.get('fps', 24); os.makedirs(OUT, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = 'BLENDER_EEVEE'
-sc.eevee.taa_render_samples = int(plan.get('muestras', 24))
+sc.eevee.taa_render_samples = int(plan.get('muestras', 8))
 sc.render.resolution_x, sc.render.resolution_y = W, H
 sc.render.image_settings.file_format = 'PNG'
 sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
-rnd = random.Random(plan.get('semilla', 7))
-info = kit.MUNDOS[plan['mundo']](rnd)
-piezas = {}
-for p in plan['piezas']:
-    loc = tuple(p.get('pos', (0, 0, 0)))
-    if p.get('en') == 'asiento': loc = info['asiento']
-    cls = kit.PIEZAS[p['tipo']]
-    kw = {k: v for k, v in p.items() if k in ('escala', 'accion', 'alto')}
-    o = cls(loc=loc, **kw); o.base_z = o.raiz.location.z; piezas[p.get('id', p['tipo'])] = o
+SEP = 300.0  # distancia entre sets
+LUGARES = {'centro': (0, 0), 'derecha': (1.35, 0.9), 'izquierda': (-1.35, 1.0), 'fondo': (0.4, 2.6), 'delante': (0.7, -1.0)}  # el video es vertical: mejor en profundidad que a los lados
+
+sets = {}
+for k, s in enumerate(plan['sets']):
+    col = bpy.data.collections.new(s['id']); sc.collection.children.link(col)
+    bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection.children[s['id']]
+    rnd = random.Random(plan.get('semilla', 7) + k)
+    info = kit.MUNDOS[s['mundo']](rnd)
+    O = Vector((k * SEP, 0, 0))
+    for o in list(col.objects):
+        if o.parent is None: o.location += O
+    piezas = {}
+    for p in s['piezas']:
+        cls = kit.PIEZAS[p['tipo']]
+        obj = cls(**{x: p[x] for x in ('accion', 'variante') if x in p})
+        dx, dy = LUGARES.get(p.get('lugar', 'centro'), (0, 0))
+        esc = float(p.get('escala', 1.0))
+        flota = cls.flota * esc if not info.get('sin_suelo') else max(cls.flota, 0.6) * esc
+        obj.colocar(O + Vector((dx, dy, flota)), esc); piezas[p.get('id', p['tipo'])] = obj
+    sets[s['id']] = {'col': col, 'info': info, 'piezas': piezas, 'O': O}
+bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection
+for sid, x in sets.items():  # cada set empieza su animacion cuando aparece por primera vez (el cohete despega al verse)
+    x['t0'] = min((k['desde'] for k in plan['tomas'] if k['set'] == sid), default=0)
+bpy.context.view_layer.update()
+
+bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.angle = math.radians(8)
+relleno = kit.luz_relleno()
 bpy.ops.object.camera_add(); cam = bpy.context.object; sc.camera = cam
-cam.data.dof.use_dof = True
+cam.data.dof.use_dof = True; cam.data.sensor_fit = 'VERTICAL'; cam.data.sensor_height = 24
 foco = kit.vacio((0, 0, 1), nombre='foco'); cam.data.dof.focus_object = foco
+
+# tomas de camara (en unidades del tamano de lo que se enfoca): siempre en movimiento, cada una distinta
+CAM = {
+    'abierto': ((0.35, -3.3, 0.85), (0.2, -2.5, 0.6), 32, 4.0),
+    'cerca': ((-0.55, -1.5, 0.22), (-0.35, -1.25, 0.18), 45, 2.2),
+    'lado': ((1.7, -1.9, 0.4), (0.95, -2.3, 0.3), 38, 2.8),
+    'picado': ((0.45, -2.0, 2.0), (0.25, -1.65, 1.3), 34, 3.2),
+    'contra': ((-0.7, -1.9, -0.3), (-0.35, -1.7, -0.2), 30, 2.8),
+    'orbita': None,
+}
+
 def suave(x): x = max(0, min(1, x)); return x * x * (3 - 2 * x)
-def mezcla(a, b, u): return Vector(a).lerp(Vector(b), u)
-proy = {}
+
+def camara(toma, u):
+    st = sets[toma['set']]; piezas = st['piezas']
+    obj = piezas.get(toma.get('foco')) or next(iter(piezas.values()))
+    C = obj.centro(); s = max(1.2, obj.alto * obj.escala)
+    tipo = toma.get('camara', 'abierto')
+    if tipo == 'abierto' and len(piezas) > 1:  # plano general: que quepan todas las piezas (el cuadro es angosto: 9:16)
+        cs = [p.centro() for p in piezas.values()]; C = sum(cs, Vector()) / len(cs)
+        ancho = max(abs(c.x - C.x) + p.alto * p.escala * 0.45 for c, p in zip(cs, piezas.values()))
+        alto = max(abs(c.z - C.z) + p.alto * p.escala * 0.6 for c, p in zip(cs, piezas.values()))
+        # distancia para que el ancho quepa en el angulo horizontal (lente 32, sensor vertical 24 -> 13,5 de ancho)
+        s = max(s, ancho * 2.15 * (32 / 13.5) / 3.3, alto * 2.2 * (32 / 24) / 3.3)
+    if tipo == 'orbita':
+        a = math.radians(-40 + 55 * u); pos = C + Vector((math.sin(a) * 2.3 * s, -math.cos(a) * 2.3 * s, 0.5 * s)); lente, fst = 36, 2.8
+    else:
+        de, a_, lente, fst = CAM.get(tipo, CAM['abierto'])
+        pos = C + Vector(de).lerp(Vector(a_), u) * s
+    if not st['info'].get('sin_suelo'):
+        pos.z = max(pos.z, st['O'].z + 0.3)
+    mira = C + Vector((0, 0, 0.05 * s)) if tipo != 'contra' else C + Vector((0, 0, 0.15 * s))
+    return pos, mira, lente, fst
+
+proy = {}; ultimo = None
 for f in range(F0, F1 + 1):
     t = (f - 1) / FPS
     toma = next((k for k in plan['tomas'] if k['desde'] <= t < k['hasta']), plan['tomas'][-1])
+    st = sets[toma['set']]
+    if ultimo != toma['set']:
+        for sid, x in sets.items(): x['col'].hide_render = sid != toma['set']
+        sc.world = st['info']['cielo']
+        en, colr, rot = st['info']['sol']; sol.data.energy = en; sol.data.color = colr; sol.rotation_euler = tuple(math.radians(a) for a in rot)
+        relleno.location = st['O'] + Vector((-4, -6, 6)); ultimo = toma['set']
+    for o in st['piezas'].values(): o.animar(max(0.0, t - st['t0']) + plan.get('adelanto', 0.0))
+    bpy.context.view_layer.update()
     u = suave((t - toma['desde']) / max(0.01, toma['hasta'] - toma['desde']))
-    c = toma['camara']
-    cam.location = mezcla(c['de'], c['a'], u)
-    mira = mezcla(c['mira'], c.get('mira2', c['mira']), u)
-    d = mira - cam.location; cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
-    cam.data.lens = c.get('lente', 40); cam.data.dof.aperture_fstop = c.get('fstop', 2.8)
-    foco.location = mira
-    for o in piezas.values(): o.animar(t)
+    pos, mira, lente, fst = camara(toma, u)
+    cam.location = pos; cam.rotation_euler = (mira - pos).to_track_quat('-Z', 'Y').to_euler()
+    cam.data.lens = lente; cam.data.dof.aperture_fstop = fst; foco.location = mira
     bpy.context.view_layer.update()
     pr = {}
-    for pid, o in piezas.items():
+    for pid, o in st['piezas'].items():
         for nom, v in o.anclas.items():
-            q = world_to_camera_view(sc, cam, v); pr[f'{pid}.{nom}'] = [round(q.x, 4), round(1 - q.y, 4), q.z > 0]
+            q = world_to_camera_view(sc, cam, v); pr[f"{toma['set']}.{pid}.{nom}"] = [round(q.x, 4), round(1 - q.y, 4), q.z > 0]
     proy[f] = pr
     sc.render.filepath = os.path.join(OUT, f'f_{f:05d}.png'); bpy.ops.render.render(write_still=True)
 json.dump(proy, open(os.path.join(OUT, f'proy_{F0}_{F1}.json'), 'w'))

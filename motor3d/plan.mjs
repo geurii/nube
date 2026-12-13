@@ -1,44 +1,134 @@
-// MOTOR 3D: escribe el plan del diorama (mundo, piezas, tomas de camara, rotulos y cifras) a partir del guion y los tiempos de la voz.
-// Solo usa piezas que existen en motor3d/kit.py. Si el guion pide algo que el kit aun no tiene, lo dice (sale con codigo 3)
-// y la fabrica sigue con el motor anterior: nunca se inventa un dibujo que no corresponde al tema.
-// Uso: node motor3d/plan.mjs <guion-auto.json> <tiempos.json> <plan.json>
+// MOTOR 3D: escribe el plan del video (un escenario por frase, personajes/objetos animados, tomas de camara que cambian
+// cada ~2,5 s, rotulos y cifras) a partir del guion de la fabrica y los tiempos de la voz.
+// Una IA gratuita elige escenario y piezas del catalogo para cada frase; si no hay IA, deciden reglas por palabras clave.
+// Solo usa piezas que existen en motor3d/kit.py: nunca se inventa un dibujo.
+// Uso: node motor3d/plan.mjs <guion-auto.json> <tiempos.json> <plan.json> [semilla]
 import fs from 'node:fs';
-const [rutaG, rutaT, rutaP] = process.argv.slice(2);
+const [rutaG, rutaT, rutaP, semillaTxt] = process.argv.slice(2);
 const g = JSON.parse(fs.readFileSync(rutaG, 'utf8')); const T = JSON.parse(fs.readFileSync(rutaT, 'utf8'));
-const texto = T.frases.map((f) => f.texto).join(' ').toLowerCase();
-// catalogo del kit: palabra clave -> pieza, rotulo y color
-const KIT = [
-  {re: /\b(macacos?|monos?|simios?|primates?|chimpanc\w*|gorilas?)\b/, pieza: 'mono', ancla: 'cabeza', color: 'cafe', en: 'asiento', accion: 'rascar'},
-  {re: /\b(adn|genétic\w*|genoma|genes?)\b/, pieza: 'adn', ancla: 'centro', color: 'azul', pos: [1.55, 0.5, 0.9]},
+const semilla = [...(semillaTxt || g.titulo || 'x')].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 7);
+const norm = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9%ñ ]/g, ' ').replace(/\s+/g, ' ').trim();
+
+export const MUNDOS = {
+  selva: 'selva tropical con arboles y helechos', campo: 'campo verde con valla de madera, colinas y nubes (granja, pueblo, naturaleza tranquila)',
+  ciudad: 'calle de ciudad con edificios, farolas y autos', laboratorio: 'laboratorio de ciencia con frascos de colores',
+  espacio: 'espacio con estrellas y planetas', oceano: 'fondo del mar con algas y corales', cielo: 'por encima de las nubes',
+  desierto: 'desierto con dunas y cactus', montana: 'montanas nevadas con pinos', casa: 'sala de una casa con sofa, ventana y lampara',
+};
+export const PIEZAS = {
+  persona: 'una persona (sin nombre real); acciones: hablar, caminar, correr, senalar, sorpresa, saltar', mono: 'mono macaco', gallina: 'gallina',
+  dinosaurio: 'dinosaurio de cuello largo', ballena: 'ballena', peces: 'cardumen de peces', adn: 'doble helice de ADN', globo: 'la Tierra',
+  reloj: 'reloj con las agujas corriendo (tiempo, anos, horas)', cohete: 'cohete despegando', avion: 'avion volando', cerebro: 'cerebro',
+  corazon: 'corazon latiendo (cuerpo, sangre, amor)', monedas: 'pilas de monedas de oro (dinero, precio, millones)', cofre: 'cofre del tesoro que se abre',
+  auto: 'auto', volcan: 'volcan con lava y humo', bombilla: 'bombilla que se enciende (idea, invento)', huevo: 'nido con huevos',
+};
+const ANCLA = {persona: 'cabeza', mono: 'cabeza', gallina: 'cabeza', dinosaurio: 'cabeza', ballena: 'cabeza', peces: 'cuerpo'};
+const ACCIONES = ['hablar', 'caminar', 'correr', 'senalar', 'sorpresa', 'saltar'];
+
+// ---- reglas de respaldo (sin IA)
+const REGLAS_PIEZA = [
+  [/\b(macac|mono|simio|primate|chimpanc|gorila)/, 'mono'], [/\b(gallin|pollo)/, 'gallina'], [/\b(dinosaur|jurasic)/, 'dinosaurio'],
+  [/\b(ballena|cachalote)/, 'ballena'], [/\b(pez|peces|tiburon|atun)/, 'peces'], [/\b(adn|genetic|genoma|gen )/, 'adn'],
+  [/\b(tierra|planeta|mundo entero|campo magnetico)/, 'globo'], [/\b(reloj|hora|minuto|segundo|anos|siglo|tiempo)/, 'reloj'],
+  [/\b(cohete|nasa|astronaut|lanzamiento|orbita)/, 'cohete'], [/\b(avion|vuelo|piloto|aeropuerto)/, 'avion'], [/\b(cerebro|mente|neurona|memoria)/, 'cerebro'],
+  [/\b(corazon|sangre|latido)/, 'corazon'], [/\b(dinero|dolar|precio|millon|moneda|pago|fortuna|cost)/, 'monedas'], [/\b(tesoro|cofre|oro|hallazgo)/, 'cofre'],
+  [/\b(auto|carro|coche|conduc|carretera)/, 'auto'], [/\b(volcan|lava|erupcion)/, 'volcan'], [/\b(idea|invent|descubr|bombilla|electric)/, 'bombilla'],
+  [/\b(huevo|nido)/, 'huevo'],
 ];
-const MUNDOS = [{re: /selva|jungla|monos?|macaco|primate|simio/, mundo: 'selva'}];
-const mundo = MUNDOS.find((m) => m.re.test(texto))?.mundo;
-const piezas = KIT.filter((k) => k.re.test(texto));
-if (!mundo || !piezas.length) { console.log('motor 3d: el kit aun no tiene piezas para este tema'); process.exit(3); }
-const plan = {mundo, semilla: 7, fps: 24, muestras: 16, piezas: [], tomas: [], rotulos: [], cifras: [], pie: 'Ilustración simplificada'};
-for (const k of piezas) plan.piezas.push({tipo: k.pieza, id: k.pieza, ...(k.en ? {en: k.en} : {pos: k.pos}), ...(k.accion ? {accion: k.accion} : {})});
-// rotulos: la palabra exacta que dice la voz, en mayusculas, apuntando a su pieza
-T.frases.forEach((f, i) => {
-  for (const k of piezas) {
-    const p = [...f.palabras].reverse().find((w) => k.re.test(w.texto.toLowerCase())); // la palabra mas especifica suele ir al final ("mono macaco")
-    if (p && !plan.rotulos.some((r) => r.ancla.startsWith(k.pieza))) plan.rotulos.push({frase: i, palabra: p.texto, texto: p.texto.replace(/[^\wÁÉÍÓÚÑáéíóúñ]/g, '').toUpperCase(), ancla: `${k.pieza}.${k.ancla}`, color: k.color});
-  }
-  // cifras: la pildora aparece cuando la voz dice el numero (numero + lo que mide, sin articulos ni posesivos)
-  f.palabras.forEach((w, j) => {
-    if (!/\d/.test(w.texto)) return;
-    const resto = f.palabras.slice(j + 1, j + 5).map((x) => x.texto.replace(/[¿?¡!,.]/g, '')).filter((x) => !/^(tu|su|sus|tus|el|la|los|las|un|una|con|y)$/i.test(x));
-    const corte = resto.findIndex((x, n) => n > 0 && /^(de|del)$/i.test(x)); const cola = (corte > 0 ? resto.slice(0, corte) : resto).slice(0, 3);
-    plan.cifras.push({frase: i, palabra: w.texto, texto: [w.texto.replace(/[¿?¡!,]/g, ''), ...cola].join(' ')});
+const REGLAS_MUNDO = [
+  [/\b(selva|jungla|amazon|mono|macac|primate)/, 'selva'], [/\b(espacio|planeta|luna|estrella|cohete|astronaut|orbita|galaxia)/, 'espacio'],
+  [/\b(mar|oceano|ballena|pez|peces|submarin|profundidad)/, 'oceano'], [/\b(cielo|nube|avion|vuelo|estratosfera|altura|salt)/, 'cielo'],
+  [/\b(desierto|arena|egipto|piramide|sahara)/, 'desierto'], [/\b(montana|nieve|hielo|everest|frio|volcan)/, 'montana'],
+  [/\b(laboratorio|cientific|estudio|experimento|adn|genetic|cerebro|medic)/, 'laboratorio'], [/\b(ciudad|calle|edificio|auto|carro|trafico)/, 'ciudad'],
+  [/\b(casa|hogar|familia|cama|cocina|sala)/, 'casa'], [/\b(granja|gallina|huevo|campo|pueblo|vaca)/, 'campo'],
+];
+const accionDe = (t) => (/\b(salt|brinc)/.test(t) ? 'saltar' : /\b(corr|huy|escap)/.test(t) ? 'correr' : /\b(camin|viaj|cruz|lleg)/.test(t) ? 'caminar'
+  : /\b(imposible|nadie|sorpren|increibl|\?)/.test(t) ? 'sorpresa' : /\b(descubr|encontr|mir|ahi|este|esta)/.test(t) ? 'senalar' : 'hablar');
+const porReglas = (frases) => {
+  let previo = null; const rot = ['ciudad', 'campo', 'casa', 'laboratorio'];
+  return frases.map((f, i) => {
+    const t = norm(f.texto);
+    const piezas = [...new Set(REGLAS_PIEZA.filter(([re]) => re.test(t)).map(([, p]) => p))].slice(0, 2).map((tipo) => ({tipo}));
+    if (!piezas.length || /\b(persona|hombre|mujer|nino|alguien|gente|cientific|piloto|amigo|tu |te )/.test(t + ' ')) piezas.unshift({tipo: 'persona', accion: accionDe(t)});
+    let mundo = REGLAS_MUNDO.find(([re]) => re.test(t))?.[1];
+    const explicito = mundo && new RegExp(`\\b(${{selva: 'selva|jungla', espacio: 'espacio|galaxia', oceano: 'mar|oceano', cielo: 'cielo|nubes', desierto: 'desierto', montana: 'montana|nieve', laboratorio: 'laboratorio', ciudad: 'ciudad|calle', casa: 'casa|hogar', campo: 'granja|campo'}[mundo]})`).test(t);
+    // la escena cambia en cada frase, salvo que la frase nombre su lugar a proposito
+    if (!mundo || (mundo === previo && !explicito)) mundo = rot.find((m) => m !== previo && m !== mundo) ?? 'ciudad';
+    previo = mundo; return {frase: i, mundo, piezas: piezas.slice(0, 3)};
+  });
+};
+
+// ---- IA (gratis, con respaldo): elige escenario y piezas que expliquen lo que dice cada frase
+const porIA = async (frases) => {
+  let chatAlternativo;
+  try { ({chatAlternativo} = await import('../agentes/llm.mjs')); } catch { return null; }
+  const prompt = [{role: 'system', content: 'Eres director de arte de videos cortos de divulgacion en 3D. Respondes SOLO JSON valido.'},
+    {role: 'user', content: `Video: "${g.titulo}". Para CADA frase elige un escenario 3D y de 1 a 3 piezas animadas que muestren lo que dice esa frase.
+ESCENARIOS (usa solo estos nombres): ${Object.entries(MUNDOS).map(([k, v]) => `${k} = ${v}`).join('; ')}.
+PIEZAS (solo estos nombres): ${Object.entries(PIEZAS).map(([k, v]) => `${k} = ${v}`).join('; ')}.
+Reglas: la primera pieza es la protagonista; si la frase habla de una persona, usa "persona" con una accion (${ACCIONES.join(', ')}); nunca nombres reales;
+cambia de escenario entre frases seguidas siempre que tenga sentido; "rotulo" es UNA palabra que aparece tal cual en esa frase y nombra a esa pieza (o "" si ninguna).
+Frases:
+${frases.map((f, i) => `${i}. ${f.texto}`).join('\n')}
+Responde: {"escenas":[{"frase":0,"mundo":"...","piezas":[{"tipo":"...","accion":"...","rotulo":"..."}]}]}`}];
+  const r = await chatAlternativo(prompt, {maxTokens: 1400, temperatura: 0.3, json: true}).catch(() => null);
+  if (!r) return null;
+  try { const t = r.texto; const j = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); return {escenas: j.escenas, origen: `${r.proveedor}/${r.modelo}`}; } catch { return null; }
+};
+
+const validar = (escenas, frases) => frases.map((f, i) => {
+  const e = (escenas ?? []).find((x) => Number(x.frase) === i); if (!e || !MUNDOS[e.mundo]) return null;
+  const palabras = new Set(norm(f.texto).split(' '));
+  const piezas = (e.piezas ?? []).filter((p) => PIEZAS[p.tipo]).slice(0, 3).map((p) => ({tipo: p.tipo, ...(p.tipo === 'persona' ? {accion: ACCIONES.includes(p.accion) ? p.accion : accionDe(norm(f.texto))} : {}),
+    ...(p.rotulo && palabras.has(norm(p.rotulo)) ? {rotulo: p.rotulo} : {})}));
+  return piezas.length ? {frase: i, mundo: e.mundo, piezas} : null;
+});
+
+const frases = T.frases;
+let origen = 'reglas', elegido = porReglas(frases);
+const ia = process.env.MOTOR3D_SIN_IA ? null : await porIA(frases);
+if (ia) { const v = validar(ia.escenas, frases); if (v.every(Boolean)) { elegido = v; origen = ia.origen; } else if (v.some(Boolean)) { elegido = v.map((x, i) => x ?? elegido[i]); origen = ia.origen + ' + reglas'; } }
+
+// rotulos de respaldo: la palabra de la frase que nombra a la pieza
+for (const e of elegido) for (const p of e.piezas) if (!p.rotulo) {
+  const re = REGLAS_PIEZA.find(([, q]) => q === p.tipo)?.[0]; const w = re && [...frases[e.frase].palabras].reverse().find((x) => re.test(norm(x.texto)));
+  if (w) p.rotulo = w.texto;
+}
+const LUG = ['centro', 'derecha', 'izquierda'];
+const persona0 = semilla % 4;
+const plan = {fps: 24, muestras: 8, semilla, origen, sets: [], tomas: [], rotulos: [], cifras: [], pie: 'Ilustración simplificada', titulo: g.ganchoTexto ?? ''};
+elegido.forEach((e, i) => {
+  const id = `s${i}`; let personas = 0;
+  plan.sets.push({id, mundo: e.mundo, piezas: e.piezas.map((p, k) => ({tipo: p.tipo, id: `${p.tipo}${k}`, lugar: LUG[k], ...(p.accion ? {accion: p.accion} : {}),
+    ...(p.tipo === 'persona' ? {variante: persona0 + 2 * (personas++)} : {})}))}); // la misma persona protagonista en todo el video
+  e.piezas.forEach((p, k) => {
+    if (!p.rotulo) return; const w = [...frases[i].palabras].find((x) => norm(x.texto) === norm(p.rotulo)) ?? [...frases[i].palabras].find((x) => norm(x.texto).includes(norm(p.rotulo)));
+    if (w && !plan.rotulos.some((r) => r.frase === i && r.ancla.startsWith(`${id}.${p.tipo}${k}`)))
+      plan.rotulos.push({frase: i, palabra: w.texto, texto: w.texto.replace(/[^\wÁÉÍÓÚÑáéíóúñ%]/g, '').toUpperCase(), ancla: `${id}.${p.tipo}${k}.${ANCLA[p.tipo] ?? 'centro'}`, color: ['azul', 'naranja', 'verde'][k % 3]});
   });
 });
-// tomas: un cambio de plano cada ~3,2 s como en las referencias; la camara siempre se mueve (acercarse, rodear, revelar)
-const CAMARAS = [
-  {de: [1.2, -10.5, 3.4], a: [0.7, -7.2, 2.6], mira: [0.6, 0.3, 1.6], mira2: [0.7, 0.3, 1.7], lente: 38, fstop: 2.2},
-  {de: [-1.4, -5.4, 2.4], a: [-0.7, -4.8, 2.3], mira: [0.75, 0.3, 1.85], mira2: [0.85, 0.3, 1.9], lente: 38, fstop: 2.2},
-  {de: [4.2, -5.5, 2.8], a: [3.2, -4.8, 2.4], mira: [1.4, 0.4, 1.8], mira2: [1.0, 0.3, 1.7], lente: 40, fstop: 2.4},
-  {de: [-3.5, -7.5, 4.5], a: [-2.2, -6.8, 3.6], mira: [0.4, 0.3, 1.4], mira2: [0.6, 0.3, 1.6], lente: 36, fstop: 2.6},
-];
-const dur = T.duracion; const n = Math.max(1, Math.round(dur / 3.2));
-for (let i = 0; i < n; i++) plan.tomas.push({desde: +(dur * i / n).toFixed(3), hasta: i === n - 1 ? 999 : +(dur * (i + 1) / n).toFixed(3), camara: CAMARAS[i % CAMARAS.length]});
+// cifras: la pildora aparece cuando la voz dice el numero (numero + lo que mide, sin articulos ni posesivos)
+frases.forEach((f, i) => f.palabras.forEach((w, j) => {
+  if (!/\d/.test(w.texto)) return;
+  const num = w.texto.replace(/[¿?¡!,.:;]/g, '').replace(/^(unos|unas|cerca|casi|mas|más)\s+/i, '');
+  const sig = f.palabras.slice(j + 1, j + 5).map((x) => x.texto.replace(/[¿?¡!,.:;]/g, '')).filter(Boolean);
+  const UNIDAD = /^(años|anos|metros|km|kilometros|kilómetros|kilos|kg|toneladas|grados|°c|millones|mil|veces|horas|dias|días|minutos|segundos|personas|dolares|dólares|litros|por|cm|centimetros|centímetros|semanas|meses|siglos|pies|millas)$/i;
+  let cola = [];
+  if (/^(de|del)$/i.test(sig[0] ?? '')) cola = [sig[0], ...sig.slice(1).filter((x) => !/^(tu|su|sus|tus|el|la|los|las|un|una)$/i.test(x)).slice(0, 1)];
+  else if (UNIDAD.test(sig[0] ?? '')) { cola = [sig[0]]; if (/^(de|del)$/i.test(sig[1] ?? '') && sig[2]) cola.push(sig[1], sig[2]); }
+  if (!/[a-záéíóúñ]/i.test(num) || cola.length || /millones|mil/i.test(num)) plan.cifras.push({frase: i, palabra: w.texto, texto: [num, ...cola].join(' ')});
+}));
+// tomas: cambio de plano cada ~2,5 s; cada toma con otra camara y otro foco; cambio de escenario en cada frase
+const CAMS = ['abierto', 'cerca', 'lado', 'orbita', 'picado', 'contra'];
+let c = 0;
+frases.forEach((f, i) => {
+  const a = i === 0 ? 0 : f.inicio - 0.12, b = i === frases.length - 1 ? 999 : frases[i + 1].inicio - 0.12;
+  const dur = (i === frases.length - 1 ? T.duracion : b) - a; const n = Math.max(1, Math.round(dur / 2.5));
+  const piezas = plan.sets[i].piezas;
+  for (let k = 0; k < n; k++) {
+    const cam = k === 0 && i > 0 ? 'abierto' : CAMS[(c++) % CAMS.length];
+    plan.tomas.push({desde: +(a + dur * k / n).toFixed(3), hasta: k === n - 1 ? +b.toFixed(3) : +(a + dur * (k + 1) / n).toFixed(3), set: `s${i}`, camara: cam === 'abierto' && k > 0 ? 'cerca' : cam, foco: piezas[k % piezas.length].id});
+  }
+});
 fs.writeFileSync(rutaP, JSON.stringify(plan, null, 1));
-console.log(`plan 3d: mundo ${mundo}, piezas ${plan.piezas.map((p) => p.tipo).join('+')}, ${plan.tomas.length} tomas, ${plan.rotulos.length} rotulos, ${plan.cifras.length} cifras`);
+console.log(`plan 3d (${origen}): ${plan.sets.map((s) => `${s.mundo}[${s.piezas.map((p) => p.tipo + (p.accion ? ':' + p.accion : '')).join('+')}]`).join(' | ')}; ${plan.tomas.length} tomas, ${plan.rotulos.length} rotulos, ${plan.cifras.length} cifras`);
