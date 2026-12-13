@@ -1272,11 +1272,11 @@
     "busqueda": "vanishing twin syndrome explanation",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 termina a medias (\"…Ahora por favor\"): escribe la frase completa y ciérrala con punto o signo",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T11:08:16.735Z",
-   "cambiado": "2026-12-12T23:08:16.735Z"
+   "cambiado": "2026-12-13T11:12:35.503Z"
   },
   {
    "id": "2h9sVRJDh6k",
@@ -1650,11 +1650,11 @@
     "busqueda": "man prayed on pillar decades",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: relleno \"realmente?\": quita las palabras vacías y agrega otro dato verdadero del texto",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: total de palabras 109 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T11:09:18.682Z",
-   "cambiado": "2026-12-12T23:09:18.682Z"
+   "cambiado": "2026-12-13T11:12:46.320Z"
   },
   {
    "id": "k9iMOO8jELc",
@@ -2075,10 +2075,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T20:06:16.041Z",
-   "cambiado": "2026-12-12T08:06:16.041Z"
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T23:12:48.462Z",
+   "cambiado": "2026-12-13T11:12:48.462Z"
   },
   {
    "id": "jOYfyJrTveI",
