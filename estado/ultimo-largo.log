@@ -1,7 +1,7 @@
 Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
 Tema del largo: historias que ya fueron virales en Shorts (0 candidatos)
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -12,12 +12,17 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Guion: 1126 palabras, 26 escenas, revelación en la escena 19
-  secreto 1 "why are apples covered in wax": 0 fotos libres
-  secreto 2 "why does phantom limb pain occur": 1 fotos libres
-  secreto 3 "why are wired earphones still popular": 0 fotos libres
-  secreto 4 "man lived like a goat lifestyle": 0 fotos libres
-  secreto 5 "why phantom traffic jams happen": 0 fotos libres
-Fotos libres pixeladas: 1 en 7 de 26 escenas (19 escenas toman fotos vecinas o fondo animado)
-LARGO FALLÓ: muy pocas fotos libres (1): el video quedaría pobre; se reintenta
-[ntfy] Aviso aceptado por ntfy (intento 1).
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Guion: 1112 palabras, 27 escenas, revelación en la escena 19
+Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
+slug=largo-2026-12-13
+titulo=5 manzanas con cera que brillan como diamantes
+largo 3D: 53 frases (1112 palabras)
+voz del largo de 457.3 s: se repite a -15% de velocidad
+voz ok 535.27 s, 53 frases
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 400 · {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_
+plan 3d (Groq/openai/gpt-oss-20b + reglas): selva[manzana] | laboratorio[persona:hablar+adn] | cielo[persona:saltar+cerebro] | casa[persona:caminar] | ciudad[manzana] | campo[manzana] | oceano[manzana] | laboratorio[manzana] | selva[manzana] | ciudad[manzana] | cielo[manzana] | estudio[manzana] | montana[manzana] | desierto[manzana] | laboratorio[persona:hablar+manzana] | cielo[persona:hablar] | casa[persona:caminar+cerebro] | estudio[persona:hablar+cerebro] | montana[persona:saltar+cerebro] | selva[persona:caminar+cerebro] | ciudad[persona:saltar+cerebro] | oceano[persona:hablar+cerebro] | desierto[persona:caminar+cerebro] | estudio[persona:hablar+cerebro] | cielo[persona:hablar] | campo[persona:caminar+mono] | laboratorio[persona:hablar+cerebro] | ciudad[persona:caminar+monedas] | campo[persona:caminar+celular] | ciudad[persona:senalar+reloj] | escenario[persona:sorpresa+bombilla] | laboratorio[persona:hablar+cerebro] | espacio[persona:hablar+globo] | montana[persona:caminar+volcan] | ciudad[persona:sorpresa+reloj] | casa[persona:hablar+corazon] | campo[persona:saltar+huevo] | montana[persona:correr+mono] | laboratorio[persona:hablar+adn] | escenario[bombilla] | espacio[persona:hablar+globo] | ciudad[persona:correr+cohete] | cielo[persona:sorpresa] | ciudad[auto+auto] | campo[auto+auto] | laboratorio[auto+auto] | casa[persona:hablar] | estudio[auto+auto] | cielo[auto+auto] | desierto[persona:sorpresa+auto] | montana[persona:hablar+manzana+manzana] | cielo[persona:sorpresa] | ciudad[persona:hablar+celular]; 215 tomas, 56 rotulos, 2 cifras
