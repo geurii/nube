@@ -162,10 +162,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T18:02:34.868Z",
-   "cambiado": "2026-12-12T06:02:34.868Z"
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T20:15:17.605Z",
+   "cambiado": "2026-12-13T08:15:17.605Z"
   },
   {
    "id": "BZdv-9Qs8I8",
@@ -544,11 +544,11 @@
     "busqueda": "why phantom traffic jams happen",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-13",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T18:22:34.178Z",
-   "cambiado": "2026-12-12T06:22:34.178Z"
+   "cambiado": "2026-12-13T08:15:39.065Z"
   },
   {
    "id": "BLzmfaeRn30",
@@ -848,11 +848,11 @@
     "busqueda": "why are apples covered in wax",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-13",
    "fallos": 2,
    "aplazadoHasta": "2026-12-13T05:06:37.781Z",
-   "cambiado": "2026-12-12T17:06:37.781Z"
+   "cambiado": "2026-12-13T08:12:37.212Z"
   },
   {
    "id": "pNTDkEEqcP8",
@@ -957,11 +957,11 @@
     "busqueda": "man both dwarf and giant rare medical condition",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: sin 2 fuentes web",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T05:06:39.463Z",
-   "cambiado": "2026-12-12T17:06:39.463Z"
+   "cambiado": "2026-12-13T08:12:39.567Z"
   },
   {
    "id": "xhdUWA01TYw",
@@ -1131,11 +1131,11 @@
     "busqueda": "man who refused to bathe for 60 years",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: sin 2 fuentes web",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T05:06:48.587Z",
-   "cambiado": "2026-12-12T17:06:48.587Z"
+   "cambiado": "2026-12-13T08:12:49.192Z"
   },
   {
    "id": "DUKY5Ir1HxI",
@@ -1839,11 +1839,11 @@
     "busqueda": "why does phantom limb pain occur",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-13",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T17:26:29.956Z",
-   "cambiado": "2026-12-12T05:26:29.956Z"
+   "cambiado": "2026-12-13T08:12:52.597Z"
   },
   {
    "id": "EqjyjoHKXj4",
@@ -2364,11 +2364,11 @@
     "busqueda": "why are wired earphones still popular",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-13",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T17:43:10.410Z",
-   "cambiado": "2026-12-12T05:43:10.410Z"
+   "cambiado": "2026-12-13T08:13:04.877Z"
   },
   {
    "id": "4ubEDZ4w4Qs",
@@ -2401,11 +2401,11 @@
     "busqueda": "man lived like a goat lifestyle",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-13",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T17:43:33.760Z",
-   "cambiado": "2026-12-12T05:43:33.760Z"
+   "cambiado": "2026-12-13T08:13:15.262Z"
   },
   {
    "id": "G8trohWCmEE",
@@ -2452,10 +2452,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T17:43:36.867Z",
-   "cambiado": "2026-12-12T05:43:36.867Z"
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T20:13:17.499Z",
+   "cambiado": "2026-12-13T08:13:17.499Z"
   },
   {
    "id": "e6SQ4JmFzaM",
@@ -3159,10 +3159,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T17:47:39.740Z",
-   "cambiado": "2026-12-12T05:47:39.740Z"
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T20:13:40.992Z",
+   "cambiado": "2026-12-13T08:13:40.992Z"
   },
   {
    "id": "tEeIImv8Pdw",
@@ -4393,7 +4393,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-13T20:14:44.731Z",
+   "cambiado": "2026-12-13T08:14:44.731Z"
   },
   {
    "id": "VmMB3Yvzdw4",
