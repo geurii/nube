@@ -2114,10 +2114,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T20:07:26.426Z",
-   "cambiado": "2026-12-12T08:07:26.426Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"de\": complétala",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T00:13:07.559Z",
+   "cambiado": "2026-12-13T12:13:07.559Z"
   },
   {
    "id": "vpD_5RWFywM",
@@ -2605,10 +2605,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T20:08:32.252Z",
-   "cambiado": "2026-12-12T08:08:32.252Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T00:14:17.961Z",
+   "cambiado": "2026-12-13T12:14:17.961Z"
   },
   {
    "id": "XgbLcei44Zg",
@@ -2761,7 +2761,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 109 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T00:14:50.317Z",
+   "cambiado": "2026-12-13T12:14:50.317Z"
   },
   {
    "id": "JGBkGAdkcjM",
