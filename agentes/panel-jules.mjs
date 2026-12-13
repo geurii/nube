@@ -22,6 +22,14 @@ if (orden) {
   else if (c.accion === 'publicar') {
     if (c.activo && c.confirmo !== true) respuesta = 'Para activar la publicación automática necesito la confirmación explícita. No cambié nada.';
     else { cfg.publicarAuto = !!c.activo; guardar('config/fabrica.json', cfg); cambio = true; respuesta = cfg.publicarAuto ? 'Publicación automática ACTIVADA: los videos que pasen la revisión se publicarán solos.' : 'Publicación automática APAGADA: nada se publica sin tu aprobación.'; }
+  } else if (c.accion === 'estilo') {
+    // ESTILO de los videos por canal: "3d" (diorama 3D aprobado el 13 dic 2026, motor3d/) o "pixel" (el dibujo anterior)
+    if (!['3d', 'pixel'].includes(c.motor) || !['lqns', 'urban'].includes(c.canal)) respuesta = 'Estilo no válido (canal lqns o urban; estilo 3d o pixel). No cambié nada.';
+    else {
+      const ruta = c.canal === 'lqns' ? 'config/fabrica.json' : 'config/urbanfiles.json';
+      const k = c.canal === 'lqns' ? cfg : leer(ruta, {}); k.motor = c.motor; guardar(ruta, k); cambio = true;
+      respuesta = `Listo: ${c.canal === 'lqns' ? 'Lo Que No Sabías' : 'Urban Files'} usará ${c.motor === '3d' ? 'el estilo 3D (diorama animado)' : 'el dibujo anterior'} desde el próximo video.`;
+    }
   } else if (c.accion === 'monetizacion') {
     if (!entero(c.suscriptores, 0, 1e9) || !entero(c.horasVistas, 0, 1e9)) respuesta = 'Los números deben ser enteros positivos. No cambié nada.';
     else { const m = leer('config/monetizacion.json', {}); m.actual = {suscriptores: c.suscriptores, horasVistas: c.horasVistas}; m.actualizado = new Date().toISOString(); guardar('config/monetizacion.json', m); cambio = true; respuesta = `Marcador actualizado: ${c.suscriptores} suscriptores y ${c.horasVistas} horas vistas (números que tú diste).`; }
