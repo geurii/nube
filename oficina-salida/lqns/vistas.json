@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-12-13T02:30:59.912Z",
+  "fecha": "2026-12-13T04:50:59.612Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1704,
-  "ganadasDesdeElUltimoCiclo": 450,
+  "total": 1734,
+  "ganadasDesdeElUltimoCiclo": 30,
   "videos": [
+    {
+      "id": "NFW8NnInCTA",
+      "titulo": "Mente de 30 segundos y piano eterno",
+      "publicado": "2026-12-13T04:21:37+00:00",
+      "vistas": 16
+    },
     {
       "id": "SPqJaVYl_n8",
       "titulo": "Hoja de afeitar pierde 37% de peso en 24 h de ácido estomacal",
       "publicado": "2026-12-12T18:17:53+00:00",
-      "vistas": 86
+      "vistas": 92
     },
     {
       "id": "nTSbwJO3iks",
@@ -20,7 +26,7 @@
       "id": "MXgnjamyFGg",
       "titulo": "Un mono macaco con el 93% de tu ADN",
       "publicado": "2026-12-12T06:47:13+00:00",
-      "vistas": 68
+      "vistas": 78
     },
     {
       "id": "UTQ07KVw9-k",
@@ -87,19 +93,9 @@
       "titulo": "Operation Paperclip: El secreto que cambió la historia",
       "publicado": "2026-12-09T00:02:08+00:00",
       "vistas": 1
-    },
-    {
-      "id": "7S9Wflx5_UU",
-      "titulo": "¿Qué pasó en 1919?",
-      "publicado": "2026-12-08T19:01:20+00:00",
-      "vistas": 2
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T13:40:42.630Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T17:03:32.402Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-13T02:30:59.911Z",
       "total": 1704
+    },
+    {
+      "fecha": "2026-12-13T04:50:59.611Z",
+      "total": 1734
     }
   ]
 }
