@@ -2989,7 +2989,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T11:32:02.164Z",
+   "cambiado": "2026-12-13T23:32:02.164Z"
   },
   {
    "id": "ZyB1i6Y9_m4",
@@ -3022,11 +3025,11 @@
     "busqueda": "why so many tornadoes happen in the US",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-13T23:12:48.462Z",
-   "cambiado": "2026-12-13T11:12:48.462Z"
+   "cambiado": "2026-12-13T23:33:41.462Z"
   },
   {
    "id": "jOYfyJrTveI",
@@ -4741,7 +4744,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-14T11:35:37.715Z",
+   "cambiado": "2026-12-13T23:35:37.715Z"
   },
   {
    "id": "Xldv-Aj4e1g",
