@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxl8asay86iz",
+    "fecha": "2026-12-13T02:32:37.066Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "La oficina falló",
+    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 128 rechazados y 219 errores. Próximo ciclo en 23 h."
+  },
+  {
+    "id": "mxl89yax491a",
+    "fecha": "2026-12-13T02:31:58.185Z",
+    "canal": "lqns",
+    "canalNombre": "Lo Que No Sabías",
+    "tipo": "alerta",
+    "titulo": "Guion rechazado: Laki",
+    "texto": "El Verificador no aprobó \"Laki\" tras 1 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4, 5. No se sustituirán por fotos.. No  Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 128 rechazados y 218 errores. No se publica. Próximo ciclo en 23 h."
+  },
+  {
     "id": "mxkqlwq5ifsp",
     "fecha": "2026-12-12T18:17:22.925Z",
     "canal": "lqns",
@@ -669,23 +687,5 @@
     "tipo": "alerta",
     "titulo": "Falló \"Mexico - serie de videos\" en GitHub",
     "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/46249815478"
-  },
-  {
-    "id": "mx2alqlu6gr0",
-    "fecha": "2026-11-29T20:29:29.970Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
-    "texto": "2 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/46269319195"
-  },
-  {
-    "id": "mx2alqlta3gs",
-    "fecha": "2026-11-29T20:29:29.969Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 6 video(s) en YouTube, 6 en Facebook, 6 en Instagram, 6 en TikTok. Pendiente: Falló \"Mexico - evaluar guiones\" en GitHub | Falló \"Mexico - serie de videos\" en GitHub"
   }
 ]

@@ -1,26 +1,32 @@
 {
-  "fecha": "2026-12-12T15:26:58.623Z",
+  "fecha": "2026-12-13T02:30:59.912Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1254,
-  "ganadasDesdeElUltimoCiclo": 624,
+  "total": 1704,
+  "ganadasDesdeElUltimoCiclo": 450,
   "videos": [
+    {
+      "id": "SPqJaVYl_n8",
+      "titulo": "Hoja de afeitar pierde 37% de peso en 24 h de ácido estomacal",
+      "publicado": "2026-12-12T18:17:53+00:00",
+      "vistas": 86
+    },
     {
       "id": "nTSbwJO3iks",
       "titulo": "Alguien saltó desde 7620 metros sin paracaídas",
       "publicado": "2026-12-12T12:00:04+00:00",
-      "vistas": 630
+      "vistas": 935
     },
     {
       "id": "MXgnjamyFGg",
       "titulo": "Un mono macaco con el 93% de tu ADN",
       "publicado": "2026-12-12T06:47:13+00:00",
-      "vistas": 4
+      "vistas": 68
     },
     {
       "id": "UTQ07KVw9-k",
       "titulo": "Los misterios de las joyas reales",
       "publicado": "2026-12-11T13:36:15+00:00",
-      "vistas": 35
+      "vistas": 40
     },
     {
       "id": "bQwJuTgrwQU",
@@ -87,19 +93,9 @@
       "titulo": "¿Qué pasó en 1919?",
       "publicado": "2026-12-08T19:01:20+00:00",
       "vistas": 2
-    },
-    {
-      "id": "Bc6Q5DWsiVQ",
-      "titulo": "¿AUTOBIOGRAFÍA FALSA?\n¿QUIÉN LA ESCRIBIÓ?",
-      "publicado": "2026-12-08T10:32:39+00:00",
-      "vistas": 10
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T13:34:20.583Z",
-      "total": 1002
-    },
     {
       "fecha": "2026-11-25T13:40:42.630Z",
       "total": 1002
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-12T15:26:58.623Z",
       "total": 1254
+    },
+    {
+      "fecha": "2026-12-13T02:30:59.911Z",
+      "total": 1704
     }
   ]
 }
