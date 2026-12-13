@@ -192,7 +192,7 @@ jobs:
     needs: [plan, largo]
     if: needs.largo.outputs.motor == '3d' && needs.largo.outputs.voz3d == '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 240
+    timeout-minutes: 340  # el maximo de GitHub es 360; el 13 dic dos partes pasaron de 240 (sin tarima ni estudio ya no deberia pasar)
     strategy:
       fail-fast: true
       matrix:

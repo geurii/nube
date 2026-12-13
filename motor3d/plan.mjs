@@ -135,6 +135,13 @@ const VECINOS = {selva: ['montana', 'campo'], campo: ['montana', 'selva'], monta
   cielo: ['espacio', 'campo'], espacio: ['cielo', 'laboratorio'], laboratorio: ['casa', 'espacio'], casa: ['ciudad', 'laboratorio'], ciudad: ['casa', 'campo'],
   escenario: ['estudio', 'ciudad'], estudio: ['escenario', 'casa']};
 const NECESITA = {ballena: 'oceano', peces: 'oceano', tiburon: 'oceano'};
+// VIDEO LARGO: sin tarima de concierto ni estudio de grabacion (sus luces son ~6 veces mas lentas de dibujar y el 13 dic dos partes
+// del largo pasaron el limite de tiempo de GitHub). Pasan a un escenario rapido que no repita al de al lado.
+if (g.formato === 'largo') for (let i = 0; i < elegido.length; i++) {
+  const e = elegido[i]; if (!['escenario', 'estudio'].includes(e.mundo)) continue;
+  const otro = (e.mundo === 'escenario' ? ['ciudad', 'casa', 'campo'] : ['casa', 'laboratorio', 'ciudad']).find((m) => MUNDOS[m] && m !== elegido[i - 1]?.mundo && m !== elegido[i + 1]?.mundo);
+  elegido[i] = {...e, mundo: otro ?? 'ciudad'};
+}
 for (let i = 1; i < elegido.length; i++) {
   const e = elegido[i]; if (e.mundo !== elegido[i - 1].mundo || e.piezas.some((p) => NECESITA[p.tipo] === e.mundo)) continue;
   const otro = (VECINOS[e.mundo] ?? ['ciudad', 'casa']).find((m) => MUNDOS[m] && m !== elegido[i + 1]?.mundo);
