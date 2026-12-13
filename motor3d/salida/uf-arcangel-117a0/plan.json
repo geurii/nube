@@ -1,0 +1,266 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 1148,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-arcangel"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-arcangel"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0,
+     "ficha": "uf-arcangel"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-arcangel"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-anuel-aa"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-arcangel"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.903,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.903,
+   "hasta": 5.807,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.807,
+   "hasta": 8.71,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.71,
+   "hasta": 11.431,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.431,
+   "hasta": 14.151,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 14.151,
+   "hasta": 16.871,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.871,
+   "hasta": 19.592,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 19.592,
+   "hasta": 21.874,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.874,
+   "hasta": 24.157,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.157,
+   "hasta": 26.439,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.439,
+   "hasta": 28.722,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.722,
+   "hasta": 31.388,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.388,
+   "hasta": 34.055,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona1"
+  },
+  {
+   "desde": 34.055,
+   "hasta": 36.721,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.721,
+   "hasta": 39.388,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona1"
+  },
+  {
+   "desde": 39.388,
+   "hasta": 41.919,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 41.919,
+   "hasta": 44.451,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 44.451,
+   "hasta": 46.982,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 46.982,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Arcángel",
+   "texto": "ARCÁNGEL",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "precios",
+   "texto": "PRECIOS",
+   "ancla": "s1.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Arcángel",
+   "texto": "ARCÁNGEL",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "Anuel",
+   "texto": "ANUEL AA",
+   "ancla": "s3.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "Arcángel",
+   "texto": "ARCÁNGEL",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "¡Últimas noticias de Arcángel!"
+}
