@@ -65,25 +65,35 @@ def pildora(d, cx, cy, texto, font, al, punto=None):
         d.ellipse([px - r, cy - r, px + r, cy + r], fill=punto + (al,))
     d.text((cx + extra / 2, cy), texto, font=font, anchor='mm', fill=(255, 255, 255, al))
 
-def lineas_titulo(d):  # respeta los saltos del plan y parte por ancho lo que no cabe (el titulo del largo es una frase larga)
-    out = []
-    for ln in P['titulo'].upper().split('\n'):
-        cur = ''
-        for w in ln.split():
-            nxt = (cur + ' ' + w).strip()
-            if cur and d.textlength(nxt, font=ftit) > W * 0.9: out.append(cur); cur = w
-            else: cur = nxt
-        if cur: out.append(cur)
-    return out
+_LT = None
+def lineas_titulo(d):  # parte el titulo por ancho; si no cabe en 2 lineas, la letra se achica (el titulo NUNCA se corta)
+    global ftit, _LT
+    if _LT is not None: return _LT
+    texto = P['titulo'].upper().split('\n')
+    if len(texto) > 2: texto = [' '.join(texto)]
+    for _ in range(12):
+        out = []
+        for ln in texto:
+            cur = ''
+            for w in ln.split():
+                nxt = (cur + ' ' + w).strip()
+                if cur and d.textlength(nxt, font=ftit) > W * 0.9: out.append(cur); cur = w
+                else: cur = nxt
+            if cur: out.append(cur)
+        if len(out) <= 2 or ftit.size <= max(8, int(UH * 0.026)): break
+        ftit = F(FB, ftit.size * 0.9 / UH)
+    _LT = out[:2] if len(out) <= 2 else [' '.join(out[:len(out) // 2 + len(out) % 2]), ' '.join(out[len(out) // 2 + len(out) % 2:])]
+    return _LT
 
 def titulo(d, t):
     if not P.get('titulo') or len(T['frases']) < 2: return
     fin = T['frases'][0]['fin'] + 0.1
     if HORIZ: fin = min(fin, 3.6)  # en el largo el titulo entra y sale rapido: no tapa la escena
     if 0.15 <= t <= fin:
-        al = int(255 * max(0, min(1, (t - 0.15) / 0.2, (fin - t) / 0.25))); y = H * (0.12 if HORIZ else 0.36)  # en 16:9 va arriba, lejos de las caras
-        for ln in lineas_titulo(d)[:2]:
-            d.text((W / 2, y), ln, font=ftit, anchor='mm', fill=(255, 214, 10, al), stroke_width=int(UH * 0.005), stroke_fill=(0, 0, 0, al)); y += UH * 0.062
+        # arriba del todo (en 9:16, encima de los subtitulos): asi nunca tapa una cara
+        al = int(255 * max(0, min(1, (t - 0.15) / 0.2, (fin - t) / 0.25))); lt = lineas_titulo(d); y = H * (0.12 if HORIZ else 0.105)
+        for ln in lt:
+            d.text((W / 2, y), ln, font=ftit, anchor='mm', fill=(255, 214, 10, al), stroke_width=int(UH * 0.005), stroke_fill=(0, 0, 0, al)); y += ftit.size * 1.19
 
 def cifras(d, t):
     for t0, c in cif:

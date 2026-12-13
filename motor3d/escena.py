@@ -81,6 +81,9 @@ def camara(toma, u):
     obj = piezas.get(toma.get('foco')) or next(iter(piezas.values()))
     C = obj.centro(); s = max(1.2, obj.alto * obj.escala)
     tipo = toma.get('camara', 'abierto')
+    cara = tipo == 'cerca' and isinstance(obj, kit.Persona)
+    if cara:  # primer plano de una persona: se encuadra la CARA entera (antes apuntaba al pecho y la cara salia cortada bajo los subtitulos)
+        C = obj.cabeza.matrix_world @ Vector((0, 0, 0.26)); s = max(0.9, 0.95 * obj.alto * obj.escala)
     if tipo == 'abierto' and len(piezas) > 1:  # plano general: que quepan todas las piezas (el cuadro es angosto: 9:16)
         cs = [p.centro() for p in piezas.values()]; C = sum(cs, Vector()) / len(cs)
         ancho = max(abs(c.x - C.x) + p.alto * p.escala * 0.45 for c, p in zip(cs, piezas.values()))
@@ -95,6 +98,7 @@ def camara(toma, u):
     if not st['info'].get('sin_suelo'):
         pos.z = max(pos.z, st['O'].z + 0.3)
     mira = C + Vector((0, 0, 0.05 * s)) if tipo != 'contra' else C + Vector((0, 0, 0.15 * s))
+    if cara: mira = C - Vector((0, 0, 0.04 * s))  # la cara queda un poco sobre el centro: lejos de los subtitulos y de la cifra
     return pos, mira, lente, fst
 
 def png_completo(fp):
