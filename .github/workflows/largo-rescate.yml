@@ -1,0 +1,228 @@
+name: Largo 3D - rescate del 13 dic (solo las partes que faltaron)
+# El largo 3D del 13 dic (corrida 49120017083) dibujo 18 de 20 partes; las partes 10 y 14 llevaban la tarima de concierto
+# (el escenario mas lento) y pasaron el limite de 4 h. Aqui se dibujan SOLO esas dos, repartidas en 8 maquinas cada una,
+# con el MISMO codigo que las otras 18 (commit 6fd1b208), se une todo, se revisa y, si pasa y publicarAuto=true, se publica.
+on:
+  push:
+    branches: [mexico-prueba]
+    paths: ['motor3d/rescate.disparo']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: largo-rescate
+  cancel-in-progress: false
+env:
+  RUN_ORIGEN: '49120017083'
+jobs:
+  partes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [10, 14]
+        trozo: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6fd1b208a0b5070589508c066de3dd582bee49bf
+      - uses: actions/download-artifact@v4
+        with:
+          name: t3d-largo
+          path: /tmp/t3d
+          run-id: ${{ env.RUN_ORIGEN }}
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Preparar Blender y FFmpeg
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq libegl1 libgl1-mesa-dri libegl-mesa0 ffmpeg && break; sleep 15; done
+          for i in 1 2 3; do pip install -q bpy==5.2.5 pillow && break; sleep 15; done
+      - name: Renderizar mi trozo
+        run: |
+          W=1280; H=720; P=20; K=8; PARTE=${{ matrix.parte }}; TROZO=${{ matrix.trozo }}
+          NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
+          N=$(( (NF + P - 1) / P )); A0=$(( PARTE * N + 1 )); Z0=$(( A0 + N - 1 )); [ $Z0 -gt $NF ] && Z0=$NF
+          L=$(( Z0 - A0 + 1 )); M=$(( (L + K - 1) / K )); A=$(( A0 + TROZO * M )); Z=$(( A + M - 1 )); [ $Z -gt $Z0 ] && Z=$Z0
+          echo "parte $PARTE (cuadros $A0 a $Z0), trozo $TROZO: cuadros $A a $Z de $NF a ${W}x${H}"
+          for i in 1 2; do
+            python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+            test -f /tmp/cuadros/f_$(printf %05d $Z).png && test -f /tmp/cuadros/proy_${A}_${Z}.json && break
+            echo "El trozo no termino: segundo intento (los cuadros ya dibujados se conservan)"
+          done
+          test -f /tmp/cuadros/f_$(printf %05d $Z).png
+          test -f /tmp/cuadros/proy_${A}_${Z}.json
+      - name: Montar mi trozo de video
+        run: |
+          mkdir -p /tmp/seg; t=/tmp/seg/sub_$(printf %02d ${{ matrix.parte }})_${{ matrix.trozo }}.mp4
+          SEGMENTO=1 python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $t
+          test -s $t
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 'sub-${{ matrix.parte }}-${{ matrix.trozo }}'
+          path: /tmp/seg
+          retention-days: 3
+  final:
+    needs: partes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      ok: ${{ steps.rev.outputs.ok }}
+      publicar: ${{ steps.rev.outputs.publicar }}
+    env:
+      SLUG: largo-2026-12-13
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: t3d-largo
+          path: /tmp/t3d
+          run-id: ${{ env.RUN_ORIGEN }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 'seg-*'
+          merge-multiple: true
+          path: /tmp/seg
+          run-id: ${{ env.RUN_ORIGEN }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 'sub-*'
+          merge-multiple: true
+          path: /tmp/sub
+      - name: Preparar FFmpeg
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done
+      - name: Unir los 18 trozos y los 16 nuevos, poner la voz y revisar
+        id: rev
+        shell: bash
+        run: |
+          mkdir -p out/serie mexico/largos guion/serie estado /tmp/todo
+          # orden numerico para unir.py: parte NN -> seg_NN00; trozo k de la parte NN -> seg_NN0k
+          for f in /tmp/seg/seg_*.mp4; do n=$(basename "$f" .mp4); n=${n#seg_}; cp "$f" /tmp/todo/seg_$(( 10#$n * 100 )).mp4; done
+          for f in /tmp/sub/sub_*.mp4; do b=$(basename "$f" .mp4); p=$(echo "$b" | cut -d_ -f2); k=$(echo "$b" | cut -d_ -f3); cp "$f" /tmp/todo/seg_$(( 10#$p * 100 + k )).mp4; done
+          ls /tmp/todo | sort -t_ -k2 -n | tr '\n' ' '; echo
+          echo "publicar=$(node -e "console.log(JSON.parse(require('fs').readFileSync('config/fabrica.json','utf8')).publicarAuto?'1':'0')")" >> "$GITHUB_OUTPUT"
+          if ! python3 motor3d/unir.py /tmp/todo /tmp/t3d/narracion.mp3 out/serie/lqns-$SLUG.mp4 public/musica/firma-canal.mp3 34; then
+            node agentes/largo-auto.mjs marcar "$SLUG" fallido "rescate: la union del video 3D del largo fallo"
+            echo "ok=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          cp /tmp/t3d/guion-largo.json guion/serie/lqns-$SLUG.json
+          node agentes/largo-auto.mjs revisar "$SLUG" 2>&1 | tee -a estado/ultimo-largo.log
+          cp /tmp/t3d/plan.json mexico/largos/$SLUG.escenas3d.json
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/serie/lqns-$SLUG.mp4)
+          ffmpeg -v error -y -i out/serie/lqns-$SLUG.mp4 -vf "fps=32/$dur,scale=320:180,tile=8x4" -frames:v 1 mexico/largos/$SLUG.hoja.jpg || true
+      - name: Guardar el video para publicarlo
+        if: steps.rev.outputs.ok == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: largo-video
+          path: |
+            out/serie/lqns-largo-2026-12-13.mp4
+            guion/serie/lqns-largo-2026-12-13.json
+          retention-days: 3
+          if-no-files-found: error
+      - name: Guardar resultado en el repositorio
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          for p in cola/largos mexico/largos estado/ultimo-largo.log; do if [ -e "$p" ]; then git add -f "$p"; fi; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Largo 3D (rescate): resultado del 13 dic"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
+          exit 1
+  publicar:
+    # Solo si publicarAuto=true y el largo paso la revision tecnica. Mismo camino de publicacion que los Shorts (subir.mjs + facebook.mjs):
+    # los largos van a YouTube y a TikTok (Buffer); Facebook e Instagram reciben solo Shorts.
+    needs: final
+    if: needs.final.outputs.ok == '1' && needs.final.outputs.publicar == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    concurrency:
+      group: publicar-lote-30
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 20
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Preparar ffprobe
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 && break; sleep 10; done || true
+          for i in 1 2 3; do sudo apt-get install -y ffmpeg && break; sleep 15; sudo apt-get update -o Acquire::Retries=3 || true; done
+      - uses: actions/download-artifact@v4
+        with:
+          name: largo-video
+          path: descarga
+      - name: Colocar el video y su descripcion
+        env:
+          SLUG: largo-2026-12-13
+        run: |
+          case "$SLUG" in largo-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) echo "slug no valido"; exit 1;; esac
+          echo "TEMA=$SLUG" >> "$GITHUB_ENV"
+          echo "ID=lqns-$SLUG" >> "$GITHUB_ENV"
+          mkdir -p out/serie guion/serie
+          f=$(find descarga -name "lqns-$SLUG.mp4" | head -n 1); g=$(find descarga -name "lqns-$SLUG.json" | head -n 1)
+          test -s "$f" && test -s "$g"
+          cp "$f" out/serie/lqns-$SLUG.mp4; cp "$f" out/serie/lqns-$SLUG-subida.mp4; cp "$g" guion/serie/lqns-$SLUG.json
+          ls -la out/serie
+      - name: Publicar el largo en YouTube y TikTok
+        env:
+          CANAL: lqns
+          PUBLICACION_LOTE: '1'
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_VIDEOS_TOKEN: ${{ secrets.FB_VIDEOS_TOKEN }}
+        run: |
+          set +e
+          node agentes/subir.mjs 2>&1 | tee /tmp/registro.txt
+          YT=${PIPESTATUS[0]}
+          node agentes/facebook.mjs 2>&1 | tee -a /tmp/registro.txt
+          echo "resultado: youtube=$YT redes=${PIPESTATUS[0]}" | tee -a /tmp/registro.txt
+          echo "YT_OK=$YT" >> "$GITHUB_ENV"
+          exit 0
+      - name: Guardar los registros de publicacion en main
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A oficina-salida
+          git diff --cached --quiet || git commit -m "Largo: registrar publicacion de $TEMA"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; sleep 15; done
+      - name: Marcar el largo como publicado
+        if: env.YT_OK == '0'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin mexico-prueba
+          git checkout -f -B largo-publicado FETCH_HEAD
+          node agentes/largo-auto.mjs marcar "$TEMA" publicado
+          mkdir -p mexico/publicados
+          grep -v -i "token\|secret\|api_key" /tmp/registro.txt > mexico/publicados/$TEMA.txt || true
+          git add -f cola/largos mexico/publicados
+          git commit -m "Largo: publicado $TEMA" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 15; done
+          exit 1
