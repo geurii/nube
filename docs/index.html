@@ -40,6 +40,10 @@ footer{margin-top:22px;text-align:center;color:var(--m);font-size:12px}a{color:v
   <p class="sub">Se abre GitHub con la orden escrita: pulsa <b>Submit new issue</b>. Jules la aplica y responde aquí.</p>
   <p style="margin:6px 0 0"><b>Publicación automática:</b> <span id="pub"></span></p>
   <button class="s" onclick="cmd({accion:'publicar',activo:false},'Apagar publicación automática')">Apagar</button><button class="s" onclick="if(confirm('¿Seguro? Los videos que pasen la revisión técnica se publicarán SIN pedirte permiso.'))cmd({accion:'publicar',activo:true,confirmo:true},'Activar publicación automática')">Activar</button>
+  <p style="margin:10px 0 0"><b>Estilo Lo Que No Sabías:</b> <span id="estLq"></span></p>
+  <button class="s" onclick="cmd({accion:'estilo',canal:'lqns',motor:'3d'},'Estilo 3D en Lo Que No Sabías')">Usar 3D</button><button class="s" onclick="cmd({accion:'estilo',canal:'lqns',motor:'pixel'},'Dibujo anterior en Lo Que No Sabías')">Usar dibujo anterior</button>
+  <p style="margin:10px 0 0"><b>Estilo Urban Files:</b> <span id="estUf"></span></p>
+  <button class="s" onclick="cmd({accion:'estilo',canal:'urban',motor:'3d'},'Estilo 3D en Urban Files')">Usar 3D</button><button class="s" onclick="cmd({accion:'estilo',canal:'urban',motor:'pixel'},'Dibujo anterior en Urban Files')">Usar dibujo anterior</button>
  </div>
 </section>
 <section class="g2">
@@ -128,7 +132,8 @@ async function cargarChats(){
 const E={pendiente:['En espera','#667089'],dibujando:['Produciendo','#e8890c'],revisado:['Listo para aprobar','#12a150'],publicado:['Publicado','#2f5bea'],fallido:['Falló · se saltó','#d92d3a'],reemplazado:['Descartado','#9aa3b8']};
 const ruta=(n,a,t,u)=>{const p=Math.min(100,a==null?0:a/t*100);return `<div class="ruta"><div class="f"><span>${n}</span><b>${num(a)} / ${num(t)}${u||''}</b></div><div class="bar"><i style="width:${p.toFixed(1)}%"></i></div><div class="sub">${p.toFixed(1)} %</div></div>`};
 (async()=>{
- const [f,mo,me,c,cu,ind]=await Promise.all([J('config/fabrica.json'),J('config/monetizacion.json'),J('estado/metricas.json'),J('config/cuentas.json'),J('estado/cuotas.json'),J('cola/indice.json')]);
+ const [f,mo,me,c,cu,ind,uf]=await Promise.all([J('config/fabrica.json'),J('config/monetizacion.json'),J('estado/metricas.json'),J('config/cuentas.json'),J('estado/cuotas.json'),J('cola/indice.json'),J('config/urbanfiles.json')]);
+ try{const nom=m=>m==='3d'?'3D (diorama animado)':'dibujo anterior';$('estLq').textContent=nom(f&&f.motor);$('estUf').textContent=nom(uf&&uf.motor)}catch(e){}
  try{if(f){$('pt').className='pt '+(f.activo?'on':'off');$('estado').textContent=(f.activo?'Fábrica activa':'Fábrica en pausa')+' · '+f.maxPorDia+' video(s) por día';
   $('hact').textContent='Produce a las '+f.horasUTC.map(rd).join(' y ')+' (hora de República Dominicana)';$('horas').value=f.horasUTC.map(h=>(h+20)%24).join(', ');$('max').value=f.maxPorDia;
   $('pub').textContent=f.publicarAuto?'ACTIVADA (publica sola)':'apagada · nada se publica sin tu permiso'}}catch(e){}
