@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-13T04:22:21.411Z",
+  "fecha": "2026-12-13T13:28:33.594Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 17,
+  "publicado": 18,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce",
+      "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "mente-de-30-segundos-y-piano-eterno-0a90",
       "titulo": "Mente de 30 segundos y piano eterno",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -59,12 +65,6 @@
       "titulo": "El misterio de la mina perdida",
       "estado": "reemplazado",
       "motivo": "no cumple las reglas nuevas: tema de Wikipedia sin respaldo viral, título con misterio y 61 s; no se publica"
-    },
-    {
-      "slug": "los-misterios-de-las-joyas-reales-3e31",
-      "titulo": "Los misterios de las joyas reales",
-      "estado": "publicado",
-      "motivo": ""
     }
   ]
 }
