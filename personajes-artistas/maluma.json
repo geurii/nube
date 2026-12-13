@@ -1,0 +1,66 @@
+{
+ "slug": "maluma",
+ "descripcion": "Maluma en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#35251e",
+   "#5e4234",
+   "#906450",
+   "#c1866b",
+   "#d7a288",
+   "#e1b69e"
+  ],
+  "pelo": "trenzas",
+  "barba": "llena",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#040404",
+   "#080808",
+   "#0d0d0d",
+   "#121212",
+   "#171717"
+  ],
+  "peloColor": [
+   "#080605",
+   "#110c0b",
+   "#1b1411",
+   "#5b5654"
+  ],
+  "cara": {
+   "ancho": 0.9662745098039215,
+   "alto": 1.02372,
+   "mandibula": 0.3646211764705883,
+   "ojo": 0.9922843137254901,
+   "sep": 0.9810588235294118,
+   "nariz": 1.0214117647058822,
+   "ceja": 1.0394117647058823
+  },
+  "ojoColor": [
+   99,
+   71,
+   49
+  ],
+  "cejaColor": [
+   17,
+   12,
+   11
+  ]
+ }
+}
