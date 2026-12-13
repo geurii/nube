@@ -107,6 +107,15 @@
       "turno": "2026-12-12-15",
       "estado": "listo",
       "fecha": "2026-12-12T19:08:30.327Z"
+    },
+    {
+      "slug": "uf-karol-g-d9ebc",
+      "titulo": "Karol G y la polémica del foto‑recuerdo con Jhonny Rivera",
+      "texto": "¿Sabías que Karol G aparece en una foto inédita con Jhonny Rivera? Según Revista Semana, el cantante mostró la imagen y contó un detalle inesperado que pocos conocían. Infobae repite la historia: Jhonny recordó que ella le pidió la foto antes de ser famosa, diciendo “parece mentira”. Otros medios como Qhubo Medellín y El Tiempo resaltan el momento como un recuerdo nostálgico y sorprendente para los fans. Esta curiosa anécdota revive la amistad y la historia de Karol G, comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Karol G",
+      "turno": "2026-12-12-21",
+      "estado": "listo",
+      "fecha": "2026-12-13T01:26:46.267Z"
     }
   ],
   "slots": {
@@ -155,7 +164,8 @@
       "hecho": true
     },
     "2026-12-12-21": {
-      "intentos": 1
+      "intentos": 2,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
@@ -203,6 +213,10 @@
     "Arcángel ofrece ser padrino del bebé de una fan y regalarle entradas de por vida si lo llama Austin Mauricio - De Último Minuto",
     "El Córdoba CF-Castellón apunta a la mejor entrada de la temporada en El Arcángel - Diario Córdoba",
     "Córdoba CF-Castellón: El Arcángel mide a los dos equipos más temidos de Segunda - Diario Córdoba",
-    "Córdoba CF-Castellón: Alto voltaje en El Arcángel - El Día de Córdoba"
+    "Córdoba CF-Castellón: Alto voltaje en El Arcángel - El Día de Córdoba",
+    "Jhonny Rivera subió foto inédita con Karol G y contó detalle inesperado que pocos sabían: “Parece mentira” - Revista Semana",
+    "“Ella me pidió la foto”: Jhonny Rivera desempolvó recuerdo con Karol G | Q´HUBO Medellín - Qhubo Medellín",
+    "Karol G se despide de Bogotá con su último concierto: ¿quiénes serán los invitados sorpresa? - Minuto60",
+    "Así recuperan la gramilla de El Campín tras los conciertos de Karol G y antes de la gran final del fútbol colombiano - Howl.Link"
   ]
 }
