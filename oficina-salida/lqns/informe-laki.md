@@ -10,10 +10,5 @@ Internet para todos los agentes: 1 fuente consultada y 5 videos virales de YouTu
 ## Investigación (1 fuente(s) web)
 - Fuente 1: web — [Laki](https://en.wikipedia.org/wiki/Laki)
 
-(GUION RECHAZADO: El Panel no pudo completar la evaluación: el panel devolvió 0 de 8 votos; evaluación incompleta, se requiere reintento. Se requiere una evaluación válida antes de producir.)
-## Intento 1: RECHAZADO
-Editor (5/10): El guion original es demasiado extenso y la revelación llega demasiado temprano, rompiendo la retención. Necesitas dividir la información en fragmentos más cortos y dinámicos. Añade un gancho visual y una transición que posicione la revelación en el punto óptimo.
-- "(panel)" → El Panel no pudo completar la evaluación: el panel devolvió 0 de 8 votos; evaluación incompleta, se requiere reintento. Se requiere una evaluación válida antes de producir.
-
 ## ERROR
 Cuota de Groq y respaldos en cooldown; se detiene para proteger las cuotas.

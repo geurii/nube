@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-12-13T08:15:35.728Z",
+  "fecha": "2026-12-13T14:14:48.951Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1807,
-  "ganadasDesdeElUltimoCiclo": 73,
+  "total": 2179,
+  "ganadasDesdeElUltimoCiclo": 372,
   "videos": [
+    {
+      "id": "tW6JgU69ZCg",
+      "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
+      "publicado": "2026-12-13T13:29:16+00:00",
+      "vistas": 357
+    },
     {
       "id": "NFW8NnInCTA",
       "titulo": "Mente de 30 segundos y piano eterno",
       "publicado": "2026-12-13T04:21:37+00:00",
-      "vistas": 77
+      "vistas": 93
     },
     {
       "id": "SPqJaVYl_n8",
@@ -87,19 +93,9 @@
       "titulo": "¿ORO FANTASMA?\n¿ENGAÑO TOTAL?",
       "publicado": "2026-12-09T08:49:44+00:00",
       "vistas": 0
-    },
-    {
-      "id": "OfEsZMUQoAY",
-      "titulo": "Operation Paperclip: El secreto que cambió la historia",
-      "publicado": "2026-12-09T00:02:08+00:00",
-      "vistas": 1
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T20:20:43.075Z",
-      "total": 417
-    },
     {
       "fecha": "2026-11-25T21:37:04.375Z",
       "total": 453
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-13T08:15:35.728Z",
       "total": 1807
+    },
+    {
+      "fecha": "2026-12-13T14:14:48.951Z",
+      "total": 2179
     }
   ]
 }
