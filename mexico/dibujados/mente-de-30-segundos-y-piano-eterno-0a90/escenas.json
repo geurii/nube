@@ -1,0 +1,961 @@
+{
+ "slug": "mente-de-30-segundos-y-piano-eterno-0a90",
+ "nombre": "ufmentede30segun",
+ "escenas": [
+  {
+   "tomas": [
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MEMORIA 30S"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 150,
+       "y": 380,
+       "s": 150,
+       "mira": "right",
+       "gesto": "curioso",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "left",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "REINICIO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 400,
+       "s": 170,
+       "mira": "center",
+       "gesto": "preocupado"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 340,
+       "y": 400,
+       "s": 150,
+       "mira": "center",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NUEVO INICIO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 380,
+       "s": 150,
+       "mira": "right",
+       "gesto": "investigador",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 380,
+       "s": 150,
+       "mira": "left",
+       "gesto": "serio",
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "MENTE REINICIADA"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 150,
+       "y": 220,
+       "w": 240,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 150,
+       "mira": "right",
+       "gesto": "alerta"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 340,
+       "y": 380,
+       "s": 150,
+       "mira": "left",
+       "gesto": "serio"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SEGURIDAD"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 150,
+       "y": 220,
+       "w": 240,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 380,
+       "s": 190,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PIANO ETERNO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 350,
+       "y": 260,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "mira": "center",
+       "gesto": "serio",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "FIN"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 420,
+       "s": 200,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "NO PUEDES RECORDAR"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "DOS FRASES"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "OLVIDA NOMBRE"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 380,
+       "s": 150
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SONRISA SINCERA"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "MEMORIA FALLIDA"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 150,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "SIN RECUERDO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "reloj"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "idea"
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 420,
+       "y": 380,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "ESPERANZA"
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 80,
+       "y": 350,
+       "w": 120,
+       "h": 120
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 380,
+       "y": 420,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "serio",
+       "accion": "pensando"
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 120,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "preocupado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "AMNESIA"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 150,
+       "y": 220,
+       "w": 240,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 420,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "asombrado"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 420,
+       "y": 420,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "concentrado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [
+      "glitch"
+     ],
+     "textos": [
+      "MEMORIA"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 250,
+       "y": 340,
+       "w": 140,
+       "h": 140
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 300,
+       "y": 460,
+       "s": 120,
+       "mira": "arriba",
+       "gesto": "focalizado",
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "PIANO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 150,
+       "y": 220,
+       "w": 240,
+       "h": 200
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 200,
+       "y": 460,
+       "s": 150,
+       "mira": "derecha",
+       "gesto": "sereno"
+      },
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 440,
+       "y": 460,
+       "s": 130,
+       "mira": "izquierda",
+       "gesto": "asombrado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "CONCIERTO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 150,
+       "y": 340,
+       "w": 130,
+       "h": 130
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 260,
+       "y": 460,
+       "s": 140,
+       "mira": "centro",
+       "gesto": "entusiasmado"
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 420,
+       "y": 460,
+       "s": 120,
+       "mira": "izquierda",
+       "gesto": "sonriente"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "GENIO"
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "cerebro",
+       "x": 300,
+       "y": 350,
+       "w": 150,
+       "h": 150
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 280,
+       "y": 460,
+       "s": 150,
+       "mira": "centro",
+       "gesto": "triunfante",
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      "INFINITO"
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-120b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 270,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "UNICA MEMORIA",
+       "x": 270,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 250,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "cientifico-gen",
+       "x": 400,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "AMOR POR SU ESPOSA",
+       "x": 250,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 410,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "Y SU MÚSICA",
+       "x": 260,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 350,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 240,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "RECUERDA",
+       "x": 240,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 190
+      },
+      {
+       "ficha": "anciano-gen",
+       "x": 410,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "MEMORIA",
+       "x": 260,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 400,
+       "s": 190,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 410,
+       "y": 400,
+       "s": 130
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ETERNAL",
+       "x": 260,
+       "y": 600
+      }
+     ]
+    }
+   ],
+   "origen": "Groq/openai/gpt-oss-20b"
+  },
+  {
+   "tomas": [
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "¿CREES QUE",
+       "y": 650,
+       "size": 120
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "cientifico-gen",
+       "x": 160,
+       "y": 430,
+       "s": 150,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "VIVIR SIN RECUERDOS",
+       "y": 660,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ATRAPADO EN SU MÚSICA",
+       "y": 640,
+       "size": 110
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [
+      {
+       "tipo": "ondas"
+      }
+     ],
+     "sujetos": [
+      {
+       "ficha": "mujer-ejecutiva-gen",
+       "x": 120,
+       "y": 430,
+       "s": 150,
+       "accion": "pensando"
+      },
+      {
+       "ficha": "joven-moreno-gen",
+       "x": 420,
+       "y": 430,
+       "s": 150,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "COMPARTE ESTE VIDEO",
+       "y": 660,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-oscuro-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "accion": "pensando"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "CON UN AMIGO",
+       "y": 650,
+       "size": 100
+      }
+     ]
+    },
+    {
+     "fondo": "hospital",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 260,
+       "y": 420,
+       "s": 190,
+       "accion": "asustado"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "SÍGUEME",
+       "y": 660,
+       "size": 130
+      }
+     ]
+    },
+    {
+     "fondo": "laboratorio",
+     "props": [],
+     "sujetos": [
+      {
+       "ficha": "hombre-traje-gen",
+       "x": 440,
+       "y": 430,
+       "s": 130,
+       "accion": "idea"
+      }
+     ],
+     "efectos": [],
+     "textos": [
+      {
+       "texto": "ÚNETE",
+       "y": 660,
+       "size": 120
+      }
+     ]
+    }
+   ],
+   "origen": "Cerebras/gpt-oss-120b"
+  }
+ ],
+ "qa": {
+  "total": 33,
+  "sinRepresentacion": 2,
+  "noCumplian": 14,
+  "repetidas": 0,
+  "rotas": 0,
+  "irreparables": 0,
+  "reparadas": 16,
+  "fallos": [],
+  "cobertura": 1,
+  "ok": true
+ },
+ "origenes": [
+  "Cerebras/gpt-oss-120b",
+  "Cerebras/gpt-oss-120b",
+  "Groq/openai/gpt-oss-120b",
+  "Groq/openai/gpt-oss-20b",
+  "Cerebras/gpt-oss-120b"
+ ],
+ "contexto": "generico"
+}
