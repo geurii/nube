@@ -14,6 +14,7 @@ export const MUNDOS = {
   ciudad: 'calle de ciudad con edificios, farolas y autos', laboratorio: 'laboratorio de ciencia con frascos de colores',
   espacio: 'espacio con estrellas y planetas', oceano: 'fondo del mar con algas y corales', cielo: 'por encima de las nubes',
   desierto: 'desierto con dunas y cactus', montana: 'montanas nevadas con pinos', casa: 'sala de una casa con sofa, ventana y lampara',
+  escenario: 'tarima de concierto de noche con pantalla, luces de colores y publico', estudio: 'estudio de grabacion de musica con consola y microfono',
 };
 export const PIEZAS = {
   persona: 'una persona (sin nombre real); acciones: hablar, caminar, correr, senalar, sorpresa, saltar', mono: 'mono macaco', gallina: 'gallina',
@@ -41,6 +42,7 @@ const REGLAS_MUNDO = [
   [/\b(desierto|arena|egipto|piramide|sahara)/, 'desierto'], [/\b(montana|nieve|hielo|everest|frio|volcan)/, 'montana'],
   [/\b(laboratorio|cientific|estudio|experimento|adn|genetic|cerebro|medic)/, 'laboratorio'], [/\b(ciudad|calle|edificio|auto|carro|trafico)/, 'ciudad'],
   [/\b(casa|hogar|familia|cama|cocina|sala)/, 'casa'], [/\b(granja|gallina|huevo|campo|pueblo|vaca)/, 'campo'],
+  [/\b(concierto|tarima|festival|estadio|coliseo|show|gira)/, 'escenario'], [/\b(cancion|album|disco|grabac|sencillo|remix)/, 'estudio'],
 ];
 const accionDe = (t) => (/\b(salt|brinc)/.test(t) ? 'saltar' : /\b(corr|huy|escap)/.test(t) ? 'correr' : /\b(camin|viaj|cruz|lleg)/.test(t) ? 'caminar'
   : /\b(imposible|nadie|sorpren|increibl|\?)/.test(t) ? 'sorpresa' : /\b(descubr|encontr|mir|ahi|este|esta)/.test(t) ? 'senalar' : 'hablar');
@@ -85,8 +87,29 @@ const validar = (escenas, frases) => frases.map((f, i) => {
 });
 
 const frases = T.frases;
-let origen = 'reglas', elegido = porReglas(frases);
-const ia = process.env.MOTOR3D_SIN_IA ? null : await porIA(frases);
+// ---- URBAN FILES: el protagonista es el artista (su ficha personajes/uf-*.json: piel, pelo, barba, gorra, cadena...), escenarios de musica
+const UF = g.serie === 'urban-files';
+const ARTISTAS = UF ? [{nombre: g.artista, ficha: g.ficha}, ...(g.otros ?? [])].filter((a) => a?.nombre && a?.ficha && fs.existsSync(`personajes/${a.ficha}.json`)) : [];
+const nombreEn = (a, t) => norm(a.nombre).split(' ').filter((x) => x.length > 2).some((x) => t.includes(x));
+const porReglasUF = (frases) => {
+  const MUNDO_UF = [[/\b(concierto|tarima|festival|estadio|coliseo|show|gira|premio|escenario|presentac|public)/, 'escenario'],
+    [/\b(cancion|tema|album|disco|estudio|grabac|sencillo|colabor|remix|musica|lanz|letra|video)/, 'estudio'],
+    [/\b(ciudad|calle|barrio|caserio)/, 'ciudad'], [/\b(casa|familia|hijo|hija|madre|padre|boda|bebe|novia|esposa)/, 'casa'],
+    [/\b(avion|viaj|vuelo)/, 'cielo']];
+  const rot = ['escenario', 'estudio', 'ciudad', 'casa']; let previo = null;
+  return frases.map((f, i) => {
+    const t = norm(String(f.texto).replace(/seg[uú]n [^,]*,/gi, ' '));  // "Según De Último Minuto," es la fuente, no lo que pasa
+    const quien = ARTISTAS.filter((a, k) => k === 0 || nombreEn(a, t)).slice(0, 2);
+    const piezas = quien.map((a) => ({tipo: 'persona', ficha: a.ficha, nombre: a.nombre, accion: accionDe(t)}));
+    const extra = REGLAS_PIEZA.filter(([re]) => re.test(t)).map(([, p]) => p).find((p) => ['monedas', 'reloj', 'avion', 'auto', 'corazon', 'bombilla', 'cofre', 'globo'].includes(p));
+    if (extra && piezas.length < 3) piezas.push({tipo: extra});
+    let mundo = MUNDO_UF.find(([re]) => re.test(t))?.[1];
+    if (!mundo || mundo === previo) mundo = rot.find((m) => m !== previo && m !== mundo) ?? 'escenario';
+    previo = mundo; return {frase: i, mundo, piezas};
+  });
+};
+let origen = 'reglas', elegido = UF && ARTISTAS.length ? porReglasUF(frases) : porReglas(frases);
+const ia = process.env.MOTOR3D_SIN_IA || (UF && ARTISTAS.length) ? null : await porIA(frases);
 if (ia) { const v = validar(ia.escenas, frases); if (v.every(Boolean)) { elegido = v; origen = ia.origen; } else if (v.some(Boolean)) { elegido = v.map((x, i) => x ?? elegido[i]); origen = ia.origen + ' + reglas'; } }
 
 // rotulos de respaldo: la palabra de la frase que nombra a la pieza
@@ -100,7 +123,12 @@ const plan = {fps: 24, muestras: 8, semilla, origen, sets: [], tomas: [], rotulo
 elegido.forEach((e, i) => {
   const id = `s${i}`; let personas = 0;
   plan.sets.push({id, mundo: e.mundo, piezas: e.piezas.map((p, k) => ({tipo: p.tipo, id: `${p.tipo}${k}`, lugar: LUG[k], ...(p.accion ? {accion: p.accion} : {}),
-    ...(p.tipo === 'persona' ? {variante: persona0 + 2 * (personas++)} : {})}))}); // la misma persona protagonista en todo el video
+    ...(p.tipo === 'persona' ? {variante: persona0 + 2 * (personas++)} : {}), ...(p.ficha ? {ficha: p.ficha} : {})}))}); // la misma persona protagonista en todo el video
+  e.piezas.forEach((p, k) => {  // Urban Files: el nombre del artista aparece cuando la voz lo dice
+    if (!p.nombre || plan.rotulos.some((r) => r.texto === p.nombre.toUpperCase() && r.frase >= i - 1)) return;
+    const pal = norm(p.nombre).split(' ').filter((x) => x.length > 2); const w = frases[i].palabras.find((x) => pal.includes(norm(x.texto)));
+    if (w) plan.rotulos.push({frase: i, palabra: w.texto, texto: p.nombre.toUpperCase(), ancla: `${id}.persona${k}.cabeza`, color: ['azul', 'naranja', 'verde'][k % 3]});
+  });
   e.piezas.forEach((p, k) => {
     if (!p.rotulo) return; const w = [...frases[i].palabras].find((x) => norm(x.texto) === norm(p.rotulo)) ?? [...frases[i].palabras].find((x) => norm(x.texto).includes(norm(p.rotulo)));
     if (w && !plan.rotulos.some((r) => r.frase === i && r.ancla.startsWith(`${id}.${p.tipo}${k}`)))
@@ -110,13 +138,15 @@ elegido.forEach((e, i) => {
 // cifras: la pildora aparece cuando la voz dice el numero (numero + lo que mide, sin articulos ni posesivos)
 frases.forEach((f, i) => f.palabras.forEach((w, j) => {
   if (!/\d/.test(w.texto)) return;
-  const num = w.texto.replace(/[¿?¡!,.:;]/g, '').replace(/^(unos|unas|cerca|casi|mas|más)\s+/i, '');
+  const num = w.texto.replace(/[¿?¡!,.:;'"‘’“”«»()]/g, '').replace(/^(unos|unas|cerca|casi|mas|más)\s+/i, '');
+  if (!/\d/.test(num)) return;
   const sig = f.palabras.slice(j + 1, j + 5).map((x) => x.texto.replace(/[¿?¡!,.:;]/g, '')).filter(Boolean);
   const UNIDAD = /^(años|anos|metros|km|kilometros|kilómetros|kilos|kg|toneladas|grados|°c|millones|mil|veces|horas|dias|días|minutos|segundos|personas|dolares|dólares|litros|por|cm|centimetros|centímetros|semanas|meses|siglos|pies|millas)$/i;
   let cola = [];
   if (/^(de|del)$/i.test(sig[0] ?? '')) cola = [sig[0], ...sig.slice(1).filter((x) => !/^(tu|su|sus|tus|el|la|los|las|un|una)$/i.test(x)).slice(0, 1)];
   else if (UNIDAD.test(sig[0] ?? '')) { cola = [sig[0]]; if (/^(de|del)$/i.test(sig[1] ?? '') && sig[2]) cola.push(sig[1], sig[2]); }
-  if (!/[a-záéíóúñ]/i.test(num) || cola.length || /millones|mil/i.test(num)) plan.cifras.push({frase: i, palabra: w.texto, texto: [num, ...cola].join(' ')});
+  // un numero suelto ("8") no dice nada: solo con lo que mide, con %, o si es grande
+  if (cola.length || /%/.test(num) || /millones|mil/i.test(num) || Number(num.replace(/[^\d]/g, '')) >= 1000) plan.cifras.push({frase: i, palabra: w.texto, texto: [num, ...cola].join(' ')});
 }));
 // tomas: cambio de plano cada ~2,5 s; cada toma con otra camara y otro foco; cambio de escenario en cada frase
 const CAMS = ['abierto', 'cerca', 'lado', 'orbita', 'picado', 'contra'];

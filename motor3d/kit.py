@@ -10,8 +10,8 @@ from mathutils import Vector
 _MATS = {}
 
 
-def mat(nombre, color, rough=0.5, emision=0.0, alpha=1.0, coat=0.0, metal=0.0):
-    clave = (nombre, tuple(round(c, 3) for c in color), rough, emision, alpha, coat, metal)
+def mat(nombre, color, rough=0.5, emision=0.0, alpha=1.0, coat=0.0, metal=0.0, mezcla=False):
+    clave = (nombre, tuple(round(c, 3) for c in color), rough, emision, alpha, coat, metal, mezcla)
     if clave in _MATS:
         return _MATS[clave]
     m = bpy.data.materials.new(nombre); m.use_nodes = True
@@ -26,7 +26,13 @@ def mat(nombre, color, rough=0.5, emision=0.0, alpha=1.0, coat=0.0, metal=0.0):
         b.inputs['Emission Strength'].default_value = emision
     if alpha < 1:
         b.inputs['Alpha'].default_value = alpha
-        b.inputs['Transmission Weight'].default_value = 0.6
+        if mezcla:  # transparencia suave (haces de luz): sin el granulado del modo por puntos
+            try:
+                m.surface_render_method = 'BLENDED'
+            except Exception:
+                m.blend_method = 'BLEND'
+        else:
+            b.inputs['Transmission Weight'].default_value = 0.6
     _MATS[clave] = m
     return m
 
@@ -383,11 +389,106 @@ def mundo_casa(rnd):
     return {'cielo': w, 'sol': (1.5, (1.0, 0.9, 0.75), (45, 8, 25))}
 
 
+def _foco_escena(loc, objetivo, color, energia=1800, angulo=28):
+    bpy.ops.object.light_add(type='SPOT', location=loc); f = bpy.context.object
+    f.data.energy = energia; f.data.color = color; f.data.spot_size = math.radians(angulo); f.data.spot_blend = 0.35
+    d = Vector(objetivo) - Vector(loc); f.rotation_mode = 'QUATERNION'; f.rotation_quaternion = d.to_track_quat('-Z', 'Y')
+    return f
+
+
+def _publico(rnd, n, xr, yr, z0, colores, brazos=0.35):
+    """Siluetas de publico (sin caras ni rasgos): cuerpos y cabezas oscuros, algunos con el brazo arriba y la luz del celular."""
+    luz = mat('celular', (0.85, 0.92, 1.0), 0.3, emision=4.0)
+    for _ in range(n):
+        x = rnd.uniform(*xr); y = rnd.uniform(*yr); h = rnd.uniform(0.85, 1.05)
+        m = mat('publico', rnd.choice(colores), 0.9)
+        capsula((x, y, z0 + 0.35 * h), (x, y, z0 + 1.15 * h), 0.2, m)
+        esfera(0.15, (x, y, z0 + 1.48 * h), m, seg=12)
+        if rnd.random() < brazos:
+            sx = rnd.choice((-1, 1)); capsula((x + 0.17 * sx, y, z0 + 1.25 * h), (x + 0.3 * sx, y - 0.05, z0 + 1.9 * h), 0.05, m)
+            if rnd.random() < 0.6:
+                caja((0.06, 0.02, 0.11), (x + 0.31 * sx, y - 0.08, z0 + 1.98 * h), luz)
+
+
+def mundo_escenario(rnd):
+    """Tarima de concierto de noche: pantalla LED, estructura con focos de colores, bocinas y publico abajo (Urban Files)."""
+    w = cielo((0.01, 0.006, 0.03), (0.05, 0.02, 0.09), 0.35)
+    suelo(60, mat('foso', (0.03, 0.03, 0.04), 0.8), z=-0.75)
+    caja((16, 8, 0.75), (0, 2.4, -0.375), mat('tarima', (0.05, 0.05, 0.06), 0.25, coat=0.8))
+    borde = mat('bordeLed', (0.2, 0.5, 1.0), 0.3, emision=3.5)
+    caja((16, 0.05, 0.06), (0, -1.6, 0.0), borde)
+    pantalla = mat_ruido('pantallaLed', (0.35, 0.05, 0.55), (0.05, 0.3, 0.9), escala=2.2, corte=0.45, borde=0.25, rough=0.4)
+    nt = pantalla.node_tree; bsdf = nt.nodes.get('Principled BSDF')
+    rampa = [x for x in nt.nodes if x.type == 'VALTORGB'][0]
+    nt.links.new(rampa.outputs[0], bsdf.inputs['Emission Color']); bsdf.inputs['Emission Strength'].default_value = 2.2
+    caja((12, 0.2, 5.5), (0, 5.8, 3.2), pantalla)
+    metal = mat('truss', (0.25, 0.26, 0.28), 0.35, metal=0.8)
+    for x in (-6.5, 6.5):
+        caja((0.25, 0.25, 7.5), (x, 1.5, 3.75), metal)
+    caja((13.25, 0.25, 0.25), (0, 1.5, 7.5), metal)
+    bocina = mat('bocina', (0.04, 0.04, 0.05), 0.6); cono = mat('cono', (0.12, 0.12, 0.13), 0.4)
+    for x in (-5.0, 5.0):
+        caja((1.4, 1.1, 2.6), (x, 2.2, 1.3), bocina, bisel=0.04)
+        for z in (0.7, 1.9):
+            cilindro(0.42, 0.05, (x, 1.63, z), cono, rot=(math.pi / 2, 0, 0), v=24)
+    colores_luz = [(1.0, 0.2, 0.7), (0.2, 0.5, 1.0), (0.6, 0.2, 1.0), (1.0, 0.6, 0.15)]
+    haz = [mat('haz', c, 0.5, emision=0.6, alpha=0.1, mezcla=True) for c in colores_luz]
+    for i, x in enumerate((-5.0, -2.5, 0.0, 2.5, 5.0)):
+        c = colores_luz[i % 4]
+        cilindro(0.18, 0.35, (x, 1.5, 7.2), metal, v=12)
+        _foco_escena((x, 1.0, 7.1), (x * 0.25, 0.2, 0.0), c, energia=2200, angulo=26)
+        cono_luz = cilindro(0.15, 7.0, (x * 0.62, 0.6, 3.6), haz[i % 4], v=20, r2=1.1)
+        d = Vector((x * 0.25, 0.2, 0.0)) - Vector((x, 1.0, 7.1)); cono_luz.rotation_mode = 'QUATERNION'; cono_luz.rotation_quaternion = d.to_track_quat('-Z', 'Y')
+    _foco_escena((0, -7, 5), (0, 0, 1.4), (1.0, 0.93, 0.85), energia=2600, angulo=30)  # luz frontal: las caras siempre se ven
+    _publico(rnd, 80, (-7, 7), (-9.5, -2.2), -0.75, [(0.03, 0.03, 0.05), (0.05, 0.04, 0.07), (0.02, 0.02, 0.03)])
+    return {'cielo': w, 'sol': (0.5, (0.6, 0.6, 1.0), (55, 0, 20))}
+
+
+def mundo_estudio(rnd):
+    """Estudio de grabacion: paneles acusticos, luz morada/azul, consola con botones y microfono a un lado (Urban Files)."""
+    w = cielo((0.05, 0.035, 0.05), (0.05, 0.035, 0.05), 0.5)
+    suelo(30, mat_ruido('maderaEstudio', (0.22, 0.13, 0.07), (0.18, 0.1, 0.05), escala=8, corte=0.5, rough=0.45))
+    pared = mat('paredEstudio', (0.06, 0.06, 0.08), 0.9)
+    caja((24, 0.3, 8), (0, 4.0, 4), pared); caja((0.3, 14, 8), (-7.5, -1, 4), pared)
+    p1 = mat('panelA', (0.1, 0.1, 0.13), 0.95); p2 = mat('panelB', (0.22, 0.08, 0.3), 0.95)
+    for i, x in enumerate(range(-6, 7)):
+        for j, z in enumerate((1.2, 2.4, 3.6)):
+            caja((0.95, 0.12, 1.0), (x * 1.05, 3.8, z), p1 if (i + j) % 2 else p2, bisel=0.05)
+    led = mat('ledEstudio', (0.55, 0.2, 1.0), 0.3, emision=5.0)
+    caja((24, 0.05, 0.06), (0, 3.7, 4.5), led); caja((24, 0.05, 0.06), (0, 3.7, 0.25), mat('ledAzul', (0.15, 0.45, 1.0), 0.3, emision=5.0))
+    consola = mat('consola', (0.08, 0.08, 0.09), 0.4, coat=0.5)
+    caja((3.6, 1.3, 0.9), (2.6, 1.9, 0.45), consola, bisel=0.04)
+    caja((3.6, 1.3, 0.12), (2.6, 1.85, 0.95), consola, rot=(-0.25, 0, 0))
+    botones = [mat('boton', c, 0.3, emision=3.0) for c in ((1, 0.3, 0.3), (0.3, 1, 0.5), (0.3, 0.6, 1), (1, 0.8, 0.2))]
+    for i in range(14):
+        for j in range(4):
+            caja((0.08, 0.08, 0.03), (1.05 + i * 0.22, 1.45 + j * 0.25, 1.0 + 0.06 * j), botones[(i + j) % 4])
+    caja((0.6, 0.5, 0.8), (1.2, 2.3, 1.4), mat('monitor', (0.05, 0.05, 0.06), 0.5), bisel=0.03)
+    caja((0.6, 0.5, 0.8), (4.0, 2.3, 1.4), mat('monitor', (0.05, 0.05, 0.06), 0.5), bisel=0.03)
+    for x in (1.2, 4.0):
+        cilindro(0.18, 0.04, (x, 2.04, 1.3), mat('cono', (0.12, 0.12, 0.13), 0.4), rot=(math.pi / 2, 0, 0), v=20)
+    pie = mat('pieMic', (0.15, 0.15, 0.16), 0.3, metal=0.8)
+    cilindro(0.02, 1.6, (-1.6, 0.6, 0.8), pie, v=10); cilindro(0.25, 0.03, (-1.6, 0.6, 0.02), pie, v=20)
+    esfera(0.09, (-1.6, 0.6, 1.7), mat('micro', (0.7, 0.7, 0.72), 0.25, metal=0.9), (1, 1, 1.5), seg=16)
+    toro(0.16, 0.012, (-1.6, 0.4, 1.72), pie, rot=(math.pi / 2, 0, 0))
+    cilindro(0.155, 0.005, (-1.6, 0.4, 1.72), mat('filtroPop', (0.1, 0.1, 0.1), 0.6, alpha=0.4), rot=(math.pi / 2, 0, 0), v=24)
+    _foco_escena((-3, -5, 4), (0, 0, 1.4), (1.0, 0.85, 0.8), energia=1500, angulo=35)
+    _foco_escena((4, 1, 5), (0, 0.5, 1), (0.55, 0.3, 1.0), energia=1200, angulo=45)
+    return {'cielo': w, 'sol': (0.6, (0.8, 0.7, 1.0), (50, 10, 30))}
+
+
 MUNDOS = {'selva': mundo_selva, 'campo': mundo_campo, 'ciudad': mundo_ciudad, 'laboratorio': mundo_laboratorio, 'espacio': mundo_espacio,
-          'oceano': mundo_oceano, 'cielo': mundo_cielo, 'desierto': mundo_desierto, 'montana': mundo_montana, 'casa': mundo_casa}
+          'oceano': mundo_oceano, 'cielo': mundo_cielo, 'desierto': mundo_desierto, 'montana': mundo_montana, 'casa': mundo_casa,
+          'escenario': mundo_escenario, 'estudio': mundo_estudio}
 
 
 # ---------------------------------------------------------------- PERSONAJES
+def _hexc(h):
+    """Color de ficha '#rrggbb' (sRGB) -> lineal (lo que espera Blender): asi la piel sale del tono real de la ficha."""
+    h = str(h).lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c)
+
+
 PIELES = [(0.93, 0.72, 0.58), (0.78, 0.55, 0.38), (0.55, 0.36, 0.22), (0.98, 0.8, 0.68)]
 ROPAS = [(0.2, 0.45, 0.85), (0.85, 0.3, 0.3), (0.25, 0.65, 0.4), (0.95, 0.7, 0.2), (0.55, 0.35, 0.75), (0.2, 0.2, 0.25), (0.95, 0.95, 0.95)]
 PELOS = [(0.08, 0.05, 0.03), (0.25, 0.14, 0.06), (0.05, 0.05, 0.05), (0.45, 0.3, 0.15)]
@@ -398,13 +499,24 @@ class Persona(Pieza):
     Cejas oscuras SIEMPRE; nada le tapa la cara."""
     alto = 1.95
 
-    def __init__(self, accion='hablar', variante=0, traje=None, rnd=None):
+    def __init__(self, accion='hablar', variante=0, traje=None, rnd=None, ficha=None):
         super().__init__(); self.accion = accion
         rr = random.Random(variante)
-        piel = mat('piel', PIELES[variante % len(PIELES)], 0.55, coat=0.15)
-        ropa = mat('ropa', traje or ROPAS[rr.randrange(len(ROPAS))], 0.7); pant = mat('pantalon', rr.choice([(0.15, 0.2, 0.35), (0.25, 0.25, 0.28), (0.35, 0.28, 0.2)]), 0.75)
-        pelo = mat('pelo', PELOS[rr.randrange(len(PELOS))], 0.6); negro = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
-        brillo = mat('brillo', (1, 1, 1), 0.2, emision=2.0); ceja = mat('cejaOscura', (0.06, 0.04, 0.03), 0.7); zap = mat('zapato', (0.12, 0.1, 0.1), 0.5)
+        b = (ficha or {}).get('busto', {}) if isinstance(ficha, dict) else {}
+        self.ficha = b
+        c_piel = _hexc(b['piel'][4]) if len(b.get('piel', [])) >= 5 else PIELES[variante % len(PIELES)]
+        piel = mat('piel', c_piel, 0.55, coat=0.15)
+        c_ropa = tuple(max(x, 0.045) for x in _hexc(b['uniforme'][2])) if len(b.get('uniforme', [])) >= 3 else (traje or ROPAS[rr.randrange(len(ROPAS))])
+        ropa = mat('ropa', c_ropa, 0.7); pant = mat('pantalon', rr.choice([(0.15, 0.2, 0.35), (0.25, 0.25, 0.28), (0.35, 0.28, 0.2)]) if not b else (0.1, 0.13, 0.22), 0.75)
+        lp = b.get('peloMujer' if b.get('mujer') else 'peloColor') or []
+        c_pelo = tuple(max(x, 0.03) for x in _hexc(lp[min(2, len(lp) - 1)])) if lp else PELOS[rr.randrange(len(PELOS))]
+        pelo = mat('pelo', c_pelo, 0.6); negro = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0)
+        c_ceja = (0.06, 0.04, 0.03)
+        if b.get('cejaColor'):
+            cc = tuple(x / 255 for x in b['cejaColor'][:3])
+            if 0.3 * cc[0] + 0.59 * cc[1] + 0.11 * cc[2] < 0.2:
+                c_ceja = tuple(max(x, 0.02) for x in cc)   # cejas oscuras SIEMPRE: una ceja clara de la ficha se ignora
+        brillo = mat('brillo', (1, 1, 1), 0.2, emision=2.0); ceja = mat('cejaOscura', c_ceja, 0.7); zap = mat('zapato', (0.12, 0.1, 0.1), 0.5)
         self.raiz = vacio((0, 0, 0), nombre='persona'); r = self.raiz
         self.cuerpo = vacio((0, 0, 0.9), r, 'cuerpo'); c = self.cuerpo
         capsula((0, 0, 0.98), (0, 0, 1.32), 0.25, ropa, c)
@@ -416,8 +528,16 @@ class Persona(Pieza):
             self.piernas.append(h)
         self.cabeza = vacio((0, 0, 1.5), c, 'cabeza'); k = self.cabeza
         cilindro(0.08, 0.14, (0, 0, 1.52), piel, padre=k, v=14)
-        esfera(0.28, (0, 0, 1.76), piel, padre=k)
-        esfera(0.295, (0, 0.05, 1.82), pelo, (1.02, 1.0, 0.82), k)  # pelo: cubre arriba y atras, la cara queda libre
+        cara = b.get('cara') or {}
+        ca = max(0.9, min(1.1, float(cara.get('ancho', 1)))); cz = max(0.9, min(1.1, float(cara.get('alto', 1))))
+        esfera(0.28, (0, 0, 1.76), piel, (ca, 1, cz), padre=k)
+        estilo = (b.get('peinado') if b.get('mujer') else b.get('pelo')) or 'corto'
+        if estilo == 'rapado':
+            esfera(0.287, (0, 0.03, 1.8), mat('peloRapado', c_pelo, 0.95), (1.0 * ca, 1.0, 0.8), k)
+        elif estilo != 'calvo':
+            esfera(0.295, (0, 0.05, 1.82), pelo, (1.02 * ca, 1.0, 0.82), k)  # pelo: cubre arriba y atras, la cara queda libre
+        if b:
+            self._rasgos_ficha(b, k, piel, pelo, c_piel, c_pelo, estilo)
         self.ojos = []
         blanco_ojo = mat('blancoOjo', (0.97, 0.97, 0.97), 0.2, coat=0.6)
         for sx in (-1, 1):
@@ -426,13 +546,69 @@ class Persona(Pieza):
             esfera(0.012, (sx * 0.1 + 0.014, -0.305, 1.785), brillo, padre=k, seg=10)
             esfera(0.055, (sx * 0.1, -0.25, 1.86), ceja, (1.3, 0.35, 0.3), k, seg=12)
         esfera(0.04, (0, -0.28, 1.71), piel, padre=k, seg=14)
-        self.boca = esfera(0.045, (0, -0.255, 1.635), mat('boca', (0.35, 0.08, 0.08), 0.4), (1.3, 0.4, 0.35), k, seg=14)
+        con_barba = b.get('barba') in ('llena', 'perfilada', 'fina', 'sombra')
+        c_boca = (0.55, 0.2, 0.22) if b.get('labios') else (0.35, 0.08, 0.08)
+        self.boca = esfera(0.045, (0, -0.272 if con_barba else -0.255, 1.635), mat('boca', (0.13, 0.03, 0.03) if con_barba else c_boca, 0.4), (1.15 if con_barba else 1.3, 0.4, 0.3 if con_barba else 0.35), k, seg=14)
         self.brazos = []
         for sx in (-1, 1):
             h = vacio((sx * 0.31, 0, 1.3), c, 'hombro')
-            capsula((sx * 0.31, 0, 1.3), (sx * 0.37, 0, 0.86), 0.075, ropa, h)
+            if b:
+                capsula((sx * 0.31, 0, 1.3), (sx * 0.335, 0, 1.1), 0.08, ropa, h)
+                capsula((sx * 0.335, 0, 1.1), (sx * 0.37, 0, 0.86), 0.066, self._m_tatu if b.get('tatuajes') else piel, h)
+            else:
+                capsula((sx * 0.31, 0, 1.3), (sx * 0.37, 0, 0.86), 0.075, ropa, h)
             esfera(0.08, (sx * 0.38, 0, 0.8), piel, padre=h, seg=16)
             self.brazos.append((h, sx))
+
+    def _rasgos_ficha(self, b, k, piel, pelo, c_piel, c_pelo, estilo):
+        """Rasgos de la ficha del artista (Urban Files). Nada le tapa la cara salvo las gafas que el artista usa de verdad."""
+        rnd = random.Random(7)
+        metal = mat('plata' if b.get('plata') else 'oro', (0.86, 0.87, 0.9) if b.get('plata') else (1.0, 0.76, 0.33), 0.22, metal=1.0)
+        tinta = (c_piel[0] * 0.28, c_piel[1] * 0.28, c_piel[2] * 0.33)
+        self._m_tatu = mat_ruido('tatuaje', tinta, c_piel, escala=7.0, corte=0.42, borde=0.04, rough=0.55)
+        if estilo in ('rizado', 'rizoCorto', 'ondulado'):
+            for _ in range(16 if estilo == 'rizado' else 10):
+                a = rnd.uniform(0, 2 * math.pi); e = rnd.uniform(0.45, 1.35)
+                pos = (0.27 * math.cos(a) * math.cos(e), 0.05 + 0.27 * math.sin(a) * math.cos(e), 1.84 + 0.2 * math.sin(e))
+                if pos[1] < -0.12 and pos[2] < 1.98:
+                    continue  # nunca sobre la frente ni la cara
+                esfera(0.075, pos, pelo, padre=k, seg=12)
+        if estilo == 'locsAtras':
+            for i in range(7):
+                x = -0.18 + i * 0.06
+                capsula((x, 0.2, 1.86), (x * 1.3, 0.3, 1.38 + 0.04 * (i % 2)), 0.032, pelo, k)
+        if b.get('mujer'):
+            if estilo in ('liso', 'ondulado'):
+                esfera(0.3, (0, 0.13, 1.6), pelo, (1.06, 0.55, 1.35), k)
+            if estilo == 'cola':
+                capsula((0, 0.3, 1.86), (0, 0.38, 1.5), 0.07, pelo, k)
+        barba = b.get('barba')
+        if barba in ('llena', 'perfilada', 'fina', 'sombra'):
+            c_b = tuple(c_piel[i] * 0.55 + c_pelo[i] * 0.45 for i in range(3)) if barba == 'sombra' else c_pelo
+            esc = {'llena': (1.06, 0.9, 0.52), 'perfilada': (1.05, 0.88, 0.45), 'fina': (1.04, 0.87, 0.4), 'sombra': (1.04, 0.87, 0.48)}[barba]
+            esfera(0.24, (0, -0.05, 1.6), mat('barba', tuple(max(x, 0.035) for x in c_b), 0.9), esc, k, seg=24)
+        for sx in (-1, 1):  # orejas
+            esfera(0.06, (sx * 0.27, 0.0, 1.75), piel, (0.5, 1.0, 1.3), k, seg=12)
+            if b.get('aretes'):
+                esfera(0.024, (sx * 0.29, -0.01, 1.67), mat('arete', (0.86, 0.87, 0.9) if b.get('aretesPlata') else (1.0, 0.76, 0.33), 0.2, metal=1.0), padre=k, seg=10)
+        if b.get('gafas') == 'oscuras':
+            vid = mat('gafas', (0.02, 0.02, 0.03), 0.08, coat=1.0)
+            for sx in (-1, 1):
+                cilindro(0.075, 0.02, (sx * 0.1, -0.285, 1.775), vid, rot=(math.pi / 2, 0, 0), padre=k, v=24)
+            caja((0.07, 0.015, 0.015), (0, -0.29, 1.79), vid, padre=k)
+        if b.get('gorro'):
+            cc = b.get('capColor') or ['#111111'] * 3
+            gm = mat('gorra', tuple(max(x, 0.04) for x in _hexc(cc[min(2, len(cc) - 1)])), 0.6)
+            esfera(0.3, (0, 0.03, 1.85), gm, (1.04, 1.04, 0.72), k)
+            caja((0.34, 0.24, 0.025), (0, -0.33, 1.925), gm, padre=k, rot=(-0.12, 0, 0), bisel=0.01)
+        if b.get('capucha'):
+            esfera(0.37, (0, 0.16, 1.76), mat('capucha', tuple(max(x, 0.045) for x in _hexc((b.get('uniforme') or ['#222222'] * 3)[2])), 0.8), (1.0, 0.9, 1.02), k)
+        if b.get('cadena'):
+            toro(0.215, 0.02 if b.get('cadena') == 'cubana' else 0.013, (0, -0.125, 1.45), metal, rot=(0.9, 0, 0), padre=self.cuerpo)
+            if b.get('colgante'):
+                esfera(0.04, (0, -0.27, 1.2), metal, (1, 0.5, 1.25), self.cuerpo, seg=14)
+        if b.get('tatuCuello'):
+            cilindro(0.083, 0.1, (0, 0, 1.53), self._m_tatu, padre=k, v=14)
 
     def brazo(self, i, arriba, adelante=0.0):
         h, sx = self.brazos[i]

@@ -32,7 +32,12 @@ for k, s in enumerate(plan['sets']):
     piezas = {}
     for p in s['piezas']:
         cls = kit.PIEZAS[p['tipo']]
-        obj = cls(**{x: p[x] for x in ('accion', 'variante') if x in p})
+        args = {x: p[x] for x in ('accion', 'variante') if x in p}
+        if p.get('ficha') and p['tipo'] == 'persona':  # Urban Files: el artista se arma con su ficha (personajes/uf-*.json)
+            fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'personajes', os.path.basename(p['ficha']) + '.json')
+            if os.path.exists(fp):
+                args['ficha'] = json.load(open(fp))
+        obj = cls(**args)
         dx, dy = LUGARES.get(p.get('lugar', 'centro'), (0, 0))
         esc = float(p.get('escala', 1.0))
         flota = cls.flota * esc if not info.get('sin_suelo') else max(cls.flota, 0.6) * esc
