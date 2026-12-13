@@ -389,9 +389,11 @@ def mundo_casa(rnd):
     return {'cielo': w, 'sol': (1.5, (1.0, 0.9, 0.75), (45, 8, 25))}
 
 
-def _foco_escena(loc, objetivo, color, energia=1800, angulo=28):
+def _foco_escena(loc, objetivo, color, energia=1800, angulo=28, sombra=False):
+    # los focos de color no proyectan sombra (cada sombra de foco hace el dibujo varias veces mas lento); la luz frontal si
     bpy.ops.object.light_add(type='SPOT', location=loc); f = bpy.context.object
     f.data.energy = energia; f.data.color = color; f.data.spot_size = math.radians(angulo); f.data.spot_blend = 0.35
+    f.data.use_shadow = sombra
     d = Vector(objetivo) - Vector(loc); f.rotation_mode = 'QUATERNION'; f.rotation_quaternion = d.to_track_quat('-Z', 'Y')
     return f
 
@@ -436,10 +438,10 @@ def mundo_escenario(rnd):
     for i, x in enumerate((-5.0, -2.5, 0.0, 2.5, 5.0)):
         c = colores_luz[i % 4]
         cilindro(0.18, 0.35, (x, 1.5, 7.2), metal, v=12)
-        _foco_escena((x, 1.0, 7.1), (x * 0.25, 0.2, 0.0), c, energia=2200, angulo=26)
+        _foco_escena((x, 1.0, 7.1), (x * 0.25, 0.2, 0.0), c, energia=2200, angulo=26, sombra=x == 0.0)  # el del centro da la sombra bajo el artista
         cono_luz = cilindro(0.15, 7.0, (x * 0.62, 0.6, 3.6), haz[i % 4], v=20, r2=1.1)
         d = Vector((x * 0.25, 0.2, 0.0)) - Vector((x, 1.0, 7.1)); cono_luz.rotation_mode = 'QUATERNION'; cono_luz.rotation_quaternion = d.to_track_quat('-Z', 'Y')
-    _foco_escena((0, -7, 5), (0, 0, 1.4), (1.0, 0.93, 0.85), energia=2600, angulo=30)  # luz frontal: las caras siempre se ven
+    _foco_escena((0, -7, 5), (0, 0, 1.4), (1.0, 0.93, 0.85), energia=2600, angulo=30, sombra=True)  # luz frontal: las caras siempre se ven
     _publico(rnd, 80, (-7, 7), (-9.5, -2.2), -0.75, [(0.03, 0.03, 0.05), (0.05, 0.04, 0.07), (0.02, 0.02, 0.03)])
     return {'cielo': w, 'sol': (0.5, (0.6, 0.6, 1.0), (55, 0, 20))}
 
@@ -472,7 +474,7 @@ def mundo_estudio(rnd):
     esfera(0.09, (-1.6, 0.6, 1.7), mat('micro', (0.7, 0.7, 0.72), 0.25, metal=0.9), (1, 1, 1.5), seg=16)
     toro(0.16, 0.012, (-1.6, 0.4, 1.72), pie, rot=(math.pi / 2, 0, 0))
     cilindro(0.155, 0.005, (-1.6, 0.4, 1.72), mat('filtroPop', (0.1, 0.1, 0.1), 0.6, alpha=0.4), rot=(math.pi / 2, 0, 0), v=24)
-    _foco_escena((-3, -5, 4), (0, 0, 1.4), (1.0, 0.85, 0.8), energia=1500, angulo=35)
+    _foco_escena((-3, -5, 4), (0, 0, 1.4), (1.0, 0.85, 0.8), energia=1500, angulo=35, sombra=True)
     _foco_escena((4, 1, 5), (0, 0.5, 1), (0.55, 0.3, 1.0), energia=1200, angulo=45)
     return {'cielo': w, 'sol': (0.6, (0.8, 0.7, 1.0), (50, 10, 30))}
 
