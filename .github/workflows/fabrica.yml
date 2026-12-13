@@ -66,7 +66,7 @@ jobs:
         run: |
           node agentes/fabrica.mjs plan 2>&1 | tee /tmp/plan.log
           # motor de dibujo: "3d" (Blender, estilo diorama aprobado el 13 dic 2026) o "pixel" (el de antes)
-          echo "motor=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('config/fabrica.json','utf8')).motor||'pixel')}catch{console.log('pixel')}")" >> "$GITHUB_OUTPUT"
+          echo "motor=$(node motor3d/motor-elegido.mjs || echo pixel)" >> "$GITHUB_OUTPUT"
           # deja el registro en el repositorio cuando de verdad se intento producir (para poder ver por que fallo un tema)
           grep -q "^No se produce" /tmp/plan.log || { mkdir -p estado; cp /tmp/plan.log estado/ultimo-plan.log; }
       - name: Guardar cola y cuotas
