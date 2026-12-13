@@ -351,11 +351,11 @@
     "busqueda": "why does giving birth hurt so much",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la cifra \"200\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-12T23:48:02.843Z",
-   "cambiado": "2026-12-12T11:48:02.843Z"
+   "cambiado": "2026-12-13T04:09:32.712Z"
   },
   {
    "id": "3xvOTjai8ps",
@@ -422,11 +422,11 @@
     "busqueda": "why paper cuts hurt so badly",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la cifra \"2\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-12T23:48:17.717Z",
-   "cambiado": "2026-12-12T11:48:17.717Z"
+   "cambiado": "2026-12-13T04:09:52.808Z"
   },
   {
    "id": "-cKEv0Dqi0o",
@@ -1687,11 +1687,11 @@
     "busqueda": "man who forgets every few seconds condition",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 22 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "estado": "usado",
+   "motivoEstado": "mente-de-30-segundos-y-piano-eterno-0a90",
    "fallos": 1,
    "aplazadoHasta": "2026-12-12T17:16:58.748Z",
-   "cambiado": "2026-12-12T05:16:58.748Z"
+   "cambiado": "2026-12-13T04:10:13.447Z"
   },
   {
    "id": "6GLtV5fauD8",
