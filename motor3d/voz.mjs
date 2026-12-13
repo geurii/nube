@@ -10,7 +10,8 @@ fs.mkdirSync(salida, {recursive: true});
 const g = JSON.parse(fs.readFileSync(rutaGuion, 'utf8'));
 let frasesTexto = g.escenas.map((e) => (typeof e === 'string' ? e : e.texto));
 if (rango) { const [a, b] = rango.split('-').map(Number); frasesTexto = frasesTexto.slice(a, (b ?? a) + 1); }
-const VOZ = 'es-MX-JorgeNeural', TONO = -6, PAUSA = 0.25; let VEL = 0;  // VEL sube un poco solo si el video se pasaria de 50 s (la revision acepta 25-52 s)
+const UF = g.serie === 'urban-files';  // Urban Files: su voz de siempre, rapida (+50 %, igual que mexico/dibujado.mjs); la revision de UF acepta 20-75 s
+const VOZ = 'es-MX-JorgeNeural', TONO = -6, PAUSA = 0.25; let VEL = UF ? 50 : 0;  // LQNS: VEL sube un poco solo si el video se pasaria de 50 s (la revision acepta 25-52 s)
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const chunk = (c) => (typeof c === 'string' ? c : Buffer.from(c).toString('utf8'));
 async function sint(texto, destino, intento = 1) {
@@ -54,7 +55,7 @@ if (process.env.VOZ_LARGO === '1') {  // video largo: 500-585 s (la revision del
     if (nueva === VEL) break;
     console.log(`voz del largo de ${total.toFixed(1)} s: se repite a ${nueva}% de velocidad`); VEL = nueva; ({frases, total} = await generar());
   }
-} else for (const v of [10, 18]) {  // un guion largo se lee un poco mas rapido en vez de fallar la revision por duracion
+} else if (!UF) for (const v of [10, 18]) {  // un guion largo se lee un poco mas rapido en vez de fallar la revision por duracion
   if (rango || total <= 49.5) break;
   console.log(`voz de ${total.toFixed(1)} s: se repite a +${v}% de velocidad`); VEL = v; ({frases, total} = await generar());
 }
