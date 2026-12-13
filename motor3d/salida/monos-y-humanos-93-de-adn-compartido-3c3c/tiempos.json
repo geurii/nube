@@ -1,5 +1,5 @@
 {
- "duracion": 6.6579999999999995,
+ "duracion": 44.306,
  "frases": [
   {
    "texto": "¿Sabías que compartes cerca del 93% de tu ADN con un mono macaco?",
@@ -70,6 +70,494 @@
      "texto": "macaco",
      "inicio": 4.7124999999999995,
      "fin": 5.225
+    }
+   ]
+  },
+  {
+   "texto": "Entonces, si de verdad venimos de los monos, ¿por qué todavía hay tantos monos trepando árboles en la selva?",
+   "inicio": 6.358,
+   "fin": 13.533999999999999,
+   "palabras": [
+    {
+     "texto": "Entonces",
+     "inicio": 6.457999999999999,
+     "fin": 7.108
+    },
+    {
+     "texto": "si",
+     "inicio": 7.3454999999999995,
+     "fin": 7.5329999999999995
+    },
+    {
+     "texto": "de",
+     "inicio": 7.5455,
+     "fin": 7.6455
+    },
+    {
+     "texto": "verdad",
+     "inicio": 7.6579999999999995,
+     "fin": 8.033
+    },
+    {
+     "texto": "venimos",
+     "inicio": 8.0455,
+     "fin": 8.458
+    },
+    {
+     "texto": "de",
+     "inicio": 8.4705,
+     "fin": 8.5455
+    },
+    {
+     "texto": "los",
+     "inicio": 8.558,
+     "fin": 8.733
+    },
+    {
+     "texto": "monos",
+     "inicio": 8.7455,
+     "fin": 9.1705
+    },
+    {
+     "texto": "por",
+     "inicio": 9.4205,
+     "fin": 9.583
+    },
+    {
+     "texto": "qué",
+     "inicio": 9.5955,
+     "fin": 9.7205
+    },
+    {
+     "texto": "todavía",
+     "inicio": 9.733,
+     "fin": 10.1705
+    },
+    {
+     "texto": "hay",
+     "inicio": 10.183,
+     "fin": 10.2955
+    },
+    {
+     "texto": "tantos",
+     "inicio": 10.308,
+     "fin": 10.7205
+    },
+    {
+     "texto": "monos",
+     "inicio": 10.733,
+     "fin": 11.058
+    },
+    {
+     "texto": "trepando",
+     "inicio": 11.0705,
+     "fin": 11.5455
+    },
+    {
+     "texto": "árboles",
+     "inicio": 11.558,
+     "fin": 11.9955
+    },
+    {
+     "texto": "en",
+     "inicio": 12.008,
+     "fin": 12.0955
+    },
+    {
+     "texto": "la",
+     "inicio": 12.108,
+     "fin": 12.183
+    },
+    {
+     "texto": "selva",
+     "inicio": 12.1955,
+     "fin": 12.6705
+    }
+   ]
+  },
+  {
+   "texto": "Mucha gente imagina la evolución como una escalera: el pez se vuelve lagarto, el lagarto se vuelve mono y el mono se vuelve humano. Si fuera así, hoy ya no quedaría ni un solo mono.",
+   "inicio": 13.783999999999999,
+   "fin": 26.144,
+   "palabras": [
+    {
+     "texto": "Mucha",
+     "inicio": 13.883999999999999,
+     "fin": 14.196499999999999
+    },
+    {
+     "texto": "gente",
+     "inicio": 14.209,
+     "fin": 14.533999999999999
+    },
+    {
+     "texto": "imagina",
+     "inicio": 14.546499999999998,
+     "fin": 15.008999999999999
+    },
+    {
+     "texto": "la",
+     "inicio": 15.0215,
+     "fin": 15.133999999999999
+    },
+    {
+     "texto": "evolución",
+     "inicio": 15.1465,
+     "fin": 15.671499999999998
+    },
+    {
+     "texto": "como",
+     "inicio": 15.684,
+     "fin": 15.908999999999999
+    },
+    {
+     "texto": "una",
+     "inicio": 15.921499999999998,
+     "fin": 16.108999999999998
+    },
+    {
+     "texto": "escalera",
+     "inicio": 16.121499999999997,
+     "fin": 16.659
+    },
+    {
+     "texto": "el",
+     "inicio": 16.933999999999997,
+     "fin": 17.108999999999998
+    },
+    {
+     "texto": "pez",
+     "inicio": 17.121499999999997,
+     "fin": 17.3215
+    },
+    {
+     "texto": "se",
+     "inicio": 17.334,
+     "fin": 17.421499999999998
+    },
+    {
+     "texto": "vuelve",
+     "inicio": 17.433999999999997,
+     "fin": 17.709
+    },
+    {
+     "texto": "lagarto",
+     "inicio": 17.7215,
+     "fin": 18.233999999999998
+    },
+    {
+     "texto": "el",
+     "inicio": 18.509,
+     "fin": 18.659
+    },
+    {
+     "texto": "lagarto",
+     "inicio": 18.671499999999998,
+     "fin": 19.0965
+    },
+    {
+     "texto": "se",
+     "inicio": 19.108999999999998,
+     "fin": 19.233999999999998
+    },
+    {
+     "texto": "vuelve",
+     "inicio": 19.246499999999997,
+     "fin": 19.534
+    },
+    {
+     "texto": "mono",
+     "inicio": 19.546499999999998,
+     "fin": 19.8965
+    },
+    {
+     "texto": "y",
+     "inicio": 19.909,
+     "fin": 20.034
+    },
+    {
+     "texto": "el",
+     "inicio": 20.046499999999998,
+     "fin": 20.1465
+    },
+    {
+     "texto": "mono",
+     "inicio": 20.159,
+     "fin": 20.4465
+    },
+    {
+     "texto": "se",
+     "inicio": 20.459,
+     "fin": 20.608999999999998
+    },
+    {
+     "texto": "vuelve",
+     "inicio": 20.621499999999997,
+     "fin": 20.909
+    },
+    {
+     "texto": "humano",
+     "inicio": 20.921499999999998,
+     "fin": 21.358999999999998
+    },
+    {
+     "texto": "Si",
+     "inicio": 22.2215,
+     "fin": 22.459
+    },
+    {
+     "texto": "fuera",
+     "inicio": 22.4715,
+     "fin": 22.709
+    },
+    {
+     "texto": "así",
+     "inicio": 22.7215,
+     "fin": 23.009
+    },
+    {
+     "texto": "hoy",
+     "inicio": 23.3215,
+     "fin": 23.4715
+    },
+    {
+     "texto": "ya",
+     "inicio": 23.483999999999998,
+     "fin": 23.621499999999997
+    },
+    {
+     "texto": "no",
+     "inicio": 23.634,
+     "fin": 23.7715
+    },
+    {
+     "texto": "quedaría",
+     "inicio": 23.784,
+     "fin": 24.2715
+    },
+    {
+     "texto": "ni",
+     "inicio": 24.284,
+     "fin": 24.433999999999997
+    },
+    {
+     "texto": "un",
+     "inicio": 24.4465,
+     "fin": 24.584
+    },
+    {
+     "texto": "solo",
+     "inicio": 24.5965,
+     "fin": 24.884
+    },
+    {
+     "texto": "mono",
+     "inicio": 24.8965,
+     "fin": 25.284
+    }
+   ]
+  },
+  {
+   "texto": "Pero nunca fuimos monos: ellos y nosotros salimos del mismo ancestro hace unos 25 millones de años.",
+   "inicio": 26.394,
+   "fin": 33.57,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 26.494,
+     "fin": 26.694
+    },
+    {
+     "texto": "nunca",
+     "inicio": 26.7065,
+     "fin": 27.043999999999997
+    },
+    {
+     "texto": "fuimos",
+     "inicio": 27.0565,
+     "fin": 27.418999999999997
+    },
+    {
+     "texto": "monos",
+     "inicio": 27.4315,
+     "fin": 27.8315
+    },
+    {
+     "texto": "ellos",
+     "inicio": 28.119,
+     "fin": 28.444
+    },
+    {
+     "texto": "y",
+     "inicio": 28.4565,
+     "fin": 28.5065
+    },
+    {
+     "texto": "nosotros",
+     "inicio": 28.519,
+     "fin": 28.981499999999997
+    },
+    {
+     "texto": "salimos",
+     "inicio": 28.994,
+     "fin": 29.4315
+    },
+    {
+     "texto": "del",
+     "inicio": 29.444,
+     "fin": 29.593999999999998
+    },
+    {
+     "texto": "mismo",
+     "inicio": 29.606499999999997,
+     "fin": 29.9315
+    },
+    {
+     "texto": "ancestro",
+     "inicio": 29.944,
+     "fin": 30.444
+    },
+    {
+     "texto": "hace",
+     "inicio": 30.4565,
+     "fin": 30.6815
+    },
+    {
+     "texto": "unos 25 millones",
+     "inicio": 30.694,
+     "fin": 32.1065
+    },
+    {
+     "texto": "de",
+     "inicio": 32.119,
+     "fin": 32.219
+    },
+    {
+     "texto": "años",
+     "inicio": 32.2315,
+     "fin": 32.7065
+    }
+   ]
+  },
+  {
+   "texto": "¿Con ese 93%, el macaco es tu primo lejano o un extraño? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 33.82,
+   "fin": 43.756,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 33.92,
+     "fin": 34.1075
+    },
+    {
+     "texto": "ese",
+     "inicio": 34.12,
+     "fin": 34.32
+    },
+    {
+     "texto": "93%",
+     "inicio": 34.3325,
+     "fin": 35.6325
+    },
+    {
+     "texto": "el",
+     "inicio": 35.8825,
+     "fin": 36.0325
+    },
+    {
+     "texto": "macaco",
+     "inicio": 36.045,
+     "fin": 36.47
+    },
+    {
+     "texto": "es",
+     "inicio": 36.4825,
+     "fin": 36.595
+    },
+    {
+     "texto": "tu",
+     "inicio": 36.6075,
+     "fin": 36.72
+    },
+    {
+     "texto": "primo",
+     "inicio": 36.7325,
+     "fin": 37.0325
+    },
+    {
+     "texto": "lejano",
+     "inicio": 37.045,
+     "fin": 37.5825
+    },
+    {
+     "texto": "o",
+     "inicio": 37.595,
+     "fin": 37.6825
+    },
+    {
+     "texto": "un",
+     "inicio": 37.695,
+     "fin": 37.87
+    },
+    {
+     "texto": "extraño",
+     "inicio": 37.8825,
+     "fin": 38.4825
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 39.345,
+     "fin": 39.8825
+    },
+    {
+     "texto": "este",
+     "inicio": 39.895,
+     "fin": 40.1075
+    },
+    {
+     "texto": "video",
+     "inicio": 40.12,
+     "fin": 40.495
+    },
+    {
+     "texto": "con",
+     "inicio": 40.5075,
+     "fin": 40.6825
+    },
+    {
+     "texto": "un",
+     "inicio": 40.695,
+     "fin": 40.8075
+    },
+    {
+     "texto": "amigo",
+     "inicio": 40.82,
+     "fin": 41.1825
+    },
+    {
+     "texto": "que",
+     "inicio": 41.195,
+     "fin": 41.32
+    },
+    {
+     "texto": "haría",
+     "inicio": 41.3325,
+     "fin": 41.595
+    },
+    {
+     "texto": "lo",
+     "inicio": 41.6075,
+     "fin": 41.7075
+    },
+    {
+     "texto": "mismo",
+     "inicio": 41.72,
+     "fin": 42.120000000000005
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 42.3825,
+     "fin": 42.8825
     }
    ]
   }

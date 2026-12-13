@@ -1,97 +1,271 @@
 {
- "mundo": "selva",
- "semilla": 7,
  "fps": 24,
- "muestras": 16,
- "piezas": [
+ "muestras": 8,
+ "semilla": 6848,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
   {
-   "tipo": "mono",
-   "id": "mono",
-   "en": "asiento",
-   "accion": "rascar"
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "mono",
+     "id": "mono2",
+     "lugar": "izquierda"
+    }
+   ]
   },
   {
-   "tipo": "adn",
-   "id": "adn",
-   "pos": [
-    1.55,
-    0.5,
-    0.9
+   "id": "s1",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "mono",
+     "id": "mono0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "senalar",
+     "variante": 0
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "peces",
+     "id": "peces0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "dinosaurio",
+     "id": "dinosaurio1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "mono",
+     "id": "mono2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
    ]
   }
  ],
  "tomas": [
   {
    "desde": 0,
-   "hasta": 3.329,
-   "camara": {
-    "de": [
-     1.2,
-     -10.5,
-     3.4
-    ],
-    "a": [
-     0.7,
-     -7.2,
-     2.6
-    ],
-    "mira": [
-     0.6,
-     0.3,
-     1.6
-    ],
-    "mira2": [
-     0.7,
-     0.3,
-     1.7
-    ],
-    "lente": 38,
-    "fstop": 2.2
-   }
+   "hasta": 3.119,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
   },
   {
-   "desde": 3.329,
+   "desde": 3.119,
+   "hasta": 6.238,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 6.238,
+   "hasta": 8.713,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "mono0"
+  },
+  {
+   "desde": 8.713,
+   "hasta": 11.189,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 11.189,
+   "hasta": 13.664,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "mono0"
+  },
+  {
+   "desde": 13.664,
+   "hasta": 16.186,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "peces0"
+  },
+  {
+   "desde": 16.186,
+   "hasta": 18.708,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "dinosaurio1"
+  },
+  {
+   "desde": 18.708,
+   "hasta": 21.23,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "mono2"
+  },
+  {
+   "desde": 21.23,
+   "hasta": 23.752,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "peces0"
+  },
+  {
+   "desde": 23.752,
+   "hasta": 26.274,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "dinosaurio1"
+  },
+  {
+   "desde": 26.274,
+   "hasta": 28.749,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.749,
+   "hasta": 31.225,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 31.225,
+   "hasta": 33.7,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.7,
+   "hasta": 36.352,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.352,
+   "hasta": 39.003,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 39.003,
+   "hasta": 41.654,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 41.654,
    "hasta": 999,
-   "camara": {
-    "de": [
-     -1.4,
-     -5.4,
-     2.4
-    ],
-    "a": [
-     -0.7,
-     -4.8,
-     2.3
-    ],
-    "mira": [
-     0.75,
-     0.3,
-     1.85
-    ],
-    "mira2": [
-     0.85,
-     0.3,
-     1.9
-    ],
-    "lente": 38,
-    "fstop": 2.2
-   }
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "globo1"
   }
  ],
  "rotulos": [
   {
    "frase": 0,
-   "palabra": "macaco",
-   "texto": "MACACO",
-   "ancla": "mono.cabeza",
-   "color": "cafe"
+   "palabra": "ADN",
+   "texto": "ADN",
+   "ancla": "s0.adn1.centro",
+   "color": "naranja"
   },
   {
    "frase": 0,
-   "palabra": "ADN",
-   "texto": "ADN",
-   "ancla": "adn.centro",
+   "palabra": "macaco",
+   "texto": "MACACO",
+   "ancla": "s0.mono2.cabeza",
+   "color": "verde"
+  },
+  {
+   "frase": 1,
+   "palabra": "monos",
+   "texto": "MONOS",
+   "ancla": "s1.mono0.cabeza",
    "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "pez",
+   "texto": "PEZ",
+   "ancla": "s2.peces0.cuerpo",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "mono",
+   "texto": "MONO",
+   "ancla": "s2.mono2.cabeza",
+   "color": "verde"
+  },
+  {
+   "frase": 3,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s3.reloj1.centro",
+   "color": "naranja"
   }
  ],
  "cifras": [
@@ -99,7 +273,18 @@
    "frase": 0,
    "palabra": "93%",
    "texto": "93% de ADN"
+  },
+  {
+   "frase": 3,
+   "palabra": "unos 25 millones",
+   "texto": "25 millones de años"
+  },
+  {
+   "frase": 4,
+   "palabra": "93%",
+   "texto": "93%"
   }
  ],
- "pie": "Ilustración simplificada"
+ "pie": "Ilustración simplificada",
+ "titulo": "93% DE ADN\nCON UN MACACO"
 }
