@@ -617,9 +617,9 @@
    },
    "estado": "libre",
    "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T18:22:36.743Z",
-   "cambiado": "2026-12-12T06:22:36.743Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T22:03:34.506Z",
+   "cambiado": "2026-12-13T10:03:34.506Z"
   },
   {
    "id": "E2S1OBP7uAg",
@@ -1884,10 +1884,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-12T20:05:10.454Z",
-   "cambiado": "2026-12-12T08:05:10.454Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-13T22:05:31.994Z",
+   "cambiado": "2026-12-13T10:05:31.994Z"
   },
   {
    "id": "fjwQpGVCvSM",
@@ -2038,7 +2038,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-13T22:05:47.132Z",
+   "cambiado": "2026-12-13T10:05:47.132Z"
   },
   {
    "id": "ZyB1i6Y9_m4",
