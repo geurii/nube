@@ -1,7 +1,7 @@
 Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
 Tema del largo: historias que ya fueron virales en Shorts (0 candidatos)
-Gemini/gemini-flash-latest: JSON roto (383 letras)
-Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -12,7 +12,7 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Guion: 1114 palabras, 27 escenas, revelación en la escena 19
+Guion: 1104 palabras, 27 escenas, revelación en la escena 19
   secreto 1 "why are apples covered in wax": 0 fotos libres
   secreto 2 "why does phantom limb pain occur": 1 fotos libres
   secreto 3 "why are wired earphones still popular": 0 fotos libres
