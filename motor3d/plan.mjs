@@ -22,14 +22,19 @@ export const PIEZAS = {
   reloj: 'reloj con las agujas corriendo (tiempo, anos, horas)', cohete: 'cohete despegando', avion: 'avion volando', cerebro: 'cerebro',
   corazon: 'corazon latiendo (cuerpo, sangre, amor)', monedas: 'pilas de monedas de oro (dinero, precio, millones)', cofre: 'cofre del tesoro que se abre',
   auto: 'auto', volcan: 'volcan con lava y humo', bombilla: 'bombilla que se enciende (idea, invento)', huevo: 'nido con huevos',
+  oso: 'oso pardo', perro: 'perro', gato: 'gato', tiburon: 'tiburon', pajaro: 'pajaro volando (aves)', manzana: 'manzanas (fruta, comida)',
+  celular: 'celular con mensajes (telefono, redes, internet, app)', libro: 'libro abierto (leer, escuela, historia escrita)',
 };
-const ANCLA = {persona: 'cabeza', mono: 'cabeza', gallina: 'cabeza', dinosaurio: 'cabeza', ballena: 'cabeza', peces: 'cuerpo'};
+const ANCLA = {persona: 'cabeza', mono: 'cabeza', gallina: 'cabeza', dinosaurio: 'cabeza', ballena: 'cabeza', peces: 'cuerpo', oso: 'cabeza', perro: 'cabeza', gato: 'cabeza', tiburon: 'cabeza', pajaro: 'cuerpo'};
 const ACCIONES = ['hablar', 'caminar', 'correr', 'senalar', 'sorpresa', 'saltar'];
 
 // ---- reglas de respaldo (sin IA)
 const REGLAS_PIEZA = [
   [/\b(macac|mono|simio|primate|chimpanc|gorila)/, 'mono'], [/\b(gallin|pollo)/, 'gallina'], [/\b(dinosaur|jurasic)/, 'dinosaurio'],
-  [/\b(ballena|cachalote)/, 'ballena'], [/\b(pez|peces|tiburon|atun)/, 'peces'], [/\b(adn|genetic|genoma|gen )/, 'adn'],
+  [/\b(ballena|cachalote)/, 'ballena'], [/\b(tiburon)/, 'tiburon'], [/\b(pez|peces|atun|salmon)/, 'peces'], [/\b(adn|genetic|genoma|gen )/, 'adn'],
+  [/\b(oso|osos|grizzly)\b/, 'oso'], [/\b(perro|perros|perrit|canin|cachorr)/, 'perro'], [/\b(gato|gatos|gatit|felin)/, 'gato'],
+  [/\b(pajaro|ave |aves|paloma|cuervo|loro|aguila|colibri)/, 'pajaro'], [/\b(manzana|fruta|frutas|naranja|platano|comida)/, 'manzana'],
+  [/\b(celular|telefono|movil|app|redes|internet|whatsapp|mensaje)/, 'celular'], [/\b(libro|libros|leer|lectura|biblioteca|escrit|novela)/, 'libro'],
   [/\b(tierra|planeta|mundo entero|campo magnetico)/, 'globo'], [/\b(reloj|hora|minuto|segundo|anos|siglo|tiempo)/, 'reloj'],
   [/\b(cohete|nasa|astronaut|lanzamiento|orbita)/, 'cohete'], [/\b(avion|vuelo|piloto|aeropuerto)/, 'avion'], [/\b(cerebro|mente|neurona|memoria)/, 'cerebro'],
   [/\b(corazon|sangre|latido)/, 'corazon'], [/\b(dinero|dolar|precio|millon|moneda|pago|fortuna|cost)/, 'monedas'], [/\b(tesoro|cofre|oro|hallazgo)/, 'cofre'],
@@ -38,11 +43,11 @@ const REGLAS_PIEZA = [
 ];
 const REGLAS_MUNDO = [
   [/\b(selva|jungla|amazon|mono|macac|primate)/, 'selva'], [/\b(espacio|planeta|luna|estrella|cohete|astronaut|orbita|galaxia)/, 'espacio'],
-  [/\b(mar|oceano|ballena|pez|peces|submarin|profundidad)/, 'oceano'], [/\b(cielo|nube|avion|vuelo|estratosfera|altura|salt)/, 'cielo'],
+  [/\b(mar|oceano|ballena|tiburon|pez|peces|submarin|profundidad)/, 'oceano'], [/\b(oso|osos|bosque|grizzly)/, 'montana'], [/\b(cielo|nube|avion|vuelo|estratosfera|altura|salt)/, 'cielo'],
   [/\b(desierto|arena|egipto|piramide|sahara)/, 'desierto'], [/\b(montana|nieve|hielo|everest|frio|volcan)/, 'montana'],
   [/\b(laboratorio|cientific|estudio|experimento|adn|genetic|cerebro|medic)/, 'laboratorio'], [/\b(ciudad|calle|edificio|auto|carro|trafico)/, 'ciudad'],
   [/\b(casa|hogar|familia|cama|cocina|sala)/, 'casa'], [/\b(granja|gallina|huevo|campo|pueblo|vaca)/, 'campo'],
-  [/\b(concierto|tarima|festival|estadio|coliseo|show|gira)/, 'escenario'], [/\b(cancion|album|disco|grabac|sencillo|remix)/, 'estudio'],
+  [/\b(concierto|tarima|festival|estadio|coliseo|show)/, 'escenario'], [/\b(cancion|album|grabac|sencillo|remix)/, 'estudio'],
 ];
 const accionDe = (t) => (/\b(salt|brinc)/.test(t) ? 'saltar' : /\b(corr|huy|escap)/.test(t) ? 'correr' : /\b(camin|viaj|cruz|lleg)/.test(t) ? 'caminar'
   : /\b(imposible|nadie|sorpren|increibl|\?)/.test(t) ? 'sorpresa' : /\b(descubr|encontr|mir|ahi|este|esta)/.test(t) ? 'senalar' : 'hablar');

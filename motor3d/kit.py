@@ -490,7 +490,7 @@ def _hexc(h):
 
 
 PIELES = [(0.93, 0.72, 0.58), (0.78, 0.55, 0.38), (0.55, 0.36, 0.22), (0.98, 0.8, 0.68)]
-ROPAS = [(0.2, 0.45, 0.85), (0.85, 0.3, 0.3), (0.25, 0.65, 0.4), (0.95, 0.7, 0.2), (0.55, 0.35, 0.75), (0.2, 0.2, 0.25), (0.95, 0.95, 0.95)]
+ROPAS = [(0.2, 0.45, 0.85), (0.85, 0.3, 0.3), (0.25, 0.65, 0.4), (0.95, 0.7, 0.2), (0.55, 0.35, 0.75), (0.15, 0.55, 0.7)]  # con color: la ropa blanca se veia como un maniqui
 PELOS = [(0.08, 0.05, 0.03), (0.25, 0.14, 0.06), (0.05, 0.05, 0.05), (0.45, 0.3, 0.15)]
 
 
@@ -672,12 +672,14 @@ class Mono(Pieza):
             esfera(0.022, (sx * 0.12 + 0.03, -0.565, 1.77), brillo, padre=c)
             esfera(0.09, (sx * 0.13, -0.47, 1.85), ceja, (1.1, 0.35, 0.3), c)
             esfera(0.13, (sx * 0.43, -0.02, 1.76), cara, (0.45, 1, 1), c)
-        self.brazos = []
-        for sx in (-1, 1):
+        self.brazos = []; self.antebrazos = []
+        for sx in (-1, 1):  # brazo con codo: asi se rasca de verdad junto a la oreja (antes parecia saludar)
             h = vacio((sx * 0.46, -0.08, 1.15), r, 'hombro')
-            capsula((sx * 0.46, -0.08, 1.15), (sx * 0.5, -0.2, 0.5), 0.12, piel, h)
-            esfera(0.12, (sx * 0.5, -0.24, 0.42), cara, (1, 1.2, 0.8), h)
-            self.brazos.append(h)
+            capsula((sx * 0.46, -0.08, 1.15), (sx * 0.47, -0.14, 0.76), 0.12, piel, h)
+            e = vacio((sx * 0.47, -0.14, 0.76), h, 'codo')
+            capsula((sx * 0.47, -0.14, 0.76), (sx * 0.5, -0.2, 0.42), 0.11, piel, e)
+            esfera(0.12, (sx * 0.5, -0.24, 0.36), cara, (1, 1.2, 0.8), e)
+            self.brazos.append(h); self.antebrazos.append(e)
         self.cola = []
         for k in range(6):
             p = vacio((0, 0.45 + k * 0.12, 0.35 + k * 0.05), r, 'cola'); esfera(0.08 - k * 0.006, (0, 0.45 + k * 0.12, 0.35 + k * 0.05), piel, padre=p)
@@ -686,7 +688,9 @@ class Mono(Pieza):
     def animar(self, t):
         self.cabeza.rotation_euler = (0.08 * math.sin(t * 0.9), 0, 0.18 * math.sin(t * 1.3))
         sube = suave((t - 0.6) / 0.8) if self.accion == 'rascar' else 0
-        self.brazos[0].rotation_euler = (0, 2.9 * sube + 0.12 * sube * math.sin(t * 14), 0)
+        # hombro hacia arriba y afuera, codo doblado: la mano queda junto a la oreja y rasca (vaiven corto y rapido)
+        self.brazos[0].rotation_euler = (0, 2.48 * sube, 0)
+        self.antebrazos[0].rotation_euler = (0, 1.3 * sube + 0.16 * sube * math.sin(t * 9), 0)
         self.brazos[1].rotation_euler = (0.1 * math.sin(t * 1.1), 0, 0)
         parp = (t % 2.7) < 0.12
         for o in self.ojos:
@@ -1113,6 +1117,280 @@ class Huevo(Pieza):
         self.ancla('centro', (0.4, -0.3, 0.75))
 
 
+def _ojos(k, pos, r=0.04):
+    """Par de ojos negros con brillo (animales). pos = [(x, y, z), ...] en el sistema de la pieza."""
+    negro = mat('ojo', (0.02, 0.02, 0.02), 0.08, coat=1.0); br = mat('brillo', (1, 1, 1), 0.2, emision=2.0); out = []
+    for (x, y, z) in pos:
+        out.append(esfera(r, (x, y, z), negro, padre=k, seg=12)); esfera(r * 0.3, (x + r * 0.3, y - r * 0.85, z + r * 0.35), br, padre=k, seg=8)
+    return out
+
+
+class Cuadrupedo(Pieza):
+    """Base de animal de cuatro patas que camina en su sitio (oso, perro). Se ve de tres cuartos, nunca de culo."""
+    def _patas(self, r, piel, xs, ys, z_cadera, grosor):
+        self.patas = []
+        for sx in (-1, 1):
+            for sy in ys:
+                h = vacio((sx * xs, sy, z_cadera), r, 'pata')
+                capsula((sx * xs, sy, z_cadera), (sx * xs, sy, grosor), grosor, piel, h)
+                self.patas.append(h)
+
+    def _andar(self, t, v, amp):
+        for i, h in enumerate(self.patas):
+            h.rotation_euler = (amp * math.sin(t * v + (0 if i in (0, 3) else math.pi)), 0, 0)
+
+
+class Oso(Cuadrupedo):
+    """Oso pardo que camina despacio y mueve la cabeza."""
+    alto = 1.8
+
+    def __init__(self, **_):
+        super().__init__()
+        piel = mat_ruido('pelajeOso', (0.3, 0.17, 0.08), (0.24, 0.13, 0.06), escala=9, corte=0.5, rough=0.85)
+        hocico = mat('hocicoOso', (0.55, 0.38, 0.25), 0.7); nariz = mat('nariz', (0.05, 0.04, 0.04), 0.3, coat=0.6)
+        self.raiz = vacio((0, 0, 0), nombre='oso'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0.95), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.72, (0, 0.35, 1.0), piel, (0.88, 1.35, 0.8), c)
+        esfera(0.48, (0, -0.3, 1.2), piel, (1.0, 0.95, 0.95), c)
+        self._patas(r, piel, 0.36, (-0.45, 0.85), 0.8, 0.17)
+        self.cabeza = vacio((0, -0.72, 1.3), c, 'cabeza'); k = self.cabeza
+        esfera(0.36, (0, -0.85, 1.42), piel, padre=k)
+        esfera(0.19, (0, -1.14, 1.33), hocico, (1, 1.1, 0.8), k)
+        esfera(0.07, (0, -1.32, 1.4), nariz, padre=k, seg=14)
+        for sx in (-1, 1):
+            esfera(0.12, (sx * 0.25, -0.78, 1.74), piel, (1, 0.6, 1), k, seg=16)
+        self.ojos = _ojos(k, [(-0.14, -1.12, 1.53), (0.14, -1.12, 1.53)])
+        self.raiz.rotation_euler = (0, 0, -0.75)
+
+    def animar(self, t):
+        self._andar(t, 3.0, 0.3)
+        self.cuerpo.rotation_euler = (0, 0.03 * math.sin(t * 3), 0)
+        self.cabeza.rotation_euler = (0.08 * math.sin(t * 1.1), 0, 0.25 * math.sin(t * 0.6))
+        for o in self.ojos:
+            o.scale = (1, 1, 0.15 if (t % 2.8) < 0.12 else 1)
+        self.raiz.location = self.base + Vector((0, 0, 0.02 * abs(math.sin(t * 3)) * self.escala))
+        self.ancla('cabeza', (0.2, -1.0, 1.75)); self.ancla('cuerpo', (0.5, 0.3, 1.3))
+
+
+class Perro(Cuadrupedo):
+    """Perro que mueve la cola, jadea con la lengua afuera y gira la cabeza."""
+    alto = 1.15
+
+    def __init__(self, **_):
+        super().__init__()
+        piel = mat('pelajePerro', (0.78, 0.52, 0.26), 0.8); claro = mat('pechoPerro', (0.95, 0.88, 0.75), 0.8)
+        oreja = mat('orejaPerro', (0.45, 0.27, 0.12), 0.8); nariz = mat('nariz', (0.05, 0.04, 0.04), 0.3, coat=0.6)
+        self.raiz = vacio((0, 0, 0), nombre='perro'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0.62), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.36, (0, 0.15, 0.62), piel, (0.85, 1.55, 0.85), c)
+        esfera(0.22, (0, -0.3, 0.6), claro, (0.9, 0.7, 1.0), c)
+        self._patas(r, piel, 0.18, (-0.25, 0.52), 0.5, 0.075)
+        self.cola = vacio((0, 0.68, 0.75), c, 'cola'); capsula((0, 0.68, 0.75), (0, 0.85, 1.05), 0.05, piel, self.cola)
+        self.cabeza = vacio((0, -0.4, 0.85), c, 'cabeza'); k = self.cabeza
+        esfera(0.25, (0, -0.5, 1.0), piel, padre=k)
+        esfera(0.13, (0, -0.72, 0.93), claro, (0.95, 1.2, 0.75), k)
+        esfera(0.05, (0, -0.86, 0.97), nariz, padre=k, seg=14)
+        self.lengua = esfera(0.06, (0, -0.79, 0.84), mat('lengua', (0.95, 0.4, 0.45), 0.4), (0.8, 1.0, 0.35), k, seg=12)
+        for sx in (-1, 1):
+            o = esfera(0.11, (sx * 0.22, -0.45, 1.02), oreja, (0.45, 0.7, 1.4), k, seg=14); o.rotation_euler = (0, sx * 0.35, 0)
+        self.ojos = _ojos(k, [(-0.1, -0.7, 1.08), (0.1, -0.7, 1.08)], 0.035)
+        self.raiz.rotation_euler = (0, 0, -0.7)
+
+    def animar(self, t):
+        self._andar(t, 5.0, 0.25)
+        self.cola.rotation_euler = (0, 0.7 * math.sin(t * 13), 0)
+        self.cabeza.rotation_euler = (0.06 * math.sin(t * 2.2), 0, 0.3 * math.sin(t * 0.7))
+        self.lengua.scale = (0.8, 1.0, 0.35 + 0.12 * abs(math.sin(t * 7)))
+        for o in self.ojos:
+            o.scale = (1, 1, 0.15 if (t % 3.3) < 0.12 else 1)
+        self.raiz.location = self.base + Vector((0, 0, 0.015 * abs(math.sin(t * 5)) * self.escala))
+        self.ancla('cabeza', (0.15, -0.65, 1.2)); self.ancla('cuerpo', (0.3, 0.2, 0.8))
+
+
+class Gato(Pieza):
+    """Gato sentado: mueve la cola, parpadea despacio y gira las orejas."""
+    alto = 1.15
+
+    def __init__(self, **_):
+        super().__init__()
+        piel = mat_ruido('pelajeGato', (0.42, 0.42, 0.44), (0.26, 0.26, 0.28), escala=5, corte=0.52, borde=0.03, rough=0.8)
+        claro = mat('pechoGato', (0.93, 0.93, 0.9), 0.8); rosa = mat('narizGato', (0.95, 0.55, 0.6), 0.4)
+        ojo = mat('ojoGato', (0.55, 0.75, 0.2), 0.15, coat=1.0)
+        self.raiz = vacio((0, 0, 0), nombre='gato'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0.3), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.32, (0, 0.05, 0.38), piel, (0.95, 1.0, 1.25), c)
+        esfera(0.2, (0, -0.2, 0.42), claro, (0.85, 0.6, 1.2), c)
+        for sx in (-1, 1):
+            capsula((sx * 0.12, -0.22, 0.35), (sx * 0.12, -0.28, 0.05), 0.06, piel, c)
+            esfera(0.15, (sx * 0.2, 0.2, 0.12), piel, (0.8, 1.3, 0.6), c, seg=16)
+        self.cola = vacio((0, 0.3, 0.12), r, 'cola')
+        prev = Vector((0, 0.3, 0.12))
+        for k in range(5):
+            p = prev + Vector((0.12 * math.sin(k * 0.6), 0.08, 0.12)); capsula(tuple(prev), tuple(p), 0.045, piel, self.cola); prev = p
+        self.cabeza = vacio((0, -0.05, 0.75), c, 'cabeza'); k = self.cabeza
+        esfera(0.24, (0, -0.08, 0.88), piel, (1.05, 0.95, 0.92), k)
+        esfera(0.1, (0, -0.27, 0.82), claro, (1.3, 0.8, 0.8), k, seg=14)
+        esfera(0.03, (0, -0.33, 0.86), rosa, padre=k, seg=10)
+        self.orejas = []
+        for sx in (-1, 1):
+            o = cilindro(0.1, 0.2, (sx * 0.14, -0.05, 1.1), piel, rot=(0, sx * 0.3, 0), padre=k, v=4, r2=0.0); self.orejas.append(o)
+        self.ojos = []
+        for sx in (-1, 1):
+            self.ojos.append(esfera(0.055, (sx * 0.1, -0.27, 0.93), ojo, (1, 0.6, 1.1), k, seg=14))
+            esfera(0.025, (sx * 0.1, -0.305, 0.93), mat('pupila', (0.02, 0.02, 0.02), 0.1, coat=1), (0.5, 0.5, 1.6), k, seg=10)
+        self.raiz.rotation_euler = (0, 0, -0.35)
+
+    def animar(self, t):
+        self.cola.rotation_euler = (0, 0, 0.5 * math.sin(t * 1.6))
+        self.cabeza.rotation_euler = (0.05 * math.sin(t * 0.9), 0, 0.2 * math.sin(t * 0.5))
+        for o in self.ojos:
+            o.scale = (1, 0.6, 0.15 if (t % 3.6) < 0.25 else 1.1)
+        for i, o in enumerate(self.orejas):
+            o.rotation_euler = (0, (1 - 2 * i) * -0.3, 0.2 * math.sin(t * 3 + i))
+        self.cuerpo.scale = (1, 1, 1 + 0.02 * math.sin(t * 2.5))
+        self.raiz.location = self.base
+        self.ancla('cabeza', (0.12, -0.2, 1.05)); self.ancla('cuerpo', (0.25, 0, 0.5))
+
+
+class Tiburon(Pieza):
+    """Tiburon que nada en circulo moviendo la cola, con la aleta arriba."""
+    alto = 1.8; flota = 1.3
+
+    def __init__(self, **_):
+        super().__init__()
+        gris = mat('tiburon', (0.35, 0.42, 0.5), 0.45, coat=0.4); blanco = mat('vientreTiburon', (0.9, 0.92, 0.94), 0.5)
+        self.raiz = vacio((0, 0, 0), nombre='tiburon'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.45, (0, 0, 0), gris, (0.75, 2.3, 0.7), c)
+        esfera(0.4, (0, -0.1, -0.12), blanco, (0.65, 2.0, 0.45), c)
+        cilindro(0.35, 0.7, (0, 0.1, 0.45), gris, rot=(0.45, 0, 0), padre=c, v=3, r2=0.0)
+        for sx in (-1, 1):
+            o = cilindro(0.25, 0.5, (sx * 0.38, -0.35, -0.18), gris, rot=(0, sx * 1.9, 0.4 * sx), padre=c, v=3, r2=0.0)
+        self.cola = vacio((0, 0.95, 0), c, 'cola')
+        cilindro(0.3, 0.6, (0, 1.2, 0.18), gris, rot=(-0.7, 0, 0), padre=self.cola, v=3, r2=0.0)
+        cilindro(0.22, 0.45, (0, 1.15, -0.15), gris, rot=(-2.4, 0, 0), padre=self.cola, v=3, r2=0.0)
+        self.ojos = _ojos(c, [(-0.22, -0.78, 0.1), (0.22, -0.78, 0.1)], 0.04)
+        esfera(0.09, (0, -0.95, -0.12), mat('boca', (0.2, 0.05, 0.06), 0.4), (1.6, 0.5, 0.35), c, seg=12)
+
+    def animar(self, t):
+        a = -0.7 + 0.35 * math.sin(t * 0.5)
+        self.cola.rotation_euler = (0, 0, 0.45 * math.sin(t * 4.5))
+        self.cuerpo.rotation_euler = (0.05 * math.sin(t * 1.3), 0, a + 0.08 * math.sin(t * 4.5))
+        self.raiz.location = self.base + Vector((0.4 * math.sin(t * 0.5) * self.escala, 0, 0.12 * math.sin(t * 1.1) * self.escala))
+        self.ancla('cabeza', (0.2, -0.9, 0.3)); self.ancla('cuerpo', (0.3, 0, 0.4))
+
+
+class Pajaro(Pieza):
+    """Pajaro que vuela en circulos aleteando."""
+    alto = 0.9; flota = 1.6
+
+    def __init__(self, **_):
+        super().__init__()
+        azul = mat('plumasPajaro', (0.15, 0.45, 0.9), 0.6); pecho = mat('pechoPajaro', (1.0, 0.65, 0.3), 0.6); pico = mat('pico', (1, 0.7, 0.1), 0.4)
+        self.raiz = vacio((0, 0, 0), nombre='pajaro'); r = self.raiz
+        self.cuerpo = vacio((0, 0, 0), r, 'cuerpo'); c = self.cuerpo
+        esfera(0.22, (0, 0, 0), azul, (0.85, 1.3, 0.85), c)
+        esfera(0.17, (0, -0.1, -0.06), pecho, (0.8, 1.0, 0.8), c)
+        esfera(0.15, (0, -0.3, 0.12), azul, padre=c)
+        cilindro(0.05, 0.14, (0, -0.48, 0.1), pico, rot=(math.pi / 2, 0, 0), padre=c, v=10, r2=0.0)
+        self.ojos = _ojos(c, [(-0.08, -0.4, 0.17), (0.08, -0.4, 0.17)], 0.025)
+        cilindro(0.12, 0.25, (0, 0.38, 0.04), azul, rot=(-1.4, 0, 0), padre=c, v=3, r2=0.0)
+        self.alas = []
+        for sx in (-1, 1):
+            h = vacio((sx * 0.12, 0, 0.08), c, 'ala'); esfera(0.25, (sx * 0.35, 0.02, 0.08), azul, (1.4, 0.55, 0.12), h, seg=16); self.alas.append((h, sx))
+
+    def animar(self, t):
+        for h, sx in self.alas:
+            h.rotation_euler = (0, sx * 0.75 * math.sin(t * 11), 0)
+        ang = t * 0.9
+        self.cuerpo.rotation_euler = (0.1 * math.sin(t * 11), -0.25, -ang)
+        self.raiz.location = self.base + Vector((0.55 * math.cos(ang) * self.escala, 0.35 * math.sin(ang) * self.escala, 0.12 * math.sin(t * 2.2) * self.escala))
+        self.ancla('cabeza', (0.1, -0.35, 0.3)); self.ancla('cuerpo', (0.2, 0, 0.2))
+
+
+class Manzana(Pieza):
+    """Manzanas rojas brillantes: una grande gira en el aire (fruta, comida, cera)."""
+    alto = 1.2
+
+    def __init__(self, **_):
+        super().__init__()
+        roja = mat('manzana', (0.75, 0.05, 0.05), 0.18, coat=1.0); tallo = mat('tallo', (0.3, 0.18, 0.08), 0.7); hoja = mat('hojaManzana', (0.2, 0.6, 0.15), 0.5)
+        self.raiz = vacio((0, 0, 0), nombre='manzanas'); r = self.raiz
+        for x, y in ((-0.55, 0.3), (0.5, 0.35), (0.05, 0.7)):
+            esfera(0.25, (x, y, 0.23), roja, (1.05, 1.05, 0.92), r, seg=24)
+            cilindro(0.02, 0.12, (x, y, 0.5), tallo, padre=r, v=8)
+        self.giro = vacio((0, -0.2, 0.85), r, 'giro')
+        esfera(0.36, (0, -0.2, 0.85), roja, (1.05, 1.05, 0.9), self.giro, seg=32)
+        esfera(0.08, (0, -0.2, 1.17), tallo, (0.5, 0.5, 0.25), self.giro, seg=10)
+        cilindro(0.025, 0.18, (0, -0.2, 1.25), tallo, rot=(0, 0.25, 0), padre=self.giro, v=8)
+        h = esfera(0.1, (0.12, -0.2, 1.3), hoja, (1.4, 0.5, 0.15), self.giro, seg=12); h.rotation_euler = (0, -0.5, 0.3)
+
+    def animar(self, t):
+        self.giro.rotation_euler = (0.15 * math.sin(t * 1.3), 0, t * 1.2)
+        self.giro.location.z = 0.85 + 0.08 * math.sin(t * 2)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.3, -0.2, 1.1))
+
+
+class Celular(Pieza):
+    """Celular de pie con la pantalla encendida: aparecen burbujas de mensajes (redes, app, llamada)."""
+    alto = 1.6
+
+    def __init__(self, **_):
+        super().__init__()
+        cuerpo = mat('carcasa', (0.08, 0.08, 0.1), 0.3, coat=0.8)
+        pantalla = mat('pantallaCel', (0.15, 0.45, 0.95), 0.2, emision=1.6)
+        self.raiz = vacio((0, 0, 0), nombre='celular'); r = self.raiz
+        self.cel = vacio((0, 0, 0.8), r, 'cel')
+        caja((0.72, 0.08, 1.45), (0, 0, 0.85), cuerpo, padre=self.cel, bisel=0.08)
+        caja((0.64, 0.02, 1.3), (0, -0.045, 0.86), pantalla, padre=self.cel)
+        colores = [(1, 0.35, 0.4), (0.35, 0.9, 0.5), (1, 0.8, 0.25), (0.75, 0.45, 1.0), (0.3, 0.8, 1.0), (1, 1, 1)]
+        for i in range(6):
+            caja((0.15, 0.02, 0.15), (-0.18 + 0.18 * (i % 3), -0.06, 1.3 - 0.2 * (i // 3)), mat('app', colores[i], 0.3, emision=2.0), padre=self.cel, bisel=0.02)
+        self.burbujas = []
+        for i, (x, z) in enumerate(((0.55, 1.35), (-0.6, 1.0), (0.6, 0.65))):
+            b = vacio((x, -0.2, z), r, 'burbuja'); esfera(0.16, (x, -0.2, z), mat('burbuja', (1, 1, 1), 0.3, emision=0.6), (1.4, 0.3, 1), b, seg=16)
+            esfera(0.03, (x - 0.08, -0.26, z), mat('punto', (0.2, 0.5, 1.0), 0.3), padre=b, seg=8); esfera(0.03, (x, -0.26, z), mat('punto', (0.2, 0.5, 1.0), 0.3), padre=b, seg=8)
+            self.burbujas.append((b, i))
+
+    def animar(self, t):
+        self.cel.rotation_euler = (0.08 * math.sin(t * 0.9), 0, 0.3 * math.sin(t * 0.6))
+        for b, i in self.burbujas:
+            u = suave((t - 0.4 - i * 0.6) / 0.35); b.scale = (u, u, u)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.2, -0.05, 1.5))
+
+
+class Libro(Pieza):
+    """Libro abierto: las paginas pasan solas."""
+    alto = 1.7
+
+    def __init__(self, **_):
+        super().__init__()
+        tapa = mat('tapaLibro', (0.55, 0.12, 0.12), 0.6); papel = mat('papel', (0.84, 0.82, 0.74), 0.8); linea = mat('lineas', (0.3, 0.3, 0.35), 0.8)
+        self.raiz = vacio((0, 0, 0), nombre='libro'); r = self.raiz
+        self.base_libro = vacio((0, 0, 0.4), r, 'atril'); a = self.base_libro
+        caja((1.7, 1.15, 0.06), (0, 0, 0.42), tapa, padre=a, bisel=0.02)
+        for sx in (-1, 1):
+            caja((0.8, 1.05, 0.12), (sx * 0.41, 0, 0.5), papel, padre=a, bisel=0.02)
+            for j in range(6):
+                caja((0.55, 0.02, 0.012), (sx * 0.41, -0.35 + j * 0.13, 0.565), linea, padre=a)
+        self.hojas = []
+        for i in range(3):
+            h = vacio((0, 0, 0.56), a, 'hoja'); caja((0.78, 1.0, 0.008), (0.39, 0, 0.56), papel, padre=h); self.hojas.append(h)
+        self.base_libro.rotation_euler = (0.75, 0, 0)  # las paginas miran a la camara
+
+    def centro(self):
+        return self.raiz.matrix_world @ Vector((0, 0, 0.55))  # se encuadra ancho (alto=1.7) pero se apunta al libro
+
+    def animar(self, t):
+        for i, h in enumerate(self.hojas):
+            u = ((t * 0.6 + i / 3) % 1.0); h.rotation_euler = (0, -math.pi * suave(u * 1.3), 0)
+        self.raiz.location = self.base
+        self.ancla('centro', (0.3, -0.2, 1.0))
+
+
 PIEZAS = {'persona': Persona, 'mono': Mono, 'gallina': Gallina, 'dinosaurio': Dinosaurio, 'ballena': Ballena, 'peces': Peces,
           'adn': ADN, 'globo': Globo, 'reloj': Reloj, 'cohete': Cohete, 'avion': Avion, 'cerebro': Cerebro, 'corazon': Corazon,
-          'monedas': Monedas, 'cofre': Cofre, 'auto': Auto, 'volcan': Volcan, 'bombilla': Bombilla, 'huevo': Huevo}
+          'monedas': Monedas, 'cofre': Cofre, 'auto': Auto, 'volcan': Volcan, 'bombilla': Bombilla, 'huevo': Huevo,
+          'oso': Oso, 'perro': Perro, 'gato': Gato, 'tiburon': Tiburon, 'pajaro': Pajaro, 'manzana': Manzana, 'celular': Celular, 'libro': Libro}

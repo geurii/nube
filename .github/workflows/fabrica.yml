@@ -47,6 +47,7 @@ jobs:
       motivo: ${{ steps.p.outputs.motivo }}
       publicar: ${{ steps.p.outputs.publicar }}
       solo_publicar: ${{ steps.p.outputs.solo_publicar }}
+      motor: ${{ steps.p.outputs.motor }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -64,6 +65,8 @@ jobs:
           YT_REFRESH_TOKEN_CANAL: ${{ secrets.YT_REFRESH_TOKEN_LQNS }}
         run: |
           node agentes/fabrica.mjs plan 2>&1 | tee /tmp/plan.log
+          # motor de dibujo: "3d" (Blender, estilo diorama aprobado el 13 dic 2026) o "pixel" (el de antes)
+          echo "motor=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('config/fabrica.json','utf8')).motor||'pixel')}catch{console.log('pixel')}")" >> "$GITHUB_OUTPUT"
           # deja el registro en el repositorio cuando de verdad se intento producir (para poder ver por que fallo un tema)
           grep -q "^No se produce" /tmp/plan.log || { mkdir -p estado; cp /tmp/plan.log estado/ultimo-plan.log; }
       - name: Guardar cola y cuotas
@@ -76,7 +79,7 @@ jobs:
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 20; done
   video:
     needs: plan
-    if: needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != '' && needs.plan.outputs.solo_publicar != '1'
+    if: needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != '' && needs.plan.outputs.solo_publicar != '1' && needs.plan.outputs.motor != '3d'
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     strategy:
@@ -133,8 +136,133 @@ jobs:
           git commit -m "Fabrica: $TEMA" || true
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
           exit 1
+  # ===== MOTOR 3D (Blender, gratis): voz + plan de escenas -> 12 partes renderizando a la vez -> composicion -> misma revision tecnica =====
+  voz3d:
+    needs: plan
+    if: needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != '' && needs.plan.outputs.solo_publicar != '1' && needs.plan.outputs.motor == '3d'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      tema: ${{ steps.p.outputs.tema }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Voz (es-MX-JorgeNeural) y plan de escenas
+        id: p
+        env:
+          TEMAS: ${{ needs.plan.outputs.temas }}
+        run: |
+          tema=$(node -e "console.log(JSON.parse(process.env.TEMAS)[0])")
+          case "$tema" in *[!a-z0-9-]*|'') echo "slug no valido"; exit 1;; esac
+          echo "tema=$tema" >> "$GITHUB_OUTPUT"
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done
+          for i in 1 2 3; do timeout 5m npm install --no-save --no-audit --no-fund msedge-tts@2.1.1 && break; sleep 10; done
+          node agentes/fabrica.mjs marcar $tema dibujando
+          for i in 1 2 3; do node motor3d/voz.mjs mexico/guion-auto/$tema.json /tmp/t3d && break; sleep 20; done
+          node motor3d/plan.mjs mexico/guion-auto/$tema.json /tmp/t3d/tiempos.json /tmp/t3d/plan.json $tema
+      - uses: actions/upload-artifact@v4
+        with:
+          name: t3d
+          path: /tmp/t3d
+          retention-days: 3
+  render3d:
+    needs: [plan, voz3d]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/download-artifact@v4
+        with:
+          name: t3d
+          path: /tmp/t3d
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Preparar Blender
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq libegl1 libgl1-mesa-dri libegl-mesa0 && break; sleep 15; done
+          for i in 1 2 3; do pip install -q bpy==5.2.5 && break; sleep 15; done
+      - name: Renderizar mi parte
+        run: |
+          H=1280; W=720
+          NF=$(python3 -c "import json,math;print(math.ceil(json.load(open('/tmp/t3d/tiempos.json'))['duracion']*24))")
+          N=$(( (NF + 11) / 12 )); A=$(( ${{ matrix.parte }} * N + 1 )); Z=$(( A + N - 1 )); [ $Z -gt $NF ] && Z=$NF
+          echo "cuadros $A a $Z de $NF a ${W}x${H}"
+          python3 motor3d/escena.py -- /tmp/t3d/plan.json /tmp/cuadros $A $Z $W $H 2>&1 | grep -v "EGL Error" | grep -vE "^Fra:" | tail -20
+          test -f /tmp/cuadros/f_$(printf %05d $Z).png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 'cuadros-${{ matrix.parte }}'
+          path: /tmp/cuadros
+          retention-days: 2
+  final3d:
+    needs: [plan, voz3d, render3d]
+    if: always() && needs.voz3d.result != 'skipped' && needs.voz3d.outputs.tema != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TEMA: ${{ needs.voz3d.outputs.tema }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mexico-prueba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        if: needs.render3d.result == 'success'
+        with:
+          name: t3d
+          path: /tmp/t3d
+      - uses: actions/download-artifact@v4
+        if: needs.render3d.result == 'success'
+        with:
+          pattern: 'cuadros-*'
+          merge-multiple: true
+          path: /tmp/cuadros
+      - name: Preparar FFmpeg
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/azure-cli.* 2>/dev/null || true
+          for i in 1 2 3; do sudo apt-get update -o Acquire::Retries=3 -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done
+          for i in 1 2 3; do pip install -q pillow && break; sleep 10; done
+      - name: Componer y revision tecnica
+        run: |
+          d=mexico/dibujados/$TEMA; mkdir -p $d out/serie; mp4=out/serie/lqns-$TEMA-subida.mp4
+          if [ "${{ needs.render3d.result }}" != "success" ]; then
+            node agentes/fabrica.mjs marcar $TEMA fallido "el render 3D no terminó (${{ needs.voz3d.result }}/${{ needs.render3d.result }})"; exit 0
+          fi
+          python3 motor3d/componer.py /tmp/cuadros /tmp/t3d/tiempos.json /tmp/t3d/plan.json /tmp/t3d/narracion.mp3 $mp4 public/musica/firma-canal.mp3 2>&1 | tail -5 | tee $d/registro.txt || true
+          cp /tmp/t3d/plan.json $d/escenas3d.json; cp /tmp/t3d/tiempos.json $d/tiempos.json
+          if [ ! -s "$mp4" ]; then node agentes/fabrica.mjs marcar $TEMA fallido "la composición 3D no produjo el video"; exit 0; fi
+          node agentes/fabrica.mjs revisar $TEMA
+          cp "$mp4" $d/$TEMA.mp4
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$mp4")
+          ffmpeg -v error -y -i "$mp4" -vf "fps=32/$dur,scale=270:480,tile=8x4" -frames:v 1 $d/hoja.jpg || true
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add -f mexico/dibujados/$TEMA cola estado
+          git commit -m "Fabrica 3D: $TEMA" || true
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash origin mexico-prueba && git push origin HEAD:mexico-prueba && exit 0; sleep 25; done
+          exit 1
   cierre:
-    needs: [plan, video]
+    needs: [plan, video, final3d]
     if: always() && needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != '' && needs.plan.outputs.solo_publicar != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -155,7 +283,7 @@ jobs:
   publicar:
     # Publicacion AUTOMATICA (solo si publicarAuto=true en config/fabrica.json). Publica unicamente un video que paso la revision tecnica.
     # Es el mismo camino probado de "Mexico - publicar un video aprobado": YouTube + Facebook/Instagram/TikTok con el mismo video y descripcion.
-    needs: [plan, video]
+    needs: [plan, video, final3d]
     if: always() && needs.plan.outputs.publicar == '1' && needs.plan.outputs.temas != '[]' && needs.plan.outputs.temas != ''
     runs-on: ubuntu-24.04
     timeout-minutes: 60

@@ -18,11 +18,11 @@ Meta del usuario: monetizar. Nunca prometer resultados ni inventar cifras (suscr
 - **No borrar videos publicados antes de 24 h.**
 
 ## Estilo del video (vigente)
-- Short vertical 1080x1920, **30-45 s** (guion de 85-108 palabras; la revisión acepta 25-52 s), pixel art dibujado por código (`src/components/fondos/`), muchos personajes y muchas tomas distintas (4-8 por escena, un cambio cada 1,5-2 s).
+- Short vertical 1080x1920, **30-45 s** (guion de 85-108 palabras; la revisión acepta 25-52 s). **Estilo aprobado por el usuario el 13 dic 2026: diorama 3D** (motor `motor3d/`, Blender gratis en GitHub): escenario 3D distinto por cada frase (10 mundos en `motor3d/kit.py`), piezas animadas (personas, animales, objetos), cámara siempre en movimiento y una toma nueva cada ~2,5 s. Nunca quedarse en la misma escena. Se activa con `"motor": "3d"` en `config/fabrica.json` (sin esa clave, la fábrica usa el pixel art de `src/components/fondos/`).
 - Primera frase: "¿Sabías que …" de máx. 14 palabras: pregunta imposible con un NÚMERO (cantidad, precio, tiempo, tamaño). Prohibido abrir con un año o fecha. Titular en pantalla que no repite la voz palabra por palabra. Una sola idea, escalada, revelación al 62-78 %. Pregunta final de dos opciones que conecte con el inicio ("¿Estafador o genio?" solo si alguien engañó o se arriesgó).
 - Título: una escena que se puede dibujar (persona u objeto + acción imposible + número o lugar). Prohibido: misterio, secreto, enigma, "cambió la historia", "Parte X", "mito o realidad", inglés. Nada de series.
 - Cierre fijo en voz y texto: "Comparte este video con un amigo que haría lo mismo, sígueme" (nunca "Mándaselo").
-- Subtítulos blancos, borde negro, palabra actual en amarillo, siempre visibles (banda y 735-800). Nada tapa las caras.
+- Subtítulos arriba (~23 % del alto), bloques de hasta 4 palabras, la palabra actual en un recuadro azul; píldora con la cifra cuando la voz la dice; rótulos con línea hacia el objeto; pie "Ilustración simplificada". Nada tapa las caras. (En el motor pixel: subtítulos blancos con borde negro y palabra actual en amarillo.)
 - **Personajes con ficha** (`personajes/*.json`): cejas oscuras SIEMPRE; piel y rasgos coherentes. Fichas de época solo para París 1925; fichas `-gen` para el resto. Fondos de París solo si el guion trata de París/Francia/1925 (la revisión lo comprueba).
 - Voz única: `es-MX-JorgeNeural` (tono -6 Hz). Nunca Gemini ni otra voz. Música: solo la del usuario en `public/musica/` (TikTok/IG a -20 dB; YouTube libre de derechos o solo voz).
 - Descripción: la pregunta del gancho + 1 frase + el llamado fijo + 5 hashtags específicos del tema (nunca #viral, #fyp, #shorts). **Nunca enlaces.**
