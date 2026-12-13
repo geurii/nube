@@ -109,7 +109,7 @@ jobs:
     needs: video
     if: needs.video.outputs.tema != '' && needs.video.outputs.motor == '3d'
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 150
     strategy:
       fail-fast: true
       matrix:
