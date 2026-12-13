@@ -23,7 +23,9 @@ Pausar / reanudar: botones del mismo panel. Publicación automática: botones Ap
 - **Cambiar el estilo desde el teléfono**: en el panel, apartado «Horario y producción», botones «Usar 3D» y «Usar dibujo anterior» para los Shorts de Lo Que No Sabías, para el video largo y para Urban Files.
 - Fichas y fondos genéricos: ya hay cielo, espacio, mar, cocina, hospital, carretera y sala; cada video usa los fondos de su tema y un protagonista fijo (12 dic). Desde el 12 dic también hay selva de día, mono, ADN, escalera de la evolución y ramas del ancestro; aun así, animales y naturaleza tienen pocas piezas.
 - Si un video revisado no se puede subir, la fábrica lo reintenta sola (3 veces en 72 h) y solo avisa si falla las 3.
-- Urban Files y la Oficina antigua todavía consultan Wikipedia para datos de artistas y documentales (no se tocaron).
+- **Urban Files sin Wikipedia (13 dic)**: el tema de cada video sale de un video que ya es viral sobre el artista (mínimo 100.000 vistas en las últimas 6 semanas, API oficial de YouTube) y los datos de páginas web y noticias. Wikipedia solo se usa para mirar la foto principal del artista al hacer su ficha de dibujo. La Oficina antigua, que elegía temas con Wikipedia, tiene el horario apagado.
+- **Urban Files en 3D (13 dic)**: cada artista sale hecho en 3D con su ficha (piel, pelo, barba, gorra, cadena). Si un artista aún no tiene ficha, se pasa a otro (nunca una cara inventada). Los videos siguen sin publicarse: llegan al teléfono y a la página de descargas.
+- **Video largo en 3D**: sin tarima ni estudio de grabación (son 6 veces más lentos de dibujar; el 13 dic dos partes pasaron el límite de GitHub y el largo de ese día se terminó con un rescate).
 - Versión en inglés y flujo de nuevas fichas con fotos reales: pendientes.
 - **Primer video del motor nuevo publicado**: 12 dic 06:51 UTC, "Un mono macaco con el 93% de tu ADN" (YouTube, Facebook, Instagram y TikTok).
 - La copia pública del MP4 para las redes falla con "Bad credentials" (token de GitHub vencido); las redes usan un enlace temporal de 24 h y funcionan igual.
