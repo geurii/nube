@@ -29,6 +29,7 @@ Meta del usuario: monetizar. Nunca prometer resultados ni inventar cifras (suscr
 
 ## Cómo funciona la fábrica
 `fabrica.yml` (cada hora) → `agentes/fabrica.mjs plan` (¿toca hoy según `config/fabrica.json`?) → `agentes/temas-auto.mjs` (tema del radar viral `radar-viral/pool.json` + fuentes web + guion verificado) → `agentes/escenografo.mjs` (escenas con IA o respaldo por reglas) → `mexico/dibujado.mjs` + `scripts/lote.mjs` (render) → `fabrica.mjs revisar` (revisión técnica: resolución, audio, duración, pantalla negra, imagen congelada, coherencia de época) → `cola/`.
+Motor 3D en la fábrica: `voz3d` → `render3d` (12 partes a la vez) → `final3d` en `fabrica.yml`; `motor3d/motor-elegido.mjs` usa el dibujo anterior en un turno si el 3D falló 2 veces seguidas. Urban Files usa 3D solo si `config/urbanfiles.json` tiene `"motor": "3d"`. El estilo de cada canal se cambia desde el panel (orden `estilo`).
 Cuotas de IA: `agentes/cuotas.mjs` (topes diarios en `config/cuotas.json`, caché). Avisos al teléfono: ntfy (`NTFY_TOPIC`).
 Panel (`docs/index.html`, GitHub Pages): marcador de monetización, horario, cuentas, estado de cada video y chat con Jules. Las órdenes del panel viajan como issues (`JULES-CMD`) y las aplica `panel-ordenes.yml`; las preguntas libres las contesta Jules (`jules-movil.yml`).
 **Eliminado**: el panel de 8 espectadores (`agentes/panel-guion.mjs` es solo un stub que aprueba). La única revisión que frena un video es la técnica.
