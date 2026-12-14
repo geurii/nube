@@ -1,0 +1,205 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5382,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.58,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.58,
+   "hasta": 5.159,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.159,
+   "hasta": 7.739,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.739,
+   "hasta": 10.318,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.318,
+   "hasta": 12.655,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.655,
+   "hasta": 14.991,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.991,
+   "hasta": 17.328,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.328,
+   "hasta": 19.664,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.664,
+   "hasta": 22.143,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.143,
+   "hasta": 24.622,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.622,
+   "hasta": 27.1,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.1,
+   "hasta": 29.579,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.579,
+   "hasta": 32.058,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.058,
+   "hasta": 35.027,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.027,
+   "hasta": 37.996,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 37.996,
+   "hasta": 40.791,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 40.791,
+   "hasta": 43.585,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 43.585,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "ESTÓMAGO 4 HORAS\nDIGESTIÓN EN VIVO"
+}
