@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-13T13:28:33.594Z",
+  "fecha": "2026-12-14T06:28:23.806Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 18,
+  "publicado": 19,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "respiracion-automatica-12-inhalaciones-por-minut-21ea",
+      "titulo": "Respiración automática: 12 inhalaciones por minuto",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce",
       "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -59,12 +65,6 @@
       "titulo": "Persona salta 39 km y alcanza 1357 km/h",
       "estado": "reemplazado",
       "motivo": "no se publica: español con errores (gancho sin sujeto, 'drag' en inglés, frase telegráfica 'Secreto: 28 km temperatura es...') e imágenes que no muestran el salto"
-    },
-    {
-      "slug": "el-misterio-de-la-mina-perdida-4552",
-      "titulo": "El misterio de la mina perdida",
-      "estado": "reemplazado",
-      "motivo": "no cumple las reglas nuevas: tema de Wikipedia sin respaldo viral, título con misterio y 61 s; no se publica"
     }
   ]
 }
