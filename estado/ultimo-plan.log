@@ -1,4 +1,71 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 6 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 8.1 h, no se gasta cuota.
+Probando tema: La implantación de stents coronarios abre arterias bloqueadas durante un infarto
+  respaldo viral: 7.870.356 vistas · Why Mava · https://www.youtube.com/shorts/XhpXeehn34Y
+  Mwmbl (how coronary stent works during heart attack): 1 resultados, 1 relevantes
+  DuckDuckGo (how coronary stent works during heart attack): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how coronary stent works during heart attack): 8 resultados, 8 relevantes
+    redhorselab.com: sirve (directo, 636 letras)
+    heart.org: sirve (directo, 2256 letras)
+    bostonscientific.com: sirve (directo, 3008 letras)
+    healthline.com: sirve (directo, 4855 letras)
+  páginas útiles: 4 (redhorselab.com, heart.org, bostonscientific.com, healthline.com)
+  fuentes: redhorselab.com, heart.org, bostonscientific.com, healthline.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  título cambiado porque contaba el giro antes de tiempo ("Stent que abre arteria 70% bloqueada en minutos" → "Un stent puede abrir una arteria con 70% de obstrucción")
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: total de palabras 75 (debe estar entre 85 y 108, para que la voz dure 30-45 s)
+Probando tema: Muchas personas en la India presentan la condición de 'skinny fat' con bajo peso pero alto porcentaje de grasa
+  respaldo viral: 7.576.586 vistas · FactoHolic · https://www.youtube.com/shorts/1mc3eCg1h6E
+  Mwmbl (skinny fat phenomenon India statistics): 0 resultados, 0 relevantes
+  DuckDuckGo (skinny fat phenomenon India statistics): 0 resultados, 0 relevantes
+  DuckDuckGo lite (skinny fat phenomenon India statistics): 9 resultados, 1 relevantes
+  Bing (skinny fat phenomenon India statistics): 10 resultados, 0 relevantes
+    timesofindia.indiatimes.com: no habla del tema (1/4 palabras clave)
+  Mwmbl (skinny fat phenomenon India statistics explained): 0 resultados, 0 relevantes
+  DuckDuckGo (skinny fat phenomenon India statistics explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (skinny fat phenomenon India statistics explained): 10 resultados, 1 relevantes
+  Bing (skinny fat phenomenon India statistics explained): 7 resultados, 0 relevantes
+  Mwmbl (skinny fat phenomenon India statistics facts): 0 resultados, 0 relevantes
+  DuckDuckGo (skinny fat phenomenon India statistics facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (skinny fat phenomenon India statistics facts): 9 resultados, 1 relevantes
+  Bing (skinny fat phenomenon India statistics facts): 10 resultados, 0 relevantes
+    zelta.in: sirve (directo, 13231 letras)
+  páginas útiles: 1 (zelta.in)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Los alimentos son descompuestos paso a paso desde la boca hasta el intestino, donde los nutrientes son absorbidos.
+  respaldo viral: 2.963.269 vistas · Medico Rani · https://www.youtube.com/shorts/GnCuDpYZCmY
+  Mwmbl (human digestive process steps): 1 resultados, 1 relevantes
+  DuckDuckGo (human digestive process steps): 0 resultados, 0 relevantes
+  DuckDuckGo lite (human digestive process steps): 9 resultados, 7 relevantes
+    ivyroses.com: sirve (directo, 4615 letras)
+    emedicinehealth.com: sirve (directo, 983 letras)
+    discover.hubpages.com: no se pudo leer (directo 403; archivo 429; lector 401)
+    mool.health: sirve (directo, 7845 letras)
+    sciencenotes.org: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    hopkinsmedicine.org: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    britannica.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    webmd.com: sirve (directo, 8532 letras)
+  páginas útiles: 4 (ivyroses.com, emedicinehealth.com, mool.health, webmd.com)
+  fuentes: ivyroses.com, emedicinehealth.com, mool.health, webmd.com
+Tema listo: estomago-retiene-comida-4-horas-y-la-transforma--998d
+temas=["estomago-retiene-comida-4-horas-y-la-transforma--998d"]
+motivo=ok

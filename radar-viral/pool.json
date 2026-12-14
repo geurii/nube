@@ -3403,7 +3403,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 75 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T06:09:39.357Z",
+   "cambiado": "2026-12-14T18:09:39.357Z"
   },
   {
    "id": "RWZjmKGB7yc",
@@ -3667,7 +3670,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T06:09:46.641Z",
+   "cambiado": "2026-12-14T18:09:46.641Z"
   },
   {
    "id": "GnCuDpYZCmY",
@@ -3700,8 +3706,9 @@
     "busqueda": "human digestive process steps",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "estomago-retiene-comida-4-horas-y-la-transforma--998d",
+   "cambiado": "2026-12-14T18:09:55.535Z"
   },
   {
    "id": "K8DD2PvMaqM",
