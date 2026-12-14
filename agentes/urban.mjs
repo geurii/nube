@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
 import {CTA, slugDe, paginasWeb} from './temas-auto.mjs';
+import {reunirFuentes} from './fuentes-hechos.mjs';
 
 const RUTA = 'oficina-salida/urbanfiles/estado.json';
 const leer = (r, d) => { try { return JSON.parse(fs.readFileSync(r, 'utf8')); } catch { return d; } };
@@ -221,17 +222,30 @@ const planear = async () => {
     if (vir) console.log(`  viral: "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas, ${vir.canal}) -> tema: ${tema}`);
     let art = pedido?.escenas ? {titulo: a.nombre, texto: pedido.guion, url: ''} : null;
     const esCancion = !!vir && /video oficial|official (music )?video|videoclip|visualizer|audio oficial/i.test(vir.titulo);
-    let web = pedido?.escenas ? [] : await paginasWeb(`${a.nombre} ${tema}${esCancion ? ' cancion' : ''}`, 4);
-    if (!pedido?.escenas && web.length < 2) web = [...web, ...(await paginasWeb(`${a.nombre} ${tema.split(' ').slice(0, 2).join(' ')}`, 4))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 4);
-    web = web.filter((x) => !LETRAS.test(x.url ?? ''));
+    // FUENTES: el mismo buscador que Lo Que No Sabias (agentes/fuentes-hechos.mjs: Mwmbl/DuckDuckGo/Bing + lector, o Gemini con Google;
+    // nunca Wikipedia, videos ni redes) con minimo 2 sitios distintos; si no alcanza, el buscador de paginas de antes.
+    let web = [], urls = [];
+    if (!pedido?.escenas && vir) {
+      const f = await reunirFuentes({tema: vir.titulo, busqueda: `${a.nombre} ${tema}${esCancion ? ' song' : ''}`}).catch(() => null);
+      if (f?.descartar) { console.log(`  ${f.motivo}: se pasa a otro artista`); continue; }
+      const sitios = [...new Set((f?.urls ?? []).map((u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }).filter((h) => h && !LETRAS.test(h)))];
+      if (f?.texto && sitios.length >= 2) { web = [{dominio: sitios.slice(0, 4).join(', '), url: f.url, texto: f.texto}]; urls = f.urls; }
+    }
+    if (!pedido?.escenas && !web.length) {
+      web = await paginasWeb(`${a.nombre} ${tema}${esCancion ? ' cancion' : ''}`, 4);
+      if (web.length < 2) web = [...web, ...(await paginasWeb(`${a.nombre} ${tema.split(' ').slice(0, 2).join(' ')}`, 4))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 4);
+      web = web.filter((x) => !LETRAS.test(x.url ?? ''));
+      if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) web = [];
+      urls = web.map((x) => x.url).filter(Boolean);
+    }
     if (pedido?.tema) { const extra = await noticias(`${a.nombre} ${pedido.tema}`); a.n = {viral: a.n.viral, limpias: [...extra.limpias, ...a.n.limpias].slice(0, 12)}; }
-    const urls = web.map((x) => x.url).filter(Boolean);
     if (!art) {
-      if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) { console.log('  sin fuentes suficientes'); continue; }
-      art = {titulo: a.nombre, texto: (vir ? `TEMA VIRAL (solo marca de que hablar; los datos salen de las fuentes de abajo): "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas)\n\n` : '') + 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: web[0].url};
+      if (!web.length) { console.log('  sin fuentes suficientes (minimo 2 sitios con datos del tema)'); continue; }
+      console.log(`  fuentes: ${web.map((x) => x.dominio).join(', ')}`);
+      art = {titulo: a.nombre, texto: (vir ? `TEMA VIRAL (solo marca de que hablar; los datos salen de las fuentes de abajo): "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas)\n\n` : '') + 'DATOS DE VARIAS PAGINAS sobre ' + a.nombre, url: urls[0] ?? ''};
     }
     if (a.n.limpias.length) art.texto += '\n\nNOTICIAS RECIENTES (titulares y su medio):\n' + a.n.limpias.map((x) => `- ${x.titulo} (medio: ${x.medio}; ${x.fecha.slice(0, 16)})`).join('\n');
-    for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, 2400); if (limpio.length > 300) art.texto += `\n\n[OTRA FUENTE: ${p.dominio}]\n${limpio}`; }
+    for (const p of web) { const limpio = sinDelicados(p.texto).slice(0, web.length === 1 ? 6000 : 2400); if (limpio.length > 300) art.texto += `\n\n[FUENTE: ${p.dominio}]\n${limpio}`; }
     const hechos = [...Object.values(leer('config/urbanfiles-textos.json', {})), ...e.videos.map((v) => v.texto ?? '')].filter(Boolean);
     art.texto += '\n\nTEMAS YA PUBLICADOS (PROHIBIDO repetirlos):\n' + e.videos.filter((v) => v.artista === a.nombre).map((v) => '- ' + v.titulo).join('\n');
     const g = pedido?.escenas ? {titulo: (pedido.tema || a.nombre).slice(0, 90), ganchoTexto: (pedido.tema || a.nombre).split(' ').slice(0, 6).join(' '), descripcion: pedido.escenas.slice(0, 2).join(' ').slice(0, 280) + ' #' + a.nombre.replace(/[^A-Za-z0-9]/g, '') + ' #UrbanFiles #Reggaeton #MusicaUrbana #Latino', escenas: pedido.escenas} : await escribir(art, vir ? `EL TEMA VIRAL ("${vir.titulo}"): cuenta lo que dicen las fuentes sobre eso (que es, cuando salio, cifras, con quien) y por que la gente lo esta viendo` : pedido?.tema ? `lo que pidio el dueno: ${pedido.tema}` : a.n.limpias.length ? 'LA NOTICIA O POLEMICA MAS RECIENTE y comentada de las NOTICIAS RECIENTES (no la historia vieja de su carrera)' : ANGULOS[(veces(a.nombre) + e.videos.length) % ANGULOS.length], !!vir);
