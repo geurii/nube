@@ -1,0 +1,2638 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5210,
+ "origen": "Cerebras/gpt-oss-120b + reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "mundo": "oceano",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "mundo": "oceano",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "saltar",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona2",
+     "lugar": "izquierda",
+     "accion": "caminar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "gallina",
+     "id": "gallina1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "mundo": "oceano",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "caminar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 3.107,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 3.107,
+   "hasta": 6.214,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.214,
+   "hasta": 8.548,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.548,
+   "hasta": 10.881,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 10.881,
+   "hasta": 13.215,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.215,
+   "hasta": 15.549,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 15.549,
+   "hasta": 17.882,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.882,
+   "hasta": 20.216,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 20.216,
+   "hasta": 22.576,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.576,
+   "hasta": 24.937,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.937,
+   "hasta": 27.297,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.297,
+   "hasta": 29.658,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.658,
+   "hasta": 31.837,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.837,
+   "hasta": 34.017,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "mono1"
+  },
+  {
+   "desde": 34.017,
+   "hasta": 36.196,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.196,
+   "hasta": 39.021,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 39.021,
+   "hasta": 41.846,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 41.846,
+   "hasta": 44.441,
+   "set": "s5",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 44.441,
+   "hasta": 47.037,
+   "set": "s5",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 47.037,
+   "hasta": 49.632,
+   "set": "s5",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 49.632,
+   "hasta": 52.191,
+   "set": "s6",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 52.191,
+   "hasta": 54.749,
+   "set": "s6",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 54.749,
+   "hasta": 57.308,
+   "set": "s6",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 57.308,
+   "hasta": 59.866,
+   "set": "s6",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 59.866,
+   "hasta": 62.131,
+   "set": "s7",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 62.131,
+   "hasta": 64.395,
+   "set": "s7",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 64.395,
+   "hasta": 66.66,
+   "set": "s7",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 66.66,
+   "hasta": 68.924,
+   "set": "s7",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 68.924,
+   "hasta": 71.268,
+   "set": "s8",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 71.268,
+   "hasta": 73.613,
+   "set": "s8",
+   "camara": "orbita",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 73.613,
+   "hasta": 75.957,
+   "set": "s8",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 75.957,
+   "hasta": 78.302,
+   "set": "s8",
+   "camara": "contra",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 78.302,
+   "hasta": 80.646,
+   "set": "s8",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 80.646,
+   "hasta": 83.06,
+   "set": "s9",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 83.06,
+   "hasta": 85.473,
+   "set": "s9",
+   "camara": "cerca",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 85.473,
+   "hasta": 87.887,
+   "set": "s9",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 87.887,
+   "hasta": 90.301,
+   "set": "s9",
+   "camara": "orbita",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 90.301,
+   "hasta": 92.714,
+   "set": "s9",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 92.714,
+   "hasta": 95.128,
+   "set": "s9",
+   "camara": "contra",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 95.128,
+   "hasta": 97.568,
+   "set": "s10",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 97.568,
+   "hasta": 100.009,
+   "set": "s10",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 100.009,
+   "hasta": 102.449,
+   "set": "s10",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 102.449,
+   "hasta": 104.89,
+   "set": "s10",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 104.89,
+   "hasta": 107.33,
+   "set": "s10",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 107.33,
+   "hasta": 109.598,
+   "set": "s11",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 109.598,
+   "hasta": 111.865,
+   "set": "s11",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 111.865,
+   "hasta": 114.133,
+   "set": "s11",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 114.133,
+   "hasta": 116.4,
+   "set": "s11",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 116.4,
+   "hasta": 118.668,
+   "set": "s11",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 118.668,
+   "hasta": 120.833,
+   "set": "s12",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 120.833,
+   "hasta": 122.998,
+   "set": "s12",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 122.998,
+   "hasta": 125.161,
+   "set": "s13",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 125.161,
+   "hasta": 127.325,
+   "set": "s13",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 127.325,
+   "hasta": 129.488,
+   "set": "s13",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 129.488,
+   "hasta": 132.243,
+   "set": "s14",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 132.243,
+   "hasta": 134.999,
+   "set": "s14",
+   "camara": "contra",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 134.999,
+   "hasta": 137.754,
+   "set": "s14",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 137.754,
+   "hasta": 140.292,
+   "set": "s15",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 140.292,
+   "hasta": 142.83,
+   "set": "s15",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 142.83,
+   "hasta": 145.367,
+   "set": "s15",
+   "camara": "lado",
+   "foco": "globo2"
+  },
+  {
+   "desde": 145.367,
+   "hasta": 147.905,
+   "set": "s15",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 147.905,
+   "hasta": 150.443,
+   "set": "s15",
+   "camara": "picado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 150.443,
+   "hasta": 152.981,
+   "set": "s15",
+   "camara": "contra",
+   "foco": "globo2"
+  },
+  {
+   "desde": 152.981,
+   "hasta": 155.519,
+   "set": "s15",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 155.519,
+   "hasta": 158.056,
+   "set": "s15",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 158.056,
+   "hasta": 160.594,
+   "set": "s15",
+   "camara": "lado",
+   "foco": "globo2"
+  },
+  {
+   "desde": 160.594,
+   "hasta": 163.132,
+   "set": "s15",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 163.132,
+   "hasta": 165.475,
+   "set": "s16",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 165.475,
+   "hasta": 167.817,
+   "set": "s16",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 167.817,
+   "hasta": 170.16,
+   "set": "s16",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 170.16,
+   "hasta": 172.502,
+   "set": "s16",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 172.502,
+   "hasta": 174.881,
+   "set": "s17",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 174.881,
+   "hasta": 177.259,
+   "set": "s17",
+   "camara": "cerca",
+   "foco": "cofre1"
+  },
+  {
+   "desde": 177.259,
+   "hasta": 179.638,
+   "set": "s17",
+   "camara": "lado",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 179.638,
+   "hasta": 182.016,
+   "set": "s17",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 182.016,
+   "hasta": 184.815,
+   "set": "s18",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 184.815,
+   "hasta": 187.613,
+   "set": "s18",
+   "camara": "picado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 187.613,
+   "hasta": 190.412,
+   "set": "s18",
+   "camara": "contra",
+   "foco": "globo2"
+  },
+  {
+   "desde": 190.412,
+   "hasta": 193.21,
+   "set": "s18",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 193.21,
+   "hasta": 195.703,
+   "set": "s19",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 195.703,
+   "hasta": 198.195,
+   "set": "s19",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 198.195,
+   "hasta": 200.688,
+   "set": "s19",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 200.688,
+   "hasta": 203.18,
+   "set": "s19",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 203.18,
+   "hasta": 205.566,
+   "set": "s20",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 205.566,
+   "hasta": 207.951,
+   "set": "s20",
+   "camara": "picado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 207.951,
+   "hasta": 210.337,
+   "set": "s20",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 210.337,
+   "hasta": 212.723,
+   "set": "s20",
+   "camara": "cerca",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 212.723,
+   "hasta": 215.108,
+   "set": "s20",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 215.108,
+   "hasta": 217.494,
+   "set": "s20",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 217.494,
+   "hasta": 220.221,
+   "set": "s21",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 220.221,
+   "hasta": 222.947,
+   "set": "s21",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 222.947,
+   "hasta": 225.673,
+   "set": "s21",
+   "camara": "picado",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 225.673,
+   "hasta": 228.4,
+   "set": "s21",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 228.4,
+   "hasta": 230.565,
+   "set": "s22",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 230.565,
+   "hasta": 232.73,
+   "set": "s22",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 232.73,
+   "hasta": 235.085,
+   "set": "s23",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 235.085,
+   "hasta": 237.441,
+   "set": "s23",
+   "camara": "cerca",
+   "foco": "mono1"
+  },
+  {
+   "desde": 237.441,
+   "hasta": 239.796,
+   "set": "s23",
+   "camara": "lado",
+   "foco": "huevo2"
+  },
+  {
+   "desde": 239.796,
+   "hasta": 242.825,
+   "set": "s24",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 242.825,
+   "hasta": 245.854,
+   "set": "s24",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 245.854,
+   "hasta": 248.359,
+   "set": "s25",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 248.359,
+   "hasta": 250.863,
+   "set": "s25",
+   "camara": "picado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 250.863,
+   "hasta": 253.368,
+   "set": "s25",
+   "camara": "contra",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 253.368,
+   "hasta": 255.872,
+   "set": "s25",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 255.872,
+   "hasta": 258.476,
+   "set": "s26",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 258.476,
+   "hasta": 261.079,
+   "set": "s26",
+   "camara": "cerca",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 261.079,
+   "hasta": 263.683,
+   "set": "s26",
+   "camara": "lado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 263.683,
+   "hasta": 266.286,
+   "set": "s26",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 266.286,
+   "hasta": 268.89,
+   "set": "s26",
+   "camara": "picado",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 268.89,
+   "hasta": 271.125,
+   "set": "s27",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 271.125,
+   "hasta": 273.361,
+   "set": "s27",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 273.361,
+   "hasta": 275.596,
+   "set": "s27",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 275.596,
+   "hasta": 277.894,
+   "set": "s28",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 277.894,
+   "hasta": 280.191,
+   "set": "s28",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 280.191,
+   "hasta": 282.489,
+   "set": "s28",
+   "camara": "lado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 282.489,
+   "hasta": 284.787,
+   "set": "s28",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 284.787,
+   "hasta": 287.084,
+   "set": "s28",
+   "camara": "picado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 287.084,
+   "hasta": 289.382,
+   "set": "s28",
+   "camara": "contra",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 289.382,
+   "hasta": 292.132,
+   "set": "s29",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 292.132,
+   "hasta": 294.883,
+   "set": "s29",
+   "camara": "cerca",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 294.883,
+   "hasta": 297.634,
+   "set": "s29",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 297.634,
+   "hasta": 300.384,
+   "set": "s29",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 300.384,
+   "hasta": 302.93,
+   "set": "s30",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 302.93,
+   "hasta": 305.476,
+   "set": "s30",
+   "camara": "orbita",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 305.476,
+   "hasta": 308.022,
+   "set": "s30",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 308.022,
+   "hasta": 310.568,
+   "set": "s30",
+   "camara": "contra",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 310.568,
+   "hasta": 313.114,
+   "set": "s30",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 313.114,
+   "hasta": 315.818,
+   "set": "s31",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 315.818,
+   "hasta": 318.523,
+   "set": "s31",
+   "camara": "cerca",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 318.523,
+   "hasta": 321.227,
+   "set": "s31",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 321.227,
+   "hasta": 323.932,
+   "set": "s31",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 323.932,
+   "hasta": 326.636,
+   "set": "s31",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 326.636,
+   "hasta": 328.789,
+   "set": "s32",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 328.789,
+   "hasta": 330.942,
+   "set": "s32",
+   "camara": "contra",
+   "foco": "globo1"
+  },
+  {
+   "desde": 330.942,
+   "hasta": 333.225,
+   "set": "s33",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 333.225,
+   "hasta": 335.509,
+   "set": "s33",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 335.509,
+   "hasta": 337.792,
+   "set": "s33",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 337.792,
+   "hasta": 340.501,
+   "set": "s34",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 340.501,
+   "hasta": 343.209,
+   "set": "s34",
+   "camara": "lado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 343.209,
+   "hasta": 345.918,
+   "set": "s34",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 345.918,
+   "hasta": 348.626,
+   "set": "s34",
+   "camara": "picado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 348.626,
+   "hasta": 350.894,
+   "set": "s35",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 350.894,
+   "hasta": 353.161,
+   "set": "s35",
+   "camara": "contra",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 353.161,
+   "hasta": 355.429,
+   "set": "s35",
+   "camara": "cerca",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 355.429,
+   "hasta": 357.696,
+   "set": "s35",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 357.696,
+   "hasta": 359.964,
+   "set": "s35",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 359.964,
+   "hasta": 362.595,
+   "set": "s36",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 362.595,
+   "hasta": 365.225,
+   "set": "s36",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 365.225,
+   "hasta": 367.856,
+   "set": "s36",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 367.856,
+   "hasta": 370.486,
+   "set": "s36",
+   "camara": "contra",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 370.486,
+   "hasta": 372.854,
+   "set": "s37",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 372.854,
+   "hasta": 375.223,
+   "set": "s37",
+   "camara": "cerca",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 375.223,
+   "hasta": 377.591,
+   "set": "s37",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 377.591,
+   "hasta": 379.96,
+   "set": "s37",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 379.96,
+   "hasta": 382.328,
+   "set": "s37",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 382.328,
+   "hasta": 384.651,
+   "set": "s38",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 384.651,
+   "hasta": 386.975,
+   "set": "s38",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 386.975,
+   "hasta": 389.298,
+   "set": "s38",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 389.298,
+   "hasta": 391.608,
+   "set": "s39",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 391.608,
+   "hasta": 393.917,
+   "set": "s39",
+   "camara": "cerca",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 393.917,
+   "hasta": 396.227,
+   "set": "s39",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 396.227,
+   "hasta": 398.537,
+   "set": "s39",
+   "camara": "lado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 398.537,
+   "hasta": 400.846,
+   "set": "s39",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 400.846,
+   "hasta": 403.156,
+   "set": "s39",
+   "camara": "picado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 403.156,
+   "hasta": 405.505,
+   "set": "s40",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 405.505,
+   "hasta": 407.854,
+   "set": "s40",
+   "camara": "contra",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 407.854,
+   "hasta": 410.204,
+   "set": "s40",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 410.204,
+   "hasta": 412.553,
+   "set": "s40",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 412.553,
+   "hasta": 414.902,
+   "set": "s40",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 414.902,
+   "hasta": 417.585,
+   "set": "s41",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 417.585,
+   "hasta": 420.269,
+   "set": "s41",
+   "camara": "orbita",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 420.269,
+   "hasta": 422.952,
+   "set": "s41",
+   "camara": "picado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 422.952,
+   "hasta": 425.446,
+   "set": "s42",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 425.446,
+   "hasta": 427.939,
+   "set": "s42",
+   "camara": "contra",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 427.939,
+   "hasta": 430.433,
+   "set": "s42",
+   "camara": "cerca",
+   "foco": "persona2"
+  },
+  {
+   "desde": 430.433,
+   "hasta": 432.927,
+   "set": "s42",
+   "camara": "cerca",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 432.927,
+   "hasta": 435.42,
+   "set": "s42",
+   "camara": "lado",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 435.42,
+   "hasta": 437.914,
+   "set": "s42",
+   "camara": "orbita",
+   "foco": "persona2"
+  },
+  {
+   "desde": 437.914,
+   "hasta": 440.662,
+   "set": "s43",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 440.662,
+   "hasta": 443.409,
+   "set": "s43",
+   "camara": "picado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 443.409,
+   "hasta": 446.157,
+   "set": "s43",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 446.157,
+   "hasta": 448.904,
+   "set": "s43",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 448.904,
+   "hasta": 451.652,
+   "set": "s43",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 451.652,
+   "hasta": 454.15,
+   "set": "s44",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 454.15,
+   "hasta": 456.648,
+   "set": "s44",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 456.648,
+   "hasta": 459.146,
+   "set": "s44",
+   "camara": "orbita",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 459.146,
+   "hasta": 461.644,
+   "set": "s44",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 461.644,
+   "hasta": 464.142,
+   "set": "s44",
+   "camara": "contra",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 464.142,
+   "hasta": 466.516,
+   "set": "s45",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 466.516,
+   "hasta": 468.889,
+   "set": "s45",
+   "camara": "cerca",
+   "foco": "gallina1"
+  },
+  {
+   "desde": 468.889,
+   "hasta": 471.263,
+   "set": "s45",
+   "camara": "cerca",
+   "foco": "cofre2"
+  },
+  {
+   "desde": 471.263,
+   "hasta": 473.637,
+   "set": "s45",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 473.637,
+   "hasta": 476.01,
+   "set": "s45",
+   "camara": "orbita",
+   "foco": "gallina1"
+  },
+  {
+   "desde": 476.01,
+   "hasta": 478.384,
+   "set": "s45",
+   "camara": "picado",
+   "foco": "cofre2"
+  },
+  {
+   "desde": 478.384,
+   "hasta": 481.062,
+   "set": "s46",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 481.062,
+   "hasta": 483.739,
+   "set": "s46",
+   "camara": "contra",
+   "foco": "globo1"
+  },
+  {
+   "desde": 483.739,
+   "hasta": 486.417,
+   "set": "s46",
+   "camara": "cerca",
+   "foco": "huevo2"
+  },
+  {
+   "desde": 486.417,
+   "hasta": 489.095,
+   "set": "s46",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 489.095,
+   "hasta": 491.772,
+   "set": "s46",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 491.772,
+   "hasta": 494.45,
+   "set": "s46",
+   "camara": "orbita",
+   "foco": "huevo2"
+  },
+  {
+   "desde": 494.45,
+   "hasta": 496.78,
+   "set": "s47",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 496.78,
+   "hasta": 499.11,
+   "set": "s47",
+   "camara": "picado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 499.11,
+   "hasta": 501.44,
+   "set": "s47",
+   "camara": "contra",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 501.44,
+   "hasta": 503.77,
+   "set": "s47",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 503.77,
+   "hasta": 506.1,
+   "set": "s47",
+   "camara": "cerca",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 506.1,
+   "hasta": 508.737,
+   "set": "s48",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 508.737,
+   "hasta": 511.373,
+   "set": "s48",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 511.373,
+   "hasta": 514.01,
+   "set": "s48",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 514.01,
+   "hasta": 516.646,
+   "set": "s48",
+   "camara": "picado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 516.646,
+   "hasta": 519.307,
+   "set": "s49",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 519.307,
+   "hasta": 521.968,
+   "set": "s49",
+   "camara": "contra",
+   "foco": "adn1"
+  },
+  {
+   "desde": 521.968,
+   "hasta": 524.63,
+   "set": "s49",
+   "camara": "cerca",
+   "foco": "huevo2"
+  },
+  {
+   "desde": 524.63,
+   "hasta": 527.291,
+   "set": "s49",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 527.291,
+   "hasta": 529.952,
+   "set": "s49",
+   "camara": "lado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 529.952,
+   "hasta": 531.997,
+   "set": "s50",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 531.997,
+   "hasta": 534.042,
+   "set": "s50",
+   "camara": "orbita",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 534.042,
+   "hasta": 537.003,
+   "set": "s51",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 537.003,
+   "hasta": 999,
+   "set": "s51",
+   "camara": "picado",
+   "foco": "celular1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 1,
+   "palabra": "huevo",
+   "texto": "HUEVO",
+   "ancla": "s1.huevo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 38,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s38.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 41,
+   "palabra": "huevo",
+   "texto": "HUEVO",
+   "ancla": "s41.huevo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 42,
+   "palabra": "gallina",
+   "texto": "GALLINA",
+   "ancla": "s42.gallina0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 42,
+   "palabra": "huevo",
+   "texto": "HUEVO",
+   "ancla": "s42.huevo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 44,
+   "palabra": "horas",
+   "texto": "HORAS",
+   "ancla": "s44.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 45,
+   "palabra": "gallina",
+   "texto": "GALLINA",
+   "ancla": "s45.gallina1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 46,
+   "palabra": "huevo",
+   "texto": "HUEVO",
+   "ancla": "s46.huevo2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 47,
+   "palabra": "gallina",
+   "texto": "GALLINA",
+   "ancla": "s47.gallina0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 49,
+   "palabra": "huevo",
+   "texto": "HUEVO",
+   "ancla": "s49.huevo2.centro",
+   "color": "verde"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 15,
+   "palabra": "3186 °C",
+   "texto": "3186 °C"
+  },
+  {
+   "frase": 15,
+   "palabra": "1064 °C",
+   "texto": "1064 °C"
+  },
+  {
+   "frase": 17,
+   "palabra": "91,6 %",
+   "texto": "916 % de pureza"
+  },
+  {
+   "frase": 19,
+   "palabra": "81,7 %",
+   "texto": "817 % de oro"
+  },
+  {
+   "frase": 20,
+   "palabra": "₹14700",
+   "texto": "₹14700 por"
+  },
+  {
+   "frase": 42,
+   "palabra": "24 a 26",
+   "texto": "24 a 26 horas"
+  },
+  {
+   "frase": 42,
+   "palabra": "18 a 20",
+   "texto": "18 a 20 de esos"
+  },
+  {
+   "frase": 43,
+   "palabra": "2 gramos",
+   "texto": "2 gramos de calcio"
+  },
+  {
+   "frase": 44,
+   "palabra": "14 a 16",
+   "texto": "14 a 16 horas"
+  },
+  {
+   "frase": 46,
+   "palabra": "1950",
+   "texto": "1950"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "5 científicos que revelaron lo imposible en la piel, el oro y el huevo"
+}
