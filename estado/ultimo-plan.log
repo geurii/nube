@@ -1,4 +1,55 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 8 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 2.0 h, no se gasta cuota.
+Probando tema: Qué contiene un Etch A Sketch y cómo sus piezas crean los dibujos.
+  respaldo viral: 10.547.769 vistas · World By Charlie · https://www.youtube.com/shorts/JjdGQitI3Gw
+  Mwmbl (what is inside an Etch A Sketch): 10 resultados, 6 relevantes
+    github.com: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    brilliantmaps.com: no se pudo leer (directo 500; archivo 429; lector: poco texto)
+    theguardian.com: no se pudo leer (directo 403; archivo 429; lector 403)
+    consumerist.com: no se pudo leer (directo 410; archivo 429; lector cerrado)
+    jeffgeerling.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    jefftk.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+  Mwmbl (what is inside an Etch A Sketch explained): 10 resultados, 6 relevantes
+    makezine.com: sirve (directo, 2216 letras)
+    bbc.com: sirve (directo, 7682 letras)
+    neil.fraser.name: sirve (directo, 1517 letras)
+    dwitter.net: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    hackaday.com: sirve (directo, 8968 letras)
+  páginas útiles: 4 (makezine.com, bbc.com, neil.fraser.name, hackaday.com)
+  fuentes: makezine.com, bbc.com, neil.fraser.name, hackaday.com
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 4 palabras clave: conti, pieza, crean, dibuj)
+Probando tema: Cuando un hueso se rompe, el cuerpo forma un callo de cartílago que luego se mineraliza y se remodela sin dejar cicatriz
+  respaldo viral: 5.101.201 vistas · Mindvast · https://www.youtube.com/shorts/FWwa6E0WDgg
+  Mwmbl (bone healing process stages callus formation): 3 resultados, 3 relevantes
+  DuckDuckGo (bone healing process stages callus formation): 0 resultados, 0 relevantes
+  DuckDuckGo lite (bone healing process stages callus formation): 9 resultados, 9 relevantes
+    meshb.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    pubmed.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    droracle.ai: sirve (directo, 2129 letras)
+    corycalendinemd.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    healthline.com: sirve (directo, 4653 letras)
+    boneandspine.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    boneandspine.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    osc-ortho.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    bio.libretexts.org: sirve (directo, 3897 letras)
+    britannica.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    britannica.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  páginas útiles: 3 (droracle.ai, healthline.com, bio.libretexts.org)
+  fuentes: droracle.ai, healthline.com, bio.libretexts.org
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Tema listo: callo-oseo-aparece-en-5-dias-tras-una-fractura-e71b
+temas=["callo-oseo-aparece-en-5-dias-tras-una-fractura-e71b"]
+motivo=ok
