@@ -36,11 +36,11 @@
     "busqueda": "jet thrust reverser mechanism",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"de\": complétala",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-14T16:03:41.563Z",
-   "cambiado": "2026-12-14T04:03:41.563Z"
+   "cambiado": "2026-12-14T17:07:47.875Z"
   },
   {
    "id": "MlFwPnc2-Jc",
@@ -2462,7 +2462,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T05:07:56.518Z",
+   "cambiado": "2026-12-14T17:07:56.518Z"
   },
   {
    "id": "y2eLt9ugO9k",
@@ -3255,7 +3258,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T05:07:58.871Z",
+   "cambiado": "2026-12-14T17:07:58.871Z"
   },
   {
    "id": "s7GLao8Vbuk",
