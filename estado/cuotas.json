@@ -1,14 +1,14 @@
 {
  "usadas": {
-  "Groq": 14,
-  "Pollinations": 2,
+  "Groq": 19,
+  "Pollinations": 3,
   "OVHcloud": 1,
-  "Cerebras": 6
+  "Cerebras": 14
  },
  "limites": {
-  "Cohere": 9,
-  "Groq": 6,
-  "Cerebras": 1
+  "Cohere": 15,
+  "Groq": 10,
+  "Cerebras": 2
  },
  "agotados": {},
  "fecha": "2026-12-14"

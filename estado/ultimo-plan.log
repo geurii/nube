@@ -1,31 +1,9 @@
 publicar=1
-Radar viral: lista de hace 15.8 h, no se gasta cuota.
-Probando tema: Un tiburón blanco atacó a una tabla de surf en 2015 frente a la costa de Hawái, captado por cámaras de surfistas.
-  respaldo viral: 2.564.182 vistas · Curizoo · https://www.youtube.com/shorts/TqHYBAEpenY
-  Mwmbl (shark attack surfboard hawaii 2015 video): 1 resultados, 1 relevantes
-  DuckDuckGo (shark attack surfboard hawaii 2015 video): 0 resultados, 0 relevantes
-  DuckDuckGo lite (shark attack surfboard hawaii 2015 video): 10 resultados, 7 relevantes
-    bbc.com: sirve (directo, 3023 letras)
-    cnn.com: no habla del tema (1/6 palabras clave)
-    cnn.com: no habla del tema (1/6 palabras clave)
-    theinertia.com: sirve (lector, 1586 letras)
-    khon2.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    theguardian.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    theguardian.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
-  Mwmbl (shark attack surfboard hawaii 2015 video explained): 2 resultados, 2 relevantes
-  DuckDuckGo (shark attack surfboard hawaii 2015 video explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (shark attack surfboard hawaii 2015 video explained): 10 resultados, 8 relevantes
-    livescience.com: sirve (directo, 173160 letras)
-    cnn.com: no habla del tema (1/6 palabras clave)
-    cnn.com: no habla del tema (1/6 palabras clave)
-    abcnews.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
-    mauinow.com: sirve (directo, 3012 letras)
-  páginas útiles: 4 (bbc.com, theinertia.com, livescience.com, mauinow.com)
-  fuentes: bbc.com, theinertia.com, livescience.com, mauinow.com
-Gemini/gemini-flash-latest: JSON roto (180 letras)
-Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
-OpenRouter/meta/muse-ember-1.1:free: 503 · {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"<!DOCTYPE html>\n<html lang=\"en\" id=\"facebook\">\n\n<head>\n 
-OpenRouter: bloqueado 15 minutos por error del servidor.
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
 SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
@@ -33,24 +11,71 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en "?" (no la cortes)
-Probando tema: La respiración automática puede apagarse y controlarse voluntariamente
-  respaldo viral: 1.119.297 vistas · Datos Curiosos | Ciencia, Cerebro e Historia · https://www.youtube.com/shorts/Xldv-Aj4e1g
-  Mwmbl (automatic breathing can be controlled): 10 resultados, 0 relevantes
-  DuckDuckGo (automatic breathing can be controlled): 0 resultados, 0 relevantes
-  DuckDuckGo lite (automatic breathing can be controlled): 8 resultados, 7 relevantes
-    sciencedirect.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    therespiratorysystem.com: sirve (directo, 14711 letras)
-    merckmanuals.com: sirve (directo, 3025 letras)
-    hbmag.com: sirve (directo, 10508 letras)
-    respiratorytherapyzone.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
-    britannica.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    breatheworks.com: sirve (directo, 4952 letras)
-  páginas útiles: 4 (therespiratorysystem.com, merckmanuals.com, hbmag.com, breatheworks.com)
-  fuentes: therespiratorysystem.com, merckmanuals.com, hbmag.com, breatheworks.com
+Radar viral: 6 búsquedas (~608 unidades), 66 Shorts virales nuevos, 39 aptos.
+Probando tema: Cómo funciona y qué componentes tiene el interior de un cajero automático para contar y dispensar dinero.
+  respaldo viral: 40.176.523 vistas · Discover Inside · https://www.youtube.com/shorts/NArAKj4zbB8
+  Mwmbl (how does an ATM count and dispense money inside): 1 resultados, 1 relevantes
+  DuckDuckGo (how does an ATM count and dispense money inside): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how does an ATM count and dispense money inside): 0 resultados, 0 relevantes
+  Bing (how does an ATM count and dispense money inside): 0 resultados, 0 relevantes
+    halfbakery.com: sirve (directo, 2058 letras)
+  Mwmbl (how does an ATM count and dispense money inside explained): 0 resultados, 0 relevantes
+  DuckDuckGo (how does an ATM count and dispense money inside explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how does an ATM count and dispense money inside explained): 0 resultados, 0 relevantes
+  Bing (how does an ATM count and dispense money inside explained): 10 resultados, 0 relevantes
+  Mwmbl (how does an ATM count and dispense money inside facts): 0 resultados, 0 relevantes
+  DuckDuckGo (how does an ATM count and dispense money inside facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how does an ATM count and dispense money inside facts): 0 resultados, 0 relevantes
+  Bing (how does an ATM count and dispense money inside facts): 10 resultados, 0 relevantes
+  páginas útiles: 1 (halfbakery.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Los dientes están torcidos por la evolución y la presión de la mandíbula al crecer
+  respaldo viral: 69.919.437 vistas · FactoHolic · https://www.youtube.com/shorts/teT0IhzZtZY
+  Mwmbl (why humans have crooked teeth): 5 resultados, 2 relevantes
+  DuckDuckGo (why humans have crooked teeth): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why humans have crooked teeth): 8 resultados, 8 relevantes
+    blog.adafruit.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    lastheplace.com: sirve (directo, 4494 letras)
+    healthline.com: sirve (directo, 9267 letras)
+    nationalgeographic.com: sirve (directo, 5590 letras)
+    ed.ted.com: sirve (lector, 764 letras)
+  páginas útiles: 4 (lastheplace.com, healthline.com, nationalgeographic.com, ed.ted.com)
+  fuentes: lastheplace.com, healthline.com, nationalgeographic.com, ed.ted.com
+  título cambiado porque contaba el giro antes de tiempo ("Mandíbula gigante y brackets de 7500 €" → "Hace 12000 años nuestras mandíbulas podían triturar alimentos duros")
 Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-  título cambiado porque contaba el giro antes de tiempo ("Diafragma controlando respiración en 12 inhalaciones" → "Tu respiración automática puede bajar a solo 12 inhalaciones por minuto")
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Tema listo: respiracion-automatica-12-inhalaciones-por-minut-21ea
-temas=["respiracion-automatica-12-inhalaciones-por-minut-21ea"]
-motivo=ok
+  título cambiado porque contaba el giro antes de tiempo ("Mandíbulas de hace 12000 años vs la modernidad" → "Hace 12000 años las mandíbulas humanas podían triturar alimentos duros")
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+OVHcloud/Meta-Llama-3_3-70B-Instruct: The operation was aborted due to timeout
+OVHcloud: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: total de palabras 118 (debe estar entre 85 y 108, para que la voz dure 30-45 s)
+Probando tema: Qué hay realmente dentro de un sacapuntas y cómo funciona su mecanismo interno.
+  respaldo viral: 13.546.300 vistas · Rey del Ranking · https://www.youtube.com/shorts/Z3O9ZRsg4uA
+  Mwmbl (what is inside a pencil sharpener mechanism): 10 resultados, 4 relevantes
+  DuckDuckGo (what is inside a pencil sharpener mechanism): 0 resultados, 0 relevantes
+  DuckDuckGo lite (what is inside a pencil sharpener mechanism): 9 resultados, 4 relevantes
+    spoon-tamago.com: sirve (directo, 1424 letras)
+    patents.google.com: sirve (directo, 1143 letras)
+    kk.org: sirve (directo, 5176 letras)
+    hackaday.com: sirve (directo, 6978 letras)
+  páginas útiles: 4 (spoon-tamago.com, patents.google.com, kk.org, hackaday.com)
+  fuentes: spoon-tamago.com, patents.google.com, kk.org, hackaday.com
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 29s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+Todas las IA están en su límite por minuto: se espera 7 s y se reintenta (ronda 2 de 3).
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)
+No se pudo sembrar ningún tema esta vez.
+temas=[]
+motivo=sin tema
