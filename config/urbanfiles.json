@@ -185,10 +185,10 @@
   }
  ],
  "viral": {
-  "nota": "El tema de cada video sale de un video que YA es viral sobre el artista (API oficial de YouTube, vistas reales). Nunca Wikipedia. minVistas = minimo de vistas; dias = antiguedad maxima; busquedasPorTurno y busquedasPorDia = topes de busquedas a YouTube (100 unidades de cuota cada una; la subida de videos usa la misma cuota). Lo encontrado se guarda 24 h por artista en estado/urban-virales.json.",
+  "nota": "El tema de cada video sale de un video que YA es viral sobre el artista (API oficial de YouTube, vistas reales). Nunca Wikipedia. minVistas = minimo de vistas; dias = antiguedad maxima; busquedasPorTurno y busquedasPorDia = topes de busquedas a YouTube (100 unidades de cuota cada una; la subida de videos usa la misma cuota). Se descartan titulos sexuales o censurados con asteriscos, comparaciones (vs), reacciones, covers, karaokes, letras, mezclas y videos en otros alfabetos. Lo encontrado se guarda 24 h por artista en estado/urban-virales.json.",
   "minVistas": 100000,
   "dias": 45,
-  "busquedasPorTurno": 2,
-  "busquedasPorDia": 6
+  "busquedasPorTurno": 4,
+  "busquedasPorDia": 10
  }
 }

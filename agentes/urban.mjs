@@ -30,12 +30,18 @@ export const temaDelViral = (titulo, nombre) => {
   const n = norm(nombre);
   return norm(String(titulo).replace(RUIDO_TITULO, ' ')).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !n.split(' ').includes(w)).slice(0, 8).join(' ');
 };
+// titulos que no sirven de tema: sexuales o censurados con asteriscos, comparaciones, reacciones, karaokes, covers, letras, idiomas sin alfabeto latino
+export const EXPLICITO = /\w\*+\w|\b(sexo|sexual|sexy|sex|xxx|porno?|desnud\w*|nalgas?|culo|tetas?|tetitas?|totito|chocha|bicho|mamar|mamando|perreo intenso|onlyfans)\b/i;
+const NO_TEMA = /\bvs\.?\b|\bversus\b|\breacci[oó]n|\breact\w*|\bkaraoke\b|\bcover\b|\btutorial\b|\bletras?\b|\blyrics?\b|\bparodia\b|\bimitaci[oó]n\b|\bia\b|\bai\b|\bmix\b|\bplaylist\b|\bcompilaci[oó]n\b|\bfull album\b|\b[aá]lbum completo\b/i;
+const OTRO_ALFABETO = /[\u0400-\u04ff\u0600-\u06ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/;
+export const tituloApto = (t) => !EXPLICITO.test(t) && !NO_TEMA.test(t) && !OTRO_ALFABETO.test(t) && !esSensible(t);
+export let motivoViral = '';
 export const viralDeArtista = async (nombre, usados = [], c = {}) => {
-  const minVistas = c.minVistas ?? 100000, dias = c.dias ?? 45, maxBusquedas = c.busquedasPorTurno ?? 2, maxDia = c.busquedasPorDia ?? 6, k = norm(nombre);
+  const minVistas = c.minVistas ?? 100000, dias = c.dias ?? 45, maxBusquedas = c.busquedasPorTurno ?? 4, maxDia = c.busquedasPorDia ?? 10, k = norm(nombre); motivoViral = '';
   const cache = leer(RV, {}), hoy = new Date().toISOString().slice(0, 10), cuenta = cache._cuenta?.dia === hoy ? cache._cuenta.n : 0;
   let lista = cache[k] && Date.now() - (Date.parse(cache[k].fecha) || 0) < 24 * 3600_000 ? cache[k].videos : null;
   if (!lista) {
-    if (busquedasYT >= maxBusquedas || cuenta >= maxDia) return null; // tope de cuota: el resto del dia se usa lo ya guardado
+    if (busquedasYT >= maxBusquedas || cuenta >= maxDia) { motivoViral = 'sin cupo de busquedas en YouTube en este turno'; return null; } // tope de cuota: el resto del dia se usa lo ya guardado
     busquedasYT++; cache._cuenta = {dia: hoy, n: cuenta + 1};
     try {
       const {ytToken, ytApi, segundosDe} = await import('./radar-viral.mjs');
@@ -50,8 +56,9 @@ export const viralDeArtista = async (nombre, usados = [], c = {}) => {
     } catch (err) { fs.mkdirSync('estado', {recursive: true}); fs.writeFileSync(RV, JSON.stringify(cache, null, 1) + '\n'); console.log('  YouTube (video viral): ' + String(err.message ?? err).slice(0, 160)); if (/quota/i.test(String(err.message ?? err))) busquedasYT = maxBusquedas; return null; }
   }
   const dias0 = (x) => Math.max(1, (Date.now() - (Date.parse(x.publicado) || Date.now())) / 86400_000);
-  const aptos = lista.filter((x) => x.vistas >= minVistas && !x.ninos && norm(x.titulo).includes(k) && !esSensible(x.titulo) && !usados.includes(x.id) && temaDelViral(x.titulo, nombre).length >= 3)
+  const aptos = lista.filter((x) => x.vistas >= minVistas && !x.ninos && norm(x.titulo).includes(k) && tituloApto(x.titulo) && !usados.includes(x.id) && temaDelViral(x.titulo, nombre).length >= 3)
     .sort((x, y) => y.vistas / Math.sqrt(dias0(y)) - x.vistas / Math.sqrt(dias0(x)));
+  if (!aptos[0]) motivoViral = `sin un video viral apto de las ultimas ${dias / 7 | 0} semanas que lo nombre`;
   return aptos[0] ? {...aptos[0], consultado: cache[k]?.fecha ?? new Date().toISOString()} : null;
 };
 // NOTICIAS: titulares recientes (Google Noticias, gratis y sin llave). Miden quien esta viral y dan datos frescos; los delicados se descartan.
@@ -200,20 +207,21 @@ const planear = async () => {
   console.log('Urban Files: mas virales: ' + artistas.slice(0, 5).map((a) => `${a.nombre} (${a.n.viral})`).join(', '));
   for (const a of artistas.slice(0, cfg.motor === '3d' ? 10 : 6)) {  // en 3D se prueban mas: los que aun no tienen ficha se saltan
     console.log('Urban Files: probando con ' + a.nombre);
+    // TEMA: un video que YA es viral sobre el artista (nunca Wikipedia). Un pedido del dueno trae su propio tema.
+    const vir = pedido ? null : await viralDeArtista(a.nombre, e.viralesUsados ?? [], cfg.viral ?? {});
+    if (!pedido && !vir) { console.log(`  ${motivoViral || 'sin video viral'}: se pasa a otro artista`); continue; }
     // sin dibujo propio y parecido no hay video: nunca se usa una cara generica para una persona real
     const as = slugDe(a.nombre);
     let ficha = leer(`personajes-artistas/${as}.json`, null), informe = leer(`estado/artistas/${as}.json`, null);
     if (pedido?.foto || pedido?.detalles || !ficha || !informe?.ok) { const r = await crearArtista(a.nombre, {fotoUrl: pedido?.foto ?? ''}).catch((x) => { console.log('  dibujo: ' + x.message); return null; }); ficha = r?.ficha; informe = r?.informe; }
     if (!ficha || !informe?.ok) { console.log('  sin foto para dibujarlo: el video sale sin cara (nunca una inventada)'); ficha = null; }
-    // estilo 3D: el artista sale hecho con SU ficha (piel, pelo, barba, gorra...). Sin ficha se pasa a otro artista (antes de gastar cuota de YouTube)
+    // estilo 3D: el artista sale hecho con SU ficha (piel, pelo, barba, gorra...). Sin ficha se pasa a otro artista (la ficha se hace solo si hay tema viral)
     if (!ficha && cfg.motor === '3d' && !pedido) { console.log('  en 3D el artista sale con su ficha y no la tiene: se pasa a otro artista'); continue; }
-    // TEMA: un video que YA es viral sobre el artista (nunca Wikipedia). Un pedido del dueno trae su propio tema.
-    const vir = pedido ? null : await viralDeArtista(a.nombre, e.viralesUsados ?? [], cfg.viral ?? {});
-    if (!pedido && !vir) { console.log('  sin un video viral reciente que lo nombre: se pasa a otro artista'); continue; }
     const tema = pedido ? (pedido.tema || 'música') : temaDelViral(vir.titulo, a.nombre);
     if (vir) console.log(`  viral: "${vir.titulo}" (${vir.vistas.toLocaleString('es')} vistas, ${vir.canal}) -> tema: ${tema}`);
     let art = pedido?.escenas ? {titulo: a.nombre, texto: pedido.guion, url: ''} : null;
-    let web = pedido?.escenas ? [] : await paginasWeb(`${a.nombre} ${tema}`, 4);
+    const esCancion = !!vir && /video oficial|official (music )?video|videoclip|visualizer|audio oficial/i.test(vir.titulo);
+    let web = pedido?.escenas ? [] : await paginasWeb(`${a.nombre} ${tema}${esCancion ? ' cancion' : ''}`, 4);
     if (!pedido?.escenas && web.length < 2) web = [...web, ...(await paginasWeb(`${a.nombre} ${tema.split(' ').slice(0, 2).join(' ')}`, 4))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 4);
     web = web.filter((x) => !LETRAS.test(x.url ?? ''));
     if (pedido?.tema) { const extra = await noticias(`${a.nombre} ${pedido.tema}`); a.n = {viral: a.n.viral, limpias: [...extra.limpias, ...a.n.limpias].slice(0, 12)}; }
