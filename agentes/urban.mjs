@@ -111,7 +111,7 @@ export const arreglar = (g, artista = '', fuente = null) => {
   const punto = (x) => (x && !/[.!?…]$/.test(x) ? x + '.' : x);
   esc = esc.map((x) => { const k = x.indexOf(CTA); return k < 0 ? punto(x) : `${punto(x.slice(0, k).trim())} ${x.slice(k)}`.trim(); });
   if (!norm(esc[4]).includes(norm(CTA))) esc[4] = (esc[4].replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim() + ' ' + CTA).trim();
-  esc = esc.map((x) => x.replace(/([.!?…])(\s*\.)+(?=\s|$)/g, '$1').replace(/\s{2,}/g, ' ').trim());
+  esc = esc.map((x) => x.replace(/\s*[;,:]+\s*(?=[.!?…])/g, '').replace(/([.!?…])(\s*\.)+(?=\s|$)/g, '$1').replace(/\s{2,}/g, ' ').trim());
   return {...g, escenas: esc};
 };
 export const validarUrban = (g) => {
