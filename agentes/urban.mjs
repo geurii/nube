@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {pedirIA} from './ia-paciente.mjs';
-import {CTA, slugDe, paginasWeb} from './temas-auto.mjs';
+import {CTA, slugDe, paginasWeb, limpiarCifras} from './temas-auto.mjs';
 import {reunirFuentes} from './fuentes-hechos.mjs';
 
 const RUTA = 'oficina-salida/urbanfiles/estado.json';
@@ -105,12 +105,13 @@ export const arreglar = (g, artista = '', fuente = null) => {
   }
   if (artista) {
     const primera = esc[0].split(/(?<=[?!.…])\s/)[0] ?? '';
-    if (!/^¿Sab[ií]as que/i.test(primera) || palabrasDe(primera) > 20) esc[0] = `¿Sabías que esto es lo nuevo que se cuenta de ${artista}? ${esc[0]}`.trim();
+    if (!/^¿Sab[ií]as que/i.test(primera)) esc[0] = `¿Sabías que esto es lo nuevo que se cuenta de ${artista}? ${esc[0]}`.trim(); // nunca dos "¿Sabías que" seguidos
   }
   // cada escena termina en punto, y antes del cierre fijo tambien
   const punto = (x) => (x && !/[.!?…]$/.test(x) ? x + '.' : x);
   esc = esc.map((x) => { const k = x.indexOf(CTA); return k < 0 ? punto(x) : `${punto(x.slice(0, k).trim())} ${x.slice(k)}`.trim(); });
   if (!norm(esc[4]).includes(norm(CTA))) esc[4] = (esc[4].replace(/(comparte|mandaselo|mándaselo|sigueme|sígueme)[^.!?]*[.!?]?\s*$/i, '').trim() + ' ' + CTA).trim();
+  esc = esc.map((x) => x.replace(/([.!?…])(\s*\.)+(?=\s|$)/g, '$1').replace(/\s{2,}/g, ' ').trim());
   return {...g, escenas: esc};
 };
 export const validarUrban = (g) => {
@@ -135,7 +136,7 @@ const escribir = async (art, angulo, viral = false) => {
       {role: 'user', content: `TEXTO FUENTE sobre "${art.titulo}":\n"""\n${art.texto}\n"""\n\nEscribe sobre: ${angulo}. ${viral ? 'Usa las NOTICIAS RECIENTES solo si hablan de ese mismo tema viral; si las usas, di "segun <medio>".' : 'Las NOTICIAS RECIENTES van de la mas nueva a la mas vieja: dale prioridad a la primera. Si traen algo musical nuevo (estreno, gira, concierto, colaboracion, premio, record), empieza por eso y di "segun <medio>".'}\nREGLAS:\n- Usa SOLO hechos del TEXTO FUENTE. No inventes cifras, fechas ni citas.\n- Nunca copies letras de canciones.\n- PROHIBIDO: delitos, juicios, muertes, drogas, armas, violencia, abuso, menores, hijos y salud. Se PUEDEN contar polemicas recientes (parejas, ex, tiraeras, rumores) SOLO citando el medio ("segun ..."), sin afirmar como cierto lo que no este confirmado y sin insultos. NO inventes reacciones, preocupaciones ni polemica que el titular no diga. Nunca cites "YouTube" ni una red social como medio.\n- Exactamente 5 escenas. Video corto: cada escena entre 18 y 23 palabras (unas 105 en total). Las escenas 1, 2 y 3 juntas deben tener cerca del 70 % de las palabras.\n- La primera frase empieza con "¿Sabías que", tiene maximo 14 palabras y nombra al artista.\n- La escena 5 termina exactamente con: ${CTA}\n- Frases completas.\nFormato: {"titulo":"","ganchoTexto":"maximo 6 palabras","descripcion":"2 frases y 5 hashtags del artista, sin #viral ni #fyp","escenas":["","","","",""]}${correcciones ? `\n\nCORRIGE ESTO:\n${correcciones}` : ''}`},
     ], {maxTokens: 1800, temperatura: 0.5 + i * 0.1, json: true}).catch(() => null);
     if (!r) return null;
-    const g = arreglar(json(r), art.titulo.replace(/\s*\(.*\)$/, ''), art.texto);
+    const g = limpiarCifras(arreglar(json(r), art.titulo.replace(/\s*\(.*\)$/, ''), art.texto));
     if (!g) { correcciones = 'La respuesta no era JSON valido.'; continue; }
     const fallos = validarUrban(g);
     if (fallos.length) { correcciones = fallos.join('\n'); console.log('  guion rechazado: ' + fallos[0]); continue; }
