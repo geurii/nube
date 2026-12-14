@@ -100,8 +100,12 @@ def cifras(d, t):
         if t0 <= t <= t0 + 2.6:
             al = int(255 * max(0, min(1, (t - t0) / 0.15, (t0 + 2.6 - t) / 0.3))); pildora(d, W / 2, H * (0.68 if HORIZ else 0.70), c['texto'], fcif, al)
 
+def toma_en(t): return next((k for k in P.get('tomas', []) if k['desde'] <= t < k['hasta']), None)
+
 def rotulos(d, t, f):
     act = [(t0, r) for t0, r in rot if t0 <= t <= t0 + 2.4 and r['ancla'] in proy.get(str(f), {})]
+    tm = toma_en(t)  # primer plano de una persona: su rotulo con el nombre caeria sobre la cara (nada tapa las caras): no se pone
+    if tm and tm.get('camara') == 'cerca': act = [(t0, r) for t0, r in act if not (r['ancla'].split('.')[1].startswith('persona') and r['ancla'].split('.')[1] == tm.get('foco') and r['ancla'].split('.')[0] == tm.get('set'))]
     for n, (t0, r) in enumerate(act):
         al = int(255 * max(0, min(1, (t - t0) / 0.15, (t0 + 2.4 - t) / 0.3)))
         a = proy[str(f)][r['ancla']]; col = COL.get(r.get('color', 'azul'), COL['azul'])

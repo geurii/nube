@@ -168,7 +168,7 @@ elegido.forEach((e, i) => {
   e.piezas.forEach((p, k) => {
     if (!p.rotulo) return; const w = [...frases[i].palabras].find((x) => norm(x.texto) === norm(p.rotulo)) ?? [...frases[i].palabras].find((x) => norm(x.texto).includes(norm(p.rotulo)));
     if (w && !plan.rotulos.some((r) => r.frase === i && r.ancla.startsWith(`${id}.${p.tipo}${k}`)))
-      plan.rotulos.push({frase: i, palabra: w.texto, texto: w.texto.replace(/[^\wÁÉÍÓÚÑáéíóúñ%]/g, '').toUpperCase(), ancla: `${id}.${p.tipo}${k}.${ANCLA[p.tipo] ?? 'centro'}`, color: ['azul', 'naranja', 'verde'][k % 3]});
+      plan.rotulos.push({frase: i, palabra: w.texto, texto: w.texto.replace(/[^\wÁÉÍÓÚÑáéíóúñ% ]/g, '').replace(/\s+/g, ' ').trim().toUpperCase(), ancla: `${id}.${p.tipo}${k}.${ANCLA[p.tipo] ?? 'centro'}`, color: ['azul', 'naranja', 'verde'][k % 3]});
   });
 });
 // cifras: la pildora aparece cuando la voz dice el numero (numero + lo que mide, sin articulos ni posesivos)
