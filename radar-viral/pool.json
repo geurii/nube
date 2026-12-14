@@ -415,9 +415,9 @@
    },
    "estado": "libre",
    "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T22:06:59.275Z",
-   "cambiado": "2026-12-14T10:06:59.275Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-15T11:10:20.928Z",
+   "cambiado": "2026-12-14T23:10:20.928Z"
   },
   {
    "id": "BZdv-9Qs8I8",
@@ -841,10 +841,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 118 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T22:07:55.679Z",
-   "cambiado": "2026-12-14T10:07:55.679Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"la\": complétala",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-15T11:12:13.564Z",
+   "cambiado": "2026-12-14T23:12:13.564Z"
   },
   {
    "id": "WLhhQABtAks",
@@ -950,10 +950,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T22:08:14.981Z",
-   "cambiado": "2026-12-14T10:08:14.981Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-15T11:12:28.192Z",
+   "cambiado": "2026-12-14T23:12:28.192Z"
   },
   {
    "id": "I4ibnTOT5Io",
