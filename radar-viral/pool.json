@@ -4186,10 +4186,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 109 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T00:14:50.317Z",
-   "cambiado": "2026-12-13T12:14:50.317Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T17:02:59.676Z",
+   "cambiado": "2026-12-14T05:02:59.676Z"
   },
   {
    "id": "B-HJ_7YbJDY",
@@ -4790,8 +4790,9 @@
     "busqueda": "automatic breathing can be controlled",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "respiracion-automatica-12-inhalaciones-por-minut-21ea",
+   "cambiado": "2026-12-14T05:03:11.649Z"
   },
   {
    "id": "WgGZBDR_KsE",
