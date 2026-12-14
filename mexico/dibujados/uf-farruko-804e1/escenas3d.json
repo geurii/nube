@@ -1,0 +1,214 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 4879,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-farruko"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 5,
+     "ficha": "uf-wisin"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-farruko"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-farruko"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-farruko"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-farruko"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.159,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.159,
+   "hasta": 4.318,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 4.318,
+   "hasta": 6.705,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.705,
+   "hasta": 9.093,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.093,
+   "hasta": 11.48,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.48,
+   "hasta": 13.635,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.635,
+   "hasta": 15.791,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.791,
+   "hasta": 17.946,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.946,
+   "hasta": 20.807,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.807,
+   "hasta": 23.668,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.668,
+   "hasta": 25.863,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.863,
+   "hasta": 28.057,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.057,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Farruko",
+   "texto": "FARRUKO",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "Wisin",
+   "texto": "WISIN",
+   "ancla": "s0.persona1.cabeza",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "11 de diciembre",
+   "texto": "11 de diciembre de 2026"
+  },
+  {
+   "frase": 1,
+   "palabra": "2026",
+   "texto": "2026"
+  },
+  {
+   "frase": 1,
+   "palabra": "706 mil",
+   "texto": "706 mil"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Remix que rompe"
+}
