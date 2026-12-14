@@ -1,0 +1,47 @@
+{
+  "nombre": "Farruko",
+  "slug": "farruko",
+  "fecha": "2026-12-13T23:58:36.670Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Farruko"
+  ],
+  "avisos": [
+    "el color medido en la zona de las mejillas del dibujo difiere (134): normal con barba, gafas o tatuajes en esa zona"
+  ],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 126,
+  "pielDibujadaDistancia": 134,
+  "rasgos": {
+    "genero": "hombre",
+    "piel": "#d49d82",
+    "pelo": "corto",
+    "peloColor": "#2c1d11",
+    "barba": "llena",
+    "gafas": "oscuras",
+    "gorra": "gorra",
+    "gorraColor": "#e03a3a",
+    "capucha": false,
+    "aretes": "plata",
+    "aros": false,
+    "tatuajesCuello": true,
+    "tatuajesCara": false,
+    "tatuajesBrazos": true,
+    "cadena": "tenis",
+    "metal": "plata",
+    "colgante": true,
+    "simbolo": "ninguno",
+    "nariz": "normal",
+    "cejas": "normales",
+    "ojos": "normales",
+    "separacionOjos": "normal",
+    "ojosColor": "#5a3d28",
+    "ropa": "#a89480",
+    "cara": "ancha",
+    "mandibula": "fuerte",
+    "confianza": 0.95
+  },
+  "pielFinal": "#d49d82",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
+}
