@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T00:05Z",
+ "actualizado": "2026-12-14T01:12Z",
  "temas": "LQNS: solo Shorts virales verificados de YouTube (agentes/radar-viral.mjs, minimo 500.000 vistas). Urban Files (13 dic): video viral reciente del artista (minimo 100.000 vistas). Wikipedia no elige temas ni da datos.",
  "fuentes_de_datos": "Paginas web reales: Mwmbl (buscador abierto, primera opcion desde el 12 dic), DuckDuckGo, DuckDuckGo lite y Bing; lectura directa, copia del Internet Archive o lector externo. Gemini con Google cuando tiene cuota. Minimo 2 sitios distintos.",
  "si_falla_una_fuente": "El tema se aparta 12 h y se reintenta; a los 3 fallos se descarta.",
@@ -27,6 +27,6 @@
  "turnos": "Un video fallido o apartado no ocupa el turno del dia ni frena la separacion de 5 h; como mucho maxPorDia + 3 intentos al dia (12 dic). Un tema devuelto a la cola (pendiente) no ocupa su propio turno (12 dic).",
  "avisos": "Avisos al celular en palabras simples: 'Video listo: se publica ahora', 'Video apartado: no se publica', 'Video publicado', 'Un video fallo y se salto' (12 dic).",
  "ultima_publicacion_youtube": "12 dic 06:51 UTC: primer video del motor nuevo publicado. 'Un mono macaco con el 93% de tu ADN' (https://youtu.be/MXgnjamyFGg), tema de un Short viral de 79.986.632 vistas; datos de abc.net.au y nedhardy.com. Tambien salio en Facebook, Instagram y TikTok. Antes se apartaron 5 sin publicar (salto 39 km, huevo, Bloop, monos con una frase falsa, puente fuera de tema).",
- "urban_files": "Desde el 13 dic en estilo 3D (config/urbanfiles.json motor 3d) y con temas de videos virales del artista. Prueba completa (Arcangel) dibujada en GitHub; se corrigieron los primeros planos (la cara salia cortada) y el titulo (se cortaba la tercera linea).",
+ "urban_files": "Desde el 13 dic en estilo 3D y con temas de videos virales del artista (sin Wikipedia). Primer video real 3D: uf-bad-bunny-76473 (Bad Bunny en la Met Gala; viral de 880.526 vistas; fuentes pagesix, ladbible, yahoo y hola), 33,6 s, revision APROBADO, entregado al telefono y a la pagina de descargas el 14 dic 01:07 UTC. Corregido despues: '¿Sabias que' repetido, cifras con espacio, punto doble, rotulo del nombre sobre la cara en primer plano. Fuentes: mismo buscador que LQNS (fuentes-hechos, minimo 2 sitios) con busqueda corta; por la noche, sin cupo de Gemini, a veces no hay fuentes y el turno se reintenta.",
  "largo": "13 dic: primer largo en 3D; 18 de 20 partes listas y 2 pasaron el limite de 4 h (tarima de concierto). Rescate: esas 2 partes en 16 maquinas y union (largo-rescate.yml). Desde el 14 dic el largo no usa tarima ni estudio y cada parte tiene 340 min."
 }
