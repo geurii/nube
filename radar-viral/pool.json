@@ -37,10 +37,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…pulgadas del motor\"): escribe la frase completa y ciérrala con punto o signo",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T01:15:27.270Z",
-   "cambiado": "2026-12-13T13:15:27.270Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"de\": complétala",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-14T16:03:41.563Z",
+   "cambiado": "2026-12-14T04:03:41.563Z"
   },
   {
    "id": "MlFwPnc2-Jc",
@@ -3064,11 +3064,11 @@
     "busqueda": "why airplanes do not fly straight line",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"de\": complétala",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 8 palabras clave: avion, vuela, linea, recta, curva, rutas, aerea, estab)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-14T00:13:07.559Z",
-   "cambiado": "2026-12-13T12:13:07.559Z"
+   "cambiado": "2026-12-14T04:04:16.883Z"
   },
   {
    "id": "vpD_5RWFywM",
@@ -3713,11 +3713,11 @@
     "busqueda": "why are cockroaches so hard to kill",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: total de palabras 75 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-14T00:14:17.961Z",
-   "cambiado": "2026-12-13T12:14:17.961Z"
+   "cambiado": "2026-12-14T04:05:14.748Z"
   },
   {
    "id": "XgbLcei44Zg",
