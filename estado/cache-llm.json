@@ -1,94 +1,4 @@
 {
- "e98c372a4f6e29a69f3a": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"cocina\",\n      \"props\": [\n        { \"tipo\": \"avion\", \"x\": 340, \"y\": 500, \"s\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 200, \"y\": 420, \"s\": 130, \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [{ \"texto\": \"SIN RESISTENCIA\", \"x\": 270, \"y\": 100 }]\n    },\n    {\n      \"fondo\": \"residencial\",\n      \"props\": [\n        { \"tipo\": \"cinta\", \"y\": 560 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 320, \"y\": 380, \"s\": 150, \"accion\": \"asustado\" },\n        { \"ficha\": \"ladron-gen\", \"x\": 420, \"y\": 380, \"s\": 150 }\n      ],\n      \"efectos\": [\"rayos\"],\n      \"textos\": [{ \"texto\": \"GIRA RÁPIDO\", \"x\": 270, \"y\": 120 }]\n    },\n    {\n      \"fondo\": \"barrioNoche\",\n      \"props\": [\n        { \"tipo\": \"linterna\", \"x\": 260, \"y\": 480, \"s\": 180, \"ang\": 0 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"detective-gen\", \"x\": 180, \"y\": 380, \"s\": 130, \"accion\": \"pensando\" },\n        { \"ficha\": \"cientifico-gen\", \"x\": 360, \"y\": 380, \"s\": 130 }\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [{ \"texto\": \"60 RPM\", \"x\": 270, \"y\": 140 }]\n    },\n    {\n      \"fondo\": \"excavacion\",\n      \"props\": [\n        { \"tipo\": \"cajaFuerte\", \"x\": 340, \"y\": 500, \"s\": 120, \"abierta\": false }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"explorador-gen\", \"x\": 250, \"y\": 380, \"s\": 130, \"accion\": \"idea\" }\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [{ \"texto\": \"ROMPE BARRERA\", \"x\": 270, \"y\": 160 }]\n    },\n    {\n      \"fondo\": \"cocina\",\n      \"props\": [\n        { \"tipo\": \"avion\", \"x\": 340, \"y\": 500, \"s\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 200, \"y\": 420, \"s\": 130, \"accion\": \"asustado\" }\n      ],\n      \"efectos\": [\"explosion\"],\n      \"textos\": [{ \"texto\": \"SONIDO\", \"x\": 270, \"y\": 180 }]\n    },\n    {\n      \"fondo\": \"cocina\",\n      \"props\": [\n        { \"tipo\": \"avion\", \"x\": 340, \"y\": 500, \"s\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 200, \"y\": 420, \"s\": 130, \"accion\": \"llorando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [{ \"texto\": \"ALTO\", \"x\": 270, \"y\": 200 }]\n    }\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797013722558
- },
- "aba59291601b149d45eb": {
-  "texto": "{\"tomas\":[{\"fondo\":\"evInundacion\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"selloRojo\",\"x\":310,\"y\":380,\"s\":30,\"desde\":1},{\"tipo\":\"documento\",\"x\":150,\"y\":500,\"w\":100,\"h\":60}],\"sujetos\":[{\"ficha\":\"detective-gen\",\"x\":270,\"y\":400,\"s\":170,\"mira\":\"derecha\",\"gesto\":\"neutral\",\"accion\":\"amarrado\"}],\"efectos\":[\"flash\"],\"textos\":[\"SECRETO\"]},{\"fondo\":\"evTanque\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"mapa\",\"x\":200,\"y\":450,\"w\":120,\"h\":80},{\"tipo\":\"selloRojo\",\"x\":310,\"y\":380,\"s\":30,\"desde\":2}],\"sujetos\":[{\"ficha\":\"cientifico-gen\",\"x\":270,\"y\":400,\"s\":150,\"mira\":\"izquierda\",\"gesto\":\"pensando\",\"accion\":\"amordazado\"}],\"efectos\":[\"lluvia\"],\"textos\":[\"28 KM\"]},{\"fondo\":\"evOla\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"selloRojo\",\"x\":310,\"y\":380,\"s\":30,\"desde\":3},{\"tipo\":\"documento\",\"x\":150,\"y\":500,\"w\":100,\"h\":60}],\"sujetos\":[{\"ficha\":\"agente-gen\",\"x\":270,\"y\":400,\"s\":170,\"mira\":\"derecha\",\"gesto\":\"neutral\",\"accion\":\"esposado\"}],\"efectos\":[\"rayos\"],\"textos\":[\"-50°C\"]},{\"fondo\":\"evDerrumbe\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"linterna\",\"x\":260,\"y\":420,\"s\":50,\"ang\":1.57}],\"sujetos\":[{\"ficha\":\"soldado-gen\",\"x\":270,\"y\":400,\"s\":170,\"mira\":\"izquierda\",\"gesto\":\"neutral\",\"accion\":\"amarrado\"}],\"efectos\":[\"fuego\"],\"textos\":[\"1080\"]},{\"fondo\":\"evCamion\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"selloRojo\",\"x\":310,\"y\":380,\"s\":30,\"desde\":4}],\"sujetos\":[{\"ficha\":\"marinero-gen\",\"x\":270,\"y\":400,\"s\":170,\"mira\":\"derecha\",\"gesto\":\"neutral\",\"accion\":\"amordazado\"}],\"efectos\":[\"glitch\"],\"textos\":[\"SONIDO\"]},{\"fondo\":\"evGente\",\"props\":[{\"tipo\":\"cajaFuerte\",\"x\":270,\"y\":400,\"s\":200,\"abierta\":true},{\"tipo\":\"documento\",\"x\":150,\"y\":500,\"w\":100,\"h\":60}],\"sujetos\":[{\"ficha\":\"mujer-ejecutiva-gen\",\"x\":270,\"y\":400,\"s\":170,\"mira\":\"izquierda\",\"gesto\":\"neutral\",\"accion\":\"pensando\"}],\"efectos\":[\"confeti\"],\"textos\":[\"REDUCCIÓN\"]}]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797013724626
- },
- "2e17a4a2b9165912fbdb": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"espacio\",\n      \"props\": [\n        { \"tipo\": \"avion\", \"x\": 400, \"y\": 500, \"s\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 270, \"y\": 420, \"s\": 190 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"LISTO\"]\n    },\n    {\n      \"fondo\": \"ciudadNoche\",\n      \"props\": [\n        { \"tipo\": \"candado\", \"x\": 400, \"y\": 500, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"agente-gen\", \"x\": 270, \"y\": 420, \"s\": 190 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"SEGURIDAD\"]\n    },\n    {\n      \"fondo\": \"biblioteca\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 270, \"y\": 500, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"mujer-ejecutiva-gen\", \"x\": 200, \"y\": 420, \"s\": 130 },\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 340, \"y\": 420, \"s\": 130 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"COMPARTE\"]\n    },\n    {\n      \"fondo\": \"discoteca\",\n      \"props\": [\n        { \"tipo\": \"cinta\", \"y\": 550 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"ladron-gen\", \"x\": 210, \"y\": 420, \"s\": 130 },\n        { \"ficha\": \"explorador-gen\", \"x\": 340, \"y\": 420, \"s\": 130 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"AMIGO\"]\n    },\n    {\n      \"fondo\": \"carretera\",\n      \"props\": [\n        { \"tipo\": \"mapa\", \"x\": 400, \"y\": 500, \"w\": 100, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"detective-gen\", \"x\": 270, \"y\": 420, \"s\": 190 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"SIGUEME\"]\n    },\n    {\n      \"fondo\": \"ufRedes\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 270, \"y\": 500, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 270, \"y\": 420, \"s\": 190 }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"FOLLOW\"]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797013725456
- },
- "990ca99f9d56fab76c5d": {
-  "texto": "{\n  \"titulo\": \"Corte de papel que sangra 2 a 3 días\",\n  \"ganchoTexto\": \"CORTES DE PAPEL\\n2 A 3 DÍAS\",\n  \"resumen\": \"Descubre por qué un simple corte de papel duele tanto y sangra más de lo que imaginas.\",\n  \"hashtags\": [\"#dolor\", \"#corte\", \"#papel\", \"#salud\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede sangrar durante 2 a 3 días?\",\n    \"Los dedos tienen la mayor densidad de terminaciones nerviosas del cuerpo, por eso perciben el más mínimo rasguño como una llama intensa.\",\n    \"Además, los capilares están juntos que incluso una incisión microscópica rompe varios vasos, provocando una sangría que parece en la piel de la mano.\",\n    \"La razón es la concentración de terminaciones nerviosas y capilares en los dedos.\",\n    \"¿Te sorprende o lo esperabas? Reacciona y comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797031737555
- },
- "5cf8364b40369912096a": {
-  "texto": "{\"titulo\":\"Corte de papel que sangra tres días\",\"ganchoTexto\":\"CORTES DE PAPEL\\nHASTA 3 DÍAS\",\"resumen\":\"Descubre por qué un simple papel puede causar un dolor tan intenso.\",\"hashtags\":[\"corte\",\"dolor\",\"nervios\",\"capilares\",\"curación\"],\"escenas\":[\"¿Sabías que un corte de papel puede tardar hasta 3 días en sanar?\",\"Los dedos concentran la mayor cantidad de terminaciones nerviosas del cuerpo, por eso una mínima rasgadura se siente como una llama ardiente.\",\"Además los capilares están juntitos que una incisión microscópica rompe varios vasos, provocando una sangría visible aunque el corte sea diminuto en la piel.\",\"La combinación de nervios y capilares densos hace que el dolor sea desproporcionado.\",\"¿Te sorprende la intensidad o lo esperabas? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797031740424
- },
- "a2a80f5d987013b216a1": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Corte de papel que sangra tres días\"\n  ],\n  \"nombres_de_personas\": []\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797031741251
- },
- "14e438a39fdd71d4b7f2": {
-  "texto": "{\n  \"titulo\": \"Corte de papel que tarda 3 días en sanar\",\n  \"ganchoTexto\": \"CORTES DE PAPEL\\nHASTA 3 DÍAS\",\n  \"resumen\": \"Entiende por qué una simple hoja de papel duele tanto.\",\n  \"hashtags\": [\"#corte\", \"#dolor\", \"#nervios\", \"#capilares\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede tardar hasta 3 días en sanar?\",\n    \"Los dedos tienen la mayor densidad de terminaciones nerviosas del cuerpo, por eso una rasgadura microscópica duele como fuego en tu mano.\",\n    \"Además, los capilares en las yemas están tan juntos que una incisión mínima rompe varios vasos, provocando sangrado visible aunque sea muy pequeña real.\",\n    \"La combinación de nervios y vasos densos explica el dolor desproporcionado en las.\",\n    \"¿Dolor inevitable o señal de alerta? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797031742031
- },
- "ee03a2c18df892b8ad49": {
-  "texto": "{\n  \"titulo\": \"Corte de papel que tarda tres días en curarse\",\n  \"ganchoTexto\": \"CORTES DE PAPEL\\n3 DÍAS DE CURACIÓN\",\n  \"resumen\": \"Te sorprenderá la razón del intenso dolor de un simple corte de papel.\",\n  \"hashtags\": [\"#corte\", \"#dolor\", \"#nervios\", \"#capilares\", \"#curación\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede tardar hasta tres días en curarse?\",\n    \"Los dedos concentran la mayor densidad de terminaciones nerviosas del cuerpo, por eso una rasgadura microscópica duele como fuego en tu mano.\",\n    \"Además, los capilares en las yemas están tan juntos que una incisión mínima rompe varios vasos, provocando sangrado visible aunque sea diminuto en tu.\",\n    \"La combinación de nervios y vasos densos explica el dolor en la mano.\",\n    \"¿Dolor inevitable o señal de alerta? Comparte este video con un amigo que haría lo muy mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797031742775
- },
- "e4a87ac8d08778acf73d": {
-  "texto": "{\n  \"titulo\": \"Gemelo desaparece en la ecografía, 18% de los casos\",\n  \"ganchoTexto\": \"18% DESAPARECE\\nEN LA ECOGRAFÍA\",\n  \"resumen\": \"Entiende el misterioso proceso que elimina a un gemelo sin dejar rastro.\",\n  \"hashtags\": [\"#gemelos\", \"#embarazo\", \"#ultrasonido\", \"#sindrome\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 18% de los gemelos desaparecen antes de la semana 10?\",\n    \"En la primera ecografía se ven dos latidos, pero en la siguiente solo uno sigue creciendo, como si el otro se desvaneciera rápidamente.\",\n    \"El cuerpo de la madre o el bebé sobreviviente absorbe el tejido del gemelo perdido, sin dejar rastro y sin síntomas visibles en embarazo.\",\n    \"Este fenómeno se llama síndrome del gemelo desaparecido y ocurre en el trimestre.\",\n    \"¿Señal del cuerpo o simple azar natural? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797052466092
- },
- "225ef9bd766e5e436c77": {
-  "texto": "{\"titulo\":\"Gemelo desaparece en ecografía, 18% de casos\",\"ganchoTexto\":\"18% DE GEMELOS\\nDESAPARECEN\",\"resumen\":\"Descubre por qué algunos embarazos de gemelos terminan con un solo latido.\",\"hashtags\":[\"gemelos\",\"embarazo\",\"salud\",\"ultrasonido\",\"maternidad\"],\"escenas\":[\"¿Sabías que el 18% de los gemelos desaparecen antes de la semana 12?\",\"En la primera ecografía aparecen dos latidos, pero en la siguiente solo uno sigue creciendo, como si el otro se desvaneciera repentinamente.\",\"El cuerpo materno o el feto sobreviviente absorbe el tejido del gemelo perdido, sin dejar rastro y sin síntomas visibles durante el embarazo inicial.\",\"Se llama síndrome del gemelo desaparecido y ocurre típicamente en el primer trimestre.\",\"¿Señal del cuerpo o azar natural real? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797052541178
- },
- "f0294ca7b5c4aa111fcf": {
-  "texto": "{\"no_respaldadas\":[\"El cuerpo materno o el feto sobreviviente absorbe el tejido del gemelo perdido, sin dejar rastro y sin síntomas visibles durante el embarazo inicial.\"],\"nombres_de_personas\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797052562124
- },
- "e4658f5016c7eda112f2": {
-  "texto": "{\n  \"titulo\": \"Gemelo desaparece en la ecografía, 18% de embarazos múltiples\",\n  \"ganchoTexto\": \"GEMELO DESAPARECE\\n18% EN LA PRIMERA\",\n  \"resumen\": \"Conoce cómo desaparece un gemelo en el embarazo y qué implica.\",\n  \"hashtags\": [\"#gemelos\", \"#embarazo\", \"#ultrasonido\", \"#sindrome\", \"#maternidad\"],\n  \"escenas\": [\n    \"¿Sabías que el 18% de los gemelos desaparecen antes de la semana doce?\",\n    \"En la primera ecografía se ven dos latidos, pero en la siguiente solo uno sigue creciendo, como si el otro se desvaneciera.\",\n    \"El cuerpo materno absorbe el tejido del gemelo perdido; a veces aparecen sangrados o calambres, pero muchos no sienten nada en el primer trimestre.\",\n    \"Se llama síndrome del gemelo desaparecido y ocurre típicamente en el primer trimestre.\",\n    \"¿Fue azar natural o señal del cuerpo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797052562885
- },
- "ff54b3046c2394c995ea": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"el 18% de los gemelos desaparecen antes de la semana doce\",\n    \"18% de embarazos múltiples\"\n  ],\n  \"nombres_de_personas\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797052563350
- },
- "2e43704916601cdb9732": {
-  "texto": "{\"titulo\":\"Gemelo desaparece en ecografía, entre 18% y 22% se desvanece\",\"ganchoTexto\":\"GEMELOS QUE SE VAN\\n18% A 22% EN T1\",\"resumen\":\"Descubre por qué algunos gemelos desaparecen sin dejar rastro en la ecografía.\",\"hashtags\":[\"#gemelos\",\"#embarazo\",\"#ultrasonido\",\"#salud\",\"#maternidad\"],\"escenas\":[\"¿Sabías que entre 18 y 22% de los gemelos desaparecen en el primer trimestre? Sin que la madre lo note\",\"En la primera ecografía se observan dos latidos, pero en la siguiente solo uno sigue creciendo, como si el otro se desvaneciera\",\"El cuerpo materno absorbe el tejido del gemelo perdido; a veces aparecen sangrados leves o calambres, pero muchos no sienten nada en el inicio\",\"Se denomina síndrome del gemelo desaparecido y ocurre mayormente en el primer trimestre\",\"¿Es azar natural o señal de alerta? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797052567817
- },
- "68ebe29dc593a1f6ed9a": {
-  "texto": "{\"titulo\":\"Monje que vivió 37 años sobre una columna de 20 metros en Siria\",\"ganchoTexto\":\"VIVI 37 AÑOS\\nEN 20 METROS\",\"resumen\":\"Conoce la historia de un monje que desafió la gravedad y la multitud para vivir en una columna.\",\"hashtags\":[\"#monje\",\"#columna\",\"#simeon\",\"#devocion\",\"#historia\"],\"escenas\":[\"¿Sabías que vivió 37 años sobre una columna de 20 metros en Siria solo?\",\"Durante esos años, una escalera le permitía a pocos peregrinos subir y pedir consejo, mientras la multitud se agolpaba sin poder.\",\"El monje, sin comida ni bebida, rezaba en la plataforma de un metro cuadrado, enfrentando viento y lluvia sin descanso cada día.\",\"Al morir en 459, su cuerpo fue hallado inclinado en oración; su vida inspiró a otros a seguir su senda vertical con devoción inmortal.\",\"¿Estafador o genio? Si buscas inspiración, Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797052573323
- },
  "beee677c0d093bc56f22": {
   "texto": "{\n  \"titulo\": \"Monje sobre columna 20 metros durante 37 años\",\n  \"ganchoTexto\": \"37 AÑOS EN EL CIELO\\nCOLONNA DE 20M\",\n  \"resumen\": \"Conoce la increíble historia del monje que se aisló sobre una columna durante décadas.\",\n  \"hashtags\": [\"#estilita\", \"#monje\", \"#oración\", \"#historia\", \"#sacro\"],\n  \"escenas\": [\n    \"¿Sabías que un monje pasó 37 años sobre una columna de 20 metros?\",\n    \"Durante ese tiempo, una escalera permitía a peregrinos subir y escuchar su consejo, mientras la multitud se quedaba abajo sin poder todos acercarse.\",\n    \"El monje ayunó durante el Lente, sin comer ni beber, y rezó en una plataforma de metro cuadrado, expuesto al viento y la lluvia.\",\n    \"En 459 su cuerpo fue hallado rezando; su ejemplo inspiró a otros estilitas.\",\n    \"¿Fe, locura o valentía extrema real sagrada? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1708,95 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797242894976
+ },
+ "df4f65004662c0ca5fae": {
+  "texto": "{\n  \"titulo\": \"El útero aprieta como bomba y el 75% lo siente\",\n  \"ganchoTexto\": \"CALAMBRES\\n75% DE PERSONAS\",\n  \"resumen\": \"Entiende el motivo oculto detrás de los calambres mensuales.\",\n  \"hashtags\": [\"#menstruación\", \"#ciclo\", \"#dolor\", \"#prostaglandinas\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 75% de las personas experimentan calambres antes de su periodo?\",\n    \"Estos calambres aparecen porque el revestimiento uterino libera prostaglandinas, sustancias químicas que provocan fuertes contracciones del músculo uterino cada mes, intensificando el dolor.\",\n    \"A mayor nivel de prostaglandinas, mayor es la fuerza de la contracción y se corta el oxígeno al músculo, aumentando la sensación de dolor.\",\n    \"Así, el útero se aprieta como una bomba para expulsar su revestimiento mensual.\",\n    \"¿Crees que son hormonas o una señal del cuerpo? Comparte video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246356412
+ },
+ "f281f357a2c037de6034": {
+  "texto": "{\n  \"titulo\": \"El 75% siente calambres antes del periodo\",\n  \"ganchoTexto\": \"CALAMBRES\\n75% DE MUJERES\",\n  \"resumen\": \"Entiende la razón detrás del dolor que sientes cada mes.\",\n  \"hashtags\": [\"#menstruación\", \"#dolor\", \"#prostaglandinas\", \"#ciclo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 75% de las personas sienten calambres antes de su periodo?\",\n    \"Estos calambres aparecen porque el revestimiento uterino libera prostaglandinas, que provocan contracciones musculares cada mes, aumentando el dolor y reducen el suministro.\",\n    \"Al contraerse, el músculo uterino pierde oxígeno momentáneamente, lo que genera una sensación de ardor similar al calambre de una pierna en el ejercicio.\",\n    \"La causa son las prostaglandinas, mensajeros que hacen al útero contraerse vigorosamente cada.\",\n    \"¿Son hormonas o señal de alerta? Comparte este video con un amigo que realmente haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246357333
+ },
+ "fea3981727e268144459": {
+  "texto": "{\n  \"titulo\": \"3 de cada 4 personas sienten calambres al inicio del periodo\",\n  \"ganchoTexto\": \"CALAMBRES\\n3 DE CADA 4\",\n  \"resumen\": \"Entiende por qué el dolor menstrual es tan intenso y cómo actúan tus hormonas.\",\n  \"hashtags\": [\"#menstruación\", \"#ciclo\", \"#dolor\", \"#prostaglandinas\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que 3 de cada 4 personas sienten calambres antes de su periodo?\",\n    \"Estos calambres aparecen porque la capa uterina libera prostaglandinas, que provocan fuertes contracciones y aumentan el dolor al cortar el oxígeno momentáneamente.\",\n    \"Al contraerse, el músculo uterino pierde oxígeno brevemente, generando una sensación de ardor similar al calambre que sientes al ejercitar la pierna en el.\",\n    \"La causa son prostaglandinas, mensajeros químicos que hacen al útero contraerse vigorosamente cada.\",\n    \"¿Son las prostaglandinas o el estrés responsables? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246358226
+ },
+ "154a5627b58b2a85ec85": {
+  "texto": "{\n  \"titulo\": \"Útero que se contrae 3 de cada 4 personas durante el periodo\",\n  \"ganchoTexto\": \"CALAMBRES INTENSOS\\n3 DE CADA 4\",\n  \"resumen\": \"Entiende la razón del ardor que sientes al ejercitar la pierna durante tus periodos.\",\n  \"hashtags\": [\"#menstruación\", \"#dolor\", \"#prostaglandinas\", \"#ciclo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que 3 de cada 4 personas sienten dolor que corta oxígeno al útero?\",\n    \"Estas contracciones son provocadas por prostaglandinas, químicos que el revestimiento uterino libera justo antes del periodo para expulsar su capa del menstrual y\",\n    \"Al contraerse, el músculo uterino queda temporalmente sin oxígeno, generando una sensación de ardor similar al calambre que sientes al ejercitar la pierna en\",\n    \"La clave son las prostaglandinas, mensajeros que hacen al útero contraerse vigorosamente cada\",\n    \"¿Prostaglandinas o estrés responsables en tu cuerpo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246359300
+ },
+ "dd8baa447bb614a43904": {
+  "texto": "{\n  \"titulo\":\"¿Sabías que una ampolla de sangre aparece en segundos?\",\n  \"ganchoTexto\":\"AMPOLLA DE SANGRE\\nEN SEGUNDOS\",\n  \"resumen\":\"Descubre el sorprendente proceso que crea una ampolla de sangre bajo tu piel.\",\n  \"hashtags\":[\"#ampolla\",\"#sangre\",\"#blister\",\"#piel\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que una ampolla de sangre puede formarse en menos de un segundo?\",\n    \"Los capilares bajo la piel se rompen al instante, dejando que la sangre inunde la burbuja.\",\n    \"Ese líquido rojo forma una barrera protectora que evita que bacterias entren en la herida.\",\n    \"Aunque parezca alarmante, el interior suele estar limpio y estéril, pero romperla aumenta el riesgo de infección.\",\n    \"¿Quieres evitar que se inflame o prefieres dejar que cure solo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246371035
+ },
+ "73791f1d46e31a2067c5": {
+  "texto": "{\n  \"titulo\": \"Ampolla de sangre en 0.5 segundos: el riesgo de romperla\",\n  \"ganchoTexto\": \"AMPOLLA EN 0.5 SEG\\nRIESGO DE INFECCION\",\n  \"resumen\": \"Una ampolla roja protege tu piel, pero abrirla puede cambiarlo todo.\",\n  \"hashtags\": [\"#ampollas\", \"#sangre\", \"#salud\", \"#piel\", \"#cuidado\"],\n  \"escenas\": [\n    \"¿Sabías que una ampolla de sangre puede formarse en 0.5 segundos?\",\n    \"Los capilares bajo la epidermis se rompen al instante, dejando que la sangre inunde la pequeña burbuja roja y forme una capa.\",\n    \"Ese líquido rojo crea una barrera protectora que impide que bacterias externas alcancen la piel lesionada, manteniendo el interior estéril durante varios días adicionales.\",\n    \"Sin embargo, romperla permite la entrada de gérmenes y aumenta el riesgo infección.\",\n    \"¿Dejarla intacta o pincharla para aliviar? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246371940
+ },
+ "8f03603969b239c8d2ca": {
+  "texto": "{\"titulo\":\"Ampolla de sangre muestra tres colores\",\"ganchoTexto\":\"AMPOLLA DE SANGRE\\n3 COLORES\",\"resumen\":\"Descubre por qué una ampolla de sangre puede cambiar de color y qué implica para tu piel.\",\"hashtags\":[\"#ampollas\",\"#sangre\",\"#cuerpo\",\"#piel\",\"#salud\"],\"escenas\":[\"¿Sabías que una ampolla de sangre puede presentar 3 colores distintos? Aparece rojo, púrpura o negro según la sangre acumulada inmediatamente.\",\"Los capilares bajo la epidermis se rompen por un golpe brusco, dejando que la sangre inunde la burbuja y la hinche rápidamente.\",\"Esta capa roja actúa como escudo, impidiendo que bacterias externas alcancen la piel lesionada y manteniendo el interior estéril durante varios días sin dolor.\",\"Romperla destruye esa barrera y abre la puerta a infecciones graves potenciales rápidas.\",\"¿Dejarla intacta o pincharla para aliviar? Comparte este video con un amigo que haría lo mismo, todavía sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797246375301
+ },
+ "73f9706d21b4eafffa6c": {
+  "texto": "{\"no_respaldadas\":[\"Esta capa roja actúa como escudo, impidiendo que bacterias externas alcancen la piel lesionada y manteniendo el interior estéril durante varios días sin dolor.\",\"Romperla destruye esa barrera y abre la puerta a infecciones graves potenciales rápidas.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797246376505
+ },
+ "944912fe39612b27dabe": {
+  "texto": "{\"titulo\":\"Ampolla de sangre revela 3 colores\",\"ganchoTexto\":\"AMPOLLA DE SANGRE\\n3 COLORES\",\"resumen\":\"Una ampolla de sangre puede cambiar de color según el tiempo que pase.\",\"hashtags\":[\"#sangre\",\"#blister\",\"#salud\",\"#piel\",\"#fricción\"],\"escenas\":[\"¿Sabías que una ampolla de sangre puede presentar 3 colores distintos?\",\"Los capilares bajo la epidermis se rompen por un golpe brusco, dejando que la sangre inunde la burbuja y la hinche rápidamente.\",\"El líquido rojo se vuelve púrpura y luego negro a medida que la sangre se oxida y se vuelve más oscura.\",\"Al no romperla, la ampolla actúa como una barrera que protege el tejido y evita que las bacterias entren.\",\"¿Dejarla intacta o pincharla para aliviar? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797246377485
+ },
+ "fc2bea8b685daf156171": {
+  "texto": "{\"titulo\":\"Air Force One: 4,000 metros cuadrados de poder\",\"ganchoTexto\":\"4,000 METROS\\nDE PODER\",\"resumen\":\"Conoce el interior de Air Force One y su increíble capacidad de 4,000 metros cuadrados.\",\"hashtags\":[\"#airforceone\",\"#presidencial\",\"#avión\",\"#tecnología\",\"#lugar\"],\"escenas\":[\"¿Sabías que Air Force One tiene 4,000 metros cuadrados de espacio interior?\",\"Con tres niveles, incluye una sala de reuniones, un gimnasio y una cocina gourmet para el equipo de seguridad.\",\"El presidente cuenta con un despacho propio, un baño con ducha y una sala de conferencias para reuniones confidenciales.\",\"Todo esto está protegido por 240 kilómetros de cableado y 85 teléfonos que pueden comunicarse con la Tierra para mantener la soberanía.\",\"¿Conectividad total o solo para el presidente? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797246388778
+ },
+ "01a346349ac240188ded": {
+  "texto": "{\"titulo\":\"Air Force One: 4,000 metros cuadrados de poder en el aire\",\"ganchoTexto\":\"AIR FORCE\\nONE 4.000m\",\"resumen\":\"Explora el interior del avión presidencial más avanzado del mundo\",\"hashtags\":[\"#Avion\",\"#Presidencial\",\"#Seguridad\",\"#Tecnologia\",\"#Vuelo\"],\"escenas\":[\"¿Sabías que Air Force One tiene 4,000 metros cuadrados de espacio interior?\",\"Con tres niveles, incluye una sala de reuniones, un gimnasio y una cocina gourmet para el equipo de seguridad.\",\"El presidente cuenta con un despacho propio, un baño con ducha y una sala de conferencias para reuniones confidenciales.\",\"Todo esto está protegido por sistemas de comunicación avanzados y medidas de seguridad extremas para garantizar la soberanía en vuelo.\",\"¿Conectividad total o soberanía aérea? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "OVHcloud",
+  "modelo": "Meta-Llama-3_3-70B-Instruct",
+  "ts": 1797246400646
+ },
+ "88717a701a508eb8b704": {
+  "texto": "{\n  \"titulo\":\"Air Force One y sus tres niveles de poder en el cielo\",\n  \"ganchoTexto\":\"TRES NIVELES\\nEN EL CIELO\",\n  \"resumen\":\"Descubre cómo el avión presidencial combina lujo y capacidad militar en cada vuelo.\",\n  \"hashtags\":[\"avión\",\"presidencial\",\"tecnología\",\"aviación\",\"EEUU\"],\n  \"escenas\":[\n    \"¿Sabías que Air Force One cuenta con tres niveles de espacio interior?\",\n    \"Detrás del piloto hay sala de descanso para la tripulación y abajo un centro de comunicaciones con radar y sistemas de defensa.\",\n    \"En zona delantera está la suite presidencial con cama, sofá, vestidor y baño; detrás el despacho ovalado y una sala médica lista para cirugía.\",\n    \"Puede reabastecerse en vuelo, permitiendo permanecer en el aire durante horas sin aterrizar.\",\n    \"¿Tres niveles de lujo o fortaleza aérea? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797246405129
+ },
+ "5175e7e93f380c4194aa": {
+  "texto": "{\"no_respaldadas\":[\"1. «Air Force One cuenta con tres niveles de espacio interior»: la fuente menciona tres niveles, pero no afirma que los tres sean espacio interior.\",\"2. «Abajo un centro de comunicaciones con radar y sistemas de defensa»: la fuente ubica el centro de comunicaciones detrás de la cabina, en la cubierta superior; no abajo.\",\"3. «La sala médica está lista para cirugía»: la fuente dice que puede funcionar como quirófano, no que esté lista para una cirugía.\",\"4. «Puede reabastecerse en vuelo, permitiendo permanecer en el aire durante horas sin aterrizar»: la fuente respalda el reabastecimiento en vuelo, pero no especifica que permita permanecer en el aire durante horas sin aterrizar.\",\"Título: «sus tres niveles de poder»: la fuente confirma tres niveles, pero no los caracteriza como niveles de poder.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"2. «Detrás del piloto hay sala de descanso para la tripulación y abajo un centro de comunicaciones con radar y sistemas de defensa»: la frase ubica abajo el centro de comunicaciones, en contradicción con la ubicación descrita en la fuente.\"]}",
+  "proveedor": "Pollinations",
+  "modelo": "openai-fast",
+  "ts": 1797246442393
+ },
+ "4929f44694987650d047": {
+  "texto": "{\n  \"titulo\": \"Air Force One: suite presidencial y sonda de reabastecimiento en vuelo\",\n  \"ganchoTexto\": \"4 000 PIES CUADRADOS\\nSONIDO DE VUELO\",\n  \"resumen\": \"Explora cómo el avión presidencial combina lujo y tecnología avanzada en cada rincón.\",\n  \"hashtags\": [\"#airforceone\", \"#presidencial\", \"#avión\", \"#tecnología\", \"#aviación\"],\n  \"escenas\": [\n    \"¿Sabías que Air Force One tiene 4 000 pies cuadrados de espacio interior? Este nivel de lujo supera cualquier avión comercial actual.\",\n    \"Detrás de la cabina hay sala de descanso para pilotos y, en la cubierta inferior, otra para el personal, con 26 miembros.\",\n    \"En la parte delantera está la suite presidencial con cama, sofá, vestidor y baño, seguida del despacho ovalado y una sala médica de operar.\",\n    \"En la nariz lleva una sonda de reabastecimiento en vuelo para prolongar misión.\",\n    \"¿Una oficina flotante o una fortaleza aérea? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246443612
+ },
+ "014c79ba09c63987de0e": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Este nivel de lujo supera cualquier avión comercial actual.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797246444024
  }
 }
