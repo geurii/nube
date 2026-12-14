@@ -1,0 +1,73 @@
+{
+ "slug": "uf-farruko",
+ "descripcion": "Farruko en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": true,
+  "colgante": true,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#372922",
+   "#62483c",
+   "#946e5b",
+   "#c7947a",
+   "#ddae95",
+   "#e5bea8"
+  ],
+  "pelo": "corto",
+  "barba": "llena",
+  "gafas": "oscuras",
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#431111",
+   "#8b2424",
+   "#e03a3a",
+   "#e97171"
+  ],
+  "uniforme": [
+   "#25211c",
+   "#4c433a",
+   "#796b5c",
+   "#a89480",
+   "#d7bda4"
+  ],
+  "peloColor": [
+   "#0d0905",
+   "#1b120b",
+   "#2c1d11",
+   "#675c54"
+  ],
+  "cara": {
+   "ancho": 1.1170823529411764,
+   "alto": 0.9851882352941177,
+   "mandibula": 0.40491607843137256,
+   "ojo": 0.9907941176470588,
+   "sep": 0.9916470588235294,
+   "nariz": 1.048235294117647,
+   "ceja": 0.9735294117647059
+  },
+  "ojoColor": [
+   90,
+   61,
+   40
+  ],
+  "cejaColor": [
+   27,
+   18,
+   11
+  ]
+ }
+}
