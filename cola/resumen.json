@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-14T06:28:23.806Z",
+  "fecha": "2026-12-14T12:34:10.685Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 19,
+  "publicado": 20,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "callo-oseo-aparece-en-5-dias-tras-una-fractura-e71b",
+      "titulo": "Callo óseo aparece en 5 días tras una fractura",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "respiracion-automatica-12-inhalaciones-por-minut-21ea",
       "titulo": "Respiración automática: 12 inhalaciones por minuto",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -59,12 +65,6 @@
       "titulo": "Huevo que gira en círculo perfecto sobre acantilado",
       "estado": "reemplazado",
       "motivo": "no se publica: gancho sin relacion con el titulo (fotos de huevos), relleno (\"real verdadero\") y \"gallina\" en una historia de aves de acantilado"
-    },
-    {
-      "slug": "persona-salta-39-km-y-alcanza-1357-km-h-a262",
-      "titulo": "Persona salta 39 km y alcanza 1357 km/h",
-      "estado": "reemplazado",
-      "motivo": "no se publica: español con errores (gancho sin sujeto, 'drag' en inglés, frase telegráfica 'Secreto: 28 km temperatura es...') e imágenes que no muestran el salto"
     }
   ]
 }
