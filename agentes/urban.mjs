@@ -37,6 +37,18 @@ const NO_TEMA = /\bvs\.?\b|\bversus\b|\breacci[oó]n|\breact\w*|\bkaraoke\b|\bco
 const OTRO_ALFABETO = /[\u0400-\u04ff\u0600-\u06ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/;
 export const tituloApto = (t) => !EXPLICITO.test(t) && !NO_TEMA.test(t) && !OTRO_ALFABETO.test(t) && !esSensible(t);
 export let motivoViral = '';
+// BUSQUEDA de fuentes para un video viral: corta, para que los buscadores la entiendan. Cancion: "artista + nombre de la cancion"
+// ("Anuel AA Los Diablos"); otro video: "artista + 4 palabras clave" (sin palabras vacias). Una busqueda larga no encontraba nada.
+const VACIAS_BUSQ = new Set(['when', 'what', 'this', 'that', 'with', 'from', 'have', 'because', 'didn', 'were', 'they', 'their', 'there', 'about', 'just', 'like', 'your', 'para', 'como', 'pero', 'porque', 'cuando', 'esta', 'este', 'esto', 'estos', 'sobre', 'tiene', 'quien', 'donde', 'todo', 'todos', 'nuevo', 'nueva', 'video', 'shorts', 'short', 'viral']);
+export const busquedaDelViral = (titulo, nombre) => {
+  const n = norm(nombre), sinParentesis = String(titulo).replace(/#\S+/g, ' ').replace(/\((?:[^)]*(?:video|oficial|official|visualizer|lyric|letra|audio|live|en vivo|remix)[^)]*)\)|\[[^\]]*\]/gi, ' ');
+  const limpio = sinParentesis.replace(RUIDO_TITULO, ' ');
+  const partes = sinParentesis.split(/\s[-–—]\s|\|/).map((x) => x.replace(RUIDO_TITULO, ' ').replace(/[^\p{L}\p{N}\s'&]/gu, ' ').replace(/\s+/g, ' ').trim()).filter((x) => x.length >= 2);
+  const cancion = /video oficial|official|visualizer|videoclip|audio/i.test(titulo) ? partes.find((x) => !norm(x).includes(n)) : null;
+  if (cancion) return `${nombre} ${cancion.split(' ').slice(0, 5).join(' ')}`;
+  const pal = norm(limpio).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !n.split(' ').includes(w) && !VACIAS_BUSQ.has(w)).slice(0, 4);
+  return `${nombre} ${pal.join(' ')}`.trim();
+};
 export const viralDeArtista = async (nombre, usados = [], c = {}) => {
   const minVistas = c.minVistas ?? 100000, dias = c.dias ?? 45, maxBusquedas = c.busquedasPorTurno ?? 4, maxDia = c.busquedasPorDia ?? 10, k = norm(nombre); motivoViral = '';
   const cache = leer(RV, {}), hoy = new Date().toISOString().slice(0, 10), cuenta = cache._cuenta?.dia === hoy ? cache._cuenta.n : 0;
@@ -226,13 +238,14 @@ const planear = async () => {
     // nunca Wikipedia, videos ni redes) con minimo 2 sitios distintos; si no alcanza, el buscador de paginas de antes.
     let web = [], urls = [];
     if (!pedido?.escenas && vir) {
-      const f = await reunirFuentes({tema: vir.titulo, busqueda: `${a.nombre} ${tema}${esCancion ? ' song' : ''}`}).catch(() => null);
+      const busq = busquedaDelViral(vir.titulo, a.nombre); console.log('  busqueda de fuentes: ' + busq);
+      const f = await reunirFuentes({tema: vir.titulo, busqueda: busq}).catch(() => null);
       if (f?.descartar) { console.log(`  ${f.motivo}: se pasa a otro artista`); continue; }
       const sitios = [...new Set((f?.urls ?? []).map((u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }).filter((h) => h && !LETRAS.test(h)))];
       if (f?.texto && sitios.length >= 2) { web = [{dominio: sitios.slice(0, 4).join(', '), url: f.url, texto: f.texto}]; urls = f.urls; }
     }
     if (!pedido?.escenas && !web.length) {
-      web = await paginasWeb(`${a.nombre} ${tema}${esCancion ? ' cancion' : ''}`, 4);
+      web = await paginasWeb(vir ? busquedaDelViral(vir.titulo, a.nombre) : `${a.nombre} ${tema}`, 4);
       if (web.length < 2) web = [...web, ...(await paginasWeb(`${a.nombre} ${tema.split(' ').slice(0, 2).join(' ')}`, 4))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 4);
       web = web.filter((x) => !LETRAS.test(x.url ?? ''));
       if (web.length < 2 || web.reduce((s, x) => s + sinDelicados(x.texto).length, 0) < 1500) web = [];
