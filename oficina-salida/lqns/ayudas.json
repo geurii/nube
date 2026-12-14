@@ -1,33 +1,35 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos breves, emojis y una pregunta intrigante, y publicar el primer episodio el 5 de noviembre.: Departamento de Producción: Generar al menos 10,000 vistas ",
-    "Diseñar y publicar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre el megatsunami, optimizando la tasa de clics en un 15% respecto a la serie anterior.: Equipo de Diseño Gráfico: Aumentar el CTR a 6% y monetiz",
-    "Implementar un sistema de medición de retención y ajustar el contenido en tiempo real, con llamadas a la acción claras (suscribirse, comentar) al final de cada video, para mejorar la retención media al 70% de la duración total del video.: A"
+    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos breves y emojis para maximizar la curiosidad: Equipo de guion y producción: Generar al menos 5,000 vistas y 200 suscriptores nuevos antes del 13 de dic",
+    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre Laki, optimizando la tasa de clics en YouTube: Diseñador gráfico y analista de datos: Incrementar la CTR en un 15% y alcanzar 3,000 vistas en los pri",
+    "Programar y publicar los tres episodios con intervalos de 1‑2 días, promocionarlos en redes y medir la retención para ajustes en tiempo real: Community Manager y analista de métricas: Mantener una retención media superior al 70% y monetizar"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo resaltado",
-    "¿Qué pasaría si [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua entre sombras",
-    "¿Te imaginas que [TEMA] se descubrió cuando [CIFRA] se hizo realidad? | Imagen de una puerta antigua con luz que entra",
-    "¿Conoces la historia de [TEMA] que se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo marcado",
-    "¿Qué misterio rodea a [TEMA] cuando [CIFRA] se convirtió en realidad? | Imagen de una puerta antigua con luz filtrándose"
+    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto resaltado",
+    "¿Qué [verbo] realmente [sustantivo] en el caso de [TEMA]? | Imagen de una puerta antigua con una luz tenue detrás",
+    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un reloj de arena con arena cayendo",
+    "¿Sabías que [sustantivo] pagó [monto] por [objeto] en el misterio de [TEMA]? | Imagen de una moneda antigua y un objeto misterioso",
+    "¿Qué [verbo] realmente [sustantivo] cuando [TEMA] se descubrió? | Imagen de un laboratorio con tubos de ensayo y luces fluorescentes"
   ],
   "mejorasGuion": [
-    "1️⃣ Gancho más impactante: reemplaza el inicio con una pregunta que destaque la profundidad extrema y el misterio, por ejemplo: \"¿Sabías que el Mar de Azov, el mar más poco profundo del planeta, guarda un secreto que nad"
+    "1️⃣ Gancho más directo y numérico: Cambia la primera frase por algo como “¿Sabías que un libro de 240 páginas ha desconcertado a la humanidad por 600 años? 📚🔍” para captar instantáneamente la curiosidad y usar un númer",
+    "2️⃣ Ritmo visual y auditivo: Añade pausas dramáticas y efectos de sonido sutiles después de mencionar “diagramas extraños” y “texto en un alfabeto único”, y utiliza subtítulos animados que resalten palabras clave (“alqui",
+    "3️⃣ Cierre con CTA más fuerte y participación: En lugar de “compartir con un amigo”, invita a la audiencia a “dejar en los comentarios cuál teoría crees que es la correcta” y ofrece una pista breve sobre la próxima entre"
   ],
   "temas": [
-    "The Green Children of Woolpit",
-    "The moving rocks of Death Valley",
-    "The disappearing lake of Cerknica",
-    "Lake Peigneur",
-    "Laki"
+    "The Bloop",
+    "The Greenhouse Effect of the Antarctic Ice Sheet",
+    "The Lost City of Ubar",
+    "The Great Salt Lake Salt Crystals",
+    "The Mystery of the Voynich Manuscript"
   ],
   "titulos": [
-    "Alguien saltó desde {distancia} metros sin paracaídas",
-    "{Objeto} que crece {cantidad} mm al mes y {beneficio}",
-    "El {evento} que inspiró una {tipo de obra}",
-    "{Objeto} pierde {porcentaje}% de peso en {tiempo} de {condición}"
+    "¿Qué ocurre cuando alguien salta desde 7620 m sin paracaídas?",
+    "¿Sabías que las uñas crecen 3 mm al mes y protegen tus dedos?",
+    "¿Por qué una hoja de afeitar pierde 37 % de peso en 24 h de ácido estomacal?",
+    "¿Cómo funciona la mente de 30 segundos y el piano eterno?"
   ],
-  "fecha": "2026-12-13T22:08:45.589Z",
+  "fecha": "2026-12-14T14:49:24.202Z",
   "iniciativas": [
     "Valentina (Directora de contenido): Definir una línea editorial clara basada en los temas aprobados y crear un documento de estilo que guíe a todo el equipo.",
     "Carolina (Coordinador de producción): Implementar un tablero Kanban con fechas límite estrictas para los 5 guiones y asignar alertas de seguimiento cada 2 horas.",
