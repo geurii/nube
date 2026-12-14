@@ -1,5 +1,16 @@
-Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
-Tema del largo: historias que ya fueron virales en Shorts (0 candidatos)
+Radar viral: lista de hace 18.9 h, no se gasta cuota.
+Tema del largo: historias que ya fueron virales en Shorts (24 candidatos)
+  Mwmbl (what happens to hair follicle after plucking): 3 resultados, 3 relevantes
+  DuckDuckGo (what happens to hair follicle after plucking): 0 resultados, 0 relevantes
+  DuckDuckGo lite (what happens to hair follicle after plucking): 8 resultados, 8 relevantes
+    abc.net.au: sirve (directo, 5832 letras)
+    slate.com: no habla del tema (2/5 palabras clave)
+    cbc.ca: no habla del tema (1/5 palabras clave)
+    hbmag.com: sirve (directo, 9716 letras)
+    healthline.com: sirve (directo, 5683 letras)
+    kopelmanhair.com: sirve (directo, 11689 letras)
+  páginas útiles: 4 (abc.net.au, hbmag.com, healthline.com, kopelmanhair.com)
+Secreto 1: probando "Al arrancar un vello de la barba, el folículo permanece en la piel y sigue su ciclo de crecimiento" (viral: 2.229.494 vistas, https://www.youtube.com/shorts/Re66bReklMo) · fuentes: abc.net.au, hbmag.com, healthline.com, kopelmanhair.com
 Gemini/gemini-flash-latest: The operation was aborted due to timeout
 Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
@@ -12,19 +23,80 @@ NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas q
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  Mwmbl (gold jewelry rhenium powder detection failure India): 0 resultados, 0 relevantes
+  DuckDuckGo (gold jewelry rhenium powder detection failure India): 0 resultados, 0 relevantes
+  DuckDuckGo lite (gold jewelry rhenium powder detection failure India): 10 resultados, 10 relevantes
+    economictimes.indiatimes.com: sirve (lector, 4734 letras)
+    english.mathrubhumi.com: no nombra india: no habla de este hecho
+    tribuneindia.com: sirve (directo, 6882 letras)
+    timesofindia.indiatimes.com: no habla del tema (0/7 palabras clave)
+    business-standard.com: sirve (lector, 5536 letras)
+    goodreturns.in: sirve (directo, 3318 letras)
+  páginas útiles: 4 (economictimes.indiatimes.com, tribuneindia.com, business-standard.com, goodreturns.in)
+Secreto 2: probando "En la India, joyerías de oro mezclaron polvo de renio, un metal pesado, para aumentar el peso sin añadir oro real." (viral: 2.937.901 vistas, https://www.youtube.com/shorts/XOjhq5dQwJc) · fuentes: economictimes.indiatimes.com, tribuneindia.com, business-standard.com, goodreturns.in
+  Mwmbl (what happens when you swallow ice): 10 resultados, 2 relevantes
+  DuckDuckGo (what happens when you swallow ice): 0 resultados, 0 relevantes
+  DuckDuckGo lite (what happens when you swallow ice): 8 resultados, 3 relevantes
+  Bing (what happens when you swallow ice): 9 resultados, 0 relevantes
+    businessinsider.com: sirve (directo, 2879 letras)
+    abc.net.au: sirve (directo, 4491 letras)
+    whathappensiff.com: sirve (directo, 9344 letras)
+    casrai.org: sirve (directo, 7743 letras)
+  páginas útiles: 4 (businessinsider.com, abc.net.au, whathappensiff.com, casrai.org)
+Secreto 3: probando "Al tragar un cubito de hielo, este llega al estómago y se derrite sin causar daño." (viral: 706.584 vistas, https://www.youtube.com/shorts/7PPRfzIqR-k) · fuentes: businessinsider.com, abc.net.au, whathappensiff.com, casrai.org
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+  Mwmbl (what happens when you swallow): 10 resultados, 3 relevantes
+  DuckDuckGo (what happens when you swallow): 0 resultados, 0 relevantes
+  DuckDuckGo lite (what happens when you swallow): 6 resultados, 3 relevantes
+    businessinsider.com: sirve (directo, 2879 letras)
+    abc.net.au: sirve (directo, 4491 letras)
+    melmagazine.com: sirve (directo, 5933 letras)
+    health.com: no se pudo leer (directo 403; archivo 429; lector 451)
+    health.clevelandclinic.org: sirve (directo, 5373 letras)
+  páginas útiles: 4 (businessinsider.com, abc.net.au, melmagazine.com, health.clevelandclinic.org)
+Secreto 4: probando "Al tragar, el paladar se eleva, la laringe se cierra y la vía aérea se protege para evitar que el alimento entre por la nariz." (viral: 517.466 vistas, https://www.youtube.com/shorts/ONZiuI7l0Fw) · fuentes: businessinsider.com, abc.net.au, melmagazine.com, health.clevelandclinic.org
+  Mwmbl (how a chicken makes an egg): 2 resultados, 1 relevantes
+  DuckDuckGo (how a chicken makes an egg): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how a chicken makes an egg): 7 resultados, 0 relevantes
+  Bing (how a chicken makes an egg): 10 resultados, 0 relevantes
+    koreaherald.com: sirve (directo, 9304 letras)
+  Mwmbl (how a chicken makes an egg explained): 3 resultados, 1 relevantes
+  DuckDuckGo (how a chicken makes an egg explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how a chicken makes an egg explained): 7 resultados, 1 relevantes
+  Bing (how a chicken makes an egg explained): 10 resultados, 0 relevantes
+    realitypathing.com: sirve (directo, 7837 letras)
+  Mwmbl (how a chicken makes an egg facts): 2 resultados, 1 relevantes
+  DuckDuckGo (how a chicken makes an egg facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how a chicken makes an egg facts): 7 resultados, 2 relevantes
+  Bing (how a chicken makes an egg facts): 9 resultados, 0 relevantes
+    rusticrootsliving.com: sirve (directo, 3140 letras)
+  páginas útiles: 3 (koreaherald.com, realitypathing.com, rusticrootsliving.com)
+Secreto 5: probando "Proceso de formación de un huevo en una gallina" (viral: 17.025.589 vistas, https://www.youtube.com/shorts/6Ij0mL5vmM8) · fuentes: koreaherald.com, realitypathing.com, rusticrootsliving.com
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Guion: 1112 palabras, 27 escenas, revelación en la escena 19
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"1d4a040a657e695329be2230f21cef24" }
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"79c9615a6639402973ae4147d231b14f" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"3925b81c035e5d1c5d07f85efee1cb04" }
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per IP. Retry after 35s, 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+Todas las IA están en su límite por minuto: se espera 7 s y se reintenta (ronda 2 de 3).
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Guion: 1140 palabras, 28 escenas, revelación en la escena 19
 Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
-slug=largo-2026-12-13
-titulo=5 manzanas con cera que brillan como diamantes
-largo 3D: 53 frases (1112 palabras)
-voz del largo de 457.3 s: se repite a -15% de velocidad
-voz ok 535.27 s, 53 frases
+slug=largo-2026-12-14
+titulo=5 científicos que revelaron lo imposible en la piel, el oro y el huevo
+largo 3D: 52 frases (1140 palabras)
+voz del largo de 471.4 s: se repite a -13% de velocidad
+voz ok 539.66 s, 52 frases
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 400 · {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_
-plan 3d (Groq/openai/gpt-oss-20b + reglas): selva[manzana] | laboratorio[persona:hablar+adn] | cielo[persona:saltar+cerebro] | casa[persona:caminar] | ciudad[manzana] | campo[manzana] | oceano[manzana] | laboratorio[manzana] | selva[manzana] | ciudad[manzana] | cielo[manzana] | estudio[manzana] | montana[manzana] | desierto[manzana] | laboratorio[persona:hablar+manzana] | cielo[persona:hablar] | casa[persona:caminar+cerebro] | estudio[persona:hablar+cerebro] | montana[persona:saltar+cerebro] | selva[persona:caminar+cerebro] | ciudad[persona:saltar+cerebro] | oceano[persona:hablar+cerebro] | desierto[persona:caminar+cerebro] | estudio[persona:hablar+cerebro] | cielo[persona:hablar] | campo[persona:caminar+mono] | laboratorio[persona:hablar+cerebro] | ciudad[persona:caminar+monedas] | campo[persona:caminar+celular] | ciudad[persona:senalar+reloj] | escenario[persona:sorpresa+bombilla] | laboratorio[persona:hablar+cerebro] | espacio[persona:hablar+globo] | montana[persona:caminar+volcan] | ciudad[persona:sorpresa+reloj] | casa[persona:hablar+corazon] | campo[persona:saltar+huevo] | montana[persona:correr+mono] | laboratorio[persona:hablar+adn] | escenario[bombilla] | espacio[persona:hablar+globo] | ciudad[persona:correr+cohete] | cielo[persona:sorpresa] | ciudad[auto+auto] | campo[auto+auto] | laboratorio[auto+auto] | casa[persona:hablar] | estudio[auto+auto] | cielo[auto+auto] | desierto[persona:sorpresa+auto] | montana[persona:hablar+manzana+manzana] | cielo[persona:sorpresa] | ciudad[persona:hablar+celular]; 215 tomas, 56 rotulos, 2 cifras
-REVISIÓN DEL LARGO OK (535.2 s, 170.8 MB)
-ok=1
+NVIDIA NIM/mistralai/mistral-large-4-1t-a52b: The operation was aborted due to timeout
+NVIDIA NIM: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+plan 3d (Cerebras/gpt-oss-120b + reglas): laboratorio[persona:hablar] | ciudad[persona:senalar+huevo] | campo[persona:sorpresa] | selva[persona:hablar+mono] | montana[persona:hablar+cerebro] | desierto[persona:hablar+adn] | espacio[persona:hablar] | oceano[persona:hablar+reloj] | cielo[persona:hablar+corazon] | laboratorio[persona:hablar+volcan] | campo[persona:hablar] | selva[persona:hablar] | montana[persona:sorpresa] | ciudad[persona:hablar] | laboratorio[persona:hablar+bombilla] | espacio[persona:hablar+adn+globo] | ciudad[persona:caminar+reloj] | campo[persona:sorpresa+cofre+bombilla] | selva[persona:hablar+cerebro+globo] | desierto[persona:hablar+reloj] | montana[persona:hablar+volcan] | cielo[persona:sorpresa+reloj+bombilla] | espacio[persona:hablar+globo+cerebro] | casa[persona:hablar+mono+huevo] | ciudad[persona:hablar] | laboratorio[persona:hablar+adn+bombilla] | campo[persona:caminar+huevo+reloj] | montana[persona:hablar] | ciudad[persona:sorpresa+globo+reloj] | laboratorio[persona:hablar+cerebro] | campo[persona:senalar+corazon] | selva[persona:caminar+bombilla] | espacio[persona:hablar+globo] | cielo[persona:sorpresa+reloj] | desierto[persona:hablar+bombilla] | montana[persona:hablar+cerebro+reloj] | oceano[persona:hablar+bombilla] | casa[persona:caminar+cerebro] | laboratorio[persona:saltar+reloj] | ciudad[persona:hablar+bombilla] | laboratorio[persona:hablar+reloj] | campo[persona:hablar+huevo+reloj] | montana[gallina+huevo+persona:caminar] | laboratorio[persona:hablar+adn] | cielo[persona:sorpresa+reloj+bombilla] | ciudad[persona:hablar+gallina+cofre] | espacio[persona:hablar+globo+huevo] | oceano[gallina+persona:caminar] | desierto[persona:hablar+volcan] | montana[persona:hablar+adn+huevo] | casa[persona:hablar+corazon] | ciudad[persona:hablar+celular+cohete]; 218 tomas, 10 rotulos, 10 cifras
