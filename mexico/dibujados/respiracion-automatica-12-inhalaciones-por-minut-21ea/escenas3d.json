@@ -1,0 +1,240 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 6831,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.903,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.903,
+   "hasta": 5.806,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.806,
+   "hasta": 8.697,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 8.697,
+   "hasta": 11.589,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 11.589,
+   "hasta": 14.48,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 14.48,
+   "hasta": 16.757,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.757,
+   "hasta": 19.034,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 19.034,
+   "hasta": 21.312,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.312,
+   "hasta": 23.589,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 23.589,
+   "hasta": 25.866,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.866,
+   "hasta": 28.823,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.823,
+   "hasta": 31.78,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 31.78,
+   "hasta": 34.511,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.511,
+   "hasta": 37.241,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "globo1"
+  },
+  {
+   "desde": 37.241,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "minuto",
+   "texto": "MINUTO",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s1.cerebro0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "segundos",
+   "texto": "SEGUNDOS",
+   "ancla": "s3.reloj1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "12 inhalaciones",
+   "texto": "12 inhalaciones por"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "12 INHALACIONES\nCONTROL AUTOMÁTICO"
+}

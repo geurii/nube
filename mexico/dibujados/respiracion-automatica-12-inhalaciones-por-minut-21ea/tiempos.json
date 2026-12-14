@@ -1,0 +1,471 @@
+{
+ "duracion": 39.971999999999994,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que tu respiración automática puede bajar a 12 inhalaciones por minuto?",
+   "inicio": 0.3,
+   "fin": 5.676,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.925
+    },
+    {
+     "texto": "que",
+     "inicio": 0.9375,
+     "fin": 1.0625
+    },
+    {
+     "texto": "tu",
+     "inicio": 1.075,
+     "fin": 1.175
+    },
+    {
+     "texto": "respiración",
+     "inicio": 1.1875,
+     "fin": 1.8
+    },
+    {
+     "texto": "automática",
+     "inicio": 1.8125,
+     "fin": 2.4875
+    },
+    {
+     "texto": "puede",
+     "inicio": 2.5,
+     "fin": 2.7624999999999997
+    },
+    {
+     "texto": "bajar",
+     "inicio": 2.775,
+     "fin": 3.1125
+    },
+    {
+     "texto": "a",
+     "inicio": 3.125,
+     "fin": 3.15
+    },
+    {
+     "texto": "12 inhalaciones",
+     "inicio": 3.1624999999999996,
+     "fin": 4.1625
+    },
+    {
+     "texto": "por",
+     "inicio": 4.175,
+     "fin": 4.3374999999999995
+    },
+    {
+     "texto": "minuto",
+     "inicio": 4.35,
+     "fin": 4.8
+    }
+   ]
+  },
+  {
+   "texto": "El cerebro, en la médula oblongata y el puente, regula cada inhalación sin que lo notes, como un termostato interno de vida.",
+   "inicio": 5.926,
+   "fin": 14.35,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 6.026,
+     "fin": 6.226
+    },
+    {
+     "texto": "cerebro",
+     "inicio": 6.2385,
+     "fin": 6.6885
+    },
+    {
+     "texto": "en",
+     "inicio": 6.9385,
+     "fin": 7.1135
+    },
+    {
+     "texto": "la",
+     "inicio": 7.126,
+     "fin": 7.2135
+    },
+    {
+     "texto": "médula",
+     "inicio": 7.226,
+     "fin": 7.5885
+    },
+    {
+     "texto": "oblongata",
+     "inicio": 7.601,
+     "fin": 8.163499999999999
+    },
+    {
+     "texto": "y",
+     "inicio": 8.176,
+     "fin": 8.2635
+    },
+    {
+     "texto": "el",
+     "inicio": 8.276,
+     "fin": 8.3885
+    },
+    {
+     "texto": "puente",
+     "inicio": 8.401,
+     "fin": 8.788499999999999
+    },
+    {
+     "texto": "regula",
+     "inicio": 9.076,
+     "fin": 9.451
+    },
+    {
+     "texto": "cada",
+     "inicio": 9.4635,
+     "fin": 9.725999999999999
+    },
+    {
+     "texto": "inhalación",
+     "inicio": 9.7385,
+     "fin": 10.326
+    },
+    {
+     "texto": "sin",
+     "inicio": 10.3385,
+     "fin": 10.551
+    },
+    {
+     "texto": "que",
+     "inicio": 10.563500000000001,
+     "fin": 10.688500000000001
+    },
+    {
+     "texto": "lo",
+     "inicio": 10.701,
+     "fin": 10.788499999999999
+    },
+    {
+     "texto": "notes",
+     "inicio": 10.801,
+     "fin": 11.2635
+    },
+    {
+     "texto": "como",
+     "inicio": 11.475999999999999,
+     "fin": 11.7135
+    },
+    {
+     "texto": "un",
+     "inicio": 11.725999999999999,
+     "fin": 11.876000000000001
+    },
+    {
+     "texto": "termostato",
+     "inicio": 11.8885,
+     "fin": 12.5135
+    },
+    {
+     "texto": "interno",
+     "inicio": 12.526,
+     "fin": 12.9885
+    },
+    {
+     "texto": "de",
+     "inicio": 13.001000000000001,
+     "fin": 13.0885
+    },
+    {
+     "texto": "vida",
+     "inicio": 13.100999999999999,
+     "fin": 13.475999999999999
+    }
+   ]
+  },
+  {
+   "texto": "Cuando el CO₂ sube, sensores químicos avisan al centro respiratorio, que envía señales al diafragma y músculos intercostales para respirar más profundo inmediatamente hoy.",
+   "inicio": 14.6,
+   "fin": 25.735999999999997,
+   "palabras": [
+    {
+     "texto": "Cuando",
+     "inicio": 14.7,
+     "fin": 14.975
+    },
+    {
+     "texto": "el",
+     "inicio": 14.987499999999999,
+     "fin": 15.075
+    },
+    {
+     "texto": "CO₂",
+     "inicio": 15.0875,
+     "fin": 15.362499999999999
+    },
+    {
+     "texto": "sube",
+     "inicio": 15.375,
+     "fin": 15.7625
+    },
+    {
+     "texto": "sensores",
+     "inicio": 16.0375,
+     "fin": 16.5875
+    },
+    {
+     "texto": "químicos",
+     "inicio": 16.6,
+     "fin": 17.1
+    },
+    {
+     "texto": "avisan",
+     "inicio": 17.1125,
+     "fin": 17.525
+    },
+    {
+     "texto": "al",
+     "inicio": 17.5375,
+     "fin": 17.65
+    },
+    {
+     "texto": "centro",
+     "inicio": 17.6625,
+     "fin": 18.0375
+    },
+    {
+     "texto": "respiratorio",
+     "inicio": 18.05,
+     "fin": 18.85
+    },
+    {
+     "texto": "que",
+     "inicio": 19.125,
+     "fin": 19.2375
+    },
+    {
+     "texto": "envía",
+     "inicio": 19.25,
+     "fin": 19.5875
+    },
+    {
+     "texto": "señales",
+     "inicio": 19.6,
+     "fin": 20.1625
+    },
+    {
+     "texto": "al",
+     "inicio": 20.175,
+     "fin": 20.275
+    },
+    {
+     "texto": "diafragma",
+     "inicio": 20.2875,
+     "fin": 20.8125
+    },
+    {
+     "texto": "y",
+     "inicio": 20.825,
+     "fin": 20.9
+    },
+    {
+     "texto": "músculos",
+     "inicio": 20.9125,
+     "fin": 21.475
+    },
+    {
+     "texto": "intercostales",
+     "inicio": 21.4875,
+     "fin": 22.3
+    },
+    {
+     "texto": "para",
+     "inicio": 22.3125,
+     "fin": 22.5375
+    },
+    {
+     "texto": "respirar",
+     "inicio": 22.55,
+     "fin": 23.0625
+    },
+    {
+     "texto": "más",
+     "inicio": 23.075,
+     "fin": 23.3375
+    },
+    {
+     "texto": "profundo",
+     "inicio": 23.35,
+     "fin": 23.7625
+    },
+    {
+     "texto": "inmediatamente",
+     "inicio": 23.775,
+     "fin": 24.5875
+    },
+    {
+     "texto": "hoy",
+     "inicio": 24.6,
+     "fin": 24.875
+    }
+   ]
+  },
+  {
+   "texto": "Puedes controlar la respiración por unos segundos, pero el cerebro la retomará pronto.",
+   "inicio": 25.985999999999997,
+   "fin": 31.65,
+   "palabras": [
+    {
+     "texto": "Puedes",
+     "inicio": 26.086,
+     "fin": 26.385999999999996
+    },
+    {
+     "texto": "controlar",
+     "inicio": 26.3985,
+     "fin": 26.910999999999998
+    },
+    {
+     "texto": "la",
+     "inicio": 26.923499999999997,
+     "fin": 27.0235
+    },
+    {
+     "texto": "respiración",
+     "inicio": 27.035999999999998,
+     "fin": 27.723499999999998
+    },
+    {
+     "texto": "por",
+     "inicio": 27.735999999999997,
+     "fin": 27.923499999999997
+    },
+    {
+     "texto": "unos",
+     "inicio": 27.935999999999996,
+     "fin": 28.123499999999996
+    },
+    {
+     "texto": "segundos",
+     "inicio": 28.135999999999996,
+     "fin": 28.673499999999997
+    },
+    {
+     "texto": "pero",
+     "inicio": 28.923499999999997,
+     "fin": 29.123499999999996
+    },
+    {
+     "texto": "el",
+     "inicio": 29.135999999999996,
+     "fin": 29.211
+    },
+    {
+     "texto": "cerebro",
+     "inicio": 29.223499999999998,
+     "fin": 29.6485
+    },
+    {
+     "texto": "la",
+     "inicio": 29.660999999999998,
+     "fin": 29.7735
+    },
+    {
+     "texto": "retomará",
+     "inicio": 29.785999999999998,
+     "fin": 30.285999999999998
+    },
+    {
+     "texto": "pronto",
+     "inicio": 30.298499999999997,
+     "fin": 30.7735
+    }
+   ]
+  },
+  {
+   "texto": "¿Control total o límite inevitable? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 31.9,
+   "fin": 39.364,
+   "palabras": [
+    {
+     "texto": "Control",
+     "inicio": 32,
+     "fin": 32.4625
+    },
+    {
+     "texto": "total",
+     "inicio": 32.475,
+     "fin": 32.85
+    },
+    {
+     "texto": "o",
+     "inicio": 32.8625,
+     "fin": 32.9125
+    },
+    {
+     "texto": "límite",
+     "inicio": 32.925,
+     "fin": 33.35
+    },
+    {
+     "texto": "inevitable",
+     "inicio": 33.3625,
+     "fin": 34.1
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 34.9625,
+     "fin": 35.5
+    },
+    {
+     "texto": "este",
+     "inicio": 35.512499999999996,
+     "fin": 35.725
+    },
+    {
+     "texto": "video",
+     "inicio": 35.7375,
+     "fin": 36.1125
+    },
+    {
+     "texto": "con",
+     "inicio": 36.125,
+     "fin": 36.3
+    },
+    {
+     "texto": "un",
+     "inicio": 36.3125,
+     "fin": 36.425
+    },
+    {
+     "texto": "amigo",
+     "inicio": 36.4375,
+     "fin": 36.8
+    },
+    {
+     "texto": "que",
+     "inicio": 36.8125,
+     "fin": 36.9375
+    },
+    {
+     "texto": "haría",
+     "inicio": 36.949999999999996,
+     "fin": 37.2125
+    },
+    {
+     "texto": "lo",
+     "inicio": 37.225,
+     "fin": 37.324999999999996
+    },
+    {
+     "texto": "mismo",
+     "inicio": 37.3375,
+     "fin": 37.7375
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 38,
+     "fin": 38.5
+    }
+   ]
+  }
+ ]
+}
