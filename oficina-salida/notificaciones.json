@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxolkmmae36o",
+    "fecha": "2026-12-15T11:07:29.794Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 objetos que esconden trucos que ni imaginaste\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
+  },
+  {
+    "id": "mxolg277i5gs",
+    "fecha": "2026-12-15T11:03:56.707Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 objetos que esconden trucos que ni imaginaste\" quedó PÚBLICO ahora mismo: https://youtu.be/lHY0eb1F7mE"
+  },
+  {
     "id": "mxo7yafsc3oz",
     "fecha": "2026-12-15T04:46:12.568Z",
     "canal": "lqns",
@@ -665,22 +681,5 @@
     "tipo": "alerta",
     "titulo": "Falló \"Oficina\" en GitHub",
     "texto": "4 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47246703919"
-  },
-  {
-    "id": "mx8bz890oa9x",
-    "fecha": "2026-12-04T01:54:36.036Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 185 errores. Próximo ciclo en 23 h."
-  },
-  {
-    "id": "mx889j8ks7gx",
-    "fecha": "2026-12-04T00:10:38.372Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"The royal tomb hidden inside a Maya pyramid\" quedó PÚBLICO ahora mismo: https://youtu.be/BLM908n26yE"
   }
 ]
