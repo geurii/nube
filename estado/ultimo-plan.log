@@ -1,4 +1,34 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 7 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 5.0 h, no se gasta cuota.
+Probando tema: Datos sorprendentes sobre el cuerpo humano que pueden parecer imposibles
+  respaldo viral: 7.671.601 vistas · Facts' Mine · https://www.youtube.com/shorts/JU46mm1k24U
+  Mwmbl (unbelievable body facts real statistics): 0 resultados, 0 relevantes
+  DuckDuckGo (unbelievable body facts real statistics): 0 resultados, 0 relevantes
+  DuckDuckGo lite (unbelievable body facts real statistics): 9 resultados, 6 relevantes
+    factretriever.com: sirve (directo, 2297 letras)
+    qz.com: no se pudo leer (directo 403; archivo 429; lector 403)
+    boredpanda.com: no habla del tema (1/4 palabras clave)
+    bestlifeonline.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    healthfacts.app: sirve (directo, 13632 letras)
+    wikihow.com: sirve (directo, 23904 letras)
+  páginas útiles: 3 (factretriever.com, healthfacts.app, wikihow.com)
+  fuentes: factretriever.com, healthfacts.app, wikihow.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Tema listo: cerebro-consumiendo-20-de-energia-mientras-duerm-1f78
+temas=["cerebro-consumiendo-20-de-energia-mientras-duerm-1f78"]
+motivo=ok

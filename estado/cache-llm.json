@@ -1,34 +1,4 @@
 {
- "6c2c4c28cf30b704d045": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"selva\",\n      \"props\": [\n        { \"tipo\": \"mono\", \"x\": 300, \"y\": 250, \"s\": 200 },\n        { \"tipo\": \"adn\", \"x\": 120, \"y\": 260, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 80, \"y\": 420, \"s\": 150, \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"93% ADN\"]\n    },\n    {\n      \"fondo\": \"campo\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 340, \"y\": 300, \"s\": 90 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 100, \"y\": 420, \"s\": 150, \"accion\": \"idea\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"COMPARTE\"]\n    },\n    {\n      \"fondo\": \"ciudadDia\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 360, \"y\": 310, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-casual-gen\", \"x\": 80, \"y\": 420, \"s\": 150, \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"AMIGO\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"lupaGrande\", \"x\": 320, \"y\": 260, \"s\": 120 },\n        { \"tipo\": \"adn\", \"x\": 150, \"y\": 270, \"s\": 70 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 80, \"y\": 420, \"s\": 150, \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"PRIMO?\"]\n    },\n    {\n      \"fondo\": \"selva\",\n      \"props\": [\n        { \"tipo\": \"mono\", \"x\": 300, \"y\": 250, \"s\": 200 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 80, \"y\": 420, \"s\": 150, \"accion\": \"asustado\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"EXTRAÑO?\"]\n    },\n    {\n      \"fondo\": \"salaCasa\",\n      \"props\": [\n        { \"tipo\": \"microfono\", \"x\": 340, \"y\": 280, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"joven-moreno-gen\", \"x\": 200, \"y\": 420, \"s\": 190, \"accion\": \"idea\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"SÍGUEME\"]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797057542265
- },
- "189dbf1c17f33654a9f5": {
-  "texto": "{\n  \"titulo\":\"¿Cómo intentaron medir el dolor del parto en 1940?\",\n  \"ganchoTexto\":\"MEDIR EL DOLOR\\nEN 1940\",\n  \"resumen\":\"Descubre el curioso intento de cuantificar el sufrimiento del nacimiento.\",\n  \"hashtags\":[\"#parto\",\"#dolor\",\"#historia\",\"#medicina\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que en 1940 se intentó medir el dolor del parto con un dolorímetro?\",\n    \"Los científicos usaron la luz de una lámpara para crear calor y registrar la sensación.\",\n    \"El experimento fracasó porque el dolor depende de miedo, estado de ánimo y recuerdos.\",\n    \"Hoy sabemos que el dolor del parto varía y se controla con técnicas como masaje y visualización.\",\n    \"¿Médico visionario o simple error? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797076077581
- },
- "bbc39b7fb95e5b8d6e61": {
-  "texto": "{\"titulo\":\"¿Sabías que intentaron medir el dolor del parto con un dolorímetro?\",\"ganchoTexto\":\"MEDICIÓN IMPOSIBLE\\n1940 DOLORÍMETRO\",\"resumen\":\"Descubre por qué el experimento del dolorímetro nunca funcionó y qué aprendimos del parto.\",\"hashtags\":[\"#parto\",\"#dolor\",\"#historia\",\"#medicina\",\"#investigación\"],\"escenas\":[\"¿Sabías que en 1940 se intentó medir el dolor del parto con un dolorímetro?\",\"Los científicos usaron la luz de una lámpara para crear calor y registrar la sensación. Sin éxito alguno para medir.\",\"El experimento fracasó porque el dolor depende de miedo, estado de ánimo y recuerdos. Cada mujer percibe el dolor según su historia.\",\"Hoy sabemos que el dolor del parto varía y se controla con técnicas como masaje y visualización.\",\"¿Médico visionario o simple error? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797076080163
- },
- "4d1844225d15f875d6c9": {
-  "texto": "{\"titulo\":\"Un dolorímetro que intentó medir el dolor del parto en 1940\",\"ganchoTexto\":\"DOLORÍMETRO 1940\\nMEDIR EL DOLOR\",\"resumen\":\"Explora cómo un experimento de 1940 intentó cuantificar el dolor del parto y por qué sigue siendo un misterio.\",\"hashtags\":[\"#dolor\",\"#parto\",\"#experiment\",\"#medicina\",\"#historia\"],\"escenas\":[\"¿Sabías que en 1940 intentaron medir el dolor del parto con un dolorímetro?\",\"El equipo usó una lámpara de calor para crear un ‘dolorímetro’, pero la medición resultó inestable y confusa en cualquier momento.\",\"Los científicos descubrieron que el dolor varía según miedo, estado de ánimo y recuerdos, haciendo imposible una escala universal de sufrimiento para cada mujer.\",\"Hoy las madres usan masajes y visualización para controlar el dolor de efectiva.\",\"¿Médico visionario o simple error? Comparte este video con un amigo que haría lo mismo, sígueme en tú\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797076081698
- },
- "33c9e3bedf3b650b9406": {
-  "texto": "{\n  \"titulo\": \"Dolorímetro de los años 1940 midiendo el dolor del parto\",\n  \"ganchoTexto\": \"DOLORÍMETRO 1940\\nMEDICIÓN IMPOSIBLE\",\n  \"resumen\": \"Un curioso experimento de los 40s que quiso medir el peor dolor humano.\",\n  \"hashtags\": [\"#parto\", \"#dolor\", \"#historia\", \"#medicina\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que en años 1940 intentaron medir el dolor del parto con un dolorímetro?\",\n    \"El aparato utilizó la luz de una lámpara para generar calor, pero la lectura era inestable y confusa en cualquier momento.\",\n    \"Los investigadores descubrieron que el dolor depende del miedo, el estado de ánimo y los recuerdos, imposibilitando una escala universal para cada mujer exactemente.\",\n    \"Hoy se controla con masajes, visualización y opciones médicas, sin necesidad de dispositivos.\",\n    \"¿Crees que la ciencia lo logró o fue solo un mito? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797076082839
- },
  "56cc09b77525b687268a": {
   "texto": "{\"titulo\":\"Corte de papel que duele 10 veces más\",\"ganchoTexto\":\"¿Sabias que un corte de papel puede\\nsentirse 10 veces más doloroso?\",\"resumen\":\"Un simple corte de papel puede provocar un dolor intenso por la sensibilidad de las zonas afectadas.\",\"hashtags\":[\"#corte\",\"#dolor\",\"#sensibilidad\",\"#neuronas\",\"#papiro\"],\"escenas\":[\"¿Sabías que un corte de papel puede\\nsentirse 10 veces más doloroso?\",\"El dolor surge cuando la cuchilla atraviesa\\nla piel de los dedos, donde los nervios son\\nmás densos.\",\"La profundidad mínima expone los\\nfibra nerviosas sin dañarlas, manteniéndolas\\nactivas y sensibles.\",\"El resultado es una punzada intensa que\\nrepite la sensación cada vez que el dedo se\\nmueve o se abre.\",\"¿Dolor intenso o simple molestia?\\nComparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1768,35 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797337072486
+ },
+ "53cdebbbabd1ae655e2d": {
+  "texto": "{\"titulo\":\"Cerebro devorando 20% de energía corporal\",\"ganchoTexto\":\"EL CEREBRO\\nUSA 20% ENERGÍA\",\"resumen\":\"Conoce el sorprendente gasto energético de tu cerebro.\",\"hashtags\":[\"#cerebro\",\"#energía\",\"#biología\",\"#cuerpo\",\"#salud\"],\"escenas\":[\"¿Sabías que tu cerebro consume el 20% de la energía del cuerpo?\",\"Ese porcentaje se mantiene aunque estés dormido o resolviendo un crucigrama. es una carga constante para tus neuronas. incluso en reposo total.\",\"Además, el corazón genera una señal eléctrica que controla cada latido, sincronizando todo el organismo y se detecta con electrodos en la piel superficial.\",\"En realidad, el 20% es solo un promedio que varía con la actividad.\",\"¿Usa siempre 20% o varía tu cerebro? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797340618173
+ },
+ "b0e7fa3e844c6ef9d8d5": {
+  "texto": "{\"no_respaldadas\":[\"Ese porcentaje se mantiene aunque estés dormido o resolviendo un crucigrama. es una carga constante para tus neuronas. incluso en reposo total.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"es una carga constante para tus neuronas. incluso en reposo total.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797340619437
+ },
+ "0d82d967f46ab3e81ea1": {
+  "texto": "{\"titulo\":\"El cerebro que consume el 20% de tu energía\",\"ganchoTexto\":\"CEREBRO CONSUME 20%\\nENERGÍA DEL CUERPO\",\"resumen\":\"Tu cerebro utiliza el 20% de tu energía diaria\",\"hashtags\":[\"#cerebro\",\"#energia\",\"#neuronas\",\"#salud\",\"#biologia\"],\"escenas\":[\"¿Sabías que tu cerebro consume el 20% de la energía del cuerpo?\",\"Ese porcentaje se mantiene incluso cuando duermes, sin actividad mental.\",\"Pero la cifra real varía según la edad y el ejercicio.\",\"En reposo, el cerebro consume entre 10% y 25% del total.\",\"¿Estás dispuesto a dejar que tu cerebro gaste tanto? Comparte video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797340621112
+ },
+ "8c7e0869e85081a679d6": {
+  "texto": "{\n  \"titulo\": \"Cerebro consumiendo 20% de energía mientras duermes\",\n  \"ganchoTexto\": \"CEREBRO USA 20%\\nDE ENERGÍA\",\n  \"resumen\": \"Descubre cuánto energía destina tu cerebro incluso sin que lo notes.\",\n  \"hashtags\": [\"#cerebro\", \"#energía\", \"#sueño\", \"#biología\", \"#cuerpo\"],\n  \"escenas\": [\n    \"¿Sabías que el cerebro humano consume alrededor del 20% de la energía total?\",\n    \"Ese enorme gasto energético se mantiene incluso mientras duermes, cuando la actividad mental parece mínima pero el órgano sigue trabajando incansablemente constantemente.\",\n    \"Sin embargo, la cifra exacta cambia según la edad, el nivel de actividad física y otros factores, oscilando entre diez y veinticinco por ciento.\",\n    \"En reposo, el cerebro consume entre diez y veinticinco por ciento del total.\",\n    \"¿Te impresiona el 20% o el rango variable? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797340622064
+ },
+ "8a1f4b52e65f974046d6": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797340622344
  }
 }
