@@ -1,0 +1,76 @@
+{
+ "slug": "uf-yailin-la-mas-viral",
+ "descripcion": "Yailin La Más Viral en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#302016",
+   "#553826",
+   "#81553a",
+   "#ad734e",
+   "#c6926f",
+   "#d4a98b"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#191009",
+   "#322112",
+   "#51351e",
+   "#704a29",
+   "#8f5f34"
+  ],
+  "peloColor": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "cara": {
+   "ancho": 0.9995294117647059,
+   "alto": 1.02276,
+   "mandibula": 0.4687058823529412,
+   "ojo": 0.982970588235294,
+   "sep": 1.0111764705882353,
+   "nariz": 0.9856470588235293,
+   "ceja": 1.0049019607843137
+  },
+  "ojoColor": [
+   59,
+   47,
+   47
+  ],
+  "cejaColor": [
+   11,
+   11,
+   11
+  ],
+  "mujer": true,
+  "peinado": "cola",
+  "peloMujer": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}
