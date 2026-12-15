@@ -1,0 +1,245 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 6388,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.555,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.555,
+   "hasta": 5.11,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 5.11,
+   "hasta": 7.881,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.881,
+   "hasta": 10.653,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 10.653,
+   "hasta": 13.424,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.424,
+   "hasta": 16.323,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.323,
+   "hasta": 19.223,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "mono1"
+  },
+  {
+   "desde": 19.223,
+   "hasta": 22.122,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.122,
+   "hasta": 24.397,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.397,
+   "hasta": 26.673,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 26.673,
+   "hasta": 28.948,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.948,
+   "hasta": 31.559,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.559,
+   "hasta": 34.169,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 34.169,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "ampolla",
+   "texto": "AMPOLLA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "capilares",
+   "texto": "CAPILARES",
+   "ancla": "s1.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "sangre",
+   "texto": "SANGRE",
+   "ancla": "s1.corazon1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "dedos",
+   "texto": "DEDOS",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "bacterias",
+   "texto": "BACTERIAS",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "amigo",
+   "texto": "AMIGO",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "AMPOLLA DE SANGRE\nEN DOS LUGARES"
+}
