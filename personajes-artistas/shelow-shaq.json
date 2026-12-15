@@ -1,0 +1,73 @@
+{
+ "slug": "shelow-shaq",
+ "descripcion": "Shelow Shaq en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#33281e",
+   "#5a4736",
+   "#896c52",
+   "#b8916e",
+   "#d0ab8a",
+   "#dcbca0"
+  ],
+  "pelo": "corto",
+  "barba": "perfilada",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#41110f",
+   "#86231f",
+   "#d83832",
+   "#e3706b"
+  ],
+  "uniforme": [
+   "#091d2e",
+   "#133b5d",
+   "#1f5f95",
+   "#2b84cf",
+   "#37a9ff"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0010980392156863,
+   "alto": 1.0457999999999998,
+   "mandibula": 0.4440094117647059,
+   "ojo": 0.9367745098039215,
+   "sep": 0.978,
+   "nariz": 1.0425882352941176,
+   "ceja": 0.974313725490196
+  },
+  "ojoColor": [
+   74,
+   51,
+   25
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
