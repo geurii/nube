@@ -1,0 +1,240 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7483,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-yailin-la-mas-viral"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-yailin-la-mas-viral"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 5,
+     "ficha": "uf-anuel-aa"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-yailin-la-mas-viral"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.511,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.511,
+   "hasta": 5.023,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 5.023,
+   "hasta": 7.534,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.534,
+   "hasta": 10.297,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.297,
+   "hasta": 13.061,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.061,
+   "hasta": 15.824,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.824,
+   "hasta": 18.817,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.817,
+   "hasta": 21.81,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona1"
+  },
+  {
+   "desde": 21.81,
+   "hasta": 24.875,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.875,
+   "hasta": 27.94,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.94,
+   "hasta": 30.119,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.119,
+   "hasta": 32.297,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 32.297,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Yailin",
+   "texto": "YAILIN LA MÁS VIRAL",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s0.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Anuel",
+   "texto": "ANUEL AA",
+   "ancla": "s2.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "Viral",
+   "texto": "YAILIN LA MÁS VIRAL",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "planeta",
+   "texto": "PLANETA",
+   "ancla": "s4.globo1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "7,298,017 visualizaciones",
+   "texto": "7298017 visualizaciones"
+  },
+  {
+   "frase": 3,
+   "palabra": "2026 este",
+   "texto": "2026 este"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Éxito viral total"
+}
