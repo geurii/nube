@@ -1,0 +1,269 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 120,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-lapiz-conciente"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shelow-shaq"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-lapiz-conciente"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-lapiz-conciente"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shelow-shaq"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-lapiz-conciente"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-lapiz-conciente"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.599,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.599,
+   "hasta": 5.199,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 5.199,
+   "hasta": 7.798,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.798,
+   "hasta": 10.086,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.086,
+   "hasta": 12.375,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.375,
+   "hasta": 14.663,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.663,
+   "hasta": 16.952,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.952,
+   "hasta": 19.307,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.307,
+   "hasta": 21.663,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 21.663,
+   "hasta": 24.018,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.018,
+   "hasta": 26.397,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.397,
+   "hasta": 28.777,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.777,
+   "hasta": 31.156,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.156,
+   "hasta": 33.271,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.271,
+   "hasta": 35.385,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 35.385,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Lápiz",
+   "texto": "LÁPIZ CONCIENTE",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "Shelow",
+   "texto": "SHELOW SHAQ",
+   "ancla": "s0.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Shelow",
+   "texto": "SHELOW SHAQ",
+   "ancla": "s2.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "Lápiz",
+   "texto": "LÁPIZ CONCIENTE",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Descubre",
+   "texto": "DESCUBRE",
+   "ancla": "s4.bombilla1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "2026",
+   "texto": "2026"
+  },
+  {
+   "frase": 1,
+   "palabra": "319,244 reproducciones",
+   "texto": "319244 reproducciones"
+  },
+  {
+   "frase": 3,
+   "palabra": "2026",
+   "texto": "2026"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Video que rompe internet"
+}
