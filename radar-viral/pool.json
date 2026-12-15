@@ -1410,10 +1410,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…del menstrual y\"): escribe la frase completa y ciérrala con punto o signo",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T23:05:59.304Z",
-   "cambiado": "2026-12-14T11:05:59.304Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-15T16:14:14.668Z",
+   "cambiado": "2026-12-15T04:14:14.668Z"
   },
   {
    "id": "1xzohchRAIQ",
@@ -1528,11 +1528,11 @@
     "busqueda": "how blood blister forms",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la revelación empieza al 60 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)",
+   "estado": "usado",
+   "motivoEstado": "un-pie-que-crea-una-ampolla-roja-en-dos-lugares-78f9",
    "fallos": 1,
    "aplazadoHasta": "2026-12-14T23:06:17.488Z",
-   "cambiado": "2026-12-14T11:06:17.488Z"
+   "cambiado": "2026-12-15T04:14:34.037Z"
   },
   {
    "id": "pNTDkEEqcP8",
