@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-14T18:42:53.359Z",
+  "fecha": "2026-12-15T04:45:40.704Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 21,
+  "publicado": 22,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "un-pie-que-crea-una-ampolla-roja-en-dos-lugares-78f9",
+      "titulo": "Un pie que crea una ampolla roja en dos lugares",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "estomago-retiene-comida-4-horas-y-la-transforma--998d",
       "titulo": "Estómago retiene comida 4 horas y la transforma en energía",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -59,12 +65,6 @@
       "titulo": "Puente colgante de una milla colapsa con 40 mph de viento",
       "estado": "reemplazado",
       "motivo": "no se publica: el Short viral que lo respalda habla de otra cosa (un hombre que cayó desde el espacio), dos de las tres fuentes son textos de leyes que no hablan del puente y el guion dice que cayó en segundos (tardó más de una hora)"
-    },
-    {
-      "slug": "bloop-el-sonido-de-un-iceberg-a-5000-km-36cf",
-      "titulo": "Bloop: el sonido de un iceberg a 5000 km",
-      "estado": "reemplazado",
-      "motivo": "no se publica: tema repetido (el Bloop ya salió en el canal y está excluido para siempre en el publicador)"
     }
   ]
 }
