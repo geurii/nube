@@ -4456,7 +4456,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hashtags: exactamente 5, de una sola palabra, específicos del tema (nunca #viral, #fyp, #parati, #shorts, #misterio, #secreto ni #curiosidades)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T22:17:08.232Z",
+   "cambiado": "2026-12-15T10:17:08.232Z"
   },
   {
    "id": "jOYfyJrTveI",
@@ -5001,7 +5004,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T22:18:36.452Z",
+   "cambiado": "2026-12-15T10:18:36.452Z"
   },
   {
    "id": "VVTHarJxyQU",
@@ -5337,7 +5343,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-15T22:19:42.319Z",
+   "cambiado": "2026-12-15T10:19:42.319Z"
   },
   {
    "id": "XgbLcei44Zg",
