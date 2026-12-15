@@ -1,26 +1,50 @@
 {
-  "fecha": "2026-12-14T14:49:24.047Z",
+  "fecha": "2026-12-15T14:21:28.952Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2307,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 2682,
+  "ganadasDesdeElUltimoCiclo": 375,
   "videos": [
+    {
+      "id": "-xULYyfmNFM",
+      "titulo": "Cerebro consumiendo 20% de energía mientras duermes",
+      "publicado": "2026-12-15T13:46:21+00:00",
+      "vistas": 1
+    },
+    {
+      "id": "lHY0eb1F7mE",
+      "titulo": "5 objetos que esconden trucos que ni imaginaste",
+      "publicado": "2026-12-15T11:04:26+00:00",
+      "vistas": 10
+    },
+    {
+      "id": "Q5Sr_uZxss4",
+      "titulo": "Un pie que crea una ampolla roja en dos lugares",
+      "publicado": "2026-12-15T04:46:43+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "SaihNlLZ9UU",
+      "titulo": "Estómago retiene comida 4 horas y la transforma en energía",
+      "publicado": "2026-12-14T18:43:41+00:00",
+      "vistas": 252
+    },
     {
       "id": "iCSvBWVXok0",
       "titulo": "Callo óseo aparece en 5 días tras una fractura",
       "publicado": "2026-12-14T12:34:28+00:00",
-      "vistas": 2
+      "vistas": 21
     },
     {
       "id": "cstb8DUMQNg",
       "titulo": "5 científicos que revelaron lo imposible en la piel, el oro y el huevo",
       "publicado": "2026-12-14T11:01:32+00:00",
-      "vistas": 4
+      "vistas": 28
     },
     {
       "id": "XQntWSw6vk4",
       "titulo": "Respiración automática: 12 inhalaciones por minuto",
       "publicado": "2026-12-14T06:29:03+00:00",
-      "vistas": 1
+      "vistas": 7
     },
     {
       "id": "TZlP0_o9omI",
@@ -32,13 +56,13 @@
       "id": "tW6JgU69ZCg",
       "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
       "publicado": "2026-12-13T13:29:16+00:00",
-      "vistas": 935
+      "vistas": 1021
     },
     {
       "id": "NFW8NnInCTA",
       "titulo": "Mente de 30 segundos y piano eterno",
       "publicado": "2026-12-13T04:21:37+00:00",
-      "vistas": 111
+      "vistas": 115
     },
     {
       "id": "SPqJaVYl_n8",
@@ -50,56 +74,28 @@
       "id": "nTSbwJO3iks",
       "titulo": "Alguien saltó desde 7620 metros sin paracaídas",
       "publicado": "2026-12-12T12:00:04+00:00",
-      "vistas": 941
+      "vistas": 959
     },
     {
       "id": "MXgnjamyFGg",
       "titulo": "Un mono macaco con el 93% de tu ADN",
       "publicado": "2026-12-12T06:47:13+00:00",
-      "vistas": 93
+      "vistas": 97
     },
     {
       "id": "UTQ07KVw9-k",
       "titulo": "Los misterios de las joyas reales",
       "publicado": "2026-12-11T13:36:15+00:00",
-      "vistas": 41
+      "vistas": 42
     },
     {
       "id": "bQwJuTgrwQU",
       "titulo": "5 secretos de robos legendarios que dejaron millones sin rastro",
       "publicado": "2026-12-11T08:26:37+00:00",
       "vistas": 12
-    },
-    {
-      "id": "bsv0ErlvX5o",
-      "titulo": "El misterio del Swindle",
-      "publicado": "2026-12-10T16:22:23+00:00",
-      "vistas": 37
-    },
-    {
-      "id": "zJWP7BAfinE",
-      "titulo": "ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?",
-      "publicado": "2026-12-10T10:16:41+00:00",
-      "vistas": 1
-    },
-    {
-      "id": "QypZr-2rjfE",
-      "titulo": "5 secretos que cambiaron la historia de fraudes y tesoros",
-      "publicado": "2026-12-10T08:51:45+00:00",
-      "vistas": 12
-    },
-    {
-      "id": "6InBhwhRP-E",
-      "titulo": "El escándalo que cambió la industria",
-      "publicado": "2026-12-10T04:58:37+00:00",
-      "vistas": 0
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-25T21:56:48.227Z",
-      "total": 337
-    },
     {
       "fecha": "2026-11-25T23:56:30.662Z",
       "total": 1062
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-14T14:49:24.047Z",
       "total": 2307
+    },
+    {
+      "fecha": "2026-12-15T14:21:28.952Z",
+      "total": 2682
     }
   ]
 }
