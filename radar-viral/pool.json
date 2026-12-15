@@ -515,11 +515,11 @@
     "busqueda": "how does an ATM count and dispense money inside",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-15T11:10:20.928Z",
-   "cambiado": "2026-12-14T23:10:20.928Z"
+   "cambiado": "2026-12-15T11:15:14.021Z"
   },
   {
    "id": "BZdv-9Qs8I8",
@@ -987,11 +987,11 @@
     "busqueda": "why humans have crooked teeth",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"la\": complétala",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-15T11:12:13.564Z",
-   "cambiado": "2026-12-14T23:12:13.564Z"
+   "cambiado": "2026-12-15T11:16:20.663Z"
   },
   {
    "id": "WLhhQABtAks",
@@ -1096,11 +1096,11 @@
     "busqueda": "what is inside a pencil sharpener mechanism",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-15T11:12:28.192Z",
-   "cambiado": "2026-12-14T23:12:28.192Z"
+   "cambiado": "2026-12-15T11:16:24.389Z"
   },
   {
    "id": "I4ibnTOT5Io",
