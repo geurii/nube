@@ -1,0 +1,227 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7660,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-eladio-carrion"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-eladio-carrion"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-eladio-carrion"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-eladio-carrion"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-eladio-carrion"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.616,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.616,
+   "hasta": 5.231,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 5.231,
+   "hasta": 7.847,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.847,
+   "hasta": 10.462,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 10.462,
+   "hasta": 12.609,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.609,
+   "hasta": 14.757,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.757,
+   "hasta": 16.904,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.904,
+   "hasta": 19.059,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.059,
+   "hasta": 21.215,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.215,
+   "hasta": 23.37,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.37,
+   "hasta": 25.621,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.621,
+   "hasta": 27.873,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.873,
+   "hasta": 30.124,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.124,
+   "hasta": 32.223,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.223,
+   "hasta": 34.321,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.321,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Eladio",
+   "texto": "ELADIO CARRIÓN",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "sangre",
+   "texto": "SANGRE",
+   "ancla": "s0.corazon1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "diciembre 2026",
+   "texto": "diciembre 2026"
+  },
+  {
+   "frase": 3,
+   "palabra": "2027",
+   "texto": "2027"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "¡Mira el meme explosivo!"
+}
