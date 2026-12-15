@@ -1,0 +1,209 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9803,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 3.119,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 3.119,
+   "hasta": 6.238,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 6.238,
+   "hasta": 8.904,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 8.904,
+   "hasta": 11.571,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 11.571,
+   "hasta": 14.238,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 14.238,
+   "hasta": 16.904,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 16.904,
+   "hasta": 19.361,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 19.361,
+   "hasta": 21.817,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 21.817,
+   "hasta": 24.273,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 24.273,
+   "hasta": 26.73,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 26.73,
+   "hasta": 29.639,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 29.639,
+   "hasta": 32.548,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 32.548,
+   "hasta": 34.794,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.794,
+   "hasta": 37.04,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 37.04,
+   "hasta": 39.286,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 39.286,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s0.cerebro0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s3.cerebro0.centro",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "20%",
+   "texto": "20% de energía"
+  },
+  {
+   "frase": 4,
+   "palabra": "20%",
+   "texto": "20%"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "CEREBRO USA 20%\nDE ENERGÍA"
+}
