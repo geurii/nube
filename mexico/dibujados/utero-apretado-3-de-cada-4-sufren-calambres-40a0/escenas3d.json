@@ -1,0 +1,210 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 3061,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 1
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 1
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "saltar",
+     "variante": 1
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.891,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.891,
+   "hasta": 5.782,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.782,
+   "hasta": 8.389,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.389,
+   "hasta": 10.995,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 10.995,
+   "hasta": 13.601,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.601,
+   "hasta": 16.208,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 16.208,
+   "hasta": 18.868,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.868,
+   "hasta": 21.529,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 21.529,
+   "hasta": 24.189,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.189,
+   "hasta": 26.85,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 26.85,
+   "hasta": 29.759,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.759,
+   "hasta": 32.668,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 32.668,
+   "hasta": 35.359,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.359,
+   "hasta": 38.049,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 38.049,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "3",
+   "texto": "3 de cada"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "CALAMBRES\n3 DE CADA 4"
+}
