@@ -1,5 +1,13 @@
 [
   {
+    "id": "mxor8kyus10e",
+    "fecha": "2026-12-15T13:46:05.478Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Cerebro consumiendo 20% de energía mientras duermes\" quedó PÚBLICO ahora mismo: https://youtu.be/-xULYyfmNFM"
+  },
+  {
     "id": "mxolkmmae36o",
     "fecha": "2026-12-15T11:07:29.794Z",
     "canal": "lqns",
@@ -672,14 +680,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 186 errores. Próximo ciclo en 6 h."
-  },
-  {
-    "id": "mx8ou94jzw4e",
-    "fecha": "2026-12-04T07:54:38.899Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "4 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47246703919"
   }
 ]
