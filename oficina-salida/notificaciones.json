@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxorj1epxtbn",
+    "fecha": "2026-12-15T13:54:13.345Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 4 video(s) en YouTube, 3 en Facebook, 3 en Instagram, 3 en TikTok. Todo en orden."
+  },
+  {
     "id": "mxor8kyus10e",
     "fecha": "2026-12-15T13:46:05.478Z",
     "canal": "lqns",
@@ -671,14 +680,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 2 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 2 en TikTok. Pendiente: Falló \"Mexico - evaluar guiones\" en GitHub | Falló \"Oficina\" en GitHub"
-  },
-  {
-    "id": "mx9dwip2voyo",
-    "fecha": "2026-12-04T19:36:15.014Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 186 errores. Próximo ciclo en 6 h."
   }
 ]
