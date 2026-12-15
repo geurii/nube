@@ -179,6 +179,15 @@
       "turno": "2026-12-15-9",
       "estado": "listo",
       "fecha": "2026-12-15T13:33:35.614Z"
+    },
+    {
+      "slug": "uf-eladio-carrion-2288d",
+      "titulo": "El viral de Eladio Carrión",
+      "texto": "¿Sabías que Eladio Carrión protagoniza el meme “eso ta en la sangre🇩🇴🇩🇴🇩🇴 HAHAHAHAH QUE NERVIOS GRACIAS” que acumula 1.864.840 visualizaciones? El video surgió en TikTok a principios de diciembre 2026 y rápidamente se viralizó, generando miles de comentarios divertidos. Según Emisoras Musicales, la canción original “Gracias” aparece de fondo, pero el clip se volvió famoso por la reacción espontánea del artista. Los fans comparten el clip como muestra de orgullo, usando banderas y emojis, y lo relacionan con la energía del Morriña Festival 2027. Así que si te sacó una sonrisa, no lo guardes. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Eladio Carrión",
+      "turno": "2026-12-15-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-15T19:06:03.080Z"
     }
   ],
   "slots": {
@@ -257,6 +266,9 @@
     "2026-12-15-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-15-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -336,7 +348,11 @@
     "Festival Presidente 2026 deslumbra con estrellas y deja reclamo de Lápiz Conciente - El Seis - Canal 6",
     "Lápiz Conciente rechaza práctica de “poner en 29” durante su presentación en Festival Presidente - Listín Diario",
     "Lápiz Conciente cuestiona trato a artistas locales y agradece apoyo tras presentación – RC Noticias - RC Noticias",
-    "Lápiz Conciente pide a las autoridades una segunda oportunidad para Lil Naay - De Último Minuto"
+    "Lápiz Conciente pide a las autoridades una segunda oportunidad para Lil Naay - De Último Minuto",
+    "Melendi, Rels B y Eladio Carrión abren el cartel del Morriña Festival 2027 - Emisoras Musicales",
+    "Morriña Festival 2027 pone a Barry B junto a Melendi, Rels B y Eladio Carrión en su primer avance - CrazyMinds",
+    "Morriña Festival 2027 se queda en un día: Melendi, Rels B y Eladio Carrión, el 24 de julio en A Coruña - Modo Festival",
+    "Melendi, Rels b, Eladio Carrión Barry B y D.Valentino encabezan el primer avance del cartel de Morriña Festival 2027. - Diario de Vigo"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -344,6 +360,7 @@
     "j9zK2cWrDKE",
     "-G0XQhUJmlg",
     "WAarB3uqppQ",
-    "CCmGykljCGs"
+    "CCmGykljCGs",
+    "Ju6DFm5LuOc"
   ]
 }

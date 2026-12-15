@@ -1,0 +1,73 @@
+{
+ "slug": "uf-eladio-carrion",
+ "descripcion": "Eladio Carrión en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": true,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#37281f",
+   "#624737",
+   "#946d54",
+   "#c79271",
+   "#ddac8d",
+   "#e5bda2"
+  ],
+  "pelo": "corto",
+  "barba": "llena",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#0a0d14",
+   "#141b29",
+   "#212b42",
+   "#5f6677"
+  ],
+  "uniforme": [
+   "#07090e",
+   "#0e131d",
+   "#161e2e",
+   "#1f2a40",
+   "#283652"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0290196078431373,
+   "alto": 0.99804,
+   "mandibula": 0.3820266666666667,
+   "ojo": 0.9747745098039216,
+   "sep": 0.9718823529411764,
+   "nariz": 0.9555294117647058,
+   "ceja": 0.9978431372549019
+  },
+  "ojoColor": [
+   63,
+   54,
+   48
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
