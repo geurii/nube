@@ -1,28 +1,4 @@
 {
- "56cc09b77525b687268a": {
-  "texto": "{\"titulo\":\"Corte de papel que duele 10 veces más\",\"ganchoTexto\":\"¿Sabias que un corte de papel puede\\nsentirse 10 veces más doloroso?\",\"resumen\":\"Un simple corte de papel puede provocar un dolor intenso por la sensibilidad de las zonas afectadas.\",\"hashtags\":[\"#corte\",\"#dolor\",\"#sensibilidad\",\"#neuronas\",\"#papiro\"],\"escenas\":[\"¿Sabías que un corte de papel puede\\nsentirse 10 veces más doloroso?\",\"El dolor surge cuando la cuchilla atraviesa\\nla piel de los dedos, donde los nervios son\\nmás densos.\",\"La profundidad mínima expone los\\nfibra nerviosas sin dañarlas, manteniéndolas\\nactivas y sensibles.\",\"El resultado es una punzada intensa que\\nrepite la sensación cada vez que el dedo se\\nmueve o se abre.\",\"¿Dolor intenso o simple molestia?\\nComparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797076094454
- },
- "6f1b0bec6a12e6e69961": {
-  "texto": "{\n  \"titulo\": \"Corte de papel que activa miles de nervios en milisegundos\",\n  \"ganchoTexto\": \"CORTES DE PAPEL\\nACTIVAN NERVIOS\",\n  \"resumen\": \"Descubre por qué ese pequeño corte de papel se siente tan intenso.\",\n  \"hashtags\": [\"#dolor\",\"#corte\",\"#nervios\",\"#papel\",\"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede activar miles de terminaciones nerviosas en la piel?\",\n    \"Los dedos, labios y lengua son áreas con redes nerviosas extremadamente densas y de alta resolución.\",\n    \"Una herida tan superficial expone las fibras nerviosas sin dañarlas, manteniéndolas totalmente operativas.\",\n    \"Por eso la sensación es una punzada aguda que reaparece cada vez que el dedo se mueve o se abre.\",\n    \"¿Dolor intenso o simple molestia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797076095242
- },
- "2adb19552ae68310e1b7": {
-  "texto": "{\n  \"titulo\": \"Corte de papel activa mil terminaciones nerviosas\",\n  \"ganchoTexto\": \"MIL TERMINACIONES\\nACTIVADAS\",\n  \"resumen\": \"Entiende cómo un corte tan leve produce una punzada que no se va.\",\n  \"hashtags\": [\"#dolor\", \"#corte\", \"#nervios\", \"#papel\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede activar más de mil terminaciones nerviosas? Eso ocurre en la piel de los dedos.\",\n    \"Los labios y la lengua poseen redes nerviosas tan densas que perciben cada más leve presión, calor o frío con gran precisión.\",\n    \"Una herida tan superficial expone las fibras nerviosas sin destruirlas, manteniéndolas totalmente operativas y generando una señal de dolor intensa y constante del cuerpo.\",\n    \"Cada movimiento reabre la cortada, reactivando el dolor una y otra vez continua.\",\n    \"¿Dolor inevitable o alerta útil para ti? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797076096305
- },
- "54363c587c68a33ef3c6": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que un corte de papel puede activar más de mil terminaciones nerviosas? Eso ocurre en la piel de los dedos.\",\n    \"Título: Corte de papel activa mil terminaciones nerviosas\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Los labios y la lengua poseen redes nerviosas tan densas que perciben cada más leve presión, calor o frío con gran precisión.\",\n    \"Cada movimiento reabre la cortada, reactivando el dolor una y otra vez continua.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797076096736
- },
  "0b9f85713403799d4c9c": {
   "texto": "{\n  \"titulo\": \"Corte de papel que enciende nervios en dedos, labios y lengua\",\n  \"ganchoTexto\": \"CORTA Y DUELE\\nSENSIBILIDAD EXTREMA\",\n  \"resumen\": \"Descubre por qué un simple papel puede generar un dolor tan agudo y persistente.\",\n  \"hashtags\": [\"#dolor\", \"#corte\", \"#nervios\", \"#sensibilidad\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un simple corte de papel puede causar un dolor intenso?\",\n    \"Los dedos, labios y la lengua poseen redes nerviosas densas que detectan la más mínima presión, calor o frío con alta precisión.\",\n    \"Una lesión tan superficial expone las fibras nerviosas sin destruirlas, manteniéndolas operativas y generando una señal de dolor intensa y constante en el cuerpo.\",\n    \"Cada movimiento de la mano reabre la cortada, reactivando el dolor y vez.\",\n    \"¿Alerta útil o molestia innecesaria? Comparte este video con un amigo que haría lo mismo, sígueme y sigue\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1774,29 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797340622344
+ },
+ "507bd151953ca6ecdfeb": {
+  "texto": "{\"titulo\":\"Útero apretado por prostaglandinas, 3 de cada 4\",\"ganchoTexto\":\"CALAMBRES INTENSOS\\n3 DE 4 PERSONAS\",\"resumen\":\"Entiende la verdadera causa del dolor que sientes cada mes.\",\"hashtags\":[\"#menstruación\",\"#ciclo\",\"#dolor\",\"#prostaglandinas\",\"#salud\"],\"escenas\":[\"¿Sabías que 3 de cada 4 personas sienten calambres que aprietan su útero? Son las prostaglandinas las que provocan ese dolor.\",\"Las prostaglandinas, además de contraer el útero, controlan inflamación general en todo. Cuando aumentan, el calambre se vuelve mucho más fuerte.\",\"Un estudio muestra que hasta un 30% de los casos son tan severos que alteran la calidad de vida diaria para las personas afectadas.\",\"La razón es que las prostaglandinas provocan contracciones uterinas intensas durante el periodo.\",\"¿Alivio con calor o con ibuprofeno? Comparte este video con un amigo que haría lo mismo, también sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797358764684
+ },
+ "35c2f6277d73d209a0d1": {
+  "texto": "{\"titulo\":\"Útero apretado por prostaglandinas, 3 de cada 4\",\"ganchoTexto\":\"PROSTAGLANDINAS\\nAPRETAN UTERO\",\"resumen\":\"Descubre por qué los calambres menstruales pueden durar hasta tres días.\",\"hashtags\":[\"#periodos\",\"#prostaglandinas\",\"#dysmenorrhea\",\"#cromos\",\"#salud\"],\"escenas\":[\"¿Sabías que 3 de cada 4 sienten calambres que aprietan su útero y doloroso?\",\"Las prostaglandinas son las culpables, liberadas antes del flujo menstrual, y provocan contracciones intensas que se despliegan rápido.\",\"Cuando sus niveles suben, la contracción uterina se vuelve incontrolable, causando dolor que puede sentirse abdomen y espalda.\",\"Esto explica por qué el dolor puede durar hasta tres días seguidos, y por qué buscar tratamientos alternativos.\",\"¿Dolor o ciencia? Elige o seguir consejo médico. Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797358767993
+ },
+ "f16854879879b0c15977": {
+  "texto": "{\n  \"titulo\": \"Útero apretado: 3 de cada 4 sufren calambres\",\n  \"ganchoTexto\": \"CALAMBRES\\n3 DE CADA 4\",\n  \"resumen\": \"Entiende la razón detrás del dolor que sientes cada mes.\",\n  \"hashtags\": [\"#menstruación\", \"#dolor\", \"#prostaglandinas\", \"#ciclo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que 3 de cada 4 personas sienten calambres al iniciar su período?\",\n    \"Las prostaglandinas, compuestos liberados por el revestimiento uterino, provocan fuertes contracciones que hacen que el útero se apriete durante cada ciclo menstrual.\",\n    \"Cuanto mayor es la cantidad de prostaglandinas, más intensas son las contracciones, generando dolor que se extiende al abdomen, espalda y muslos y ocasionalmente.\",\n    \"Estas contracciones pueden durar uno y tres días, limitando el flujo de oxígeno.\",\n    \"¿Alivio con calor o con ibuprofeno? Comparte este video con un amigo que haría lo mismo, sígueme ahora\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797358769304
+ },
+ "9cea3f22fd7e4130514c": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797358769691
  }
 }
