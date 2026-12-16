@@ -1,0 +1,209 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7217,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-shakira"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.231,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.231,
+   "hasta": 4.463,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.463,
+   "hasta": 6.694,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.694,
+   "hasta": 9.545,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.545,
+   "hasta": 12.397,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.397,
+   "hasta": 15.248,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.248,
+   "hasta": 17.627,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.627,
+   "hasta": 20.007,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.007,
+   "hasta": 22.386,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.386,
+   "hasta": 24.629,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.629,
+   "hasta": 26.873,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.873,
+   "hasta": 29.116,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.116,
+   "hasta": 32.24,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.24,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Shakira",
+   "texto": "SHAKIRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Shakira",
+   "texto": "SHAKIRA",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Descubre",
+   "texto": "DESCUBRE",
+   "ancla": "s4.bombilla1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "Shakira 3D Fidget viral"
+}
