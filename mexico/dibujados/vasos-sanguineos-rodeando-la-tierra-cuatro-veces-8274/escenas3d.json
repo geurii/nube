@@ -1,0 +1,234 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5329,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "globo",
+     "id": "globo0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 1
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 1
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.927,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "globo0"
+  },
+  {
+   "desde": 2.927,
+   "hasta": 5.854,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 5.854,
+   "hasta": 8.617,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.617,
+   "hasta": 11.381,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 11.381,
+   "hasta": 14.144,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "globo2"
+  },
+  {
+   "desde": 14.144,
+   "hasta": 16.511,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.511,
+   "hasta": 18.877,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 18.877,
+   "hasta": 21.243,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.243,
+   "hasta": 23.61,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 23.61,
+   "hasta": 25.797,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.797,
+   "hasta": 27.985,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 27.985,
+   "hasta": 30.172,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.172,
+   "hasta": 32.967,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.967,
+   "hasta": 35.761,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 35.761,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Tierra",
+   "texto": "TIERRA",
+   "ancla": "s0.globo0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "corazón",
+   "texto": "CORAZÓN",
+   "ancla": "s1.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "pulmones",
+   "texto": "PULMONES",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "VASCULOS\n4 VECES"
+}
