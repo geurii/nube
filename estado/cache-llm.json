@@ -1,22 +1,4 @@
 {
- "f421db0fb6bd7c118cbe": {
-  "texto": "{\"titulo\":\"Dolor de parto: la escala que todo lo explica\",\"ganchoTexto\":\"ESCALA 0 A 10\\nDOLOR DE PARTO\",\"resumen\":\"Descubre cómo el dolor del parto se mide y por qué las contracciones parecen calambres.\",\"hashtags\":[\"#dolor\",\"#parto\",\"#constricción\",\"#relajación\",\"#trabajo\"],\"escenas\":[\"¿Sabías que el dolor del parto se mide con una escala de 0 a 10?\",\"Durante cada contracción, el útero se aprieta, comprimiendo vasos sanguíneos y provocando una sensación parecida a un calambre muscular intenso profundo\",\"El dolor llega en ondas; entre contracciones hay pausas que permiten a las mujeres respirar y concentrarse en técnicas de relajación profunda\",\"El origen es el trabajo muscular del útero, no la presión del bebé\",\"¿Escalón de dolor o señal de fuerza? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797134971420
- },
- "8215a576a2b6c7674d25": {
-  "texto": "{\n  \"titulo\": \"Útero contraído 200 veces durante el trabajo de parto\",\n  \"ganchoTexto\": \"ÚTERO 200 VECES\\nEN PARTO\",\n  \"resumen\": \"Entiende por qué el dolor del parto es tan fuerte y cómo se genera.\",\n  \"hashtags\": [\"#parto\", \"#dolor\", \"#embarazo\", \"#uterodurante\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el útero puede contraerse 200 veces durante el trabajo de parto?\",\n    \"Durante cada contracción, el músculo uterino se aprieta, corta el flujo sanguíneo y produce una sensación similar a un calambre muy intenso.\",\n    \"El dolor aparece en ondas, y entre contracciones hay breves pausas que permiten respirar, enfocarse y aplicar técnicas de relajación profunda mental y física.\",\n    \"El origen del dolor es trabajo muscular uterino, no la presión del bebé.\",\n    \"¿Contracción o meditación, cuál prefieres en parto? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797134972707
- },
- "5c8f2577e38a9f9f61ac": {
-  "texto": "{\n  \"titulo\": \"Mano atrapada en papel: diez segundos de dolor\",\n  \"ganchoTexto\": \"PAPEL CORTA\\n10 SEGUNDOS\",\n  \"resumen\": \"Entiende el misterio del dolor que provoca un simple corte de papel.\",\n  \"hashtags\": [\"#papel\", \"#corte\", \"#dolor\", \"#nervios\", \"#manos\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel puede doler hasta diez segundos? La razón está en la delicada estructura de la piel.\",\n    \"Tus dedos y labios poseen una gran cantidad de nociceptores, los receptores que detectan presión y dolor, mucho más que otras áreas.\",\n    \"El corte es tan superficial que rompe la superficie sin dañar las fibras nerviosas, dejándolas totalmente activas y enviando señales intensas al cerebro rápidamente.\",\n    \"Por eso, aunque sea una herida leve, el dolor se percibe como persistente.\",\n    \"¿Prefieres evitar el papel o aceptar el riesgo de dolor? Comparte video con amigo que lo haría, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797134986956
- },
  "f7baa97c41df79007fc8": {
   "texto": "{\"no_respaldadas\":[\"La afirmación de que un corte de papel puede doler hasta diez segundos no está respaldada por el texto fuente.\",\"El gancho \\\"¿Prefieres evitar el papel o aceptar el riesgo de dolor?\\\" no constituye un hecho respaldado por el texto fuente.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
   "proveedor": "Groq",
@@ -1798,5 +1780,23 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797416067818
+ },
+ "6a7eb0839882d592bbad": {
+  "texto": "{\n  \"titulo\": \"Folículo curvo crea rizo en 2 planos\",\n  \"ganchoTexto\": \"RIZO EN 2 PLANOS\\nCURVA INSTANTÁNEA\",\n  \"resumen\": \"Descubre cómo la forma del folículo determina el movimiento sorprendente del cabello.\",\n  \"hashtags\": [\"#cabello\", \"#curvas\", \"#folículo\", \"#keratina\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que el folículo curvo produce curvatura en 2 planos? Ese ángulo inesperado define cómo nace cada rizo desde la raíz.\",\n    \"Los cabellos rizados presentan una sección transversal elíptica, lo que disminuye la rigidez de flexión y facilita la curva natural en el.\",\n    \"Además, los enlaces disulfuro se distribuyen de forma desigual a lo largo del tallo, creando una tensión interna que obliga al cabello a girar.\",\n    \"El folículo curvo empuja el pelo en un ángulo, generando la espiral característica.\",\n    \"¿Dos planos o una sola dirección? Comparte este video con un amigo que haría lo mismo, sígueme ahora\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797436878654
+ },
+ "76cdbaa86f48960b3cff": {
+  "texto": "{\n  \"titulo\":\"Folículo curvo produce rizo en dos planos\",\n  \"ganchoTexto\":\"RIZO EN DOS PLANOS\\nEL SECRETO FOLICULAR\",\n  \"resumen\":\"Descubre por qué la forma del folículo determina la curva del cabello.\",\n  \"hashtags\":[\"#cabello\",\"#curvatura\",\"#folículo\",\"#keratina\",\"#biología\"],\n  \"escenas\":[\n    \"¿Sabías que el folículo curvo genera rizo en dos planos desde la raíz?\",\n    \"Los cabellos rizados tienen una sección transversal elíptica que reduce la rigidez de flexión y permite que la fibra se curve naturalmente.\",\n    \"Los enlaces disulfuro se distribuyen de manera desigual a lo largo del tallo, creando tensión interna que obliga al cabello a girar en espiral.\",\n    \"El folículo curvo empuja el pelo en un ángulo, formando la espiral característica.\",\n    \"¿Dos planos o una sola dirección real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797436882044
+ },
+ "9e28d93e246776dd0401": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797436882872
  }
 }
