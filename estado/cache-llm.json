@@ -1,40 +1,4 @@
 {
- "f7baa97c41df79007fc8": {
-  "texto": "{\"no_respaldadas\":[\"La afirmación de que un corte de papel puede doler hasta diez segundos no está respaldada por el texto fuente.\",\"El gancho \\\"¿Prefieres evitar el papel o aceptar el riesgo de dolor?\\\" no constituye un hecho respaldado por el texto fuente.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797134988164
- },
- "ae528dd3b1537957d324": {
-  "texto": "{\"titulo\":\"Un solo corte de papel expone nervios\",\"ganchoTexto\":\"UN SOLO CORTE DE PAPEL\\nEXPOSE NERVIOS\",\"resumen\":\"El dolor de un corte de papel es más intenso porque expone nervios sin dañarlos.\",\"hashtags\":[\"#corte\",\"#dolor\",\"#nerve\",\"#papel\",\"#sensibilidad\"],\"escenas\":[\"¿Sabías que un solo corte de papel tiene una profundidad perfecta que expone nervios.\",\"Esto sucede en dedos, labios y lengua, donde los nociceptores son densos y mucho más, lo que hace que el dolor sea intenso y persistente.\",\"El corte es tan superficial que no destruye fibras, solo las activa y provocan una respuesta intensa.\",\"Por eso el dolor se siente como si la piel estuviera quemada y la sensación dura minutos.\",\"¿Dolor o curiosidad? Comparte este video con un amigo que haría lo mismo, para probar la teoría sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797134990464
- },
- "1d3fbadc3f103d74f67d": {
-  "texto": "{\n  \"titulo\": \"Corte de papel de menos 2 mm que activa miles de nervios\",\n  \"ganchoTexto\": \"MENOS DE 2 MM\\nACTIVA NERVIOS\",\n  \"resumen\": \"Te explicamos el sorprendente motivo por el que un simple corte de papel duele tanto.\",\n  \"hashtags\": [\"#corte\", \"#dolor\", \"#nervios\", \"#papel\", \"#sensación\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel solo mide menos de 2 mm de profundidad? y sorprende cuánto puede doler al tocarlo inmediatamente.\",\n    \"Los dedos, labios y lengua concentran la mayor cantidad de nociceptores, sensores que detectan presión y dolor con alta precisión en tiempo.\",\n    \"Al ser tan superficial, el corte no destruye las fibras nerviosas, solo las estimula, provocando una señal intensa al cerebro que se mantiene persistente.\",\n    \"Por eso el dolor se percibe como quemadura y dura varios minutos aproximadamente.\",\n    \"¿Corte imposible o simple, cuál prefieres más? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797134991780
- },
- "d0c2aac00136ba751248": {
-  "texto": "{\n  \"titulo\": \"Corte de papel de 2 mm activa miles de nervios\",\n  \"ganchoTexto\": \"CORTES DE PAPEL\\nMENOS DE 2 MM\",\n  \"resumen\": \"Experimenta el sorprendente motivo detrás del intenso dolor de un corte de papel.\",\n  \"hashtags\": [\"#dolor\", \"#papel\", \"#nociceptores\", \"#sensación\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que un corte de papel mide menos de 2 mm de profundidad? Apenas notas la hoja, pero el dolor es inmediato.\",\n    \"Los dedos, labios y lengua concentran la mayor cantidad de nociceptores, sensores que detectan presión y dolor con una precisión excepcional humana.\",\n    \"Al ser tan superficial, el corte no destruye las fibras nerviosas, solo las excita, enviando una señal intensa al cerebro que persiste durante mucho.\",\n    \"Por eso el dolor se percibe como quemadura y puede durar varios minutos.\",\n    \"¿Corte de 2 mm o simple, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797134992802
- },
- "b0315cffb80ebf9a2b53": {
-  "texto": "{\"titulo\":\"Mente de 30 segundos y piano eterno\",\"ganchoTexto\":\"MEMORIA DE 30 SEG\\nREINICIA CADA VEZ\",\"resumen\":\"Una historia fascinante de cómo la música supera una memoria que se borra cada instante.\",\"hashtags\":[\"#amnesia\",\"#piano\",\"#memoria\",\"#neurociencia\",\"#musica\"],\"escenas\":[\"¿Sabías que su memoria dura solo 30 segundos? Cada vez que abre los ojos, su mente se reinicia como si naciera.\",\"No puede guardar una conversación más de dos frases, y olvida incluso su propio nombre en minutos, y con una sonrisa sincera.\",\"A pesar de su amnesia, puede tocar piezas complejas de piano sin práctica, como si su cerebro recordara cada tecla automáticamente en cada concierto.\",\"Su única memoria persistente es el amor por su esposa y su música.\",\"¿Crees que viviría sin recuerdos o atrapado en su música? Comparte video con amigo que lo haría, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797135012594
- },
- "805829b69816777d5e89": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Clive Wearing\",\"Deborah Wearing\"],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797135013437
- },
  "8d13c2180a2f573cd005": {
   "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        { \"tipo\": \"cerebro\", \"x\": 400, \"y\": 250, \"w\": 120, \"h\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 420, \"s\": 200, \"mira\": \"center\", \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"MEMORIA 30S\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"linterna\", \"x\": 380, \"y\": 500, \"w\": 30, \"h\": 30, \"s\": 80, \"ang\": 0 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"cientifico-gen\", \"x\": 150, \"y\": 380, \"s\": 150, \"mira\": \"right\", \"gesto\": \"curioso\", \"accion\": \"pensando\" },\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 380, \"y\": 380, \"s\": 150, \"mira\": \"left\", \"gesto\": \"serio\", \"accion\": \"idea\" }\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [\"REINICIO\"]\n    },\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 420, \"y\": 300, \"w\": 100, \"h\": 70 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"medico-gen\", \"x\": 250, \"y\": 400, \"s\": 170, \"mira\": \"center\", \"gesto\": \"preocupado\", \"accion\": \"llorando\" },\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 340, \"y\": 400, \"s\": 150, \"mira\": \"center\", \"gesto\": \"serio\", \"accion\": \"esposado\" }\n      ],\n      \"efectos\": [\"lluviaFina\"],\n      \"textos\": [\"NUEVO INICIO\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"cerebro\", \"x\": 300, \"y\": 250, \"w\": 120, \"h\": 120 },\n        { \"tipo\": \"onda\", \"x\": 300, \"y\": 200, \"w\": 180, \"h\": 60 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"detective-gen\", \"x\": 200, \"y\": 380, \"s\": 150, \"mira\": \"right\", \"gesto\": \"investigador\", \"accion\": \"pensando\" },\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 380, \"y\": 380, \"s\": 150, \"mira\": \"left\", \"gesto\": \"serio\", \"accion\": \"asustado\" }\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [\"MENTE REINICIADA\"]\n    },\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        { \"tipo\": \"cajaFuerte\", \"x\": 400, \"y\": 260, \"s\": 100, \"abierta\": false }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"guardia-gen\", \"x\": 150, \"y\": 380, \"s\": 150, \"mira\": \"right\", \"gesto\": \"alerta\", \"accion\": \"esposado\" },\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 340, \"y\": 380, \"s\": 150, \"mira\": \"left\", \"gesto\": \"serio\", \"accion\": \"amarrado\" }\n      ],\n      \"efectos\": [\"sirena\"],\n      \"textos\": [\"SEGURIDAD\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"microfono\", \"x\": 380, \"y\": 500, \"s\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 260, \"y\": 380, \"s\": 190, \"mira\": \"center\", \"gesto\": \"serio\", \"accion\": \"idea\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [\"PIANO ETERNO\"]\n    },\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        { \"tipo\": \"cerebro\", \"x\": 350, \"y\": 260, \"w\": 120, \"h\": 120 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 270, \"y\": 420, \"s\": 200, \"mira\": \"center\", \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [\"relampago\"],\n      \"textos\": [\"FIN\"]\n    }\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1762,41 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797436882872
+ },
+ "bb4360dc99c22450c511": {
+  "texto": "{\n  \"titulo\": \"Persona con corazón al revés: 1 % de la población\",\n  \"ganchoTexto\": \"CORAZÓN AL REVÉS\\n1% DE LA GENTE\",\n  \"resumen\": \"Una extraña condición cardíaca altera incluso el gesto de jurar con la mano.\",\n  \"hashtags\": [\"#dextrocardia\", \"#cuerpo\", \"#genética\", \"#curioso\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 1 % de la gente tiene el corazón al revés?\",\n    \"Esta condición se llama dextrocardia y ocurre durante el desarrollo embrionario, sin que la mayoría lo note. Puede acompañarse de síntomas respiratorios.\",\n    \"En algunos casos, la dextrocardia se combina con situs inversus, donde todos los órganos se invierten como en un espejo. Una situación extremadamente rara.\",\n    \"Al jurar con la mano sobre el pecho, romperán la promesa sin saberlo.\",\n    \"¿Corazón al revés, ventaja o problema real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797458636765
+ },
+ "0086fb840972e2411fe4": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797458637179
+ },
+ "6d7f045fa13fcb0aca79": {
+  "texto": "{\n  \"titulo\":\"Alcohol reprograma tu cerebro en 6 minutos\",\n  \"ganchoTexto\":\"ALCOHOL REPROGRAMA\\nEN 6 MINUTOS\",\n  \"resumen\":\"Una sola copa puede cambiar la energía y la genética de tu cerebro.\",\n  \"hashtags\":[\"#alcohol\",\"#cerebro\",\"#genética\",\"#memoria\",\"#neurociencia\"],\n  \"escenas\":[\n    \"¿Sabías que en solo 6 minutos el alcohol ya cambia la energía del cerebro?\",\n    \"Alcohol obliga al cerebro a usar azúcar en lugar de glucosa, su combustible, y reduce la capacidad de concentración durante horas.\",\n    \"Además, altera la expresión de genes en áreas de memoria, modificando receptores de dopamina y provocando cambios duraderos en la forma de aprender cognitiva.\",\n    \"Esto explica por qué basta una copa para afectar juicio y recuerdos inmediatos.\",\n    \"¿Una bebida que reprograma tu cerebro o placer temporal? Comparte este video con amigo haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797458644766
+ },
+ "67c698a326d4daec6df2": {
+  "texto": "{\"no_respaldadas\":[\"Reduce la capacidad de concentración durante horas\",\"Basta una copa para afectar juicio y recuerdos inmediatos\"],\"nombres_de_personas\":[\"Armin Biller\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797458645632
+ },
+ "328dc2f3de9adbfce10c": {
+  "texto": "{\n  \"titulo\": \"6 minutos y el alcohol ya cambia la energía del cerebro\",\n  \"ganchoTexto\": \"CAMBIO EN 6 MINUTOS\\nENERGÍA CEREBRAL\",\n  \"resumen\": \"Mira cómo el alcohol convierte tu cerebro en una máquina distinta en solo minutos.\",\n  \"hashtags\": [\"#alcohol\", \"#cerebro\", \"#genética\", \"#neurociencia\", \"#adicción\"],\n  \"escenas\": [\n    \"¿Sabías que en solo 6 minutos el alcohol ya cambia la energía del cerebro?\",\n    \"El cerebro comienza a usar el azúcar del alcohol como combustible, reemplazando la glucosa que normalmente necesita para funcionar en células.\",\n    \"Además, el alcohol altera la expresión génica en circuitos de memoria, modificando receptores de dopamina y afectando la forma de aprender a largo plazo.\",\n    \"Por eso, aunque tomes una copa, tu cerebro ya está usando otro combustible.\",\n    \"¿Una bebida que reprograma tu cerebro o solo placer momentáneo? Comparte este video con un amigo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797458646463
+ },
+ "b18178e5c706bc147916": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797458646833
  }
 }

@@ -1,18 +1,20 @@
 publicar=1
-Radar viral: lista de hace 7.8 h, no se gasta cuota.
-Probando tema: El pelo rizado se forma porque el folículo es curvo y la queratina se endurece en forma ovalada
-  respaldo viral: 583.636 vistas · Por Dentro De Todo · https://www.youtube.com/shorts/jpRBz9N7RJw
-  Mwmbl (how curly hair forms follicle curvature): 0 resultados, 0 relevantes
-  DuckDuckGo (how curly hair forms follicle curvature): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how curly hair forms follicle curvature): 9 resultados, 9 relevantes
-    pmc.ncbi.nlm.nih.gov: sirve (directo, 73821 letras)
-    keratin.com: sirve (directo, 67596 letras)
-    hbmag.com: sirve (directo, 8738 letras)
-    sebyra.com: sirve (directo, 22948 letras)
-  páginas útiles: 4 (pmc.ncbi.nlm.nih.gov, keratin.com, hbmag.com, sebyra.com)
-  fuentes: pmc.ncbi.nlm.nih.gov, keratin.com, hbmag.com, sebyra.com
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: lista de hace 13.9 h, no se gasta cuota.
+Probando tema: Existen rasgos corporales raros que solo algunas personas poseen
+  respaldo viral: 7.289.029 vistas · Facts' Mine · https://www.youtube.com/shorts/tSU0VgOoYpA
+  Mwmbl (rare human body features examples): 5 resultados, 5 relevantes
+  DuckDuckGo (rare human body features examples): 0 resultados, 0 relevantes
+  DuckDuckGo lite (rare human body features examples): 8 resultados, 8 relevantes
+    grunge.com: sirve (directo, 17757 letras)
+    boredpanda.com: sirve (directo, 3202 letras)
+    independent.co.uk: no habla del tema (2/5 palabras clave)
+    newscientist.com: no se pudo leer (directo 406; archivo 429; lector 401)
+    sciencing.com: sirve (directo, 15224 letras)
+    thelist.com: sirve (directo, 16025 letras)
+  páginas útiles: 4 (grunge.com, boredpanda.com, sciencing.com, thelist.com)
+  fuentes: grunge.com, boredpanda.com, sciencing.com, thelist.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -23,7 +25,23 @@ Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key,
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 6 palabras clave: exist, rasgo, corpo, raros, algun, posee)
+Probando tema: El consumo de alcohol altera el comportamiento porque afecta neurotransmisores cerebrales
+  respaldo viral: 7.245.786 vistas · Nitish Rajput Shorts · https://www.youtube.com/shorts/aih4K_jquTU
+  Mwmbl (how alcohol changes behavior brain chemistry): 2 resultados, 2 relevantes
+  DuckDuckGo (how alcohol changes behavior brain chemistry): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how alcohol changes behavior brain chemistry): 9 resultados, 9 relevantes
+    sciencealert.com: sirve (directo, 6091 letras)
+    livescience.com: sirve (directo, 172329 letras)
+    niaaa.nih.gov: sirve (directo, 3510 letras)
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 54456 letras)
+  páginas útiles: 4 (sciencealert.com, livescience.com, niaaa.nih.gov, pmc.ncbi.nlm.nih.gov)
+  fuentes: sciencealert.com, livescience.com, niaaa.nih.gov, pmc.ncbi.nlm.nih.gov
 NVIDIA NIM: sin modelo
-Tema listo: foliculo-curvo-produce-rizo-en-dos-planos-6f94
-temas=["foliculo-curvo-produce-rizo-en-dos-planos-6f94"]
+  título cambiado porque contaba el giro antes de tiempo ("Alcohol reprograma tu cerebro en 6 minutos" → "En solo 6 minutos el alcohol ya cambia la energía del cerebro")
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Tema listo: 6-minutos-y-el-alcohol-ya-cambia-la-energia-del--6b7d
+temas=["6-minutos-y-el-alcohol-ya-cambia-la-energia-del--6b7d"]
 motivo=ok
