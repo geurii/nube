@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxq2o2t6hxoj",
+    "fecha": "2026-12-16T11:53:50.394Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 científicos que hicieron levitar brazos sin tocar\": Buffer pidió esperar (límite de uso): reintenta en 544549 s"
+  },
+  {
+    "id": "mxq2np7rf967",
+    "fecha": "2026-12-16T11:53:32.775Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 científicos que hicieron levitar brazos sin tocar\" quedó PÚBLICO ahora mismo: https://youtu.be/LA-HpGMYc88"
+  },
+  {
     "id": "mxq0dobvdsae",
     "fecha": "2026-12-16T10:49:45.835Z",
     "canal": "lqns",
@@ -658,23 +674,5 @@
     "tipo": "alerta",
     "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
     "texto": "6 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47540732943"
-  },
-  {
-    "id": "mxav7329mn63",
-    "fecha": "2026-12-05T20:28:07.617Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Falló \"Oficina\" en GitHub | Falló \"Mexico - evaluar guiones\" en GitHub | Llevan más de 36 horas sin publicar"
-  },
-  {
-    "id": "mxas5h0hbqc7",
-    "fecha": "2026-12-05T19:02:53.537Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 2 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 2, 3, 4, 5, 6. No se sustituirán por fotos.. No se  Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 118 rechazados y 189 errores. No se publica. Próximo ciclo en 5 h."
   }
 ]
