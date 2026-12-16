@@ -1,16 +1,19 @@
 {
-  "alertas": {},
-  "fecha": "2026-12-16T09:41:04.383Z",
+  "alertas": {
+    "buffer": "2026-12-16T21:01:46.607Z"
+  },
+  "fecha": "2026-12-16T21:01:46.657Z",
   "ok": [
     "YouTube conectado",
     "analítica autorizada",
     "Groq responde",
     "Gemini responde",
     "Windsor responde",
-    "Buffer responde",
     "sin corridas fallidas en 24 h",
     "hay publicaciones recientes"
   ],
-  "problemas": [],
-  "resumenDia": "2026-12-15"
+  "problemas": [
+    "Buffer no responde bien"
+  ],
+  "resumenDia": "2026-12-16"
 }
