@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-15T18:48:46.302Z",
+  "fecha": "2026-12-16T04:59:02.082Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 24,
+  "publicado": 25,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274",
+      "titulo": "Vasos sanguíneos rodeando la Tierra cuatro veces",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "utero-apretado-3-de-cada-4-sufren-calambres-40a0",
       "titulo": "Útero apretado: 3 de cada 4 sufren calambres",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "hoja-de-afeitar-pierde-37-de-peso-en-24-h-de-aci-630d",
       "titulo": "Hoja de afeitar pierde 37% de peso en 24 h de ácido estomacal",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "alguien-salto-desde-7620-metros-sin-paracaidas-4365",
-      "titulo": "Alguien saltó desde 7620 metros sin paracaídas",
       "estado": "publicado",
       "motivo": ""
     }
