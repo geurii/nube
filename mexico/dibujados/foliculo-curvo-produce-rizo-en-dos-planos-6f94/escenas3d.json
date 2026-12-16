@@ -1,0 +1,198 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7538,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "mono",
+     "id": "mono0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "dinosaurio",
+     "id": "dinosaurio0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.675,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.675,
+   "hasta": 5.35,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 5.35,
+   "hasta": 8.233,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.233,
+   "hasta": 11.117,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 11.117,
+   "hasta": 14,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14,
+   "hasta": 16.235,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "mono0"
+  },
+  {
+   "desde": 16.235,
+   "hasta": 18.469,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 18.469,
+   "hasta": 20.703,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "mono0"
+  },
+  {
+   "desde": 20.703,
+   "hasta": 22.938,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 22.938,
+   "hasta": 25.895,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "dinosaurio0"
+  },
+  {
+   "desde": 25.895,
+   "hasta": 28.852,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 28.852,
+   "hasta": 31.631,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.631,
+   "hasta": 34.409,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 34.409,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "RIZO EN DOS PLANOS\nEL SECRETO FOLICULAR"
+}
