@@ -1,72 +1,92 @@
 publicar=1
-Radar viral: lista de hace 19.9 h, no se gasta cuota.
-Probando tema: Existen rasgos corporales raros que solo algunas personas poseen
-  respaldo viral: 7.289.029 vistas · Facts' Mine · https://www.youtube.com/shorts/tSU0VgOoYpA
-  Mwmbl (rare human body features examples): 5 resultados, 5 relevantes
-  DuckDuckGo (rare human body features examples): 0 resultados, 0 relevantes
-  DuckDuckGo lite (rare human body features examples): 10 resultados, 10 relevantes
-    grunge.com: sirve (directo, 17757 letras)
-    boredpanda.com: sirve (directo, 3202 letras)
-    independent.co.uk: no habla del tema (2/5 palabras clave)
-    newscientist.com: no habla del tema (1/5 palabras clave)
-    thelist.com: sirve (directo, 16025 letras)
-    powerofpositivity.com: sirve (directo, 10433 letras)
-  páginas útiles: 4 (grunge.com, boredpanda.com, thelist.com, powerofpositivity.com)
-  fuentes: grunge.com, boredpanda.com, thelist.com, powerofpositivity.com
-Gemini/gemini-flash-latest: JSON roto (151 letras)
-Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+Radar viral: lista de hace 2.0 h, no se gasta cuota.
+Probando tema: Cómo funciona una polea de cadena manual mediante el movimiento del lever.
+  respaldo viral: 857.136 vistas · GearCore Insider  · https://www.youtube.com/shorts/8sAKIkZuoco
+  Mwmbl (how lever chain hoist works inside): 0 resultados, 0 relevantes
+  DuckDuckGo (how lever chain hoist works inside): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how lever chain hoist works inside): 0 resultados, 0 relevantes
+  Bing (how lever chain hoist works inside): 0 resultados, 0 relevantes
+  Mwmbl (how lever chain hoist works inside explained): 0 resultados, 0 relevantes
+  DuckDuckGo (how lever chain hoist works inside explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how lever chain hoist works inside explained): 10 resultados, 9 relevantes
+    commgearpro.com: sirve (directo, 5183 letras)
+    voittocrane.com: no se pudo leer (directo 403; archivo 429; lector 401)
+    hoists.com: sirve (directo, 7913 letras)
+    qdpowerful.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    chainhoist.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    hhilifting.com: sirve (directo, 5674 letras)
+    kylift.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    tbmcrane.com: sirve (directo, 8799 letras)
+  páginas útiles: 4 (commgearpro.com, hoists.com, hhilifting.com, tbmcrane.com)
+  fuentes: commgearpro.com, hoists.com, hhilifting.com, tbmcrane.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
-OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
-  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 6 palabras clave: exist, rasgo, corpo, raros, algun, posee)
-Probando tema: El consumo de alcohol altera el comportamiento porque afecta neurotransmisores cerebrales
-  respaldo viral: 7.245.786 vistas · Nitish Rajput Shorts · https://www.youtube.com/shorts/aih4K_jquTU
-  Mwmbl (how alcohol changes behavior brain chemistry): 2 resultados, 2 relevantes
-  DuckDuckGo (how alcohol changes behavior brain chemistry): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how alcohol changes behavior brain chemistry): 8 resultados, 8 relevantes
-    sciencealert.com: sirve (directo, 6091 letras)
-    livescience.com: sirve (directo, 172329 letras)
-    pmc.ncbi.nlm.nih.gov: sirve (lector, 85121 letras)
-    niaaa.nih.gov: sirve (directo, 3510 letras)
-  páginas útiles: 4 (sciencealert.com, livescience.com, pmc.ncbi.nlm.nih.gov, niaaa.nih.gov)
-  fuentes: sciencealert.com, livescience.com, pmc.ncbi.nlm.nih.gov, niaaa.nih.gov
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
 SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+  título cambiado porque contaba el giro antes de tiempo ("Palanca levanta 10,000 libras sin motor" → "El 68% de líneas de procesamiento usan una palanca para levantar cargas")
 NVIDIA NIM: sin modelo
-  título cambiado porque contaba el giro antes de tiempo ("Cerebro en 6 minutos: alcohol reprograma tu ADN" → "En 6 minutos tras beber tres cervezas cambia el cerebro")
+NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):
-Probando tema: El cuerpo humano funciona de manera diferente a lo que solemos imaginar
-  respaldo viral: 7.736.672 vistas · Facts' Mine · https://www.youtube.com/shorts/HCW-RUvLFW4
-  Mwmbl (surprising facts about human body functions): 0 resultados, 0 relevantes
-  DuckDuckGo (surprising facts about human body functions): 0 resultados, 0 relevantes
-  DuckDuckGo lite (surprising facts about human body functions): 10 resultados, 9 relevantes
-    factretriever.com: sirve (directo, 2297 letras)
-    qz.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    boredpanda.com: sirve (directo, 5091 letras)
-    integrishealth.org: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    sciencetimes.com: sirve (directo, 6011 letras)
-    natgeokids.com: sirve (directo, 5339 letras)
-  páginas útiles: 4 (factretriever.com, boredpanda.com, sciencetimes.com, natgeokids.com)
-  fuentes: factretriever.com, boredpanda.com, sciencetimes.com, natgeokids.com
-NVIDIA NIM: sin modelo
+  título cambiado porque contaba el giro antes de tiempo ("Palanca de cadena: 68% de líneas industriales levantan sin electricidad" → "El 68% de las líneas usan una palanca para levantar cargas")
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
 NVIDIA NIM: sin modelo
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"70d9837d67d9b9185991dd7ad37d5076" }
-OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"ad293b4714477252ac70a9572b80ca15" }
-OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"b8d98b3f4eedf10ef26b0b16a8a57436" }
-Todas las IA están en su límite por minuto: se espera 12 s y se reintenta (ronda 2 de 3).
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):
+Probando tema: Cómo funciona el proceso de lavado dentro de un lavavajillas.
+  respaldo viral: 1.705.128 vistas · LG India · https://www.youtube.com/shorts/KW_SJRBdUnc
+  Mwmbl (how dishwasher works inside): 5 resultados, 5 relevantes
+  DuckDuckGo (how dishwasher works inside): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how dishwasher works inside): 8 resultados, 7 relevantes
+    github.com: no habla del tema (0/3 palabras clave)
+    fortune.com: sirve (directo, 21459 letras)
+    stackoverflow.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    stackoverflow.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    stackoverflow.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    whirlpool.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    home.howstuffworks.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    allkitchentips.com: sirve (directo, 8805 letras)
+    explainthatstuff.com: sirve (directo, 13113 letras)
+    reviewed.com: sirve (directo, 5263 letras)
+  páginas útiles: 4 (fortune.com, allkitchentips.com, explainthatstuff.com, reviewed.com)
+  fuentes: fortune.com, allkitchentips.com, explainthatstuff.com, reviewed.com
 NVIDIA NIM: sin modelo
-Tema listo: vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274
-temas=["vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274"]
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  título cambiado porque contaba el giro antes de tiempo ("Dos brazos giratorios y la presión que limpia platos" → "Solo dos brazos giratorios limpian todo el interior de un lavavajillas")
+NVIDIA NIM: sin modelo
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per network. Retry after 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"fd0b2c77a95412454fe9e17a5e6db52d" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"0bfe4e11cf820001377fd97fc7bfa46b" }
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+Todas las IA están en su límite por minuto: se espera 9 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"d55a1378d379ef4f7491f921da0fbe5e" }
+Todas las IA están en su límite por minuto: se espera 6 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Todas las IA están en su límite por minuto: se espera 18 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Todas las IA están en su límite por minuto: se espera 3 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Tema listo: dos-brazos-giratorios-limpian-todo-el-interior-d-273c
+temas=["dos-brazos-giratorios-limpian-todo-el-interior-d-273c"]
 motivo=ok

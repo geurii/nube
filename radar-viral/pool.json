@@ -9803,7 +9803,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-16T22:13:26.652Z",
+   "cambiado": "2026-12-16T10:13:26.652Z"
   },
   {
    "id": "alUr379VdSo",
@@ -10220,8 +10223,9 @@
     "busqueda": "how dishwasher works inside",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "dos-brazos-giratorios-limpian-todo-el-interior-d-273c",
+   "cambiado": "2026-12-16T10:14:27.823Z"
   },
   {
    "id": "3mF94XHVXI0",

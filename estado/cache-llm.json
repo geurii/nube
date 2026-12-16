@@ -1,82 +1,4 @@
 {
- "2bb95014fb4f9d8b48e3": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"manzana\", \"x\": 80, \"y\": 600, \"w\": 100, \"h\": 100 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 350, \"y\": 420, \"s\": 190, \"mira\": \"derecha\", \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [ { \"texto\": \"30-120 MIN\", \"y\": 200, \"x\": 250, \"tamano\": 120 } ]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"documento\", \"x\": 70, \"y\": 620, \"w\": 120, \"h\": 80 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"cientifico-gen\", \"x\": 280, \"y\": 430, \"s\": 200, \"mira\": \"izquierda\", \"gesto\": \"serio\", \"accion\": \"idea\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [ { \"texto\": \"ÁCIDO ESTÓM\", \"y\": 180, \"x\": 260, \"tamano\": 110 } ]\n    },\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        { \"tipo\": \"celular\", \"x\": 400, \"y\": 620, \"w\": 100, \"h\": 180 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-traje-gen\", \"x\": 200, \"y\": 410, \"s\": 190, \"mira\": \"derecha\", \"gesto\": \"neutral\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [ { \"texto\": \"TIEMPO LIMITE\", \"y\": 210, \"x\": 250, \"tamano\": 115 } ]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"cinta\", \"y\": 500 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"mujer-ejecutiva-gen\", \"x\": 150, \"y\": 420, \"s\": 180, \"mira\": \"centro\", \"gesto\": \"serio\", \"accion\": \"pensando\" },\n        { \"ficha\": \"detective-gen\", \"x\": 380, \"y\": 420, \"s\": 180, \"mira\": \"centro\", \"gesto\": \"atento\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [ { \"texto\": \"NO CORROE\", \"y\": 190, \"x\": 260, \"tamano\": 120 } ]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        { \"tipo\": \"manzana\", \"x\": 460, \"y\": 610, \"w\": 100, \"h\": 100 }\n      ],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 120, \"y\": 430, \"s\": 170, \"mira\": \"derecha\", \"gesto\": \"asustado\", \"accion\": \"asustado\" },\n        { \"ficha\": \"cientifico-gen\", \"x\": 340, \"y\": 430, \"s\": 170, \"mira\": \"izquierda\", \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [],\n      \"textos\": [ { \"texto\": \"COMIDA\", \"y\": 220, \"x\": 250, \"tamano\": 110 } ]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [],\n      \"sujetos\": [\n        { \"ficha\": \"hombre-oscuro-gen\", \"x\": 270, \"y\": 440, \"s\": 200, \"mira\": \"centro\", \"gesto\": \"serio\", \"accion\": \"pensando\" }\n      ],\n      \"efectos\": [ \"flash\" ],\n      \"textos\": [ { \"texto\": \"TIEMPO INSUFICIENTE\", \"y\": 200, \"x\": 240, \"tamano\": 130 } ]\n    }\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797098928742
- },
- "2a8b49efc162b7c41c35": {
-  "texto": "{\n  \"tomas\": [\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        {\"tipo\":\"documento\",\"x\":80,\"y\":500,\"w\":200,\"h\":120}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":270,\"y\":420,\"s\":190,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"pensando\"}\n      ],\n      \"efectos\": [],\n      \"textos\": [\"ÁCIDO DESSTRUCTOR\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        {\"tipo\":\"celular\",\"x\":350,\"y\":460,\"w\":80,\"h\":140}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"cientifico-gen\",\"x\":150,\"y\":420,\"s\":150,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"pensando\"}\n      ],\n      \"efectos\": [\"flash\"],\n      \"textos\": [\"¿CORROSIVO?\"]\n    },\n    {\n      \"fondo\": \"hospital\",\n      \"props\": [\n        {\"tipo\":\"documento\",\"x\":70,\"y\":520,\"w\":190,\"h\":110}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":280,\"y\":440,\"s\":180,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"pensando\"}\n      ],\n      \"efectos\": [],\n      \"textos\": [\"ÁCIDO EN LAB\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        {\"tipo\":\"celular\",\"x\":320,\"y\":460,\"w\":80,\"h\":140},\n        {\"tipo\":\"celular\",\"x\":80,\"y\":460,\"w\":80,\"h\":140}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":150,\"y\":420,\"s\":130,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"idea\"},\n        {\"ficha\":\"mujer-ejecutiva-gen\",\"x\":380,\"y\":420,\"s\":130,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"idea\"}\n      ],\n      \"efectos\": [\"glitch\"],\n      \"textos\": [\"COMPARTE\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        {\"tipo\":\"selloRojo\",\"x\":250,\"y\":300,\"w\":120,\"h\":120,\"desde\":1}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":260,\"y\":440,\"s\":150,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"asustado\"}\n      ],\n      \"efectos\": [\"rayos\"],\n      \"textos\": [\"ENVIAR\"]\n    },\n    {\n      \"fondo\": \"laboratorio\",\n      \"props\": [\n        {\"tipo\":\"microfono\",\"x\":300,\"y\":460,\"s\":100}\n      ],\n      \"sujetos\": [\n        {\"ficha\":\"hombre-oscuro-gen\",\"x\":270,\"y\":420,\"s\":180,\"mira\":0,\"gesto\":\"serio\",\"accion\":\"idea\"}\n      ],\n      \"efectos\": [],\n      \"textos\": [\"SÍGUEME\"]\n    }\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797098946868
- },
- "25e08956ccfa9e9c9ef4": {
-  "texto": "{\n  \"titulo\": \"Gemelo que desaparece en 6 semanas: el misterio del embarazo\",\n  \"ganchoTexto\": \"DESAPARICIÓN\\nEN 6 SEMANAS\",\n  \"resumen\": \"Una sorprendente condición que transforma un embarazo doble en uno solo sin dejar rastro.\",\n  \"hashtags\": [\"#embarazo\", \"#gemelos\", \"#sindrome\", \"#primertrimestre\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un gemelo puede desaparecer en solo 6 semanas? El cuerpo lo reabsorbe y a veces ni notas la pérdida total.\",\n    \"Muchas mujeres ni siquiera saben que fueron gemelas porque los síntomas se confunden con un embarazo normal en el primer trimestre temprano.\",\n    \"Aunque desaparezca, el gemelo puede influir en el crecimiento del otro, aumentando riesgos de parto prematuro o bajo peso según algunos estudios recientes más.\",\n    \"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\n    \"¿Crees que es una tragedia o una curiosidad? Comparte este video con un amigo haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797116851422
- },
- "f824704418e98014c461": {
-  "texto": "{\"titulo\":\"Mujer descubre que su gemelo desapareció antes de la semana 12\",\"ganchoTexto\":\"GEMELO DESAPARECE\\nANTES DE 12 SEMANAS\",\"resumen\":\"Un embarazo que empieza con dos corazones y termina con uno sin que lo notes.\",\"hashtags\":[\"#embarazo\",\"#gemelos\",\"#maternidad\",\"#salud\",\"#ultrasonido\"],\"escenas\":[\"¿Sabías que un gemelo puede desaparecer antes de la semana 12, sin que la madre lo note, durante el primer trimestre?\",\"Muchas embarazadas nunca descubren que fueron gemelas porque el sangrado leve y los calambres se confunden con síntomas normales del primer trimestre.\",\"Algunos estudios indican que el gemelo desaparecido puede elevar el riesgo de parto prematuro o bajo peso en el hermano que sobrevive del embarazo.\",\"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\"¿Tragedia o simple curiosidad para las madres? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797116868002
- },
- "be2b35faabd5b13885d1": {
-  "texto": "{\"titulo\":\"Mujer observa eco y pierde gemelo en 12 semanas\",\"ganchoTexto\":\"GEMELO DESAPARECE\\nANTES DE 12 SEMANAS\",\"resumen\":\"Entiende el extraño proceso que transforma dos embriones en uno solo.\",\"hashtags\":[\"gemelos\",\"embarazo\",\"maternidad\",\"salud\",\"ultrasonido\"],\"escenas\":[\"¿Sabías que un gemelo puede desaparecer antes de la semana 12?\",\"Muchas madres no notan la pérdida porque el sangrado leve y los calambres se confunden con síntomas normales del embarazo temprano total.\",\"Algunos estudios sugieren que el gemelo desaparecido puede aumentar el riesgo de parto prematuro o de bajo peso en el bebé que sobrevive final.\",\"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\"¿Misterio médico o simple hecho natural? Comparte este video con un amigo que haría lo mismo, por sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797116878150
- },
- "d7e654409d6eb21151bf": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Mujer observa eco y pierde gemelo en 12 semanas\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797116882514
- },
- "553787f65ef5898ddcf6": {
-  "texto": "{\n  \"titulo\": \"Gemelo que desaparece antes de la semana 12\",\n  \"ganchoTexto\": \"GEMELO QUE DESAPARECE\\nANTES DE 12 SEMANAS\",\n  \"resumen\": \"Entérate del sorprendente proceso que borra a un gemelo sin que la madre lo note.\",\n  \"hashtags\": [\"#gemelos\", \"#embarazo\", \"#salud\", \"#maternidad\", \"#sindrome\"],\n  \"escenas\": [\n    \"¿Sabías que un gemelo puede desaparecer antes de la semana 12? En muchos casos la madre ni se percata totalmente todavía.\",\n    \"Muchas madres no notan la pérdida porque el sangrado leve y los calambres se confunden con síntomas normales del embarazo temprano total.\",\n    \"Algunos estudios sugieren que el gemelo desaparecido puede aumentar el riesgo de parto prematuro o de bajo peso en el bebé que sobrevive final.\",\n    \"Esto es el síndrome del gemelo desaparecido, una pérdida temprana sin señal visible.\",\n    \"¿Desapareció o nunca existió? Ahora por favor comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797116896732
- },
- "3fef3c7c0c39be09a257": {
-  "texto": "{\"titulo\":\"Simeón el monje sobre una columna de 6 metros\",\"ganchoTexto\":\"40 AÑOS EN EL AIRE\\nCOLUMNA DE 6M\",\"resumen\":\"Una forma extrema de buscar la soledad que cambió la historia de la fe.\",\"hashtags\":[\"#stylite\",\"#monje\",\"#pilar\",\"#oración\",\"#historia\"],\"escenas\":[\"¿Sabías que Simeón vivió 40 años sobre una columna sin bajar?\",\"Comenzó en una columna de apenas tres metros, pero la reemplazaron varias veces hasta alcanzar casi seis metros de altura sobre él.\",\"A diario, una pequeña escalera permitía a cientos de peregrinos subir al cuadrado de un metro donde él rezaba sin descanso ni una pausa.\",\"Su truco fue buscar soledad vertical, no horizontal, para mantener la vida monástica.\",\"¿Aislamiento total o devoción extrema? Entonces elige Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797116917584
- },
- "23f883f95034caef3aa0": {
-  "texto": "{\"titulo\":\"Monje sobre una columna de 20 metros\",\"ganchoTexto\":\"¿Sabías que\\nuna columna de 20 metros\\n?\",\"resumen\":\"Un monje vivió décadas sobre una columna, enseñando y rezando a quienes lo visitaban.\",\"hashtags\":[\"#simon\",\"#pilas\",\"#ascetismo\",\"#monje\",\"#pilar\"],\"escenas\":[\"¿Sabías que una columna de 20 metros\\n?\",\"Comenzó en una columna de 9 metros, luego pasaron a 20 metros para permanecer en su retiro.\",\"Cada día, una escalera permitía a pocos peregrinos subir al pequeño cuadrado donde rezaba sin cesar.\",\"El secreto fue buscar soledad vertical, no horizontal, para mantener su vida monástica.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797116930879
- },
- "ad9249f795f00637655b": {
-  "texto": "{\n  \"titulo\": \"Monje que rezó 40 años sobre una columna de 20 metros\",\n  \"ganchoTexto\": \"MONJE EN COLUMNA\\n40 AÑOS 20M\",\n  \"resumen\": \"Una historia de devoción extrema que desafía los límites de la soledad humana.\",\n  \"hashtags\": [\"#estilo\", \"#monjes\", \"#ascetismo\", \"#historia\", \"#siria\"],\n  \"escenas\": [\n    \"¿Sabías que un monje vivió 40 años sobre una columna de 20 metros?\",\n    \"Comenzó con una columna de apenas 9 metros, la reemplazaron veces hasta alcanzar los 20 metros, manteniendo una platforma de un metro cuadrado.\",\n    \"Cada tarde permitía que unos pocos peregrinos subieran por una escalera hasta el cuadrado para escuchar sus consejos y rezos y pedir oraciones.\",\n    \"Su búsqueda era una soledad vertical para proteger su vida monástica y su.\",\n    \"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme en su desafío último.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797116944867
- },
- "8d0a28cd35862152018d": {
-  "texto": "{\n  \"titulo\": \"Monje que vivió 40 años en la cima de una columna\",\n  \"ganchoTexto\": \"MONJE EN CIMA\\n40 AÑOS\",\n  \"resumen\": \"Una historia de fe que desafía los límites humanos.\",\n  \"hashtags\": [\"#monje\", \"#oración\", \"#historia\", \"#santidad\", \"#ascetismo\"],\n  \"escenas\": [\n    \"¿Sabías que un monje vivió 40 años sobre una columna realmente?\",\n    \"Comenzó con una columna pequeña, la reemplazaron varias veces hasta quedar más alta, con una plataforma de un metro cuadrado para rezar.\",\n    \"Cada tarde permitía que unos pocos peregrinos subieran por una escalera hasta el pequeño cuadrado para escuchar sus consejos y oraciones y sus peticiones.\",\n    \"Buscaba una soledad para proteger su vida monástica y mantenerse en oración constante.\",\n    \"¿Devoción extrema o locura? Comparte este video con un amigo que haría lo mismo, y sus ideas sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797116958678
- },
- "23b8839ac05c246d1b5b": {
-  "texto": "{\n  \"titulo\": \"Escala de dolor del parto: de 0 a 10\",\n  \"ganchoTexto\": \"DOLOR DEL PARTO\\nESCALA 0‑10\",\n  \"resumen\": \"Entiende por qué el parto duele tanto y la forma de evaluarlo.\",\n  \"hashtags\": [\"#parto\", \"#dolor\", \"#embarazo\", \"#salud\", \"#maternidad\"],\n  \"escenas\": [\n    \"¿Sabías que el dolor del parto se mide con escala de 0 a 10?\",\n    \"Durante la contracción, los músculos uterinos se aprietan tanto que reducen el flujo de oxígeno, creando una sensación similar a calambre.\",\n    \"El dolor aparece en ondas; entre contracciones la intensidad disminuye, permitiendo a muchas mujeres enfocarse en la respiración y profunda mental relajación.\",\n    \"La parte del sufrimiento proviene del trabajo muscular del útero, no del bebé.\",\n    \"¿Escoger 0‑10 o confiar en tu instinto? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797134891354
- },
- "bbc3b79183f0784d0cc1": {
-  "texto": "{\"titulo\":\"Escala de dolor del parto: 0 a 10 y su verdadero origen\",\"ganchoTexto\":\"PARTO EN ESCALA\\n0 A 10\",\"resumen\":\"Descubre por qué el dolor del parto proviene del trabajo del útero y no del bebé.\",\"hashtags\":[\"#parto\",\"#dolor\",\"#embarazo\",\"#salud\",\"#maternidad\"],\"escenas\":[\"¿Sabías que el dolor del parto se mide con escala de 0 a 10?\",\"Durante contracción, los músculos uterinos se aprietan tanto que el flujo de oxígeno se reduce, creando una sensación similar a un calambre.\",\"El dolor llega en ondas; entre contracciones disminuye, permitiendo a muchas mujeres enfocarse en la respiración y en la relajación mental profunda.\",\"La causa es el trabajo muscular del útero, no la presión del bebé.\",\"¿Confiar en la escala o en tu instinto? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797134968507
- },
  "f421db0fb6bd7c118cbe": {
   "texto": "{\"titulo\":\"Dolor de parto: la escala que todo lo explica\",\"ganchoTexto\":\"ESCALA 0 A 10\\nDOLOR DE PARTO\",\"resumen\":\"Descubre cómo el dolor del parto se mide y por qué las contracciones parecen calambres.\",\"hashtags\":[\"#dolor\",\"#parto\",\"#constricción\",\"#relajación\",\"#trabajo\"],\"escenas\":[\"¿Sabías que el dolor del parto se mide con una escala de 0 a 10?\",\"Durante cada contracción, el útero se aprieta, comprimiendo vasos sanguíneos y provocando una sensación parecida a un calambre muscular intenso profundo\",\"El dolor llega en ondas; entre contracciones hay pausas que permiten a las mujeres respirar y concentrarse en técnicas de relajación profunda\",\"El origen es el trabajo muscular del útero, no la presión del bebé\",\"¿Escalón de dolor o señal de fuerza? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1720,83 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797394121044
+ },
+ "960f88520ba343f452fb": {
+  "texto": "{\"titulo\":\"Palanca levanta 10,000 libras sin motor\",\"ganchoTexto\":\"LEVANTA 10,000\\nLIBRAS SIN ENERGÍA\",\"resumen\":\"Descubre cómo una simple palanca puede mover toneladas sin energía eléctrica.\",\"hashtags\":[\"#palanca\",\"#levante\",\"#cadenas\",\"#mecanismo\",\"#industria\"],\"escenas\":[\"¿Sabías que el 68% de líneas de procesamiento usan una palanca para levantar cargas? y funciona sin electricidad ni hidráulicos adicionales.\",\"Cada movimiento del brazo impulsa un tren de engranajes de trinquete que avanza la cadena paso a paso, como un reloj mecánico.\",\"Esta precisión permite levantar hasta diez mil libras sin riesgo de sobrecarga, pero su verdadera ventaja es la total independencia de energía eléctrica externa.\",\"En realidad, es una polea de cadena manual con palanca y freno automático.\",\"¿Prefieres fuerza sin motor o velocidad con electricidad? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797416000473
+ },
+ "2e91700413b8e7ab47f4": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Esta precisión permite levantar hasta diez mil libras sin riesgo de sobrecarga\",\n    \"En realidad, es una polea de cadena manual con palanca y freno automático\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"¿Sabías que el 68% de líneas de procesamiento usan una palanca para levantar cargas? y funciona sin electricidad ni hidráulicos adicionales.\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797416002289
+ },
+ "1a6cede41f49d56186db": {
+  "texto": "{\n  \"titulo\": \"El 68% de líneas usan una palanca para levantar cargas\",\n  \"ganchoTexto\": \"68% DE LÍNEAS\\nUSAN PALANCA\",\n  \"resumen\": \"Una simple palanca logra mover cientos de kilogramos sin ningún motor.\",\n  \"hashtags\": [\"#levante\", \"#palanca\", \"#carga\", \"#seguridad\", \"#industrial\"],\n  \"escenas\": [\n    \"¿Sabías que el 68% de líneas usan una palanca para levantar cargas?\",\n    \"Cada tirón del brazo mueve un tren de engranajes de trinquete que avanza la cadena, como el tic de un reloj mecánico.\",\n    \"Aunque puede elevar cientos de kilogramos, su mayor ventaja es operar sin energía externa, cumpliendo normas de seguridad en atmósferas explosivas y sin riesgo.\",\n    \"En realidad, es una polea de cadena con palanca y freno de carga.\",\n    \"¿Prefieres fuerza sin motor o velocidad con electricidad? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416003266
+ },
+ "11509bf48849dc6f9ff6": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta el artículo definido en \\\"¿Sabías que el 68% de líneas usan una palanca...\\\"; debería ser \\\"el 68% de **las** líneas\\\".\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416003698
+ },
+ "dba56b0278340c83b727": {
+  "texto": "{\"titulo\":\"Palanca de cadena: 68% de líneas industriales levantan sin electricidad\",\"ganchoTexto\":\"PALANCA DE CADENA\\n68% DE LÍNEAS\",\"resumen\":\"Mira cómo una simple palanca convierte el esfuerzo humano en un levantamiento preciso y seguro.\",\"hashtags\":[\"#palanca\",\"#hoist\",\"#seguridad\",\"#industria\",\"#mecanica\"],\"escenas\":[\"¿Sabías que el 68% de las líneas usan una palanca para levantar cargas?\",\"Cada tirón convierte el movimiento lineal del brazo en un ascenso vertical, como el tic de un reloj sin motor mecánico.\",\"Aunque puede levantar hasta 10.000 kg, su mayor ventaja es su fiabilidad sin energía, cumpliendo normas para atmósferas explosivas en cualquier entorno industrial y seguro.\",\"El secreto: un tren de engranajes de doble trinquete controla cada movimiento exacto.\",\"¿Prefieres un levantador sin motor o uno eléctrico que acelera la carga en cualquier entorno de trabajo industrial?\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797416005256
+ },
+ "0766cd3f425ac74460e1": {
+  "texto": "{\n  \"titulo\": \"El 68% de líneas industriales levanta cargas con solo el brazo\",\n  \"ganchoTexto\": \"LEVANTAN CARGAS\\n68% SOLO CON BRAZO\",\n  \"resumen\": \"Una simple palanca logra lo que la energía eléctrica no puede.\",\n  \"hashtags\": [\"#levantamiento\", \"#palanca\", \"#industria\", \"#mecanica\", \"#seguridad\"],\n  \"escenas\": [\n    \"¿Sabías que el 68% de líneas industriales levanta cargas solo con el brazo?\",\n    \"Cada tirón de la palanca transforma el movimiento lineal del antebrazo en un ascenso vertical, como el tictac de un reloj mecánico.\",\n    \"Puede levantar hasta 10 000 kg, pero su mayor ventaja es operar sin electricidad, cumpliendo normas explosivas y evitando cualquier caída de energía en el entorno.\",\n    \"Un tren de engranajes doble trinquete controla cada paso, garantizando movimiento exacto seguro.\",\n    \"¿Prefieres usar fuerza humana o energía eléctrica? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416006242
+ },
+ "8e30477e6b2e377f9f91": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Puede levantar hasta 10000 kg\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416006648
+ },
+ "1866bf9017655647070d": {
+  "texto": "{\"titulo\":\"Ducha de platos: 130°C y 3‑5 litros por ciclo\",\"ganchoTexto\":\"¿Sabías que\\n130°C de agua\",\"resumen\":\"Un vistazo al proceso secreto que hace que tus platos salgan relucientes en menos de 30 segundos.\",\"hashtags\":[\"#lavavajillas\",\"#cocina\",\"#tecnología\",\"#limpieza\",\"#eficiencia\"],\"escenas\":[\"¿Sabías que 130°C de agua limpia platos en 3‑5 litros?\",\"El agua entra, se calienta y se dispara a alta presión sobre cada plato.\",\"Los brazos giratorios crean chorros que eliminan restos sin tocar el utensilio.\",\"El sistema controla la temperatura y la presión para maximizar la limpieza.\",\"¿Calor o presión? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797416012085
+ },
+ "3683d8da45c9e7e7f78c": {
+  "texto": "{\n  \"titulo\": \"Dos brazos giratorios y la presión que limpia platos\",\n  \"ganchoTexto\": \"2 BRAZOS GIRA\\nLIMPIAN PLATOS\",\n  \"resumen\": \"Descubre cómo dos simples brazos y la presión hacen magia en tu cocina.\",\n  \"hashtags\": [\"#lavavajillas\", \"#agua\", \"#presión\", \"#limpieza\", \"#cocina\"],\n  \"escenas\": [\n    \"¿Sabías que solo dos brazos giratorios limpian todo el interior de un lavavajillas? y el detergente se mezcla en el fondo.\",\n    \"Al cerrar la puerta, la válvula de entrada permite que el agua llegue al compartimento inferior, donde el elemento calefactor la calienta.\",\n    \"Las bombas impulsan el agua a través de los tubos hasta los dos brazos, que giran como rociadores y expulsan chorros que golpean plato.\",\n    \"Un sensor monitorea la temperatura y la presión, ajustando el ciclo para eficiencia.\",\n    \"¿Temperatura o presión, cuál controla la limpieza? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416013439
+ },
+ "f083a8c23d02ffb09c4d": {
+  "texto": "{\"no_respaldadas\":[\"el detergente se mezcla en el fondo\",\"Un sensor monitorea la temperatura y la presión, ajustando el ciclo para eficiencia\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797416032781
+ },
+ "6fca025efc99242aace2": {
+  "texto": "{\"titulo\":\"Dos brazos giratorios que limpian todo el interior del lavavajillas\",\"ganchoTexto\":\"DOS BRAZOS\\nLIMPIAN TODO\",\"resumen\":\"Un lavavajillas usa dos brazos giratorios y agua caliente para eliminar residuos sin mover los platos.\",\"hashtags\":[\"#lavavajillas\",\"#paddles\",\"#calor\",\"#spray\",\"#limpieza\"],\"escenas\":[\"¿Sabías que el lavavajillas usa solo dos brazos giratorios para limpiar en todo el interior?\",\"Al cerrar la puerta, la válvula abre y el agua caliente entra en la cuba inferior, donde se calienta el agua durante.\",\"El elemento calefactor eleva la temperatura a 130 °C, luego una bomba impulsa el agua hacia dos brazos que giran como rociadores sobre los platos.\",\"Los chorros golpean cada plato, eliminando residuos sin que se muevan técnicamente efectivo.\",\"¿Giros o chorros, cuál decide la limpieza? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797416040306
+ },
+ "18e225b5b72dbda67586": {
+  "texto": "{\"titulo\":\"Dos brazos giratorios limpian todo el interior del lavavajillas\",\"ganchoTexto\":\"LAVAVAJILLAS\\n2 BRAZOS GIRA\",\"resumen\":\"Aprende el secreto de la limpieza perfecta con solo dos brazos giratorios.\",\"hashtags\":[\"lavavajillas\",\"cocina\",\"tecnología\",\"hogar\",\"limpieza\"],\"escenas\":[\"¿Sabías que el lavavajillas solo tiene dos brazos giratorios para limpiar todo su interior?\",\"Al cerrar la puerta, la válvula se abre y el agua caliente llena la cuba inferior, calentándose gradualmente para iniciar el ciclo.\",\"El elemento calefactor calienta el agua y una bomba la impulsa hacia los dos brazos que giran rociadores con fuerza sobre los platos sucios.\",\"Solo el nivel bajo se llena, no todo el interior, como un lavadero.\",\"¿Brazos o chorros, cuál realmente limpia mejor? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797416063925
+ },
+ "73d0ed58f488fdbb1da4": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797416067818
  }
 }
