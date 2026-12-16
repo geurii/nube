@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxqcknuhbpwv",
+    "fecha": "2026-12-16T16:31:07.193Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Folículo curvo produce rizo en dos planos\": Buffer pidió esperar (límite de uso): reintenta en 527913 s"
+  },
+  {
+    "id": "mxqciqewm4fz",
+    "fecha": "2026-12-16T16:29:37.208Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Folículo curvo produce rizo en dos planos\" quedó PÚBLICO ahora mismo: https://youtu.be/X8h8a4L7308"
+  },
+  {
     "id": "mxq2o2t6hxoj",
     "fecha": "2026-12-16T11:53:50.394Z",
     "canal": "lqns",
@@ -656,23 +672,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 118 rechazados y 191 errores. Próximo ciclo en 2 h."
-  },
-  {
-    "id": "mxav737rnk7e",
-    "fecha": "2026-12-05T20:28:07.815Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Llevan más de 36 horas sin publicar",
-    "texto": "El último video público salió hace 44 horas. La meta exige constancia."
-  },
-  {
-    "id": "mxav732a5uyy",
-    "fecha": "2026-12-05T20:28:07.618Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
-    "texto": "6 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47540732943"
   }
 ]
