@@ -1,0 +1,227 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 382,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-juan-luis-guerra"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.291,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.291,
+   "hasta": 4.582,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.582,
+   "hasta": 7.2,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.2,
+   "hasta": 9.819,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 9.819,
+   "hasta": 12.438,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.438,
+   "hasta": 15.056,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 15.056,
+   "hasta": 17.459,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.459,
+   "hasta": 19.863,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.863,
+   "hasta": 22.266,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.266,
+   "hasta": 24.469,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.469,
+   "hasta": 26.673,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.673,
+   "hasta": 28.876,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.876,
+   "hasta": 31.175,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.175,
+   "hasta": 33.473,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.473,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Juan",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "segundos",
+   "texto": "SEGUNDOS",
+   "ancla": "s1.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "Guerra",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "289,984",
+   "texto": "289984"
+  },
+  {
+   "frase": 1,
+   "palabra": "13 febrero 2025",
+   "texto": "13 febrero 2025"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Viral del merengue"
+}
