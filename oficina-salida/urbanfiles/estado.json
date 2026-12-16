@@ -197,6 +197,15 @@
       "turno": "2026-12-15-21",
       "estado": "listo",
       "fecha": "2026-12-16T01:12:52.211Z"
+    },
+    {
+      "slug": "uf-juan-luis-guerra-dc7ff",
+      "titulo": "El Farolito en Vivo",
+      "texto": "¿Sabías que Juan Luis Guerra 4.40 lanzó el tema “El Farolito” en vivo recientemente? El video acumuló 289,984 vistas en audio.com el 13 febrero 2025, duración tres minutos cuarenta-dos segundos, calidad 192 kbps alta para streaming y reproducción. La energía del vivo, con la banda 4.40, captura el ritmo contagioso del merengue, atrayendo a fans nostálgicos y a nuevos oyentes curiosos. Según Magazine de Ocio y Cultura, Guerra presentó este tema en su concierto navideño en Madrid, impulsando su popularidad entre miles de asistentes. No te pierdas la próxima presentación y revive el encanto del Farolito. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Juan Luis Guerra",
+      "turno": "2026-12-16-9",
+      "estado": "pendiente",
+      "fecha": "2026-12-16T13:16:03.716Z"
     }
   ],
   "slots": {
@@ -283,6 +292,9 @@
     "2026-12-15-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-16-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -370,7 +382,11 @@
     "Productores defienden millonaria inversión gubernamental para concierto de Shakira en Puerto Rico - El Nuevo Día",
     "Shakira regresará a Puerto Rico tras 16 años de ausencia - Noticias Venevisión",
     "Shakira en Puerto Rico: inversión que genera recaudos y desarrollo económico - Telemundo Puerto Rico",
-    "¿Cuánto costará ir al concierto de Shakira en Puerto Rico? - Primera Hora"
+    "¿Cuánto costará ir al concierto de Shakira en Puerto Rico? - Primera Hora",
+    "Juan Luis Guerra ofrece esta noche en Madrid el primero de sus dos conciertos navideños - Magazine de Ocio y Cultura",
+    "Juan Luis Guerra en Madrid ▷ Concierto y Entradas | 16 de diciembre 2026 - Conciertos por Madrid",
+    "De Drácula y Vivaldi a Juan Luis Guerra: Pablo Alborán desvela las inesperadas joyas musicales que inspiraron SINFØNICO - Cadena Dial",
+    "Juan Luis Guerra canta a Dios ante miles de personas en el Festival Presidente - Evangelico Digital"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -380,6 +396,7 @@
     "WAarB3uqppQ",
     "CCmGykljCGs",
     "Ju6DFm5LuOc",
-    "3SeWg8rgVfo"
+    "3SeWg8rgVfo",
+    "6JcSnMyuFFM"
   ]
 }
