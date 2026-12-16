@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxqpmrn0l2s5",
+    "fecha": "2026-12-16T22:36:40.428Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"6 minutos y el alcohol ya cambia la energía del cerebro\": Buffer pidió esperar (límite de uso): reintenta en 505979 s"
+  },
+  {
+    "id": "mxqpk43i3k7w",
+    "fecha": "2026-12-16T22:34:36.606Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"6 minutos y el alcohol ya cambia la energía del cerebro\" quedó PÚBLICO ahora mismo: https://youtu.be/_wOnD800wp0"
+  },
+  {
     "id": "mxqm8q9b0gwx",
     "fecha": "2026-12-16T21:01:46.607Z",
     "canal": "lqns",
@@ -654,23 +670,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Falló \"Mexico - evaluar guiones\" en GitHub | Falló \"Oficina\" en GitHub | Llevan más de 36 horas sin publicar"
-  },
-  {
-    "id": "mxc7mszofpmm",
-    "fecha": "2026-12-06T19:04:02.628Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 194 errores. Próximo ciclo en 6 h."
-  },
-  {
-    "id": "mxblbmglijm1",
-    "fecha": "2026-12-06T08:39:29.397Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 2 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4, 5, 6, 7. No se sustituirán por fotos Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 121 rechazados y 192 errores. No se publica. Próximo ciclo en 17 h."
   }
 ]
