@@ -1,4 +1,72 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 23 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 19.9 h, no se gasta cuota.
+Probando tema: Existen rasgos corporales raros que solo algunas personas poseen
+  respaldo viral: 7.289.029 vistas · Facts' Mine · https://www.youtube.com/shorts/tSU0VgOoYpA
+  Mwmbl (rare human body features examples): 5 resultados, 5 relevantes
+  DuckDuckGo (rare human body features examples): 0 resultados, 0 relevantes
+  DuckDuckGo lite (rare human body features examples): 10 resultados, 10 relevantes
+    grunge.com: sirve (directo, 17757 letras)
+    boredpanda.com: sirve (directo, 3202 letras)
+    independent.co.uk: no habla del tema (2/5 palabras clave)
+    newscientist.com: no habla del tema (1/5 palabras clave)
+    thelist.com: sirve (directo, 16025 letras)
+    powerofpositivity.com: sirve (directo, 10433 letras)
+  páginas útiles: 4 (grunge.com, boredpanda.com, thelist.com, powerofpositivity.com)
+  fuentes: grunge.com, boredpanda.com, thelist.com, powerofpositivity.com
+Gemini/gemini-flash-latest: JSON roto (151 letras)
+Gemini/gemini-2.5-flash: 404 · [{ "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to us
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/meta/muse-ember-1.1:free: JSON roto (vacío)
+  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 6 palabras clave: exist, rasgo, corpo, raros, algun, posee)
+Probando tema: El consumo de alcohol altera el comportamiento porque afecta neurotransmisores cerebrales
+  respaldo viral: 7.245.786 vistas · Nitish Rajput Shorts · https://www.youtube.com/shorts/aih4K_jquTU
+  Mwmbl (how alcohol changes behavior brain chemistry): 2 resultados, 2 relevantes
+  DuckDuckGo (how alcohol changes behavior brain chemistry): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how alcohol changes behavior brain chemistry): 8 resultados, 8 relevantes
+    sciencealert.com: sirve (directo, 6091 letras)
+    livescience.com: sirve (directo, 172329 letras)
+    pmc.ncbi.nlm.nih.gov: sirve (lector, 85121 letras)
+    niaaa.nih.gov: sirve (directo, 3510 letras)
+  páginas útiles: 4 (sciencealert.com, livescience.com, pmc.ncbi.nlm.nih.gov, niaaa.nih.gov)
+  fuentes: sciencealert.com, livescience.com, pmc.ncbi.nlm.nih.gov, niaaa.nih.gov
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+  título cambiado porque contaba el giro antes de tiempo ("Cerebro en 6 minutos: alcohol reprograma tu ADN" → "En 6 minutos tras beber tres cervezas cambia el cerebro")
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):
+Probando tema: El cuerpo humano funciona de manera diferente a lo que solemos imaginar
+  respaldo viral: 7.736.672 vistas · Facts' Mine · https://www.youtube.com/shorts/HCW-RUvLFW4
+  Mwmbl (surprising facts about human body functions): 0 resultados, 0 relevantes
+  DuckDuckGo (surprising facts about human body functions): 0 resultados, 0 relevantes
+  DuckDuckGo lite (surprising facts about human body functions): 10 resultados, 9 relevantes
+    factretriever.com: sirve (directo, 2297 letras)
+    qz.com: no se pudo leer (directo 403; archivo 429; lector 403)
+    boredpanda.com: sirve (directo, 5091 letras)
+    integrishealth.org: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    sciencetimes.com: sirve (directo, 6011 letras)
+    natgeokids.com: sirve (directo, 5339 letras)
+  páginas útiles: 4 (factretriever.com, boredpanda.com, sciencetimes.com, natgeokids.com)
+  fuentes: factretriever.com, boredpanda.com, sciencetimes.com, natgeokids.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"70d9837d67d9b9185991dd7ad37d5076" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"ad293b4714477252ac70a9572b80ca15" }
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"b8d98b3f4eedf10ef26b0b16a8a57436" }
+Todas las IA están en su límite por minuto: se espera 12 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Tema listo: vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274
+temas=["vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274"]
+motivo=ok

@@ -4456,10 +4456,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: hashtags: exactamente 5, de una sola palabra, específicos del tema (nunca #viral, #fyp, #parati, #shorts, #misterio, #secreto ni #curiosidades)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-15T22:17:08.232Z",
-   "cambiado": "2026-12-15T10:17:08.232Z"
+   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 6 palabras clave: exist, rasgo, corpo, raros, algun, posee)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-16T16:08:06.860Z",
+   "cambiado": "2026-12-16T04:08:06.860Z"
   },
   {
    "id": "jOYfyJrTveI",
@@ -5005,9 +5005,9 @@
    },
    "estado": "libre",
    "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-15T22:18:36.452Z",
-   "cambiado": "2026-12-15T10:18:36.452Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-16T16:08:20.743Z",
+   "cambiado": "2026-12-16T04:08:20.743Z"
   },
   {
    "id": "VVTHarJxyQU",
@@ -5342,11 +5342,11 @@
     "busqueda": "surprising facts about human body functions",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "estado": "usado",
+   "motivoEstado": "vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274",
    "fallos": 1,
    "aplazadoHasta": "2026-12-15T22:19:42.319Z",
-   "cambiado": "2026-12-15T10:19:42.319Z"
+   "cambiado": "2026-12-16T04:08:41.048Z"
   },
   {
    "id": "XgbLcei44Zg",
