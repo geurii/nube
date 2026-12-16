@@ -206,6 +206,15 @@
       "turno": "2026-12-16-9",
       "estado": "listo",
       "fecha": "2026-12-16T13:16:03.716Z"
+    },
+    {
+      "slug": "uf-daddy-yankee-cc324",
+      "titulo": "El rey del reggaetón",
+      "texto": "¿Sabías que Daddy Yankee asegura haber creado el reggaetón en su video viral? El tema “Yo creé el reggaetón #daddyyanke” surgió en 2026, alcanzó 19.132.368 visualizaciones y celebra su legado musical. Según The Showroom Mag, Daddy Yankee debutó en Coachella 2027, impulsando la viralidad del video y reavivando el interés global. Los medios destacan homenajes de Don Omar y la gala Persona del Año 2026, reforzando la percepción de DY como pionero del género. La audiencia comparte nostalgia y orgullo cultural, celebrando al creador del ritmo urbano. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Daddy Yankee",
+      "turno": "2026-12-16-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-16T19:04:02.468Z"
     }
   ],
   "slots": {
@@ -296,6 +305,9 @@
     "2026-12-16-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-16-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -387,7 +399,11 @@
     "Juan Luis Guerra ofrece esta noche en Madrid el primero de sus dos conciertos navideños - Magazine de Ocio y Cultura",
     "Juan Luis Guerra en Madrid ▷ Concierto y Entradas | 16 de diciembre 2026 - Conciertos por Madrid",
     "De Drácula y Vivaldi a Juan Luis Guerra: Pablo Alborán desvela las inesperadas joyas musicales que inspiraron SINFØNICO - Cadena Dial",
-    "Juan Luis Guerra canta a Dios ante miles de personas en el Festival Presidente - Evangelico Digital"
+    "Juan Luis Guerra canta a Dios ante miles de personas en el Festival Presidente - Evangelico Digital",
+    "Coachella 2027 anuncia un cartel de lujo con Madonna, Dua Lipa y el debut de Daddy Yankee en el festival - The Showroom Mag",
+    "Daddy Yankee entrevista.png - CineMedios",
+    "Don Omar sorprende al rendir homenaje a Daddy Yankee: el gesto que revive la historia del reguetón - LOS40 USA",
+    "Don Omar muestra su respeto a Daddy Yankee y sorprende al subir a Tempo al escenario del Festival Presidente - El Dia.com.do"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -398,6 +414,7 @@
     "CCmGykljCGs",
     "Ju6DFm5LuOc",
     "3SeWg8rgVfo",
-    "6JcSnMyuFFM"
+    "6JcSnMyuFFM",
+    "KFlZ7-WXSw0"
   ]
 }
