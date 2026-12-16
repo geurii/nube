@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-16T10:45:17.045Z",
+  "fecha": "2026-12-16T16:29:15.916Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 26,
+  "publicado": 27,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "foliculo-curvo-produce-rizo-en-dos-planos-6f94",
+      "titulo": "Folículo curvo produce rizo en dos planos",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "dos-brazos-giratorios-limpian-todo-el-interior-d-273c",
       "titulo": "Dos brazos giratorios limpian todo el interior del lavavajillas",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "unas-que-crecen-3-mm-al-mes-y-protegen-tus-dedos-a0ce",
       "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "mente-de-30-segundos-y-piano-eterno-0a90",
-      "titulo": "Mente de 30 segundos y piano eterno",
       "estado": "publicado",
       "motivo": ""
     }
