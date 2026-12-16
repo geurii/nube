@@ -1,0 +1,244 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7065,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "adn",
+     "id": "adn0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.807,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 2.807,
+   "hasta": 5.614,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.614,
+   "hasta": 7.909,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 7.909,
+   "hasta": 10.203,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 10.203,
+   "hasta": 12.498,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 12.498,
+   "hasta": 14.792,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 14.792,
+   "hasta": 17.321,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "adn0"
+  },
+  {
+   "desde": 17.321,
+   "hasta": 19.849,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 19.849,
+   "hasta": 22.378,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 22.378,
+   "hasta": 24.906,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "adn0"
+  },
+  {
+   "desde": 24.906,
+   "hasta": 27.803,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.803,
+   "hasta": 30.7,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.7,
+   "hasta": 33.09,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.09,
+   "hasta": 35.48,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 35.48,
+   "hasta": 37.87,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 37.87,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "reloj1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s0.cerebro0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "6 minutos",
+   "texto": "6 MINUTOS",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s1.cerebro0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "memoria",
+   "texto": "MEMORIA",
+   "ancla": "s2.cerebro1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "CAMBIO EN 6 MINUTOS\nENERGÍA CEREBRAL"
+}
