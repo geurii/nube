@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxq0dobvdsae",
+    "fecha": "2026-12-16T10:49:45.835Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Dos brazos giratorios limpian todo el interior del lavavajillas\": Buffer pidió esperar (límite de uso): reintenta en 548394 s"
+  },
+  {
+    "id": "mxq091h4xqvn",
+    "fecha": "2026-12-16T10:46:09.592Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Dos brazos giratorios limpian todo el interior del lavavajillas\" quedó PÚBLICO ahora mismo: https://youtu.be/VDlp79mXR2c"
+  },
+  {
     "id": "mxpnw2zme75r",
     "fecha": "2026-12-16T05:00:09.634Z",
     "canal": "lqns",
@@ -660,23 +676,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: Laki",
     "texto": "El Verificador no aprobó \"Laki\" tras 2 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 2, 3, 4, 5, 6. No se sustituirán por fotos.. No se  Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 118 rechazados y 189 errores. No se publica. Próximo ciclo en 5 h."
-  },
-  {
-    "id": "mxa6hcylk6n9",
-    "fecha": "2026-12-05T08:56:16.605Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 117 rechazados y 189 errores. Próximo ciclo en 15 h."
-  },
-  {
-    "id": "mxa3uyj0xj0e",
-    "fecha": "2026-12-05T07:42:52.236Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "3 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47465620942"
   }
 ]
