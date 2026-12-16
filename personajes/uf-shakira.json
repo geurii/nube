@@ -1,0 +1,76 @@
+{
+ "slug": "uf-shakira",
+ "descripcion": "Shakira en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#35241c",
+   "#5e3f31",
+   "#8f604b",
+   "#c08165",
+   "#d69e82",
+   "#e0b29a"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#210808",
+   "#431010",
+   "#6b1a1a",
+   "#942424",
+   "#bd2e2e"
+  ],
+  "peloColor": [
+   "#372514",
+   "#724d29",
+   "#b87c42",
+   "#cca177"
+  ],
+  "cara": {
+   "ancho": 0.9690980392156863,
+   "alto": 0.99516,
+   "mandibula": 0.4882823529411765,
+   "ojo": 0.9513039215686273,
+   "sep": 1.0085882352941176,
+   "nariz": 0.9494117647058823,
+   "ceja": 1.0288235294117647
+  },
+  "ojoColor": [
+   99,
+   61,
+   46
+  ],
+  "cejaColor": [
+   114,
+   77,
+   41
+  ],
+  "mujer": true,
+  "peinado": "rizado",
+  "peloMujer": [
+   "#372514",
+   "#724d29",
+   "#b87c42",
+   "#cca177"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}

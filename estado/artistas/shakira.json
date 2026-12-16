@@ -1,23 +1,23 @@
 {
   "nombre": "Shakira",
   "slug": "shakira",
-  "fecha": "2026-12-12T01:16:53.575Z",
-  "fuentes": [],
-  "avisos": [
-    "Wikipedia no tiene foto principal de este artista",
-    "no hubo descripcion de la foto: se usan rasgos neutros SIN accesorios (confianza baja)"
+  "fecha": "2026-12-16T01:08:59.073Z",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Shakira"
   ],
-  "origenRasgos": "neutro",
-  "pielDibujadaDistancia": 40,
+  "avisos": [],
+  "origenRasgos": "Gemini/gemini-flash-lite-latest",
+  "pielDistanciaModeloFoto": 54,
+  "pielDibujadaDistancia": 34,
   "rasgos": {
-    "genero": "hombre",
-    "piel": null,
+    "genero": "mujer",
+    "piel": "#d49b7d",
     "pelo": "corto",
-    "peloColor": "#1a1410",
+    "peloColor": "#b87c42",
     "barba": "nada",
     "gafas": "no",
     "gorra": "no",
-    "gorraColor": "#202830",
+    "gorraColor": "#000000",
     "capucha": false,
     "aretes": "no",
     "aros": false,
@@ -32,16 +32,14 @@
     "cejas": "normales",
     "ojos": "normales",
     "separacionOjos": "normal",
-    "ojosColor": null,
-    "ropa": "#2a3040",
+    "ojosColor": "#633d2e",
+    "ropa": "#942424",
     "cara": "normal",
     "mandibula": "normal",
-    "confianza": 0.1
+    "confianza": 0.95
   },
-  "pielFinal": "#b9825a",
-  "confianza": 0.1,
-  "fallos": [
-    "sin descripcion de la foto: dibujo generico, hay que reintentar"
-  ],
-  "ok": false
+  "pielFinal": "#cc896b",
+  "confianza": 0.95,
+  "fallos": [],
+  "ok": true
 }

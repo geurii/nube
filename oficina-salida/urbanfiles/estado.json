@@ -188,6 +188,15 @@
       "turno": "2026-12-15-15",
       "estado": "listo",
       "fecha": "2026-12-15T19:06:03.080Z"
+    },
+    {
+      "slug": "uf-shakira-24713",
+      "titulo": "Shakira 3D Fidget viral",
+      "texto": "¿Sabías que Shakira lanzó el viral 3D Musical Fidget “Waka Waka eh~eh~” que combina impresión 3D y sonidos ASMR y su ritmo contagioso? Según El Nuevo Día, el video acumula 9.116.298 visualizaciones, atrayendo a fans curiosos por la tecnología y la música latina en todo el mundo. Fuentes indican que la pieza incluye la canción original de Shakira, colaboraciones de Freshlyground y efectos de impresión que fascinan a la audiencia en plataformas de streaming. La combinación de impresión 3D, sonidos relajantes y la nostalgia de Waka Waka genera curiosidad, convirtiéndolo en tendencia global de entretenimiento. Descubre más sobre el fenómeno y únete al movimiento . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Shakira",
+      "turno": "2026-12-15-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-16T01:12:52.211Z"
     }
   ],
   "slots": {
@@ -270,6 +279,9 @@
     "2026-12-15-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-15-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -353,7 +365,11 @@
     "Melendi, Rels B y Eladio Carrión abren el cartel del Morriña Festival 2027 - Emisoras Musicales",
     "Morriña Festival 2027 pone a Barry B junto a Melendi, Rels B y Eladio Carrión en su primer avance - CrazyMinds",
     "Morriña Festival 2027 se queda en un día: Melendi, Rels B y Eladio Carrión, el 24 de julio en A Coruña - Modo Festival",
-    "Melendi, Rels b, Eladio Carrión Barry B y D.Valentino encabezan el primer avance del cartel de Morriña Festival 2027. - Diario de Vigo"
+    "Melendi, Rels b, Eladio Carrión Barry B y D.Valentino encabezan el primer avance del cartel de Morriña Festival 2027. - Diario de Vigo",
+    "Productores defienden millonaria inversión gubernamental para concierto de Shakira en Puerto Rico - El Nuevo Día",
+    "Shakira regresará a Puerto Rico tras 16 años de ausencia - Noticias Venevisión",
+    "Shakira en Puerto Rico: inversión que genera recaudos y desarrollo económico - Telemundo Puerto Rico",
+    "¿Cuánto costará ir al concierto de Shakira en Puerto Rico? - Primera Hora"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -362,6 +378,7 @@
     "-G0XQhUJmlg",
     "WAarB3uqppQ",
     "CCmGykljCGs",
-    "Ju6DFm5LuOc"
+    "Ju6DFm5LuOc",
+    "3SeWg8rgVfo"
   ]
 }
