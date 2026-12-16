@@ -1,11 +1,6 @@
 {
   "Directora de contenido": [
     {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Siento la presión de mantener el control creativo mientras aún no tenemos vistas y temo que sin datos mi visión se diluya.",
-      "iniciativa": "Definir una línea editorial clara y documentarla en un manual interno para que todo el equipo siga la visión sin depender de métricas tempranas."
-    },
-    {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Siento la presión de mantener el control creativo mientras aún no tenemos vistas y temo que sin datos mi visión se diluya.",
       "iniciativa": "Definir una línea editorial clara y un documento de estilo que guíe al equipo desde el primer video."
@@ -39,14 +34,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Siento la presión de mantener el control creativo mientras aún no tenemos vistas y temo que sin datos mi visión se diluya.",
       "iniciativa": "Crear un documento de estilo creativo que guíe al equipo y pueda adaptarse a medida que obtengamos métricas."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Siento la presión de mantener el control creativo mientras aún no tenemos vistas y temo que sin datos mi visión se diluya.",
+      "iniciativa": "Crear un documento de visión con métricas de referencia y compartirlo con el equipo para alinear expectativas desde el inicio."
     }
   ],
   "Coordinador de producción": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que el cronograma se desvíe sin haber empezado a producir, porque cualquier retraso ahora se multiplicará.",
-      "iniciativa": "Crear una tabla de Gantt con buffers de 2 h y asignar responsables de revisión inmediata para cada hito del calendario."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que el cronograma se desvíe sin haber empezado a producir, porque cualquier retraso ahora se multiplicará.",
@@ -81,14 +76,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que el cronograma se desvíe sin haber empezado a producir, porque cualquier retraso ahora se multiplicará.",
       "iniciativa": "Implementar un tablero Kanban con fechas límite claras y revisiones diarias de avance."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que el cronograma se desvíe sin haber empezado a producir, porque cualquier retraso ahora se multiplicará.",
+      "iniciativa": "Diseñar un timeline detallado con hitos diarios y establecer recordatorios automáticos para cada entrega."
     }
   ],
   "Jefa de calidad": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que cualquier error pase desapercibido y dañe la reputación del canal antes de lanzar el primer video.",
-      "iniciativa": "Implementar una checklist de calidad de 10 puntos que se complete antes de marcar cualquier contenido como aprobado."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que cualquier error pase desapercibido y dañe la reputación del canal antes de lanzar el primer video.",
@@ -123,14 +118,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que cualquier error pase desapercibido y dañe la reputación del canal antes de lanzar el primer video.",
       "iniciativa": "Establecer una lista de control de calidad estándar para cada fase del proceso de producción."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que cualquier error pase desapercibido y dañe la reputación del canal antes de lanzar el primer video.",
+      "iniciativa": "Implementar una checklist de control de calidad que incluya revisiones cruzadas entre Fernanda y Mariana."
     }
   ],
   "Investigador de temas": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me inquieta que la investigación quede incompleta al no haber material aún para analizar.",
-      "iniciativa": "Armar un repositorio de fuentes fiables y dividir la investigación en micro‑temas que puedan completarse en 2 horas cada uno."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me inquieta que la investigación quede incompleta al no haber material aún para analizar.",
@@ -165,14 +160,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me inquieta que la investigación quede incompleta al no haber material aún para analizar.",
       "iniciativa": "Compilar una base de fuentes verificadas y asignar mini‑tareas de búsqueda a cada miembro del equipo."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me inquieta que la investigación quede incompleta al no haber material aún para analizar.",
+      "iniciativa": "Proponer una lista de fuentes abiertas y bases de datos gratuitas que podamos consultar inmediatamente."
     }
   ],
   "Cazador de fórmulas": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Siento la urgencia de encontrar la fórmula perfecta antes de que el tiempo se agote, porque sin ella el canal no captará audiencia.",
-      "iniciativa": "Probar tres estructuras de video (gancho‑dato‑historia, pregunta‑respuesta‑cierre, misterio‑revelación‑acción) y medir la retención en pruebas internas."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Siento la urgencia de encontrar la fórmula perfecta antes de que el tiempo se agote, porque sin ella el canal no captará audiencia.",
@@ -207,14 +202,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Siento la urgencia de encontrar la fórmula perfecta antes de que el tiempo se agote, porque sin ella el canal no captará audiencia.",
       "iniciativa": "Realizar un brainstorming rápido de 3 formatos de video y testear cada uno con una audiencia mínima interna."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Siento la urgencia de encontrar la fórmula perfecta antes de que el tiempo se agote, porque sin ella el canal no captará audiencia.",
+      "iniciativa": "Organizar una sesión de brainstorming de 30 minutos con todo el equipo creativo para generar tres posibles formatos de video."
     }
   ],
   "Vigía de tendencias": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa perder la pista de los cambios rápidos del mercado mientras aún no tenemos métricas.",
-      "iniciativa": "Suscribirme a 5 newsletters de tendencias y crear un reporte semanal de 5 insights aplicables al contenido."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa perder la pista de los cambios rápidos del mercado mientras aún no tenemos métricas.",
@@ -249,14 +244,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa perder la pista de los cambios rápidos del mercado mientras aún no tenemos métricas.",
       "iniciativa": "Configurar alertas de Google Trends y newsletters de sectores relevantes para revisarlas cada mañana."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa perder la pista de los cambios rápidos del mercado mientras aún no tenemos métricas.",
+      "iniciativa": "Configurar alertas diarias en herramientas de tendencias (Google Trends, TikTok Discover) y compartir un resumen breve cada mañana."
     }
   ],
   "Guionista": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que mi historia sea percibida como aburrida cuando aún no hemos generado audiencia.",
-      "iniciativa": "Escribir un esquema de 3 actos con al menos 2 giros inesperados y compartirlo en una sesión de brainstorming con el equipo creativo."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que mi historia sea percibida como aburrida cuando aún no hemos generado audiencia.",
@@ -291,14 +286,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que mi historia sea percibida como aburrida cuando aún no hemos generado audiencia.",
       "iniciativa": "Escribir una escaleta con ganchos cada 30 segundos y someterla a revisión cruzada con el equipo de hooks."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que mi historia sea percibida como aburrida cuando aún no hemos generado audiencia.",
+      "iniciativa": "Escribir un teaser de 150 palabras y probarlo en un grupo interno para medir el nivel de enganche antes de desarrollar el guion completo."
     }
   ],
   "Editor de guion": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno.",
-      "iniciativa": "Establecer una revisión cruzada: cada guion será editado por dos personas antes de pasar a producción."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno.",
@@ -333,14 +328,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno.",
       "iniciativa": "Utilizar una herramienta de revisión colaborativa que marque cambios y comentarios en tiempo real."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que los errores pasen desapercibidos sin haber revisado contenido alguno.",
+      "iniciativa": "Utilizar una herramienta de revisión colaborativa (como Google Docs) con comentarios habilitados para que Fernanda y yo podamos marcar cada detalle."
     }
   ],
   "Titulista": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Siento la presión de que nuestros títulos pasen desapercibidos entre miles de videos inexistentes.",
-      "iniciativa": "Crear una lista de 20 palabras clave de alto impacto y combinar con formatos de título numérico y de pregunta para pruebas A/B."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Siento la presión de que nuestros títulos pasen desapercibidos entre miles de videos inexistentes.",
@@ -375,14 +370,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Siento la presión de que nuestros títulos pasen desapercibidos entre miles de videos inexistentes.",
       "iniciativa": "Aplicar la fórmula AIDA (Atención, Interés, Deseo, Acción) a cada título y probar versiones A/B internamente."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Siento la presión de que nuestros títulos pasen desapercibidos entre miles de videos inexistentes.",
+      "iniciativa": "Crear una tabla de pruebas A/B de títulos usando palabras clave de alta búsqueda y seleccionar el que genere mayor curiosidad interna."
     }
   ],
   "Redactor de descripción": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo olvidar los detalles que hacen memorable un video que aún no hemos lanzado.",
-      "iniciativa": "Desarrollar una plantilla de descripción que incluya: gancho, resumen, llamado a la acción y enlaces relevantes."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo olvidar los detalles que hacen memorable un video que aún no hemos lanzado.",
@@ -417,14 +412,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo olvidar los detalles que hacen memorable un video que aún no hemos lanzado.",
       "iniciativa": "Crear una plantilla de descripción que incluya preguntas retóricas, datos curiosos y llamadas a la acción."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo olvidar los detalles que hacen memorable un video que aún no hemos lanzado.",
+      "iniciativa": "Desarrollar una plantilla de descripción que incluya secciones fijas (gancho, resumen, llamada a la acción) para asegurar consistencia."
     }
   ],
   "Especialista en hashtags": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me inquieta usar etiquetas equivocadas y perder alcance antes de tener datos reales.",
-      "iniciativa": "Utilizar herramientas de tendencias de hashtags y generar una lista de 15 etiquetas por video, revisándolas cada semana."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me inquieta usar etiquetas equivocadas y perder alcance antes de tener datos reales.",
@@ -459,14 +454,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me inquieta usar etiquetas equivocadas y perder alcance antes de tener datos reales.",
       "iniciativa": "Generar una lista de hashtags basados en palabras clave del tema y validar su rendimiento con herramientas gratuitas."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me inquieta usar etiquetas equivocadas y perder alcance antes de tener datos reales.",
+      "iniciativa": "Investigar los 10 hashtags más populares en nuestro nicho y crear un documento de referencia con sus métricas de uso."
     }
   ],
   "Verificador de datos": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo publicar información errónea sin haber validado nada todavía.",
-      "iniciativa": "Implementar un proceso de doble verificación: cada dato debe ser confirmado por dos fuentes independientes antes de aprobarse."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo publicar información errónea sin haber validado nada todavía.",
@@ -501,14 +496,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo publicar información errónea sin haber validado nada todavía.",
       "iniciativa": "Establecer un proceso de doble verificación con fuentes primarias y secundarias antes de aprobar cualquier dato."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo publicar información errónea sin haber validado nada todavía.",
+      "iniciativa": "Establecer un protocolo de verificación que incluya al menos dos fuentes confiables antes de aprobar cualquier dato."
     }
   ],
   "Auditor de fuentes": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que una fuente poco fiable dañe la credibilidad del canal antes de su lanzamiento.",
-      "iniciativa": "Crear un ranking interno de fuentes (alta, media, baja fiabilidad) y evitar usar cualquier fuente clasificada como baja sin corroboración."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que una fuente poco fiable dañe la credibilidad del canal antes de su lanzamiento.",
@@ -543,14 +538,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que una fuente poco fiable dañe la credibilidad del canal antes de su lanzamiento.",
       "iniciativa": "Crear una tabla de valoración de fuentes (autoridad, fecha, sesgo) y usar solo aquellas con puntuación alta."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que una fuente poco fiable dañe la credibilidad del canal antes de su lanzamiento.",
+      "iniciativa": "Crear una lista de fuentes aprobadas y asignar una puntuación de confiabilidad a cada una."
     }
   ],
   "Auditor de normas": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo incumplir una política de la plataforma y recibir sanciones sin haber subido contenido.",
-      "iniciativa": "Elaborar un checklist de cumplimiento de normas de YouTube y revisarlo antes de cada publicación."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo incumplir una política de la plataforma y recibir sanciones sin haber subido contenido.",
@@ -585,14 +580,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo incumplir una política de la plataforma y recibir sanciones sin haber subido contenido.",
       "iniciativa": "Revisar las directrices de la plataforma y elaborar un checklist de cumplimiento para cada video."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo incumplir una política de la plataforma y recibir sanciones sin haber subido contenido.",
+      "iniciativa": "Revisar las directrices de la plataforma y elaborar un checklist de cumplimiento para cada video antes de su publicación."
     }
   ],
   "Revisor de nombres": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que el nombre elegido sea confuso o ofensivo antes de tener audiencia que lo critique.",
-      "iniciativa": "Proponer tres opciones de nombre por video y someterlas a una encuesta interna de claridad y neutralidad."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que el nombre elegido sea confuso o ofensivo antes de tener audiencia que lo critique.",
@@ -627,14 +622,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que el nombre elegido sea confuso o ofensivo antes de tener audiencia que lo critique.",
       "iniciativa": "Realizar una encuesta interna de 5 opciones de nombres y seleccionar el más claro y neutro."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que el nombre elegido sea confuso o ofensivo antes de tener audiencia que lo critique.",
+      "iniciativa": "Proponer tres opciones de nombre por proyecto y someterlas a una votación interna con criterios de claridad y neutralidad."
     }
   ],
   "Revisor de ganchos": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que el gancho no enganche y el video sea abandonado rápidamente, aunque aún no hay video.",
-      "iniciativa": "Diseñar tres versiones de gancho para cada guion y testearlas con un grupo de 5 colegas para medir impacto percibido."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que el gancho no enganche y el video sea abandonado rápidamente, aunque aún no hay video.",
@@ -669,6 +664,11 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que el gancho no enganche y el video sea abandonado rápidamente, aunque aún no hay video.",
       "iniciativa": "Escribir tres versiones de hook para cada guion y medir su impacto con un pequeño grupo de testers internos."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que el gancho no enganche y el video sea abandonado rápidamente, aunque aún no hay video.",
+      "iniciativa": "Redactar cinco versiones de gancho y probarlas en un grupo de prueba interno para medir la tasa de interés."
     }
   ],
   "Escenógrafo": [
@@ -684,11 +684,6 @@
     }
   ],
   "Pintor de imágenes": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que mis ilustraciones no reflejen la esencia del contenido que aún no existe.",
-      "iniciativa": "Realizar bocetos rápidos de 3 conceptos por video y elegir el que mejor comunique la idea central antes de la producción."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que mis ilustraciones no reflejen la esencia del contenido que aún no existe.",
@@ -723,14 +718,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que mis ilustraciones no reflejen la esencia del contenido que aún no existe.",
       "iniciativa": "Trabajar con el guionista para extraer conceptos clave y producir bocetos rápidos antes de la animación."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que mis ilustraciones no reflejen la esencia del contenido que aún no existe.",
+      "iniciativa": "Solicitar al guionista un resumen visual del tema y producir bocetos preliminares para validar con el equipo."
     }
   ],
   "Locutor": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Siento la presión de mantener mi voz en forma mientras aún no he grabado nada.",
-      "iniciativa": "Practicar ejercicios vocales diarios y grabar pruebas de 30 segundos para ajustar tono y ritmo antes del guion final."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Siento la presión de mantener mi voz en forma mientras aún no he grabado nada.",
@@ -765,14 +760,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Siento la presión de mantener mi voz en forma mientras aún no he grabado nada.",
       "iniciativa": "Practicar ejercicios vocales diarios y grabar pruebas de lectura para ajustar tono y ritmo."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Siento la presión de mantener mi voz en forma mientras aún no he grabado nada.",
+      "iniciativa": "Practicar ejercicios de dicción y grabar pequeños clips de prueba para calibrar tono y ritmo."
     }
   ],
   "Técnico de render": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción.",
-      "iniciativa": "Realizar pruebas de render de 1 minuto cada día y mantener un registro de tiempos y errores para anticipar fallos."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción.",
@@ -807,14 +802,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción.",
       "iniciativa": "Realizar pruebas de render de corta duración en cada estación y tener backups de hardware listos."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que el hardware falle en el último minuto sin haberlo probado en producción.",
+      "iniciativa": "Realizar pruebas de render en los equipos actuales y documentar los tiempos y posibles cuellos de botella."
     }
   ],
   "Publicador": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que el algoritmo penalice nuestro contenido antes de tener métricas para ajustarlo.",
-      "iniciativa": "Programar los videos en los horarios indicados (00:23 y 12:23 UTC) y usar la herramienta de analítica de YouTube para observar patrones desde el primer día."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que el algoritmo penalice nuestro contenido antes de tener métricas para ajustarlo.",
@@ -849,14 +844,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que el algoritmo penalice nuestro contenido antes de tener métricas para ajustarlo.",
       "iniciativa": "Programar publicaciones en horarios de mayor actividad y monitorizar las primeras métricas para ajustes rápidos."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que el algoritmo penalice nuestro contenido antes de tener métricas para ajustarlo.",
+      "iniciativa": "Programar los videos en horarios de prueba y analizar los primeros indicadores de rendimiento para ajustar la estrategia."
     }
   ],
   "Crítico: adolescente": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa ser excluido de la comunidad online del canal antes de que exista.",
-      "iniciativa": "Crear un espacio de Discord exclusivo para jóvenes y compartir avances del canal para generar comunidad temprana."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa ser excluido de la comunidad online del canal antes de que exista.",
@@ -891,14 +886,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa ser excluido de la comunidad online del canal antes de que exista.",
       "iniciativa": "Crear un grupo de prueba con usuarios adolescentes y recoger su feedback sobre tono y estilo."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa ser excluido de la comunidad online del canal antes de que exista.",
+      "iniciativa": "Crear un espacio de interacción (grupo Discord) para jóvenes y fomentar su participación desde la fase de pre‑lanzamiento."
     }
   ],
   "Crítica: universitaria": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que el canal pierda su rigor intelectual antes de haber presentado nada.",
-      "iniciativa": "Incluir al menos una fuente académica o estudio científico en cada video y resaltarlo en la descripción."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que el canal pierda su rigor intelectual antes de haber presentado nada.",
@@ -933,14 +928,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que el canal pierda su rigor intelectual antes de haber presentado nada.",
       "iniciativa": "Incluir referencias académicas y datos verificables en cada guion para asegurar rigor."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que el canal pierda su rigor intelectual antes de haber presentado nada.",
+      "iniciativa": "Incluir referencias académicas y datos verificables en cada guion para reforzar la credibilidad intelectual."
     }
   ],
   "Crítico: padre trabajador": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me inquieta que el canal pierda el enfoque familiar sin haber lanzado contenido.",
-      "iniciativa": "Diseñar segmentos cortos (menos de 5 min) orientados a padres que puedan ver en su tiempo libre y promocionarlos en grupos familiares."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me inquieta que el canal pierda el enfoque familiar sin haber lanzado contenido.",
@@ -975,14 +970,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me inquieta que el canal pierda el enfoque familiar sin haber lanzado contenido.",
       "iniciativa": "Diseñar segmentos familiares dentro de los videos, como actividades o datos curiosos para padres."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me inquieta que el canal pierda el enfoque familiar sin haber lanzado contenido.",
+      "iniciativa": "Diseñar episodios temáticos que incluyan actividades familiares y consejos prácticos para padres."
     }
   ],
   "Crítico: escéptico": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo ser engañado por información falsa antes de tener un proceso de verificación sólido.",
-      "iniciativa": "Establecer una regla de “doble fuente” para cualquier dato controversial y documentar la verificación en un archivo compartido."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo ser engañado por información falsa antes de tener un proceso de verificación sólido.",
@@ -1017,14 +1012,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo ser engañado por información falsa antes de tener un proceso de verificación sólido.",
       "iniciativa": "Implementar un protocolo de verificación triple antes de aceptar cualquier dato para el guion."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo ser engañado por información falsa antes de tener un proceso de verificación sólido.",
+      "iniciativa": "Implementar una fase de revisión cruzada donde al menos dos miembros del equipo validen cada dato antes de su inclusión."
     }
   ],
   "Crítica: fan del misterio": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que el canal revele todos los secretos y pierda el suspense antes de crear expectativa.",
-      "iniciativa": "Planificar teasers de 15 segundos que insinúen el misterio sin revelar la solución completa."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que el canal revele todos los secretos y pierda el suspense antes de crear expectativa.",
@@ -1059,14 +1054,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que el canal revele todos los secretos y pierda el suspense antes de crear expectativa.",
       "iniciativa": "Planificar teasers y cliffhangers al final de cada video para mantener el misterio."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que el canal revele todos los secretos y pierda el suspense antes de crear expectativa.",
+      "iniciativa": "Planificar una serie de teasers que dejen preguntas abiertas y fomenten la curiosidad del público."
     }
   ],
   "Crítica: ama de casa": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo perder la conexión con mi comunidad de madres si el contenido no habla a nuestras experiencias.",
-      "iniciativa": "Incluir ejemplos cotidianos de la vida familiar en cada guion y preguntar a madres de la comunidad por temas de interés."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo perder la conexión con mi comunidad de madres si el contenido no habla a nuestras experiencias.",
@@ -1101,14 +1096,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo perder la conexión con mi comunidad de madres si el contenido no habla a nuestras experiencias.",
       "iniciativa": "Incluir ejemplos cotidianos y consejos prácticos dirigidos a madres en los guiones."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo perder la conexión con mi comunidad de madres si el contenido no habla a nuestras experiencias.",
+      "iniciativa": "Incluir anécdotas y ejemplos cotidianos que resuenen con la vida familiar en los guiones y descripciones."
     }
   ],
   "Crítico: joven dominicano": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Me preocupa que el canal ignore la diversidad cultural latinoamericana antes de lanzar contenido.",
-      "iniciativa": "Buscar colaboraciones con creadores de al menos tres países latinoamericanos y reflejar sus perspectivas en los videos."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Me preocupa que el canal ignore la diversidad cultural latinoamericana antes de lanzar contenido.",
@@ -1143,14 +1138,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Me preocupa que el canal ignore la diversidad cultural latinoamericana antes de lanzar contenido.",
       "iniciativa": "Consultar a colaboradores de distintas regiones para incluir referencias culturales variadas."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Me preocupa que el canal ignore la diversidad cultural latinoamericana antes de lanzar contenido.",
+      "iniciativa": "Buscar colaboradores y fuentes de diferentes países de Latinoamérica para asegurar representación cultural."
     }
   ],
   "Crítico: abuelo": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Temo que la tecnología me deje atrás y no pueda seguir el ritmo del canal antes de que exista.",
-      "iniciativa": "Aprender a usar una herramienta de edición sencilla (por ejemplo, Clipchamp) y participar en pruebas de usabilidad para estar al día."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Temo que la tecnología me deje atrás y no pueda seguir el ritmo del canal antes de que exista.",
@@ -1185,14 +1180,14 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Temo que la tecnología me deje atrás y no pueda seguir el ritmo del canal antes de que exista.",
       "iniciativa": "Participar en tutoriales rápidos de la plataforma y asignar un mentor tecnológico dentro del equipo."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Temo que la tecnología me deje atrás y no pueda seguir el ritmo del canal antes de que exista.",
+      "iniciativa": "Solicitar tutoriales simplificados y sesiones de capacitación sobre las herramientas que usamos."
     }
   ],
   "Pintor de luz y detalle": [
-    {
-      "fecha": "2026-12-06T08:04:33.283Z",
-      "pensamiento": "Siento que aún no hay nada que iluminar, pero temo perder la chispa de inspiración que haga único nuestro estilo visual.",
-      "iniciativa": "Crear un moodboard de referencias visuales y definir una paleta de colores fija para los primeros 5 videos."
-    },
     {
       "fecha": "2026-12-06T20:53:07.043Z",
       "pensamiento": "Siento que aún no hay nada que iluminar, pero temo perder la chispa de inspiración que haga único nuestro estilo visual.",
@@ -1227,6 +1222,11 @@
       "fecha": "2026-12-15T14:22:00.259Z",
       "pensamiento": "Siento que aún no hay nada que iluminar, pero temo perder la chispa de inspiración que haga único nuestro estilo visual.",
       "iniciativa": "Crear moodboards de referencia y definir una paleta de colores temática para los primeros cinco videos."
+    },
+    {
+      "fecha": "2026-12-16T09:28:41.764Z",
+      "pensamiento": "Siento que aún no hay nada que iluminar, pero temo perder la chispa de inspiración que haga único nuestro estilo visual.",
+      "iniciativa": "Crear un moodboard con referencias visuales de canales exitosos y definir una paleta de colores distintiva."
     }
   ]
 }
