@@ -1,0 +1,243 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 3281,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "bombilla",
+     "id": "bombilla0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 1
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 1
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.459,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "bombilla0"
+  },
+  {
+   "desde": 2.459,
+   "hasta": 4.918,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 4.918,
+   "hasta": 7.135,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.135,
+   "hasta": 9.351,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 9.351,
+   "hasta": 11.567,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.567,
+   "hasta": 13.784,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 13.784,
+   "hasta": 16.349,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.349,
+   "hasta": 18.913,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "adn1"
+  },
+  {
+   "desde": 18.913,
+   "hasta": 21.477,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "corazon2"
+  },
+  {
+   "desde": 21.477,
+   "hasta": 24.042,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.042,
+   "hasta": 26.675,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.675,
+   "hasta": 29.308,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 29.308,
+   "hasta": 31.65,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.65,
+   "hasta": 33.992,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 33.992,
+   "hasta": 36.334,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "globo2"
+  },
+  {
+   "desde": 36.334,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "5 minutos",
+   "texto": "5 MINUTOS",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 2,
+   "palabra": "beta-2",
+   "texto": "beta-2 del músculo"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "ABRE VÍAS\nEN 5 MINUTOS"
+}
