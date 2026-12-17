@@ -1,21 +1,5 @@
-Radar viral: 6 búsquedas (~606 unidades), 3 Shorts virales nuevos, 0 aptos.
-Tema del largo: historias que ya fueron virales en Shorts (50 candidatos)
-  Mwmbl (Kohnstamm effect leg lift experiment): 0 resultados, 0 relevantes
-  DuckDuckGo (Kohnstamm effect leg lift experiment): 0 resultados, 0 relevantes
-  DuckDuckGo lite (Kohnstamm effect leg lift experiment): 9 resultados, 3 relevantes
-  Bing (Kohnstamm effect leg lift experiment): 9 resultados, 0 relevantes
-    pmc.ncbi.nlm.nih.gov: sirve (directo, 110612 letras)
-    science.org: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    link.springer.com: sirve (lector, 10183 letras)
-  Mwmbl (Kohnstamm effect leg lift experiment explained): 0 resultados, 0 relevantes
-  DuckDuckGo (Kohnstamm effect leg lift experiment explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (Kohnstamm effect leg lift experiment explained): 8 resultados, 5 relevantes
-  Bing (Kohnstamm effect leg lift experiment explained): 9 resultados, 0 relevantes
-    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    frontiersin.org: sirve (directo, 72348 letras)
-  páginas útiles: 3 (pmc.ncbi.nlm.nih.gov, link.springer.com, frontiersin.org)
-Secreto 1: probando "El efecto Kohnstamm hace que la pierna se levante sola tras empujar una pared 30 s" (viral: 2.060.571 vistas, https://www.youtube.com/shorts/GfODzpP6hcs) · fuentes: pmc.ncbi.nlm.nih.gov, link.springer.com, frontiersin.org
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -25,119 +9,147 @@ NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+NVIDIA NIM: sin modelo
+Radar viral: 6 búsquedas (~606 unidades), 22 Shorts virales nuevos, 2 aptos.
+Tema del largo: historias que ya fueron virales en Shorts (42 candidatos)
+  Mwmbl (soda cans secret straw compartment): 1 resultados, 1 relevantes
+  DuckDuckGo (soda cans secret straw compartment): 0 resultados, 0 relevantes
+  DuckDuckGo lite (soda cans secret straw compartment): 10 resultados, 4 relevantes
+  Bing (soda cans secret straw compartment): 9 resultados, 0 relevantes
+    tennessean.com: sirve (lector, 490 letras)
+    chartslist.com: sirve (lector, 623 letras)
+    tbotech.com: sirve (directo, 16828 letras)
+    whywelikethis.com: sirve (lector, 14392 letras)
+  páginas útiles: 4 (tennessean.com, chartslist.com, tbotech.com, whywelikethis.com)
+Secreto 1: probando "Algunas latas de refresco incluyen un pequeño compartimento interno para el sorbete" (viral: 20.403.142 vistas, https://www.youtube.com/shorts/XV8aOoo09Zs) · fuentes: tennessean.com, chartslist.com, tbotech.com, whywelikethis.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-  Mwmbl (human running on all fours limitation): 5 resultados, 5 relevantes
-  DuckDuckGo (human running on all fours limitation): 0 resultados, 0 relevantes
-  DuckDuckGo lite (human running on all fours limitation): 6 resultados, 6 relevantes
-    wolframalpha.com: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+  aplazado 12 h: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
+  Mwmbl (effects of antibiotics on gut microbiota): 10 resultados, 7 relevantes
+    ncbi.nlm.nih.gov: sirve (lector, 4524 letras)
+    pubmed.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    nature.com: sirve (lector, 56486 letras)
     pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    pbs.org: no habla del tema (1/4 palabras clave)
-    arxiv.org: no habla del tema (0/4 palabras clave)
-    pbs.org: no habla del tema (1/4 palabras clave)
-    fitro.info: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    animalpulse.blog: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    frontiersin.org: sirve (directo, 22896 letras)
-    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    calendar-canada.ca: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-  Mwmbl (human running on all fours limitation explained): 5 resultados, 5 relevantes
-  DuckDuckGo (human running on all fours limitation explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (human running on all fours limitation explained): 6 resultados, 5 relevantes
-    sciencealert.com: sirve (directo, 5728 letras)
-  Mwmbl (human running on all fours limitation facts): 5 resultados, 5 relevantes
-  DuckDuckGo (human running on all fours limitation facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (human running on all fours limitation facts): 6 resultados, 6 relevantes
-    calendar-canada.ca: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-  páginas útiles: 2 (frontiersin.org, sciencealert.com)
-Secreto 2: probando "Los humanos no pueden correr rápido en cuatro patas porque la pelvis y los músculos están adaptados al bipedismo" (viral: 11.583.562 vistas, https://www.youtube.com/shorts/_yJQM9oGub4) · fuentes: frontiersin.org, sciencealert.com
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+  Mwmbl (effects of antibiotics on gut microbiota explained): 10 resultados, 3 relevantes
+  DuckDuckGo (effects of antibiotics on gut microbiota explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (effects of antibiotics on gut microbiota explained): 10 resultados, 9 relevantes
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 58917 letras)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+    sciencedirect.com: no habla del tema (0/3 palabras clave)
+    sciencedirect.com: no habla del tema (0/3 palabras clave)
+    link.springer.com: sirve (lector, 53319 letras)
+  páginas útiles: 4 (ncbi.nlm.nih.gov, nature.com, pmc.ncbi.nlm.nih.gov, link.springer.com)
+Secreto 1: probando "Después de tomar antibióticos, estos atraviesan el sistema digestivo y alteran la microbiota intestinal" (viral: 38.677.975 vistas, https://www.youtube.com/shorts/G_ZdvyccHc8) · fuentes: ncbi.nlm.nih.gov, nature.com, pmc.ncbi.nlm.nih.gov, link.springer.com
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
+  Mwmbl (length of solar day 23h56m): 10 resultados, 0 relevantes
+  DuckDuckGo (length of solar day 23h56m): 0 resultados, 0 relevantes
+  DuckDuckGo lite (length of solar day 23h56m): 7 resultados, 4 relevantes
+  Bing (length of solar day 23h56m): 0 resultados, 0 relevantes
+    astrolab.awh.durham.ac.uk: sirve (directo, 4678 letras)
+    solarposition.org: sirve (lector, 5758 letras)
+    explainingscience.org: sirve (directo, 5051 letras)
+  páginas útiles: 3 (astrolab.awh.durham.ac.uk, solarposition.org, explainingscience.org)
+Secreto 2: probando "Un día solar dura 23h56m4s, no 24h" (viral: 15.770.833 vistas, https://www.youtube.com/shorts/iziL-7A7uOI) · fuentes: astrolab.awh.durham.ac.uk, solarposition.org, explainingscience.org
 NVIDIA NIM: sin modelo
-  aplazado 12 h: no pasó las reglas ni la verificación: las cifras 9,3 no aparecen en las fuentes: quítalas
-  Mwmbl (uric acid crystals cause kidney stones): 0 resultados, 0 relevantes
-  DuckDuckGo (uric acid crystals cause kidney stones): 0 resultados, 0 relevantes
-  DuckDuckGo lite (uric acid crystals cause kidney stones): 8 resultados, 8 relevantes
-    kidney.org: sirve (directo, 9889 letras)
-    my.clevelandclinic.org: sirve (directo, 8320 letras)
-    pmc.ncbi.nlm.nih.gov: sirve (lector, 56332 letras)
-    vitalsvault.com: sirve (directo, 13080 letras)
-  páginas útiles: 4 (kidney.org, my.clevelandclinic.org, pmc.ncbi.nlm.nih.gov, vitalsvault.com)
-Secreto 2: probando "El exceso de ácido úrico forma cristales que pueden causar dolor en las articulaciones y generar cálculos renales." (viral: 3.592.085 vistas, https://www.youtube.com/shorts/wVLCkprUzj8) · fuentes: kidney.org, my.clevelandclinic.org, pmc.ncbi.nlm.nih.gov, vitalsvault.com
+NVIDIA NIM: sin modelo
+  Mwmbl (why fingers never actually touch at atomic level): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level): 4 resultados, 0 relevantes
+    futurism.com: sirve (directo, 4978 letras)
+  Mwmbl (why fingers never actually touch at atomic level explained): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level explained): 10 resultados, 0 relevantes
+  Mwmbl (why fingers never actually touch at atomic level facts): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level facts): 10 resultados, 0 relevantes
+  páginas útiles: 1 (futurism.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
+  Mwmbl (how creatine works in muscles): 10 resultados, 3 relevantes
+  DuckDuckGo (how creatine works in muscles): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how creatine works in muscles): 9 resultados, 5 relevantes
+    sciencenorway.no: sirve (directo, 4146 letras)
+    webmd.com: sirve (directo, 16659 letras)
+    ladbible.com: sirve (directo, 3401 letras)
+    musclezeus.com: sirve (lector, 14779 letras)
+  páginas útiles: 4 (sciencenorway.no, webmd.com, ladbible.com, musclezeus.com)
+Secreto 3: probando "La creatina aumenta la reserva de fosfato en los músculos, mejorando la producción de energía rápida" (viral: 13.989.558 vistas, https://www.youtube.com/shorts/2kV4Dcwvk0Q) · fuentes: sciencenorway.no, webmd.com, ladbible.com, musclezeus.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  Mwmbl (how human voice works vocal cords vibration): 1 resultados, 1 relevantes
-  DuckDuckGo (how human voice works vocal cords vibration): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how human voice works vocal cords vibration): 10 resultados, 10 relevantes
-    livescience.com: sirve (directo, 172168 letras)
-    pmc.ncbi.nlm.nih.gov: sirve (directo, 109039 letras)
-    voicefoundation.org: sirve (directo, 4529 letras)
-    voicescience.org: sirve (directo, 16923 letras)
-  páginas útiles: 4 (livescience.com, pmc.ncbi.nlm.nih.gov, voicefoundation.org, voicescience.org)
-Secreto 3: probando "La voz se genera cuando las cuerdas vocales vibran y el aire pasa por la laringe" (viral: 4.543.637 vistas, https://www.youtube.com/shorts/E28foLGd4tg) · fuentes: livescience.com, pmc.ncbi.nlm.nih.gov, voicefoundation.org, voicescience.org
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (how bones make red blood cells): 2 resultados, 2 relevantes
-  DuckDuckGo (how bones make red blood cells): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how bones make red blood cells): 8 resultados, 8 relevantes
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    nature.com: sirve (lector, 1050 letras)
-    britannica.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    bio.libretexts.org: sirve (directo, 21158 letras)
-    britannica.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    my.clevelandclinic.org: sirve (directo, 4481 letras)
-    medlineplus.gov: sirve (directo, 4096 letras)
-  páginas útiles: 4 (nature.com, bio.libretexts.org, my.clevelandclinic.org, medlineplus.gov)
-Secreto 4: probando "Los huesos producen glóbulos rojos en la médula ósea mediante hematopoyesis" (viral: 4.181.021 vistas, https://www.youtube.com/shorts/HF5zZn-zrwc) · fuentes: nature.com, bio.libretexts.org, my.clevelandclinic.org, medlineplus.gov
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  Mwmbl (how manual gearbox synchronizer works inside): 3 resultados, 3 relevantes
-  DuckDuckGo (how manual gearbox synchronizer works inside): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how manual gearbox synchronizer works inside): 10 resultados, 8 relevantes
-    howacarworks.com: sirve (directo, 3563 letras)
-    motorauthority.com: sirve (directo, 1786 letras)
-    livescience.com: sirve (directo, 174886 letras)
-    repairsadvisor.com: no se pudo leer (directo 403; archivo sin respuesta; lector cerrado)
-    auto.howstuffworks.com: no se pudo leer (directo: poco texto; archivo sin respuesta; lector cerrado)
-    auto.howstuffworks.com: no se pudo leer (directo: poco texto; archivo sin respuesta; lector cerrado)
-    sparrowcar.com: sirve (directo, 8741 letras)
-  páginas útiles: 4 (howacarworks.com, motorauthority.com, livescience.com, sparrowcar.com)
-Secreto 5: probando "Cómo funciona el sincronizador dentro de una caja de cambios manual." (viral: 686.357 vistas, https://www.youtube.com/shorts/kMw7iJnGncQ) · fuentes: howacarworks.com, motorauthority.com, livescience.com, sparrowcar.com
+  Mwmbl (bacteriophage therapy virus helps): 3 resultados, 3 relevantes
+  DuckDuckGo (bacteriophage therapy virus helps): 0 resultados, 0 relevantes
+  DuckDuckGo lite (bacteriophage therapy virus helps): 10 resultados, 8 relevantes
+    source.wustl.edu: sirve (directo, 6776 letras)
+    researchonline.jcu.edu.au: sirve (directo, 1823 letras)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo sin respuesta; lector: poco texto)
+    pmc.ncbi.nlm.nih.gov: sirve (lector, 205015 letras)
+    healthline.com: sirve (directo, 6401 letras)
+  páginas útiles: 4 (source.wustl.edu, researchonline.jcu.edu.au, pmc.ncbi.nlm.nih.gov, healthline.com)
+Secreto 4: probando "Los bacteriófagos son virus que atacan bacterias y pueden usarse como antibióticos naturales" (viral: 19.521.150 vistas, https://www.youtube.com/shorts/_UVd2aNB73A) · fuentes: source.wustl.edu, researchonline.jcu.edu.au, pmc.ncbi.nlm.nih.gov, healthline.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Guion: 1167 palabras, 29 escenas, revelación en la escena 20
-Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
-slug=largo-2026-12-16
-titulo=5 científicos que hicieron levitar brazos sin tocar
-largo 3D: 53 frases (1167 palabras)
-voz del largo de 480.1 s: se repite a -11% de velocidad
-voz ok 537.43 s, 53 frases
+  Mwmbl (chicken head under wing behavior): 2 resultados, 2 relevantes
+  DuckDuckGo (chicken head under wing behavior): 0 resultados, 0 relevantes
+  DuckDuckGo lite (chicken head under wing behavior): 9 resultados, 8 relevantes
+    backyardchickens.com: sirve (lector, 2711 letras)
+    abcnews.go.com: sirve (directo, 2814 letras)
+    birdvenue.com: sirve (directo, 14921 letras)
+    farmvillechicken.com: sirve (directo, 4794 letras)
+  páginas útiles: 4 (backyardchickens.com, abcnews.go.com, birdvenue.com, farmvillechicken.com)
+Secreto 5: probando "Si se coloca suavemente la cabeza de una gallina bajo su ala, el ave se queda inmóvil por instinto de protección" (viral: 3.059.300 vistas, https://www.youtube.com/shorts/J6s4UaJm_R0) · fuentes: backyardchickens.com, abcnews.go.com, birdvenue.com, farmvillechicken.com
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Guion: 1177 palabras, 27 escenas, revelación en la escena 17
+Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
+slug=largo-2026-12-17
+titulo=5 investigadores que modificaron el microbioma sin cambiar la salud
+largo 3D: 56 frases (1177 palabras)
+voz del largo de 484.9 s: se repite a -10% de velocidad
+voz ok 536.90 s, 56 frases
+NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-plan 3d (Cerebras/gpt-oss-120b): laboratorio[persona:hablar+adn+reloj] | ciudad[persona:senalar+bombilla+globo] | espacio[persona:sorpresa+cohete+cerebro] | campo[persona:caminar+corazon] | casa[persona:saltar+volcan] | selva[persona:sorpresa+mono+bombilla] | desierto[persona:hablar+cerebro+reloj] | montana[persona:senalar+adn+corazon] | oceano[persona:hablar+peces+reloj] | cielo[persona:sorpresa+cerebro+bombilla] | laboratorio[persona:hablar+cerebro+reloj] | ciudad[persona:senalar+globo+bombilla] | campo[persona:hablar+adn+corazon] | desierto[persona:sorpresa+reloj] | ciudad[persona:hablar+reloj+globo] | laboratorio[persona:senalar+adn+bombilla] | campo[persona:sorpresa+cerebro+corazon] | espacio[persona:hablar+cohete+reloj] | oceano[persona:caminar+globo] | cielo[persona:sorpresa+bombilla+cofre] | desierto[persona:hablar+pajaro] | montana[persona:hablar+cerebro+globo] | casa[persona:hablar+celular+libro] | ciudad[persona:hablar+cerebro+bombilla] | casa[persona:hablar+cohete+reloj] | selva[persona:sorpresa+cerebro+globo] | campo[persona:hablar+pajaro+cerebro] | laboratorio[persona:senalar+cerebro+bombilla] | espacio[persona:saltar+reloj+globo] | laboratorio[persona:sorpresa+cerebro+bombilla] | ciudad[persona:hablar+cohete+avion] | cielo[persona:caminar+globo] | montana[persona:senalar+cofre] | campo[persona:hablar+adn] | selva[persona:caminar+adn+cerebro] | desierto[persona:sorpresa+reloj] | oceano[persona:hablar+cerebro+globo] | laboratorio[persona:sorpresa+globo+cerebro] | ciudad[persona:senalar+cerebro] | espacio[persona:hablar+cerebro+bombilla] | casa[persona:sorpresa+cofre] | laboratorio[persona:hablar+reloj+cohete] | selva[reloj+cerebro+globo] | campo[cerebro+reloj] | ciudad[cerebro+reloj+globo] | laboratorio[cerebro+reloj+globo] | espacio[cerebro+reloj+globo] | oceano[cerebro+reloj+globo] | cielo[cerebro+reloj+globo] | desierto[cerebro+reloj+globo] | montana[cerebro+reloj+globo] | casa[cerebro+reloj+globo] | ciudad[cerebro+reloj+globo]; 215 tomas, 29 rotulos, 1 cifras
-REVISIÓN DEL LARGO OK (537.4 s, 173.8 MB)
-ok=1
+plan 3d (Groq/openai/gpt-oss-120b + reglas): espacio[reloj+globo] | laboratorio[persona:hablar+bombilla] | campo[persona:hablar+adn] | selva[persona:sorpresa+gallina] | ciudad[persona:caminar] | laboratorio[persona:hablar+bombilla] | espacio[persona:hablar+adn] | selva[persona:hablar] | campo[persona:caminar+corazon] | ciudad[persona:sorpresa+reloj] | laboratorio[persona:hablar] | espacio[persona:sorpresa+cerebro] | selva[persona:hablar+reloj] | campo[persona:hablar+globo] | espacio[globo+reloj+cohete] | cielo[persona:senalar+globo+reloj] | laboratorio[persona:hablar+reloj+globo] | montana[persona:sorpresa+reloj+globo] | desierto[persona:caminar+reloj+globo] | campo[persona:hablar+globo+reloj] | ciudad[persona:sorpresa+reloj+globo] | selva[persona:hablar+globo+reloj] | laboratorio[persona:hablar+cerebro+globo] | ciudad[persona:hablar+auto+globo] | espacio[persona:hablar+adn+reloj] | oceano[persona:hablar+globo] | montana[persona:hablar+reloj] | desierto[persona:correr+auto+reloj] | laboratorio[persona:hablar+adn+reloj] | campo[persona:hablar+globo] | espacio[cerebro+adn+reloj] | cielo[persona:hablar+bombilla+globo] | selva[persona:hablar+cohete+bombilla] | ciudad[persona:hablar+cerebro] | oceano[persona:hablar+reloj] | desierto[persona:hablar+monedas+reloj] | montana[persona:hablar+cerebro+bombilla] | casa[persona:hablar+globo] | laboratorio[persona:hablar+globo] | ciudad[persona:hablar+reloj+bombilla] | espacio[persona:hablar] | cielo[persona:hablar+bombilla+globo] | campo[gallina] | casa[persona:hablar+gallina] | laboratorio[gallina+adn] | montana[gallina] | oceano[persona:sorpresa+globo+bombilla] | ciudad[persona:hablar] | campo[gallina] | espacio[gallina] | laboratorio[persona:hablar] | cielo[persona:hablar+gallina] | laboratorio[cerebro+gallina] | montana[persona:sorpresa+gallina] | ciudad[persona:sorpresa+gallina] | casa[persona:hablar+celular]; 215 tomas, 27 rotulos, 4 cifras
