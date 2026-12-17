@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxs3vaaoefr6",
+    "fecha": "2026-12-17T22:02:58.656Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Buffer no responde bien",
+    "texto": "Buffer respondió 429. TikTok no se publicará hasta arreglarlo: revisa la clave BUFFER_API_KEY y que el canal de TikTok siga conectado en Buffer."
+  },
+  {
     "id": "mxrytubv4pld",
     "fecha": "2026-12-17T19:41:53.227Z",
     "canal": "lqns",
@@ -657,14 +666,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 3 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 2 en TikTok. Pendiente: Falló \"Oficina\" en GitHub"
-  },
-  {
-    "id": "mxdy88jzq51p",
-    "fecha": "2026-12-08T00:16:18.767Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 198 errores. Próximo ciclo en 1 h."
   }
 ]
