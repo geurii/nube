@@ -8758,7 +8758,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T07:08:22.680Z",
+   "cambiado": "2026-12-17T19:08:22.680Z"
   },
   {
    "id": "XOjhq5dQwJc",
@@ -9348,7 +9351,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T07:08:40.851Z",
+   "cambiado": "2026-12-17T19:08:40.851Z"
   },
   {
    "id": "FLl7qm-Wqgs",
@@ -9463,8 +9469,9 @@
     "busqueda": "how inhaler works mechanism",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "inhalador-que-abre-tus-vias-en-solo-5-minutos-b9c5",
+   "cambiado": "2026-12-17T19:08:58.074Z"
   },
   {
    "id": "hmPUzoYHCOM",
