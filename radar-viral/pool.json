@@ -5146,7 +5146,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T04:13:51.973Z",
+   "cambiado": "2026-12-17T16:13:51.973Z"
   },
   {
    "id": "61CzvMFZRR0",
@@ -6540,11 +6543,11 @@
     "busqueda": "shark attack surfboard hawaii 2015 video",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-14T17:02:59.676Z",
-   "cambiado": "2026-12-14T05:02:59.676Z"
+   "cambiado": "2026-12-17T16:14:36.514Z"
   },
   {
    "id": "HVEbFqSEsDc",
@@ -10384,11 +10387,11 @@
     "busqueda": "how lever chain hoist works inside",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-17T16:06:50.256Z",
-   "cambiado": "2026-12-17T04:06:50.256Z"
+   "cambiado": "2026-12-17T16:13:01.743Z"
   },
   {
    "id": "alUr379VdSo",
