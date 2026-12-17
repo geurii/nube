@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxrkg6a43py6",
+    "fecha": "2026-12-17T12:59:20.908Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 5 video(s) en YouTube, 4 en Facebook, 4 en Instagram, 0 en TikTok. Pendiente: Buffer no responde bien"
+  },
+  {
     "id": "mxrfnf3r8cp0",
     "fecha": "2026-12-17T10:45:00.855Z",
     "canal": "lqns",
@@ -657,13 +666,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en TikTok",
     "texto": "\"Los 5 secretos que cambiaron la historia y aún sorprenden\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
-  },
-  {
-    "id": "mxdm4xmnsvd8",
-    "fecha": "2026-12-07T18:37:49.247Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"Los 5 secretos que cambiaron la historia y aún sorprenden\" quedó PÚBLICO ahora mismo: https://youtu.be/lDyvJ_O0RmE"
   }
 ]
