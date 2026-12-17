@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxrfgr7ueh7l",
+    "fecha": "2026-12-17T10:39:49.962Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 investigadores que modificaron el microbioma sin cambiar la salud\": Buffer pidió esperar (límite de uso): reintenta en 462590 s"
+  },
+  {
+    "id": "mxrfgd5ntxf0",
+    "fecha": "2026-12-17T10:39:31.740Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 investigadores que modificaron el microbioma sin cambiar la salud\" quedó PÚBLICO ahora mismo: https://youtu.be/mjvSSJd5NBE"
+  },
+  {
     "id": "mxr48k3bqiyk",
     "fecha": "2026-12-17T05:25:31.703Z",
     "canal": "lqns",
@@ -650,23 +666,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 197 errores. Próximo ciclo en 16 h."
-  },
-  {
-    "id": "mxczhsx93rdf",
-    "fecha": "2026-12-07T08:03:58.509Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "3 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47729457884"
-  },
-  {
-    "id": "mxcanwndxqwe",
-    "fecha": "2026-12-06T20:28:52.873Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Llevan más de 36 horas sin publicar",
-    "texto": "El último video público salió hace 68 horas. La meta exige constancia."
   }
 ]
