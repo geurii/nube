@@ -1,44 +1,68 @@
 {
-  "fecha": "2026-12-16T21:21:19.048Z",
+  "fecha": "2026-12-17T13:41:05.192Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2560,
+  "total": 2263,
   "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "lY1KzSAlEZA",
+      "titulo": "Vape: 70 químicos invisibles que inhalas",
+      "publicado": "2026-12-17T10:43:39+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "mjvSSJd5NBE",
+      "titulo": "5 investigadores que modificaron el microbioma sin cambiar la salud",
+      "publicado": "2026-12-17T10:40:40+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "3hxHlrxj-ao",
+      "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
+      "publicado": "2026-12-17T05:24:26+00:00",
+      "vistas": 3
+    },
+    {
+      "id": "_wOnD800wp0",
+      "titulo": "6 minutos y el alcohol ya cambia la energía del cerebro",
+      "publicado": "2026-12-16T22:35:19+00:00",
+      "vistas": 20
+    },
     {
       "id": "X8h8a4L7308",
       "titulo": "Folículo curvo produce rizo en dos planos",
       "publicado": "2026-12-16T16:30:04+00:00",
-      "vistas": 74
+      "vistas": 80
     },
     {
       "id": "LA-HpGMYc88",
       "titulo": "5 científicos que hicieron levitar brazos sin tocar",
       "publicado": "2026-12-16T11:54:04+00:00",
-      "vistas": 2
+      "vistas": 4
     },
     {
       "id": "VDlp79mXR2c",
       "titulo": "Dos brazos giratorios limpian todo el interior del lavavajillas",
       "publicado": "2026-12-16T10:46:35+00:00",
-      "vistas": 707
+      "vistas": 929
     },
     {
       "id": "KFQwB_r6QTY",
       "titulo": "Vasos sanguíneos rodeando la Tierra cuatro veces",
       "publicado": "2026-12-16T05:00:32+00:00",
-      "vistas": 212
+      "vistas": 687
     },
     {
       "id": "pwZNwA9j8rY",
       "titulo": "Útero apretado: 3 de cada 4 sufren calambres",
       "publicado": "2026-12-15T18:49:52+00:00",
-      "vistas": 10
+      "vistas": 14
     },
     {
       "id": "-xULYyfmNFM",
       "titulo": "Cerebro consumiendo 20% de energía mientras duermes",
       "publicado": "2026-12-15T13:46:21+00:00",
-      "vistas": 11
+      "vistas": 122
     },
     {
       "id": "lHY0eb1F7mE",
@@ -50,7 +74,7 @@
       "id": "Q5Sr_uZxss4",
       "titulo": "Un pie que crea una ampolla roja en dos lugares",
       "publicado": "2026-12-15T04:46:43+00:00",
-      "vistas": 15
+      "vistas": 23
     },
     {
       "id": "SaihNlLZ9UU",
@@ -69,37 +93,9 @@
       "titulo": "5 científicos que revelaron lo imposible en la piel, el oro y el huevo",
       "publicado": "2026-12-14T11:01:32+00:00",
       "vistas": 30
-    },
-    {
-      "id": "XQntWSw6vk4",
-      "titulo": "Respiración automática: 12 inhalaciones por minuto",
-      "publicado": "2026-12-14T06:29:03+00:00",
-      "vistas": 9
-    },
-    {
-      "id": "TZlP0_o9omI",
-      "titulo": "5 manzanas con cera que brillan como diamantes",
-      "publicado": "2026-12-14T01:36:57+00:00",
-      "vistas": 1
-    },
-    {
-      "id": "tW6JgU69ZCg",
-      "titulo": "Uñas que crecen 3 mm al mes y protegen tus dedos",
-      "publicado": "2026-12-13T13:29:16+00:00",
-      "vistas": 1023
-    },
-    {
-      "id": "NFW8NnInCTA",
-      "titulo": "Mente de 30 segundos y piano eterno",
-      "publicado": "2026-12-13T04:21:37+00:00",
-      "vistas": 115
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-26T21:51:50.647Z",
-      "total": 1332
-    },
     {
       "fecha": "2026-11-27T08:59:09.968Z",
       "total": 1359
@@ -335,8 +331,10 @@
     {
       "fecha": "2026-12-16T21:21:19.048Z",
       "total": 2560
+    },
+    {
+      "fecha": "2026-12-17T13:41:05.192Z",
+      "total": 2263
     }
-  ],
-  "error": "feed 503",
-  "fechaError": "2026-12-17T06:29:36.885Z"
+  ]
 }

@@ -1,43 +1,41 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958: Equipo de Investigación y Guion: Generar 5,000 USD en ingresos publicitarios y 2,000 USD en patrocinios antes del 13 de diciembre",
-    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre fenómenos raros: Equipo de Diseño Gráfico: Aumentar la tasa de clics (CTR) en un 15% y lograr 3,000 vistas adicionales por video antes del 13 de dici",
-    "Programar publicación de los tres episodios con intervalos de 1‑2 días y promocionar en redes sociales: Equipo de Social Media y Programación: Incrementar la retención media a 70% y captar 500 nuevos suscriptores antes del 13 de diciembre"
+    "1. Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y emojis, dirigida por la Oficina de Contenido Creativo; objetivo: generar al menos 15,000 vistas y 200 suscriptores nuevos antes del 13 ",
+    "2. Optimizar la publicación de los próximos 4 episodios (1‑2 por semana) en los días de mayor actividad, gestionado por la Oficina de Programación; meta: mantener una retención media de 70 % y aumentar ingresos por publicidad en un 20 % ant",
+    "3. Implementar la llamada a la acción “Suscríbete y comenta tu teoría” en cada video, supervisada por la Oficina de Engagement; meta: lograr un CTR de 5 % en los comentarios y convertir al menos el 10 % de los espectadores en suscriptores a"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo",
-    "¿Te imaginas que [TEMA] se descubrió tras que [CIFRA] sucediera? | Imagen de una puerta antigua que se abre lentamente",
-    "¿Qué [TEMA] ocurrió cuando [CIFRA] se hizo realidad? | Imagen de una puerta en una pared de ladrillos con luces parpadeantes",
-    "¿Cómo [TEMA] cambió el mundo cuando [CIFRA] se cumplió? | Imagen de un reloj antiguo marcando la hora exacta",
-    "¿Qué secreto guarda [TEMA] tras el hecho de que [CIFRA] se concretó? | Imagen de un libro antiguo abierto con una luz que emana de sus páginas"
+    "¿Sabías que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo resaltado",
+    "¿Te imaginas que [TEMA] se descubrió cuando [CIFRA] se hizo posible? | Imagen de una puerta antigua abierta a la luz",
+    "¿Qué [verbo] realmente [sustantivo]? | Imagen de una puerta con un símbolo misterioso",
+    "¿Qué pasaría si [TEMA] se desvelara cuando [CIFRA] se concretara? | Imagen de un antiguo pergamino con una cifra destacada",
+    "¿Sabías que [TEMA] cambió cuando [CIFRA] se cumplió? | Imagen de una brújula antigua apuntando a un punto marcado"
   ],
   "mejorasGuion": [
-    "1. Gancho más impactante: cambia el título a algo breve y con emoji, por ejemplo, \"🔺 ¿El Círculo del Gobi es un portal o una trampa?\" para captar la curiosidad al instante.",
-    "2. Ritmo narrativo: introduce datos curiosos o cifras reales al principio (ej. \"Se estima que las piedras pesan más de 200 toneladas cada una\") y usa transiciones breves para mantener el interés, evitando largos párrafos",
-    "3. Cierre con llamada a la acción clara y emotiva: termina con \"¿Te atreverías a entrar? Comenta tu teoría y suscríbete para más misterios revelados.\" para fomentar interacción y retención."
+    "1️⃣ Gancho más impactante: reescribe el título y la primera frase para incluir un emoji y una pregunta directa que evoque curiosidad inmediata, por ejemplo, \"🔍 ¿Qué secreto guarda el cráter de la Isla de Pascua?\". Esto "
   ],
   "temas": [
-    "Bloop",
     "The Voynich Manuscript",
-    "The Antikythera mechanism",
-    "The Oak Island mystery",
-    "The Bermuda Triangle"
+    "The Bloop",
+    "The Green Lake of Lake Baikal",
+    "The Mystery of the Oak Island Treasure",
+    "The Enigma of the Nazca Lines"
   ],
   "titulos": [
-    "Objeto que [acción] [número] y [consecuencia]",
-    "[Número] [objeto] [acción] que [resultado]",
-    "[Noun] retiene [objeto] [número] y [transforma]",
-    "[Noun] de [número] y [objeto] eterno"
+    "<Nombre del objeto> <verbo> <objeto>",
+    "<Nombre del objeto> <verbo> <lugar> <cantidad>",
+    "<Nombre del órgano> <verbo> <duración> y <resultado>",
+    "<Nombre del órgano> <verbo> <porcentaje> mientras <actividad>"
   ],
-  "fecha": "2026-12-17T06:29:37.003Z",
+  "fecha": "2026-12-17T13:41:05.446Z",
   "iniciativas": [
-    "Valentina (Directora de contenido): Crear una hoja de estilo visual y narrativa que defina la identidad del canal y compartirla con todo el equipo para que trabajemos con una guía clara desde el principio.",
-    "Carolina (Coordinador de producción): Diseñar un cronograma modular con hitos diarios y buffers de tiempo, asignando responsables claros y revisiones rápidas cada 4 h.",
-    "Fernanda (Jefa de calidad): Implementar una checklist de calidad de 5 puntos que todos los guiones y videos deben pasar antes de la revisión final.",
-    "Camila (Investigador de temas): Crear un banco de fuentes fiables y un esquema de preguntas clave para cada tema, de modo que la investigación tenga una base estructurada aunque aún falte contenido.",
-    "Daniela (Cazador de fórmulas): Probar tres formatos de apertura (hook‑story‑promise, pregunta‑teaser, dato‑impactante) en mini‑pilotos de 30 s y medir cuál genera mayor retención en pruebas internas.",
-    "Julieta (Vigía de tendencias): Configurar alertas diarias en herramientas de tendencias (Google Trends, TikTok Discover) y compartir un resumen de 5 insights cada mañana.",
-    "Lucía (Guionista): Escribir versiones alternativas de cada guion con diferentes ganchos iniciales y hacer una tabla de pros‑cons para elegir la más impactante.",
-    "Mariana (Editor de guion): Establecer una ronda de edición cruzada donde cada editor revise el trabajo de otro antes de la aprobación final."
+    "Valentina (Directora de contenido): Definir una línea editorial clara y un calendario de contenido piloto para generar datos tempranos.",
+    "Carolina (Coordinador de producción): Crear un diagrama de Gantt con hitos críticos y asignar buffers de tiempo para cada fase.",
+    "Fernanda (Jefa de calidad): Implementar una lista de verificación de calidad obligatoria antes de cada revisión.",
+    "Camila (Investigador de temas): Compilar fuentes secundarias fiables y crear un repositorio temático compartido.",
+    "Daniela (Cazador de fórmulas): Diseñar un experimento A/B con tres conceptos de formato y medir la retención en pruebas internas.",
+    "Julieta (Vigía de tendencias): Configurar alertas diarias en herramientas de tendencias y compartir un informe resumido cada mañana.",
+    "Lucía (Guionista): Escribir un hook de 15 segundos para cada guion y probarlo con un grupo interno de feedback.",
+    "Mariana (Editor de guion): Establecer una ronda de revisión cruzada donde cada guion sea leído por al menos dos editores antes de avanzar."
   ]
 }
