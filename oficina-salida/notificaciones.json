@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxrytubv4pld",
+    "fecha": "2026-12-17T19:41:53.227Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Inhalador que abre tus vías en solo 5 minutos\": Buffer pidió esperar (límite de uso): reintenta en 430067 s"
+  },
+  {
+    "id": "mxryrxoyb6dt",
+    "fecha": "2026-12-17T19:40:24.274Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Inhalador que abre tus vías en solo 5 minutos\" quedó PÚBLICO ahora mismo: https://youtu.be/rjjqcwTGbfA"
+  },
+  {
     "id": "mxrkg6a43py6",
     "fecha": "2026-12-17T12:59:20.908Z",
     "canal": "lqns",
@@ -650,21 +666,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 198 errores. Próximo ciclo en 1 h."
-  },
-  {
-    "id": "mxdx0yvxthza",
-    "fecha": "2026-12-07T23:42:40.029Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"¿Quién fue D. B. Cooper?\" quedó PÚBLICO ahora mismo: https://youtu.be/m5qpwzRz8N8"
-  },
-  {
-    "id": "mxdm9v7yenmg",
-    "fecha": "2026-12-07T18:41:39.406Z",
-    "canal": "lqns",
-    "tipo": "alerta",
-    "titulo": "No se pudo publicar en TikTok",
-    "texto": "\"Los 5 secretos que cambiaron la historia y aún sorprenden\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
   }
 ]
