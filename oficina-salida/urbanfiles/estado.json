@@ -240,7 +240,7 @@
       "texto": "¿Sabías que Pedro Pascal apareció sin saberlo en el halftime show de Bad Bunny en el Super Bowl LX realmente? Según complex.com, Pascal pensó que solo asistiría a una suite, pero tras un error de traducción lo llevaron al escenario muy rápidamente. Durante el show, compartió con Cardi B, Karol G y Jessica Alba, mientras confesó haber consumido auténticamente edibles para disfrutar. El video alcanzó 1.158.489 vistas, atrayendo a fans curiosos por la inesperada participación del actor en el Super Bowl. Así que si te sorprendió este cameo inesperado, comparte este video con un amigo que haría lo mismo, sígueme.",
       "artista": "Bad Bunny",
       "turno": "2026-12-17-15",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-17T19:13:57.610Z"
     }
   ],
@@ -346,7 +346,8 @@
       "hecho": true
     },
     "2026-12-17-15": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [

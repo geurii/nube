@@ -1,0 +1,198 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2864,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-karol-g"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.519,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.519,
+   "hasta": 5.038,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.038,
+   "hasta": 7.193,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.193,
+   "hasta": 9.349,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.349,
+   "hasta": 11.504,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.504,
+   "hasta": 13.707,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.707,
+   "hasta": 15.911,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 15.911,
+   "hasta": 18.114,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.114,
+   "hasta": 20.573,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.573,
+   "hasta": 23.033,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.033,
+   "hasta": 25.492,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.492,
+   "hasta": 28.34,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.34,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Bad",
+   "texto": "BAD BUNNY",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Karol",
+   "texto": "KAROL G",
+   "ancla": "s2.persona1.cabeza",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "¡Increíble cameo inesperado!"
+}
