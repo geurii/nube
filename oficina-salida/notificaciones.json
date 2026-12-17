@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxr48k3bqiyk",
+    "fecha": "2026-12-17T05:25:31.703Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Entre 150 y 250 personas donan cuerpo a la ciencia cada año\": Buffer pidió esperar (límite de uso): reintenta en 481448 s"
+  },
+  {
+    "id": "mxr46n43nevb",
+    "fecha": "2026-12-17T05:24:02.307Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Entre 150 y 250 personas donan cuerpo a la ciencia cada año\" quedó PÚBLICO ahora mismo: https://youtu.be/3hxHlrxj-ao"
+  },
+  {
     "id": "mxqpmrn0l2s5",
     "fecha": "2026-12-16T22:36:40.428Z",
     "canal": "lqns",
@@ -652,23 +668,5 @@
     "tipo": "alerta",
     "titulo": "Llevan más de 36 horas sin publicar",
     "texto": "El último video público salió hace 68 horas. La meta exige constancia."
-  },
-  {
-    "id": "mxcanwfy69xn",
-    "fecha": "2026-12-06T20:28:52.606Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Mexico - evaluar guiones\" en GitHub",
-    "texto": "7 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/47696864478"
-  },
-  {
-    "id": "mxcanwfxjppu",
-    "fecha": "2026-12-06T20:28:52.605Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Falló \"Mexico - evaluar guiones\" en GitHub | Falló \"Oficina\" en GitHub | Llevan más de 36 horas sin publicar"
   }
 ]
