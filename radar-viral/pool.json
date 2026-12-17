@@ -4579,11 +4579,11 @@
     "busqueda": "green anaconda length weight record",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…buscando presas tarde\"): escribe la frase completa y ciérrala con punto o signo",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: ganchoTexto: 1 o 2 líneas de máximo 18 letras",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-14T10:33:29.201Z",
-   "cambiado": "2026-12-13T22:33:29.201Z"
+   "cambiado": "2026-12-17T10:09:45.188Z"
   },
   {
    "id": "Fawj3z7qYMs",
@@ -4618,11 +4618,11 @@
     "busqueda": "vape aerosol is not vapor scientific explanation",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "vape-70-quimicos-invisibles-que-inhalas-470f",
    "fallos": 1,
    "aplazadoHasta": "2026-12-14T11:32:02.164Z",
-   "cambiado": "2026-12-13T23:32:02.164Z"
+   "cambiado": "2026-12-17T10:10:06.917Z"
   },
   {
    "id": "u6etCrLHkpM",
