@@ -233,6 +233,15 @@
       "turno": "2026-12-17-9",
       "estado": "listo",
       "fecha": "2026-12-17T13:11:51.745Z"
+    },
+    {
+      "slug": "uf-bad-bunny-6bd62",
+      "titulo": "Pedro Pascal en el halftime de Bad Bunny",
+      "texto": "¿Sabías que Pedro Pascal apareció sin saberlo en el halftime show de Bad Bunny en el Super Bowl LX realmente? Según complex.com, Pascal pensó que solo asistiría a una suite, pero tras un error de traducción lo llevaron al escenario muy rápidamente. Durante el show, compartió con Cardi B, Karol G y Jessica Alba, mientras confesó haber consumido auténticamente edibles para disfrutar. El video alcanzó 1.158.489 vistas, atrayendo a fans curiosos por la inesperada participación del actor en el Super Bowl. Así que si te sorprendió este cameo inesperado, comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Bad Bunny",
+      "turno": "2026-12-17-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-17T19:13:57.610Z"
     }
   ],
   "slots": {
@@ -335,6 +344,9 @@
     "2026-12-17-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-17-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -435,7 +447,11 @@
     "Romeo Santos y Prince Royce estrenan este jueves el video musical de “La Última Bachata” - Más Vip -",
     "Romeo Santos y Prince Royce estrenan videoclip de La Última Bachata - www.superregional.com",
     "Romeo Santos y Prince Royce estrenarán video musical de “La Última Bachata” - El Nuevo Diario",
-    "Romeo Santos y Prince Royce estrena video musical de “La Última Bachata” - De Último Minuto"
+    "Romeo Santos y Prince Royce estrena video musical de “La Última Bachata” - De Último Minuto",
+    "Al ritmo de Bad Bunny y la Sonora Palacios: Así fue el animado despertar de los participantes de Gran Hermano Chile - Chilevisión",
+    "Ricky Martin revela que terminó llorando tras cantar con Bad Bunny en el Super Bowl - Ritmo Romántica",
+    "Viagogo dispara sus ventas en España al calor de Bad Bunny, Shakira y la NFL - El Economista",
+    "Marc Anthony y su viral abrazo con Bad Bunny en la previa del concierto en el Coliseo de Puerto Rico - www.oigo.com"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -449,6 +465,7 @@
     "6JcSnMyuFFM",
     "KFlZ7-WXSw0",
     "qsj4a8GqARI",
-    "xdZUv2de8u8"
+    "xdZUv2de8u8",
+    "PzOHlmdC0CM"
   ]
 }
