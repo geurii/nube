@@ -6414,11 +6414,11 @@
     "busqueda": "human running on all fours limitation",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: las cifras 9,3 no aparecen en las fuentes: quítalas",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la escena 2 termina a medias (\"…superficies planas y\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-16T20:12:48.802Z",
-   "cambiado": "2026-12-16T08:12:48.802Z"
+   "cambiado": "2026-12-17T04:06:29.329Z"
   },
   {
    "id": "MPnI6E4g6G8",
@@ -9804,9 +9804,9 @@
    },
    "estado": "libre",
    "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-16T22:13:26.652Z",
-   "cambiado": "2026-12-16T10:13:26.652Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-17T16:06:50.256Z",
+   "cambiado": "2026-12-17T04:06:50.256Z"
   },
   {
    "id": "alUr379VdSo",
@@ -11397,11 +11397,11 @@
     "busqueda": "body donation to science facts",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "entre-150-y-250-personas-donan-cuerpo-a-la-cienc-6989",
    "fallos": 2,
    "aplazadoHasta": "2026-12-14T08:30:42.508Z",
-   "cambiado": "2026-12-13T20:30:42.508Z"
+   "cambiado": "2026-12-17T04:07:12.054Z"
   },
   {
    "id": "ONZiuI7l0Fw",
