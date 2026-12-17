@@ -1,0 +1,66 @@
+{
+ "slug": "mozart-la-para",
+ "descripcion": "Mozart La Para en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "cubana",
+  "plata": false,
+  "colgante": true,
+  "aretes": true,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#2f2218",
+   "#533c2b",
+   "#7f5b41",
+   "#aa7a57",
+   "#c49877",
+   "#d3ae91"
+  ],
+  "pelo": "pompa",
+  "barba": "perfilada",
+  "gafas": "espejo",
+  "capucha": false,
+  "uniforme": [
+   "#353534",
+   "#6d6c6b",
+   "#aeaeab",
+   "#f2f1ed",
+   "#ffffff"
+  ],
+  "peloColor": [
+   "#080706",
+   "#110f0d",
+   "#1c1815",
+   "#5c5957"
+  ],
+  "cara": {
+   "ancho": 0.8953411764705882,
+   "alto": 1.100129411764706,
+   "mandibula": 0.44882823529411764,
+   "ojo": 0.9300686274509803,
+   "sep": 0.986,
+   "nariz": 1.0463529411764705,
+   "ceja": 0.9578431372549019
+  },
+  "ojoColor": [
+   42,
+   27,
+   18
+  ],
+  "cejaColor": [
+   17,
+   15,
+   13
+  ]
+ }
+}

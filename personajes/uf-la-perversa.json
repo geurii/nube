@@ -1,0 +1,76 @@
+{
+ "slug": "uf-la-perversa",
+ "descripcion": "La Perversa en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#30241e",
+   "#554036",
+   "#816152",
+   "#ad836e",
+   "#c69f8a",
+   "#d4b3a0"
+  ],
+  "pelo": "rizado",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#160f09",
+   "#2e1e13",
+   "#49301f",
+   "#66422b",
+   "#835437"
+  ],
+  "peloColor": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "cara": {
+   "ancho": 1.003921568627451,
+   "alto": 1.00956,
+   "mandibula": 0.44551529411764706,
+   "ojo": 0.9483235294117646,
+   "sep": 0.9796470588235294,
+   "nariz": 0.9748235294117646,
+   "ceja": 1.0249019607843137
+  },
+  "ojoColor": [
+   92,
+   61,
+   46
+  ],
+  "cejaColor": [
+   11,
+   11,
+   11
+  ],
+  "mujer": true,
+  "peinado": "rizado",
+  "peloMujer": [
+   "#050505",
+   "#0b0b0b",
+   "#121212",
+   "#545454"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}
