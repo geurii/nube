@@ -1,33 +1,35 @@
 {
   "plan": [
-    "1. Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y emojis, dirigida por la Oficina de Contenido Creativo; objetivo: generar al menos 15,000 vistas y 200 suscriptores nuevos antes del 13 ",
-    "2. Optimizar la publicación de los próximos 4 episodios (1‑2 por semana) en los días de mayor actividad, gestionado por la Oficina de Programación; meta: mantener una retención media de 70 % y aumentar ingresos por publicidad en un 20 % ant",
-    "3. Implementar la llamada a la acción “Suscríbete y comenta tu teoría” en cada video, supervisada por la Oficina de Engagement; meta: lograr un CTR de 5 % en los comentarios y convertir al menos el 10 % de los espectadores en suscriptores a"
+    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958: Equipo de Investigación de Fenómenos Naturales: Generar al menos $3,000 en ingresos por publicidad y patrocinio antes del 13 de diciembre",
+    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre el megatsunami: Equipo de Diseño Gráfico: Aumentar el CTR en un 15% y la retención media > 70% antes del 13 de diciembre",
+    "Programar publicación de los tres episodios con intervalos de 1‑2 días y promocionar en redes sociales: Equipo de Marketing y Community Management: Lograr 10,000 visualizaciones acumuladas y 500 nuevos suscriptores antes del 13 de diciembre"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo resaltado",
-    "¿Te imaginas que [TEMA] se descubrió cuando [CIFRA] se hizo posible? | Imagen de una puerta antigua abierta a la luz",
-    "¿Qué [verbo] realmente [sustantivo]? | Imagen de una puerta con un símbolo misterioso",
-    "¿Qué pasaría si [TEMA] se desvelara cuando [CIFRA] se concretara? | Imagen de un antiguo pergamino con una cifra destacada",
-    "¿Sabías que [TEMA] cambió cuando [CIFRA] se cumplió? | Imagen de una brújula antigua apuntando a un punto marcado"
+    "¿Sabías que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto resaltado",
+    "¿Te imaginas que [TEMA] se descubrió cuando [CIFRA] se hizo posible? | Imagen de una puerta antigua con luz emergiendo",
+    "¿Qué [TEMA] ocurrió cuando [CIFRA] se convirtió en realidad? | Imagen de un reloj de arena con números flotantes",
+    "¿Conoces el secreto de [TEMA] que se desveló cuando [CIFRA] se cumplió? | Imagen de una brújula antigua apuntando a un símbolo misterioso",
+    "¿Te atreves a descubrir por qué [TEMA] se manifestó cuando [CIFRA] se hizo tangible? | Imagen de una lupa sobre un pergamino antiguo"
   ],
   "mejorasGuion": [
-    "1️⃣ Gancho más impactante: reescribe el título y la primera frase para incluir un emoji y una pregunta directa que evoque curiosidad inmediata, por ejemplo, \"🔍 ¿Qué secreto guarda el cráter de la Isla de Pascua?\". Esto "
+    "1️⃣ Gancho más impactante: cambia el inicio por una pregunta directa y emotiva, por ejemplo, \"¿Te imaginas sobrevivir 72 días en la nada con solo 45 personas?\" para captar curiosidad de inmediato.",
+    "2️⃣ Ritmo y estructura: divide el guion en bloques de 30‑45 segundos con subtítulos claros y pausas dramáticas, añadiendo datos visuales (mapa, fotos del avión) para mantener la retención y evitar que el espectador se pi",
+    "3️⃣ Cierre con CTA más persuasivo: termina con una pregunta que invite a la interacción, como \"¿Qué harías tú en esa situación? Déjanos tu respuesta en los comentarios y suscríbete para más historias que desafían la lógi"
   ],
   "temas": [
     "The Voynich Manuscript",
-    "The Bloop",
-    "The Green Lake of Lake Baikal",
-    "The Mystery of the Oak Island Treasure",
-    "The Enigma of the Nazca Lines"
+    "The Oak Island mystery",
+    "The Bimini Road",
+    "The Nazca Lines",
+    "The Sargasso Sea"
   ],
   "titulos": [
-    "<Nombre del objeto> <verbo> <objeto>",
-    "<Nombre del objeto> <verbo> <lugar> <cantidad>",
-    "<Nombre del órgano> <verbo> <duración> y <resultado>",
-    "<Nombre del órgano> <verbo> <porcentaje> mientras <actividad>"
+    "[Número] [sustantivo plural] [verbo] [objeto]",
+    "[sustantivo] [verbo] [objeto] [número] [detalle]",
+    "[sustantivo] [verbo] [porcentaje]% de [objeto]",
+    "[sustantivo plural] [verbo] [objeto] [número] [detalle]"
   ],
-  "fecha": "2026-12-17T13:41:05.446Z",
+  "fecha": "2026-12-17T22:25:10.642Z",
   "iniciativas": [
     "Valentina (Directora de contenido): Definir una línea editorial clara y un calendario de contenido piloto para generar datos tempranos.",
     "Carolina (Coordinador de producción): Crear un diagrama de Gantt con hitos críticos y asignar buffers de tiempo para cada fase.",
