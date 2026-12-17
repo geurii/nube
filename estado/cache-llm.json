@@ -1,52 +1,4 @@
 {
- "2b7b805d19005b29ec66": {
-  "texto": "{\"no_respaldadas\":[\"«Ese mecanismo representa más del treinta por ciento del peso total de la nacela»: la fuente dice que el sistema de reversa puede representar más del 30 % del peso de la nacela para motores con diámetro de ventilador superior a 100 pulgadas, no que sea una proporción general ni que se trate de una sola pieza adicional.\",\"«El reversor abre compuertas que vuelcan el aire hacia adelante»: la fuente describe reversores que redirigen el flujo de escape, pero no afirma que todos funcionen mediante compuertas que vuelcan el aire hacia adelante.\",\"«Frenado de aire»: el titular lo presenta como una característica del reversor, pero la fuente no lo describe así.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Pollinations",
-  "modelo": "openai-fast",
-  "ts": 1797167719463
- },
- "1b11444ea3983c065b83": {
-  "texto": "{\"titulo\":\"Reversor de empuje de 680 kg: el secreto del frenado aéreo\",\"ganchoTexto\":\"680 KG DE PESO\\nFRENADO EN EL AVIÓN\",\"resumen\":\"Conoce cómo un reversor de empuje puede cambiar la velocidad de un avión sin frenos tradicionales.\",\"hashtags\":[\"#reversor\",\"#aeronáutica\",\"#ingeniería\",\"#avión\",\"#frenado\"],\"escenas\":[\"¿Sabías que un reversor de empuje puede pesar 680 kg en un motor?\",\"Ese sistema representa más del treinta por ciento del peso de la nacela cuando el ventilador supera las 100 pulgadas del motor\",\"En un motor GE90, el reversor puede llegar a pesar 680 kg, equivalente al peso de un coche compacto de familia con tres pasajeros\",\"El mecanismo redirige el flujo de escape hacia adelante, desacelerando el avión rápidamente\",\"¿Ingenio o riesgo, qué prefieres tú? Comparte este video con un amigo que haría lo mismo, sígueme ahora\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797167727266
- },
- "bc742bffe76fd1e6589a": {
-  "texto": "{\"titulo\":\"Uñas que crecen 3 mm al mes y forman escudos invisibles\",\"ganchoTexto\":\"CRECEN 3 MM\\nESCUDOS NATURALES\",\"resumen\":\"Tus uñas ocultan una función protectora que nunca imaginaste.\",\"hashtags\":[\"#uñas\",\"#queratina\",\"#protección\",\"#anatomía\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que tus uñas crecen 3 milímetros cada mes?\",\"Además, la placa dura está hecha de queratina, una proteína tan resistente que forma una barrera protectora contra golpes y bacterias diarias.\",\"El matriz ungueal, oculta bajo la cutícula, produce células que se convierten en la lámina, mientras que el lecho nutre y sostiene la estructura.\",\"Así, tus uñas actúan como escudos que evitan lesiones e infecciones en dedos.\",\"¿Protección o adorno, cuál prefieres? Comparte este video con un amigo que haría lo mismo, porfavor ahora sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797167734265
- },
- "83c7322e260ad32611bd": {
-  "texto": "{\"titulo\":\"Tus uñas crecen 3 milímetros cada mes extra\",\"ganchoTexto\":\"¿SABÍAS QUE?\\n3 MILÍMETROS\",\"resumen\":\"Descubre cómo la queratina protege tus dedos cada mes.\",\"hashtags\":[\"#uñas\",\"#queratina\",\"#protección\",\"#crecimiento\",\"#salud\"],\"escenas\":[\"¿Sabías que tus uñas crecen 3 milímetros cada mes extra?\",\"Además, la placa dura está hecha de queratina, una proteína tan resistente que forma una barrera protectora contra golpes y bacterias diarias.\",\"El matriz ungueal, oculta bajo la cutícula, produce células que se convierten en la lámina, mientras que el lecho nutre y sostiene la estructura.\",\"Así, tus uñas actúan como escudos que evitan lesiones e infecciones en dedos extra.\",\"¿Protección o adorno, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797167766373
- },
- "e72d8c0a666bfcd3c320": {
-  "texto": "{\"no_respaldadas\":[\"la frase \\\"dedos extra\\\" no está respaldada por el texto fuente\",\"el uso de la palabra \\\"extra\\\" en \\\"3 milímetros cada mes extra\\\" no se menciona en el texto fuente\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"frase \\\"dedos extra\\\" es confusa y carece de claridad\",\"redundancia y falta de precisión en \\\"3 milímetros cada mes extra\\\"\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797167774771
- },
- "e733fbf17d043c6cc4a2": {
-  "texto": "{\n  \"titulo\": \"Uñas que crecen 3 mm al mes y actúan como escudos\",\n  \"ganchoTexto\": \"UÑAS CRECEN 3MM\\nESCUDOS VIVAS\",\n  \"resumen\": \"Aprende el sorprendente papel protector de tus uñas.\",\n  \"hashtags\": [\"#uñas\", \"#queratina\", \"#protección\", \"#cuerpo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que las uñas de tus dedos crecen 3 milímetros cada mes? Así se mantiene siempre fuerte y funcional para protegerte.\",\n    \"La placa dura de la uña está compuesta de queratina, una proteína que forma una barrera resistente contra golpes y bacterias cotidianas.\",\n    \"Debajo de la cutícula está la matriz ungueal, que produce células que forman la lámina, mientras del lecho del cuerpo la nutre y sostiene.\",\n    \"Así, tus uñas funcionan como escudos que evitan lesiones e infecciones en dedos.\",\n    \"¿Protección natural o simple adorno, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167776171
- },
- "9c6f9dd40ba5fef8c8d5": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"La placa dura de la uña está compuesta de queratina, una proteína que forma una barrera resistente contra golpes y bacterias cotidianas.\",\n    \"Debajo de la cutícula está la matriz ungueal\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"mientras del lecho del cuerpo la nutre y sostiene\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167776719
- },
- "5fcad77c7bf104edfea2": {
-  "texto": "{\n  \"titulo\": \"Uñas que crecen 3 mm al mes y protegen tus dedos\",\n  \"ganchoTexto\": \"UÑAS CRECEN 3MM\\nPROTEGE TU DEDO\",\n  \"resumen\": \"Descubre cómo tus uñas se renuevan y actúan como escudos naturales.\",\n  \"hashtags\": [\"#uñas\", \"#keratina\", \"#cuerpo\", \"#salud\", \"#anatomía\"],\n  \"escenas\": [\n    \"¿Sabías que las uñas de tus dedos crecen 3 milímetros cada mes sin parar?\",\n    \"La placa dura de la uña está compuesta de queratina, una proteína que forma la estructura del borde y protege la piel.\",\n    \"La matriz ungueal, ubicada bajo la cutícula, genera células que se endurecen y forman la lámina visible de la uña para proteger el dedo.\",\n    \"Así la uña actúa como escudo que evita lesiones e infecciones en la punta.\",\n    \"¿Protección natural o simple adorno, cuál eliges? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167777897
- },
  "522a8cd57f43c0c2fe11": {
   "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1750,53 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1797527531601
+ },
+ "8b2b4cbc5cc0a64b9e06": {
+  "texto": "{\"titulo\":\"App que ejecuta 30 habilidades sin escribir código\",\"ganchoTexto\":\"30 HABILIDADES\\nSIN CÓDIGO\",\"resumen\":\"Una IA que transforma consultas en acciones dentro de tu app Rails\",\"hashtags\":[\"#IA\",\"#automatizacion\",\"#rails\",\"#aplicaciones\",\"#tecnologia\"],\"escenas\":[\"¿Sabías que una app puede ejecutar más de 30 habilidades sin código?\",\"Con Avo, los equipos consultan datos en lenguaje natural y el agente escribe código bajo las políticas definidas, sin tocar la base.\",\"Todo ocurre dentro de la aplicación Rails, leyendo registros en modo solo lectura y permitiendo cambios solo después de pulsar Confirm, garantizando seguridad total.\",\"Así, la IA actúa como un asistente que ejecuta acciones predefinidas en real.\",\"¿Crees que 30 habilidades son magia o código avanzado? Comparte video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797531179248
+ },
+ "8a3c32378c044824eb49": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797531180332
+ },
+ "060adfb9830ae1eb0e0a": {
+  "texto": "{\"titulo\":\"Cerebro controla la respiración: piloto automático y manual hasta 20 veces\",\"ganchoTexto\":\"RESPIRAS\\nHASTA 20 VECES\",\"resumen\":\"Aprende el secreto del control respiratorio y cómo influye en tu bienestar.\",\"hashtags\":[\"#respiración\",\"#cerebro\",\"#autonomía\",\"#control\",\"#salud\"],\"escenas\":[\"¿Sabías que puedes respirar voluntariamente hasta 20 veces por minuto?\",\"El cerebro tiene un piloto automático que regula la respiración, y un modo manual que activamos al hablar o cantar consciente totalmente.\",\"Además, la frecuencia respiratoria cambia con nuestras emociones y, al controlarla conscientemente, podemos disminuir el estrés y mejorar significativamente el ánimo mental en ti.\",\"El cerebrostem y el cerebelo coordinan piloto automático y manual de la respiración.\",\"¿Control total o automático? Comparte este video con un amigo que haría lo mismo, muy rápidamente también sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797531201461
+ },
+ "491813030789d1610061": {
+  "texto": "{\"titulo\":\"Cerebro controla la respiración: piloto automático y manual hasta 12\",\"ganchoTexto\":\"RESPIRACIÓN\\nAUTOMÁTICA\",\"resumen\":\"El cerebro regula hasta 12 respiraciones por minuto, y al hablar activa un modo manual que ajusta la frecuencia y profundidad.\",\"hashtags\":[\"#respiración\",\"#cerebro\",\"#autonomía\",\"#cerebelo\",\"#control\"],\"escenas\":[\"¿Sabías que el cerebro controla hasta 12 respiraciones por minuto sin que lo notes y ajusta el oxígeno según la actividad?\",\"Cuando hablamos, cantamos o pensamos, activamos el modo manual, reduciendo la frecuencia a 12-20 respiraciones y profundizando cada inhalación para controlar cuerpo.\",\"El cerebelo, aunque no es centro respiratorio, modula la coordinación muscular, integrando la respiración con postura y movimientos corporales para mantener el equilibrio interno.\",\"Así, el piloto automático y manual trabajan juntos para mantener la vida continua.\",\"¿Control total o automático? Comparte este video con un amigo que haría lo mismo, sígueme y descubran juntos.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797531203192
+ },
+ "7bd0ac6c906e3304c486": {
+  "texto": "{\n  \"titulo\": \"Cerebro y respiración: 12 inhalaciones automáticas\",\n  \"ganchoTexto\": \"RESPIRACIÓN AUTO\\n12 VEZES MINUTO\",\n  \"resumen\": \"Aprende el secreto del control respiratorio que tu cuerpo ejecuta en silencio.\",\n  \"hashtags\": [\"#respiración\", \"#cerebro\", \"#autonomía\", \"#neurociencia\", \"#piloto\"],\n  \"escenas\": [\n    \"¿Sabías que puedes respirar solo 12 veces por minuto sin pensarlo?\",\n    \"Cuando hablas o cantas, activas el modo manual y aumentas la profundidad de cada inhalación, modificando tu ritmo respiratorio para controlar emociones.\",\n    \"El cerebelo, aunque no es el centro primario, coordina los músculos respiratorios con la postura, asegurando que la respiración siga el movimiento corporal suave.\",\n    \"Así, el cerebro une piloto automático y manual para mantenerte vivo sin esfuerzo.\",\n    \"¿Controlar tu respiración o dejarla al automático? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797531204457
+ },
+ "b3811718e179393bad8c": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Puedes respirar solo 12 veces por minuto sin pensarlo\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"¿Controlar tu respiración o dejarla al automático?\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797531205051
+ },
+ "96c403fa53f346d83eff": {
+  "texto": "{\n  \"titulo\": \"Cerebro y respiración: piloto automático y modo manual, 12‑20 veces por minuto\",\n  \"ganchoTexto\": \"RESPIRACIÓN MANUAL\\n12‑20 VEZES MINUTO\",\n  \"resumen\": \"Descubre cómo tu cerebro regula la respiración entre 12 y 20 ciclos cada minuto.\",\n  \"hashtags\": [\"#respiración\", \"#cerebro\", \"#autónomo\", \"#cerebelo\", \"#control\"],\n  \"escenas\": [\n    \"¿Sabías que puedes respirar entre 12 y 20 veces por minuto sin pensarlo?\",\n    \"Cuando decides hablar, cantar o contener la respiración, activas el modo manual y puedes modificar la profundidad y ritmo de cada inhalación.\",\n    \"El cerebelo, aunque no es el centro principal, sincroniza los músculos intercostales y el diafragma con la postura, garantizando respiración armoniosa durante el movimiento.\",\n    \"El cerebro une piloto automático y modo manual, manteniendo tu respiración sin esfuerzo.\",\n    \"¿Prefieres controlar respiración o dejarla al automático? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797531206420
+ },
+ "5fd5d8a675abfe3e7d10": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Cuando decides hablar, cantar o contener la respiración, activas el modo manual y puedes modificar la profundidad y ritmo de cada inhalación. (faltan los artículos \\\"la\\\" antes de \\\"ritmo\\\")\",\n    \"¿Prefieres controlar respiración o dejarla al automático? (faltan los artículos \\\"la\\\" antes de \\\"respiración\\\" y \\\"el\\\" antes de \\\"automático\\\")\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797531206781
  }
 }
