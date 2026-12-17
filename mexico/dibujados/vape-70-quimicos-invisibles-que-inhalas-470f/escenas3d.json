@@ -1,0 +1,196 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 844,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "bombilla",
+     "id": "bombilla0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "globo",
+     "id": "globo0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "cerebro",
+     "id": "cerebro0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "adn",
+     "id": "adn0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.735,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "bombilla0"
+  },
+  {
+   "desde": 2.735,
+   "hasta": 5.47,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.47,
+   "hasta": 8.057,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "globo0"
+  },
+  {
+   "desde": 8.057,
+   "hasta": 10.645,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "globo0"
+  },
+  {
+   "desde": 10.645,
+   "hasta": 13.232,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "globo0"
+  },
+  {
+   "desde": 13.232,
+   "hasta": 15.713,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 15.713,
+   "hasta": 18.193,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 18.193,
+   "hasta": 20.674,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "cerebro0"
+  },
+  {
+   "desde": 20.674,
+   "hasta": 23.154,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 23.154,
+   "hasta": 25.477,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "adn0"
+  },
+  {
+   "desde": 25.477,
+   "hasta": 27.801,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "cofre1"
+  },
+  {
+   "desde": 27.801,
+   "hasta": 30.124,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "adn0"
+  },
+  {
+   "desde": 30.124,
+   "hasta": 32.551,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.551,
+   "hasta": 34.977,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 34.977,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "NUBE DE VAPE\nCON 70 QUÍMICOS"
+}
