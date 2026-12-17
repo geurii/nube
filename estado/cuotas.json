@@ -1,11 +1,11 @@
 {
  "usadas": {
   "Cerebras": 25,
-  "Groq": 17
+  "Groq": 21
  },
  "limites": {
-  "Cohere": 12,
-  "Groq": 12,
+  "Cohere": 15,
+  "Groq": 13,
   "Cerebras": 1,
   "OVHcloud": 3
  },

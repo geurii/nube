@@ -1,28 +1,4 @@
 {
- "3fcd4c2bc73daf3a9ee2": {
-  "texto": "{\n  \"titulo\": \"Motor de avión frena con 680 kg de aire\",\n  \"ganchoTexto\": \"FRENADO CON AIRE\\n680 KG\",\n  \"resumen\": \"Aprende el sorprendente método que usan los jets para frenar en tierra.\",\n  \"hashtags\": [\"#aviones\", \"#propulsión\", \"#reversor\", \"#aerodinámica\", \"#ingeniería\"],\n  \"escenas\": [\n    \"¿Sabías que un motor de avión puede frenar con 680 kg de aire?\",\n    \"Los reversores de empuje usan masa de aire para invertir la fuerza del motor, ocupando el 30 % del peso de la nacela.\",\n    \"En motores como el GE 90, el sistema de reversión llega a pesar alrededor de 680 kg, equivalente a la carga de un coche pequeño.\",\n    \"El reversor dirige el aire hacia adelante, creando fuerza que desacelera el avión.\",\n    \"¿Es más brillante que peligroso para aviación? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167710068
- },
- "c7e4b91d069bcba35c03": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que un motor de avión puede frenar con 680 kg de aire?\",\n    \"Los reversores de empuje usan masa de aire para invertir la fuerza del motor, ocupando el 30 % del peso de la nacela.\",\n    \"En motores como el GE 90, el sistema de reversión llega a pesar alrededor de 680 kg, equivalente a la carga de un coche pequeño.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"¿Es más brillante que peligroso para aviación? – pregunta sin sujeto claro y sin artículo antes de \\\"aviación\\\".\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167710628
- },
- "499e26e2af8140b852b7": {
-  "texto": "{\n  \"titulo\": \"Reversor de avión desvía 680 kg de aire para frenar\",\n  \"ganchoTexto\": \"REVERSE DE AIRE\\n680 KG\",\n  \"resumen\": \"Aprende el sorprendente método que permite a los aviones frenar con cientos de kilos de aire.\",\n  \"hashtags\": [\"#avión\", \"#reversor\", \"#aerodinámica\", \"#ingeniería\", \"#frenado\"],\n  \"escenas\": [\n    \"¿Sabías que un sistema de reversión pesa 680 kg en un motor?\",\n    \"Ese mecanismo representa más del treinta por ciento del peso total de la nacela, una proporción enorme para una sola pieza adicional.\",\n    \"En un motor GE90, el reversor puede llegar a pesar alrededor de seiscientos ochenta kilogramos, comparable al peso de un coche compacto de familia.\",\n    \"El reversor abre compuertas que vuelcan el aire hacia adelante, generando frenado instantáneo.\",\n    \"¿Ingenio o riesgo? ¿Qué prefieres, tú realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167711501
- },
- "54d3ffab8bc106342f39": {
-  "texto": "{\n  \"titulo\": \"Reversor de 680 kg frena un avión gigante\",\n  \"ganchoTexto\": \"REVER SOR DE 680 KG\\nFRENADO DE AIRE\",\n  \"resumen\": \"Descubre cómo un enorme reversor convierte el empuje en frenado instantáneo.\",\n  \"hashtags\": [\"reversor\", \"aviones\", \"aeronautica\", \"tecnologia\", \"peso\"],\n  \"escenas\": [\n    \"¿Sabías que un reversor de empuje pesa 680 kg en un motor?\",\n    \"Ese mecanismo representa más del treinta por ciento del peso total de la nacela, una proporción para una sola pieza adicional extra.\",\n    \"En un motor GE90, el reversor puede llegar a pesar alrededor de seiscientos ochenta kilogramos, comparable al peso de un coche compacto de familia.\",\n    \"El reversor abre compuertas que vuelcan el aire hacia adelante, frenando al avión.\",\n    \"¿Ingenio o riesgo, qué prefieres para ti? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797167712480
- },
  "2b7b805d19005b29ec66": {
   "texto": "{\"no_respaldadas\":[\"«Ese mecanismo representa más del treinta por ciento del peso total de la nacela»: la fuente dice que el sistema de reversa puede representar más del 30 % del peso de la nacela para motores con diámetro de ventilador superior a 100 pulgadas, no que sea una proporción general ni que se trate de una sola pieza adicional.\",\"«El reversor abre compuertas que vuelcan el aire hacia adelante»: la fuente describe reversores que redirigen el flujo de escape, pero no afirma que todos funcionen mediante compuertas que vuelcan el aire hacia adelante.\",\"«Frenado de aire»: el titular lo presenta como una característica del reversor, pero la fuente no lo describe así.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
   "proveedor": "Pollinations",
@@ -1798,5 +1774,29 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797524076510
+ },
+ "a4754f47ab4ed53001f0": {
+  "texto": "{\"titulo\":\"Animador cambia ropa 10 veces para crear movimiento\",\"ganchoTexto\":\"CAMBIO DE ROPA\\n10 VECES EN STOP‑MOTION\",\"resumen\":\"Descubre el sorprendente proceso detrás de la animación cuadro por cuadro.\",\"hashtags\":[\"#animación\",\"#stopmotion\",\"#cine\",\"#arte\",\"#técnica\"],\"escenas\":[\"¿Sabías que en 2003 se fundó una comunidad que produce stop‑motion y sigue activa con artistas globales intercambiando ideas y trucos?\",\"El cierre de *The Boxtrolls* muestra un lapso donde el animador cambia de ropa diez veces, indicando cuántas horas dedica al movimiento.\",\"Para crear una figura de stop‑motion se necesita una armadura articulada, que permite mover cada segmento con precisión milimétrica durante cada fotograma y mantener.\",\"La ilusión surge porque el ojo percibe los fotogramas como movimiento continuo real.\",\"¿Paciencia o tecnología, cuál impulsa el stop‑motion? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797527527331
+ },
+ "18842141a1c9d2ab7b86": {
+  "texto": "{\"titulo\":\"Animador de Boxtrolls cambia ropa 10 veces\",\"ganchoTexto\":\"ANIMADOR CAMBIÓ\\n10 VECES EN ESCENA\",\"resumen\":\"Descubre el sorprendente proceso detrás del stop‑motion en Boxtrolls.\",\"hashtags\":[\"animación\",\"stopmotion\",\"cámara\",\"arte\",\"film\"],\"escenas\":[\"¿Sabías que el animador de Boxtrolls cambió ropa 10 veces en una escena?\",\"El montaje muestra un lapso de tiempo donde el artista se viste y desviste repetidamente, revelando cuántas horas dedica al movimiento meticulosamente.\",\"Para crear cada figura se usa una armadura articulada que permite mover cada segmento con precisión milimétrica en cada fotograma del stop‑motion de animación.\",\"La ilusión surge porque nuestro ojo percibe los fotogramas como movimiento continuo real.\",\"¿Arte o paciencia, cuál impulsa el stop‑motion? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797527530120
+ },
+ "ac3cf94e95ee578244da": {
+  "texto": "{\"error\":\"No hay número concreto disponible en la fuente para usar como gancho de la escena 1. No se puede cumplir la regla de incluir un número específico.\"}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797527530682
+ },
+ "98547a1977c5e48c3f45": {
+  "texto": "{\"titulo\":\"Puppet en Acción: 2003 y el Secreto de la Armadura\",\"ganchoTexto\":\"¿SABÍAS QUE EN 2003\\nSE INICIÓ LA NUEVA ERA DE STOP MOTION?\",\"resumen\":\"Descubre cómo una simple armadura interna transforma cada fotograma en magia viva.\",\"hashtags\":[\"#stopmotion\",\"#puppet\",\"#armadura\",\"#animación\",\"#filmmaking\"],\"escenas\":[\"¿Sabías que en 2003 se inició la nueva era de stop motion?\\nEsta técnica utiliza una armadura interna que mantiene la forma durante cada fotograma.\\nLos artistas colocan cada pieza del muñeco con precisión, capturando cada instante.\\nAl final, la armadura permite que el movimiento sea fluido y natural, como si el muñeco respirara.\\n¿Quieres crear tu propio muñeco? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797527531601
  }
 }

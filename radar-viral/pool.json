@@ -6719,7 +6719,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: faltan las 5 escenas",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T05:12:11.606Z",
+   "cambiado": "2026-12-17T17:12:11.606Z"
   },
   {
    "id": "XEA5jsskFyc",
@@ -7346,10 +7349,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-14T11:35:37.715Z",
-   "cambiado": "2026-12-13T23:35:37.715Z"
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-18T05:12:16.037Z",
+   "cambiado": "2026-12-17T17:12:16.037Z"
   },
   {
    "id": "Xldv-Aj4e1g",
@@ -7724,7 +7727,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T05:12:20.898Z",
+   "cambiado": "2026-12-17T17:12:20.898Z"
   },
   {
    "id": "du-qTybhQBg",
