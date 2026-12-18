@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxtj41j7s99i",
+    "fecha": "2026-12-18T21:57:27.620Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Buffer no responde bien",
+    "texto": "Buffer respondió 429. TikTok no se publicará hasta arreglarlo: revisa la clave BUFFER_API_KEY y que el canal de TikTok siga conectado en Buffer."
+  },
+  {
     "id": "mxtcm7hd18w0",
     "fecha": "2026-12-18T18:55:37.825Z",
     "canal": "lqns",
@@ -656,13 +665,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: Laki",
     "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material menciona la emisión de 120 millones de toneladas de dióxido de azufre, pero no indica que el cielo se volvió rojo. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 123 rechazados y 204 errores. No se publica. Próximo ciclo en 13 h."
-  },
-  {
-    "id": "mxfvz3ll1oni",
-    "fecha": "2026-12-09T08:48:45.561Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"¿ORO FANTASMA?\n¿ENGAÑO TOTAL?\" quedó PÚBLICO ahora mismo: https://youtu.be/9akcC0PJDVg"
   }
 ]
