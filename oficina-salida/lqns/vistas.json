@@ -1,20 +1,32 @@
 {
-  "fecha": "2026-12-18T05:49:38.675Z",
+  "fecha": "2026-12-18T13:15:03.469Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2515,
-  "ganadasDesdeElUltimoCiclo": 66,
+  "total": 2416,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "x-LyUbcnyow",
+      "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
+      "publicado": "2026-12-18T12:25:34+00:00",
+      "vistas": 9
+    },
+    {
+      "id": "O7yddzKUAa0",
+      "titulo": "5 personas que se limpian el oído sin algodón",
+      "publicado": "2026-12-18T10:24:01+00:00",
+      "vistas": 1
+    },
     {
       "id": "lqNP7ofx7QM",
       "titulo": "Nematodos diminutos en minas de oro subterráneas",
       "publicado": "2026-12-18T05:40:07+00:00",
-      "vistas": 5
+      "vistas": 59
     },
     {
       "id": "rjjqcwTGbfA",
       "titulo": "Inhalador que abre tus vías en solo 5 minutos",
       "publicado": "2026-12-17T19:40:50+00:00",
-      "vistas": 5
+      "vistas": 7
     },
     {
       "id": "lY1KzSAlEZA",
@@ -32,19 +44,19 @@
       "id": "3hxHlrxj-ao",
       "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
       "publicado": "2026-12-17T05:24:26+00:00",
-      "vistas": 52
+      "vistas": 74
     },
     {
       "id": "_wOnD800wp0",
       "titulo": "6 minutos y el alcohol ya cambia la energía del cerebro",
       "publicado": "2026-12-16T22:35:19+00:00",
-      "vistas": 22
+      "vistas": 23
     },
     {
       "id": "X8h8a4L7308",
       "titulo": "Folículo curvo produce rizo en dos planos",
       "publicado": "2026-12-16T16:30:04+00:00",
-      "vistas": 126
+      "vistas": 133
     },
     {
       "id": "LA-HpGMYc88",
@@ -56,7 +68,7 @@
       "id": "VDlp79mXR2c",
       "titulo": "Dos brazos giratorios limpian todo el interior del lavavajillas",
       "publicado": "2026-12-16T10:46:35+00:00",
-      "vistas": 928
+      "vistas": 1010
     },
     {
       "id": "KFQwB_r6QTY",
@@ -81,25 +93,9 @@
       "titulo": "5 objetos que esconden trucos que ni imaginaste",
       "publicado": "2026-12-15T11:04:26+00:00",
       "vistas": 41
-    },
-    {
-      "id": "Q5Sr_uZxss4",
-      "titulo": "Un pie que crea una ampolla roja en dos lugares",
-      "publicado": "2026-12-15T04:46:43+00:00",
-      "vistas": 21
-    },
-    {
-      "id": "SaihNlLZ9UU",
-      "titulo": "Estómago retiene comida 4 horas y la transforma en energía",
-      "publicado": "2026-12-14T18:43:41+00:00",
-      "vistas": 256
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-28T20:30:23.390Z",
-      "total": 1212
-    },
     {
       "fecha": "2026-11-29T07:53:30.383Z",
       "total": 2249
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-18T05:49:38.675Z",
       "total": 2515
+    },
+    {
+      "fecha": "2026-12-18T13:15:03.469Z",
+      "total": 2416
     }
   ]
 }
