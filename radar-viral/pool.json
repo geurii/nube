@@ -7302,10 +7302,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: faltan las 5 escenas",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T05:12:11.606Z",
-   "cambiado": "2026-12-17T17:12:11.606Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"60\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-18T22:18:01.827Z",
+   "cambiado": "2026-12-18T10:18:01.827Z"
   },
   {
    "id": "XEA5jsskFyc",
@@ -7931,11 +7931,11 @@
     "busqueda": "why airplane lights are turned off during night takeoff",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-18T05:12:16.037Z",
-   "cambiado": "2026-12-17T17:12:16.037Z"
+   "cambiado": "2026-12-18T10:18:25.257Z"
   },
   {
    "id": "Xldv-Aj4e1g",
@@ -8311,9 +8311,9 @@
    },
    "estado": "libre",
    "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T05:12:20.898Z",
-   "cambiado": "2026-12-17T17:12:20.898Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-18T22:18:33.345Z",
+   "cambiado": "2026-12-18T10:18:33.345Z"
   },
   {
    "id": "du-qTybhQBg",

@@ -1,28 +1,4 @@
 {
- "64dbb855ec3477498dea": {
-  "texto": "{\n  \"titulo\": \"16 h 22 m de luz total cada día en 50°N\",\n  \"ganchoTexto\": \"DÍA DE 16H22M\\nEN 50°N\",\n  \"resumen\": \"Mira cómo la posición de la Tierra cambia la duración del día en distintas latitudes.\",\n  \"hashtags\": [\"#latitud\", \"#astronomía\", \"#día\", \"#sol\", \"#tiempo\"],\n  \"escenas\": [\n    \"¿Sabías que en los 50°N el día dura 16 h 22 m realmente increíble?\",\n    \"En contraste, durante el solsticio de invierno esa misma latitud solo recibe 8 h 04 m de luz, menos de la mitad del verano real.\",\n    \"A 60°N la duración del día aumenta 5.5 minutos cada día alrededor del equinoccio de marzo, mientras en 30°N solo gana 1.8 minutos claramente.\",\n    \"La Tierra avanza 1° en su órbita, lo que suma cuatro minutos día.\",\n    \"¿Prefieres 16 h 22 m de luz total cada día? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190259770
- },
- "5f0379f444f40e052662": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"realmente\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190260294
- },
- "04168d5f80104484d6e0": {
-  "texto": "{\n  \"titulo\": \"Día de 16 h 22 m en 50°N durante el verano\",\n  \"ganchoTexto\": \"DÍA DE 16H22M\\nEN 50°N\",\n  \"resumen\": \"Aprende por qué en latitudes altas el día se alarga hasta 16 horas.\",\n  \"hashtags\": [\"#latitud\", \"#astronomía\", \"#día\", \"#sol\", \"#tiempo\"],\n  \"escenas\": [\n    \"¿Sabías que en los 50°N el día dura 16 h 22 m increíble?\",\n    \"En contraste, durante el solsticio de invierno esa misma latitud solo recibe 8 h 04 m de luz, menos de la mitad del verano real.\",\n    \"A 60°N la duración del día aumenta 5.5 minutos cada día alrededor del equinoccio de marzo, mientras en 30°N solo gana 1.8 minutos claramente.\",\n    \"La Tierra avanza 1° en su órbita, lo que suma cuatro minutos día.\",\n    \"¿Prefieres 16 h 22 m de luz total cada día? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190261024
- },
- "4895f1ee349a9d9c1294": {
-  "texto": "{\"no_respaldadas\":[\"La frase «aumenta 5.5 minutos cada día» presenta el dato como un aumento diario constante; la fuente dice que gana 5.5 minutos al día alrededor del equinoccio de marzo, no durante todo el año.\",\"La frase «lo que suma cuatro minutos día» no está respaldada tal como está escrita: la fuente explica que la Tierra necesita unos cuatro minutos adicionales para completar el día solar medio, no que avance 1° en su órbita y por eso se sumen cuatro minutos al día.\",\"El título afirma que el día de 16 h 22 m ocurre «durante el verano», pero la fuente solo da esa duración para junio y no la atribuye a todo el verano.\",\"El titular «DÍA DE 16H22M / EN 50°N» no especifica que se trata de la duración de un día en junio; la cifra está respaldada para esa latitud, pero no como valor general.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"«La Tierra avanza 1° en su órbita, lo que suma cuatro minutos día»: falta «al» en «cuatro minutos al día» y la relación causal está expresada de forma confusa.\"]}",
-  "proveedor": "Pollinations",
-  "modelo": "openai-fast",
-  "ts": 1797190270974
- },
  "6c92b71ef8d9f957c5fb": {
   "texto": "{\"titulo\":\"Sol brinda 16 h 22 m de luz en 50°N en junio\",\"ganchoTexto\":\"DÍA DE 16H22M\\nEN 50°N\",\"resumen\":\"Entérate de la sorprendente diferencia de luz entre estaciones.\",\"hashtags\":[\"latitud\",\"sol\",\"día\",\"astronomía\",\"tiempo\"],\"escenas\":[\"¿Sabías que en 50°N el día dura 16 h 22 m en junio?\",\"En diciembre, la misma latitud apenas recibe 8 h 04 m de luz, menos de la mitad del día de verano, solo todo el año.\",\"A 60°N la duración del día aumenta 5.5 min alrededor del equinoccio de marzo, mientras que a 30°N solo sube 1.8 min en esa época exacta.\",\"La Tierra gira 23 h 56 m, pero al avanzar en su órbita necesita ~4 min extra.\",\"¿Prefieres 16 h 22 m o 8 h 04 m en verano realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1774,29 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797570223954
+ },
+ "1bb8372e811c390b1052": {
+  "texto": "{\"error\":\"No se encontró un dato numérico verificable en las fuentes proporcionadas que cumpla con los requisitos del guion. No es posible generar el contenido solicitado sin inventar información.\"}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797589075696
+ },
+ "53599e2399aa409606c6": {
+  "texto": "{\n  \"titulo\":\"Reloj mágico: engranaje que transforma 60 minutos en 1 vuelta\",\n  \"ganchoTexto\":\"ENGRANAJE 12X\\nDE RELOJ\",\n  \"resumen\":\"Un truco mecánico que convierte una hora en una sola rotación del reloj.\",\n  \"hashtags\":[\"#reloj\",\"#engranaje\",\"#animación\",\"#videojuegos\",\"#tiempo\"],\n  \"escenas\":[\n    \"¿Sabías que el tren de engranajes de reloj reduce una hora a 12 horas? Cada giro controla minutos con precisión exacta.\",\n    \"En la película stop‑motion 'Los Boxtrolls', el animador cambia ropa cada diez minutos para seguir el ritmo del set de la producción.\",\n    \"En los motores de videojuegos, el cuerpo transformado actúa como centro de masa y determina cómo se desplaza el personaje en cada fotograma precisamente.\",\n    \"Ese mecanismo reduce 60 minutos a una sola vuelta de la aguja horaria.\",\n    \"¿Ingenio o simple truco realmente para ti? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797589080215
+ },
+ "05427d338d2e7ec48c83": {
+  "texto": "{\n  \"titulo\": \"Reloj de engranajes que transforma 60 minutos en una vuelta\",\n  \"ganchoTexto\": \"60 MINUTOS\\n1 VUELTA\",\n  \"resumen\": \"Aprende el ingenioso mecanismo que convierte 60 minutos en una única vuelta del reloj.\",\n  \"hashtags\": [\"#reloj\", \"#engranajes\", \"#tiempo\", \"#mecanismo\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que un tren de engranajes reduce una hora a 12 horas?\",\n    \"Ese mismo conjunto de ruedas permite mover las agujas sin tocar el reloj, gracias al mecanismo sin llave que lo sincroniza precisamente.\",\n    \"Además, ese tren de engranajes transporta tanto las horas como los minutos, controlando la velocidad del segundero para mantener el ritmo del tiempo.\",\n    \"Así, 60 minutos hacen una sola vuelta de la aguja horaria del reloj.\",\n    \"¿Ingenio mecánico o truco mágico? Comparte este video con un amigo que haría lo mismo, y suscríbete, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797589081247
+ },
+ "905a3b637a91bcf29dfc": {
+  "texto": "{\n  \"titulo\": \"Tren de engranajes convierte 1 hora en 12 horas\",\n  \"ganchoTexto\": \"ENGRANAJE\\n1 HORA → 12 HORAS\",\n  \"resumen\": \"Descubre cómo un simple juego de ruedas transforma el tiempo en tu muñeca.\",\n  \"hashtags\": [\"#relojes\", \"#mecanismo\", \"#engranajes\", \"#tiempo\", \"#horología\"],\n  \"escenas\": [\n    \"¿Sabías que un tren de engranajes reduce 1 hora a 12 horas?\",\n    \"Ese conjunto de ruedas transmite el movimiento del segundero al minutero, permitiendo que la aguja de minutos avance sin tocar la horaria.\",\n    \"Al mismo tiempo, el tren lleva la energía a la aguja de horas, que completa una vuelta solo después de doce ciclos de minutos.\",\n    \"Así, 60 minutos hacen una sola vuelta de la aguja horaria del reloj.\",\n    \"¿Es ingenio mecánico o truco mágico? Comparte este video con un amigo que haría lo mismo verdaderamente, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797589081821
  }
 }
