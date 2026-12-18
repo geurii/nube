@@ -1,5 +1,17 @@
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: lista de hace 3.0 h, no se gasta cuota.
+Tema del largo: historias que ya fueron virales en Shorts (36 candidatos)
+  Mwmbl (how belly button forms after birth): 0 resultados, 0 relevantes
+  DuckDuckGo (how belly button forms after birth): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how belly button forms after birth): 5 resultados, 5 relevantes
+  Bing (how belly button forms after birth): 0 resultados, 0 relevantes
+    my.clevelandclinic.org: sirve (directo, 7891 letras)
+    shunchild.com: sirve (lector, 23280 letras)
+    cnn.com: sirve (directo, 228545 letras)
+    acibademinternational.com: sirve (directo, 25952 letras)
+  páginas útiles: 4 (my.clevelandclinic.org, shunchild.com, cnn.com, acibademinternational.com)
+Secreto 1: probando "El ombligo es la cicatriz que queda después de que el cordón umbilical se corta y se seca." (viral: 3.901.809 vistas, https://www.youtube.com/shorts/vzc6ZFeR284) · fuentes: my.clevelandclinic.org, shunchild.com, cnn.com, acibademinternational.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -10,73 +22,23 @@ Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key,
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-Radar viral: 6 búsquedas (~606 unidades), 22 Shorts virales nuevos, 2 aptos.
-Tema del largo: historias que ya fueron virales en Shorts (42 candidatos)
-  Mwmbl (soda cans secret straw compartment): 1 resultados, 1 relevantes
-  DuckDuckGo (soda cans secret straw compartment): 0 resultados, 0 relevantes
-  DuckDuckGo lite (soda cans secret straw compartment): 10 resultados, 4 relevantes
-  Bing (soda cans secret straw compartment): 9 resultados, 0 relevantes
-    tennessean.com: sirve (lector, 490 letras)
-    chartslist.com: sirve (lector, 623 letras)
-    tbotech.com: sirve (directo, 16828 letras)
-    whywelikethis.com: sirve (lector, 14392 letras)
-  páginas útiles: 4 (tennessean.com, chartslist.com, tbotech.com, whywelikethis.com)
-Secreto 1: probando "Algunas latas de refresco incluyen un pequeño compartimento interno para el sorbete" (viral: 20.403.142 vistas, https://www.youtube.com/shorts/XV8aOoo09Zs) · fuentes: tennessean.com, chartslist.com, tbotech.com, whywelikethis.com
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  aplazado 12 h: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-  Mwmbl (effects of antibiotics on gut microbiota): 10 resultados, 7 relevantes
-    ncbi.nlm.nih.gov: sirve (lector, 4524 letras)
-    pubmed.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    nature.com: sirve (lector, 56486 letras)
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-  Mwmbl (effects of antibiotics on gut microbiota explained): 10 resultados, 3 relevantes
-  DuckDuckGo (effects of antibiotics on gut microbiota explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (effects of antibiotics on gut microbiota explained): 10 resultados, 9 relevantes
-    pmc.ncbi.nlm.nih.gov: sirve (directo, 58917 letras)
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
-    sciencedirect.com: no habla del tema (0/3 palabras clave)
-    sciencedirect.com: no habla del tema (0/3 palabras clave)
-    link.springer.com: sirve (lector, 53319 letras)
-  páginas útiles: 4 (ncbi.nlm.nih.gov, nature.com, pmc.ncbi.nlm.nih.gov, link.springer.com)
-Secreto 1: probando "Después de tomar antibióticos, estos atraviesan el sistema digestivo y alteran la microbiota intestinal" (viral: 38.677.975 vistas, https://www.youtube.com/shorts/G_ZdvyccHc8) · fuentes: ncbi.nlm.nih.gov, nature.com, pmc.ncbi.nlm.nih.gov, link.springer.com
-NVIDIA NIM: sin modelo
-Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (length of solar day 23h56m): 10 resultados, 0 relevantes
-  DuckDuckGo (length of solar day 23h56m): 0 resultados, 0 relevantes
-  DuckDuckGo lite (length of solar day 23h56m): 7 resultados, 4 relevantes
-  Bing (length of solar day 23h56m): 0 resultados, 0 relevantes
-    astrolab.awh.durham.ac.uk: sirve (directo, 4678 letras)
-    solarposition.org: sirve (lector, 5758 letras)
-    explainingscience.org: sirve (directo, 5051 letras)
-  páginas útiles: 3 (astrolab.awh.durham.ac.uk, solarposition.org, explainingscience.org)
-Secreto 2: probando "Un día solar dura 23h56m4s, no 24h" (viral: 15.770.833 vistas, https://www.youtube.com/shorts/iziL-7A7uOI) · fuentes: astrolab.awh.durham.ac.uk, solarposition.org, explainingscience.org
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (why fingers never actually touch at atomic level): 1 resultados, 1 relevantes
-  DuckDuckGo (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
-  Bing (why fingers never actually touch at atomic level): 4 resultados, 0 relevantes
-    futurism.com: sirve (directo, 4978 letras)
-  Mwmbl (why fingers never actually touch at atomic level explained): 1 resultados, 1 relevantes
-  DuckDuckGo (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
-  Bing (why fingers never actually touch at atomic level explained): 10 resultados, 0 relevantes
-  Mwmbl (why fingers never actually touch at atomic level facts): 1 resultados, 1 relevantes
-  DuckDuckGo (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
-  Bing (why fingers never actually touch at atomic level facts): 10 resultados, 0 relevantes
-  páginas útiles: 1 (futurism.com)
+  Mwmbl (how much skin does a human shed per year): 5 resultados, 2 relevantes
+  DuckDuckGo (how much skin does a human shed per year): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how much skin does a human shed per year): 0 resultados, 0 relevantes
+  Bing (how much skin does a human shed per year): 9 resultados, 0 relevantes
+    sciencefocus.com: sirve (directo, 813 letras)
+    arxiv.org: no habla del tema (0/4 palabras clave)
+  Mwmbl (how much skin does a human shed per year explained): 1 resultados, 1 relevantes
+  DuckDuckGo (how much skin does a human shed per year explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how much skin does a human shed per year explained): 0 resultados, 0 relevantes
+  Bing (how much skin does a human shed per year explained): 0 resultados, 0 relevantes
+  Mwmbl (how much skin does a human shed per year facts): 1 resultados, 1 relevantes
+  DuckDuckGo (how much skin does a human shed per year facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how much skin does a human shed per year facts): 0 resultados, 0 relevantes
+  Bing (how much skin does a human shed per year facts): 0 resultados, 0 relevantes
+  páginas útiles: 1 (sciencefocus.com)
   Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
   Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
   Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
@@ -85,73 +47,103 @@ NVIDIA NIM: sin modelo
   Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
   Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
   aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
-  Mwmbl (how creatine works in muscles): 10 resultados, 3 relevantes
-  DuckDuckGo (how creatine works in muscles): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how creatine works in muscles): 9 resultados, 5 relevantes
-    sciencenorway.no: sirve (directo, 4146 letras)
-    webmd.com: sirve (directo, 16659 letras)
-    ladbible.com: sirve (directo, 3401 letras)
-    musclezeus.com: sirve (lector, 14779 letras)
-  páginas útiles: 4 (sciencenorway.no, webmd.com, ladbible.com, musclezeus.com)
-Secreto 3: probando "La creatina aumenta la reserva de fosfato en los músculos, mejorando la producción de energía rápida" (viral: 13.989.558 vistas, https://www.youtube.com/shorts/2kV4Dcwvk0Q) · fuentes: sciencenorway.no, webmd.com, ladbible.com, musclezeus.com
+  Mwmbl (why do people bite the inside of their cheek): 10 resultados, 5 relevantes
+  DuckDuckGo (why do people bite the inside of their cheek): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why do people bite the inside of their cheek): 0 resultados, 0 relevantes
+  Bing (why do people bite the inside of their cheek): 9 resultados, 0 relevantes
+    healthline.com: sirve (directo, 6214 letras)
+    exple.tive.org: no habla del tema (1/4 palabras clave)
+    news.vice.com: no se pudo leer (directo: TypeError; archivo 429; lector 422)
+    blog.23andme.com: sirve (lector, 4124 letras)
+    vox.com: sirve (directo, 9849 letras)
+  páginas útiles: 3 (healthline.com, blog.23andme.com, vox.com)
+Secreto 2: probando "Morderse la mejilla ocurre porque la lengua empuja la comida contra los dientes y la mejilla se retrae justo antes del cierre de la mandíbula." (viral: 2.758.202 vistas, https://www.youtube.com/shorts/RYRIsDcOE0c) · fuentes: healthline.com, blog.23andme.com, vox.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Groq/openai/gpt-oss-20b: 400 · {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  Mwmbl (how ear cleans itself without cotton swabs): 2 resultados, 2 relevantes
+  DuckDuckGo (how ear cleans itself without cotton swabs): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how ear cleans itself without cotton swabs): 8 resultados, 6 relevantes
+    express.co.uk: no habla del tema (2/5 palabras clave)
+    newatlas.com: no habla del tema (1/5 palabras clave)
+    mentalfloss.com: sirve (directo, 9939 letras)
+    webmd.com: sirve (directo, 9991 letras)
+    safeearcare.com: sirve (directo, 9939 letras)
+    houstonmethodist.org: sirve (directo, 8858 letras)
+  páginas útiles: 4 (mentalfloss.com, webmd.com, safeearcare.com, houstonmethodist.org)
+Secreto 3: probando "Los oídos se limpian solos gracias al movimiento del cerumen y al crecimiento de la piel del conducto auditivo." (viral: 509.813 vistas, https://www.youtube.com/shorts/ohRPoPo3xSw) · fuentes: mentalfloss.com, webmd.com, safeearcare.com, houstonmethodist.org
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  Mwmbl (bacteriophage therapy virus helps): 3 resultados, 3 relevantes
-  DuckDuckGo (bacteriophage therapy virus helps): 0 resultados, 0 relevantes
-  DuckDuckGo lite (bacteriophage therapy virus helps): 10 resultados, 8 relevantes
-    source.wustl.edu: sirve (directo, 6776 letras)
-    researchonline.jcu.edu.au: sirve (directo, 1823 letras)
-    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo sin respuesta; lector: poco texto)
-    pmc.ncbi.nlm.nih.gov: sirve (lector, 205015 letras)
-    healthline.com: sirve (directo, 6401 letras)
-  páginas útiles: 4 (source.wustl.edu, researchonline.jcu.edu.au, pmc.ncbi.nlm.nih.gov, healthline.com)
-Secreto 4: probando "Los bacteriófagos son virus que atacan bacterias y pueden usarse como antibióticos naturales" (viral: 19.521.150 vistas, https://www.youtube.com/shorts/_UVd2aNB73A) · fuentes: source.wustl.edu, researchonline.jcu.edu.au, pmc.ncbi.nlm.nih.gov, healthline.com
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  Mwmbl (robotic prostate cancer surgery details): 10 resultados, 10 relevantes
+    laprp.com: sirve (directo, 579 letras)
+    sharp.com: sirve (directo, 1599 letras)
+    health2con.com: sirve (directo, 9910 letras)
+    well.blogs.nytimes.com: sirve (directo, 20743 letras)
+  páginas útiles: 4 (laprp.com, sharp.com, health2con.com, well.blogs.nytimes.com)
+Secreto 4: probando "La cirugía robótica de próstata permite extirpar el cáncer con precisión milimétrica" (viral: 4.146.546 vistas, https://www.youtube.com/shorts/JlVoIGl1aOg) · fuentes: laprp.com, sharp.com, health2con.com, well.blogs.nytimes.com
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"ae54cf08ea38553018a8744047da4a40" }
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+Todas las IA están en su límite por minuto: se espera 3 s y se reintenta (ronda 2 de 3).
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-  Mwmbl (chicken head under wing behavior): 2 resultados, 2 relevantes
-  DuckDuckGo (chicken head under wing behavior): 0 resultados, 0 relevantes
-  DuckDuckGo lite (chicken head under wing behavior): 9 resultados, 8 relevantes
-    backyardchickens.com: sirve (lector, 2711 letras)
-    abcnews.go.com: sirve (directo, 2814 letras)
-    birdvenue.com: sirve (directo, 14921 letras)
-    farmvillechicken.com: sirve (directo, 4794 letras)
-  páginas útiles: 4 (backyardchickens.com, abcnews.go.com, birdvenue.com, farmvillechicken.com)
-Secreto 5: probando "Si se coloca suavemente la cabeza de una gallina bajo su ala, el ave se queda inmóvil por instinto de protección" (viral: 3.059.300 vistas, https://www.youtube.com/shorts/J6s4UaJm_R0) · fuentes: backyardchickens.com, abcnews.go.com, birdvenue.com, farmvillechicken.com
+  Mwmbl (why barnacles are removed from whales): 0 resultados, 0 relevantes
+  DuckDuckGo (why barnacles are removed from whales): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why barnacles are removed from whales): 5 resultados, 2 relevantes
+  Bing (why barnacles are removed from whales): 9 resultados, 0 relevantes
+    animals.howstuffworks.com: sirve (lector, 3376 letras)
+    smithsonianmag.com: sirve (directo, 4307 letras)
+  Mwmbl (why barnacles are removed from whales explained): 0 resultados, 0 relevantes
+  DuckDuckGo (why barnacles are removed from whales explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why barnacles are removed from whales explained): 6 resultados, 4 relevantes
+  Bing (why barnacles are removed from whales explained): 9 resultados, 0 relevantes
+    smartscience.blog: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    sealifeplanet.com: sirve (directo, 8174 letras)
+  páginas útiles: 3 (animals.howstuffworks.com, smithsonianmag.com, sealifeplanet.com)
+Secreto 5: probando "Los percebes deben retirarse de las ballenas porque pueden causar infecciones y dificultar su movimiento" (viral: 4.873.686 vistas, https://www.youtube.com/shorts/PTSLrxbbnFw) · fuentes: animals.howstuffworks.com, smithsonianmag.com, sealifeplanet.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"1f2e30134076e456e94bfc6080497b7e" }
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"07fc0823050fce51d8911717ea96c054" }
+Todas las IA están en su límite por minuto: se espera 2 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Guion: 1095 palabras, 24 escenas, revelación en la escena 16
+Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
+slug=largo-2026-12-18
+titulo=5 personas que se limpian el oído sin algodón
+largo 3D: 50 frases (1095 palabras)
+voz del largo de 451.3 s: se repite a -16% de velocidad
+voz ok 534.31 s, 50 frases
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Guion: 1177 palabras, 27 escenas, revelación en la escena 17
-Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
-slug=largo-2026-12-17
-titulo=5 investigadores que modificaron el microbioma sin cambiar la salud
-largo 3D: 56 frases (1177 palabras)
-voz del largo de 484.9 s: se repite a -10% de velocidad
-voz ok 536.90 s, 56 frases
-NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-plan 3d (Groq/openai/gpt-oss-120b + reglas): espacio[reloj+globo] | laboratorio[persona:hablar+bombilla] | campo[persona:hablar+adn] | selva[persona:sorpresa+gallina] | ciudad[persona:caminar] | laboratorio[persona:hablar+bombilla] | espacio[persona:hablar+adn] | selva[persona:hablar] | campo[persona:caminar+corazon] | ciudad[persona:sorpresa+reloj] | laboratorio[persona:hablar] | espacio[persona:sorpresa+cerebro] | selva[persona:hablar+reloj] | campo[persona:hablar+globo] | espacio[globo+reloj+cohete] | cielo[persona:senalar+globo+reloj] | laboratorio[persona:hablar+reloj+globo] | montana[persona:sorpresa+reloj+globo] | desierto[persona:caminar+reloj+globo] | campo[persona:hablar+globo+reloj] | ciudad[persona:sorpresa+reloj+globo] | selva[persona:hablar+globo+reloj] | laboratorio[persona:hablar+cerebro+globo] | ciudad[persona:hablar+auto+globo] | espacio[persona:hablar+adn+reloj] | oceano[persona:hablar+globo] | montana[persona:hablar+reloj] | desierto[persona:correr+auto+reloj] | laboratorio[persona:hablar+adn+reloj] | campo[persona:hablar+globo] | espacio[cerebro+adn+reloj] | cielo[persona:hablar+bombilla+globo] | selva[persona:hablar+cohete+bombilla] | ciudad[persona:hablar+cerebro] | oceano[persona:hablar+reloj] | desierto[persona:hablar+monedas+reloj] | montana[persona:hablar+cerebro+bombilla] | casa[persona:hablar+globo] | laboratorio[persona:hablar+globo] | ciudad[persona:hablar+reloj+bombilla] | espacio[persona:hablar] | cielo[persona:hablar+bombilla+globo] | campo[gallina] | casa[persona:hablar+gallina] | laboratorio[gallina+adn] | montana[gallina] | oceano[persona:sorpresa+globo+bombilla] | ciudad[persona:hablar] | campo[gallina] | espacio[gallina] | laboratorio[persona:hablar] | cielo[persona:hablar+gallina] | laboratorio[cerebro+gallina] | montana[persona:sorpresa+gallina] | ciudad[persona:sorpresa+gallina] | casa[persona:hablar+celular]; 215 tomas, 27 rotulos, 4 cifras
-REVISIÓN DEL LARGO OK (536.9 s, 172.9 MB)
-ok=1
+plan 3d (Cerebras/gpt-oss-120b): selva[persona:hablar+reloj] | campo[persona:senalar+ballena] | ciudad[persona:sorpresa+globo] | laboratorio[persona:hablar+adn] | espacio[persona:caminar+cohete] | oceano[persona:senalar+peces] | cielo[persona:hablar+bombilla] | desierto[persona:sorpresa+volcan] | montana[persona:caminar+oso] | casa[persona:hablar+libro] | ciudad[persona:sorpresa+mono] | casa[persona:hablar+celular] | selva[persona:senalar+gallina] | campo[persona:hablar+perro] | laboratorio[persona:hablar+reloj] | casa[persona:hablar] | espacio[persona:sorpresa+cerebro] | ciudad[persona:hablar+globo] | campo[persona:hablar] | selva[persona:hablar] | oceano[persona:hablar] | desierto[persona:sorpresa] | montana[persona:hablar] | cielo[persona:hablar] | casa[persona:hablar+cofre] | ciudad[persona:sorpresa+bombilla] | laboratorio[persona:hablar+adn] | ciudad[persona:hablar+cohete] | laboratorio[persona:hablar+reloj+bombilla] | ciudad[persona:hablar+auto+reloj] | espacio[persona:sorpresa+cohete+cerebro] | casa[persona:hablar+reloj+libro] | campo[persona:caminar+reloj+globo] | casa[persona:hablar+celular+reloj] | ciudad[persona:senalar+bombilla+reloj] | cielo[persona:sorpresa+globo+reloj] | montana[persona:hablar+cohete+reloj] | oceano[ballena+peces+reloj] | selva[ballena+mono+reloj] | desierto[ballena+tiburon+reloj] | montana[ballena+reloj] | ciudad[ballena+peces+reloj] | laboratorio[persona:hablar+reloj] | oceano[persona:hablar+ballena+peces] | laboratorio[persona:hablar+mono] | espacio[persona:hablar+globo] | desierto[persona:hablar+dinosaurio] | montana[persona:caminar+cerebro] | ciudad[persona:hablar+celular] | casa[persona:hablar+libro]; 212 tomas, 7 rotulos, 4 cifras
