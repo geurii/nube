@@ -242,6 +242,15 @@
       "turno": "2026-12-17-15",
       "estado": "listo",
       "fecha": "2026-12-17T19:13:57.610Z"
+    },
+    {
+      "slug": "uf-lapiz-conciente-07c82",
+      "titulo": "De Vakero para Lápiz Conciente y Rochy 🤬",
+      "texto": "¿Sabías que Lápiz Conciente reaccionó al tema de Vakero con Rochy? El video titulado “De Vakero para Lápiz Conciente y Rochy🤬” surgió en diciembre y ya supera 148 mil vistas. Según El Nuevo Diario, la polémica gira en torno a críticas sobre la conducta de los artistas y su impacto social. Hoy Digital menciona que el público lo ve por la mezcla de rap y controversia entre los tres nombres. El mensaje genera debate y llama a la reflexión. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Lápiz Conciente",
+      "turno": "2026-12-17-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-18T01:02:10.920Z"
     }
   ],
   "slots": {
@@ -348,6 +357,9 @@
     "2026-12-17-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-17-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -452,7 +464,10 @@
     "Al ritmo de Bad Bunny y la Sonora Palacios: Así fue el animado despertar de los participantes de Gran Hermano Chile - Chilevisión",
     "Ricky Martin revela que terminó llorando tras cantar con Bad Bunny en el Super Bowl - Ritmo Romántica",
     "Viagogo dispara sus ventas en España al calor de Bad Bunny, Shakira y la NFL - El Economista",
-    "Marc Anthony y su viral abrazo con Bad Bunny en la previa del concierto en el Coliseo de Puerto Rico - www.oigo.com"
+    "Marc Anthony y su viral abrazo con Bad Bunny en la previa del concierto en el Coliseo de Puerto Rico - www.oigo.com",
+    "Lápiz Conciente propone “poner en 29” a funcionarios que desfalquen al país - El Nuevo Diario",
+    "Lápiz Conciente: \"No queremos a más gente en 29\" - Hoy Digital",
+    "Lápiz Conciente reafirma su legado y liderazgo en el Festival Presidente 2026 - El Nuevo Diario"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -467,6 +482,7 @@
     "KFlZ7-WXSw0",
     "qsj4a8GqARI",
     "xdZUv2de8u8",
-    "PzOHlmdC0CM"
+    "PzOHlmdC0CM",
+    "-D8KCG4RIqw"
   ]
 }
