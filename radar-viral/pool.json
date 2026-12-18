@@ -1637,9 +1637,9 @@
    },
    "estado": "libre",
    "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T17:02:51.792Z",
-   "cambiado": "2026-12-18T05:02:51.792Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T05:20:07.681Z",
+   "cambiado": "2026-12-18T17:20:07.681Z"
   },
   {
    "id": "hfx89rsu4oM",
@@ -10002,10 +10002,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T07:08:40.851Z",
-   "cambiado": "2026-12-17T19:08:40.851Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T05:21:41.270Z",
+   "cambiado": "2026-12-18T17:21:41.270Z"
   },
   {
    "id": "FLl7qm-Wqgs",
@@ -10561,10 +10561,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"la\": complétala",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T16:02:54.461Z",
-   "cambiado": "2026-12-18T04:02:54.461Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T05:22:27.691Z",
+   "cambiado": "2026-12-18T17:22:27.691Z"
   },
   {
    "id": "8katDOWdlDc",
