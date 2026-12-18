@@ -1,58 +1,4 @@
 {
- "585b28d8b82a3938c4ec": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"\\\"ENJOYAR\\\" no es una palabra en español y rompe la concordancia del titular en pantalla.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797186607861
- },
- "d496d83db501627c3904": {
-  "texto": "{\n  \"titulo\": \"Joyero mezcla 1 gramo de renio con oro y engaña a la prueba\",\n  \"ganchoTexto\": \"RENIO EN ORO\\n1 GRAMO TRUCO\",\n  \"resumen\": \"Un metal casi invisible duplica el peso de la joyería y pasa los escáneres sin ser detectado.\",\n  \"hashtags\": [\"#renio\", \"#oro\", \"#adulteración\", \"#joyería\", \"#India\"],\n  \"escenas\": [\n    \"¿Sabías que 1 gramo de polvo de renio se mezcló con 7,83 gramos de oro?\",\n    \"Ese polvo, casi tan denso como el oro, eleva la masa del adorno sin aportar casi nada de metal precioso real extra.\",\n    \"Una máquina de fluorescencia XRF lo registró como 22 quilates, aunque su contenido real de oro era sólo 81,7 % aproximadamente veinte quilates de pureza.\",\n    \"El truco funciona porque el renio no se funde con oro a 1 100 °C.\",\n    \"¿Ingenio o fraude? Comparte este video con un amigo que haría lo mismo, y que lo, por sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797186608820
- },
- "ab3ca10b1d4f87746593": {
-  "texto": "{\n  \"titulo\": \"Joyero mezcla 1 g de renio con oro y engaña la prueba\",\n  \"ganchoTexto\": \"RENIO EN ORO\\n1 GRAMO TRUCO\",\n  \"resumen\": \"Descubre cómo un polvo de metal supera a la pureza del oro en la joyería.\",\n  \"hashtags\": [\"#renio\", \"#oro\", \"#adulteración\", \"#joyería\", \"#fraude\"],\n  \"escenas\": [\n    \"¿Sabías que 1 gramo de renio se mezcló con 7,83 gramos de oro?\",\n    \"Ese polvo, casi tan denso como el oro, aumenta el peso del adorno sin añadir casi nada de metal precioso real adicional.\",\n    \"Una máquina de fluorescencia XRF lo registró como 22 quilates, aunque el oro real representaba solo el 81,7 % del peso, equivalente a veinte quilates.\",\n    \"El truco funciona porque el renio no se funde con oro a 1100 °C.\",\n    \"¿Ingenio o fraude? Por favor, comparte este video con un amigo que haría lo mismo, también ahora sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797186609508
- },
- "49dbf8b45476cd091519": {
-  "texto": "{\n  \"titulo\": \"Goma de mascar viajando 7 años en el estómago\",\n  \"ganchoTexto\": \"GOMA INDESTRUCTIBLE\\n7 AÑOS EN TU ESTÓMAGO\",\n  \"resumen\": \"Descubre qué le ocurre realmente a la goma que tragas.\",\n  \"hashtags\": [\"#goma\", \"#digestión\", \"#cuerpo\", \"#quimica\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que una goma de mascar puede permanecer intacta siete años en tu estómago?\",\n    \"Aunque la mayoría de sus componentes se digieren, la base de goma sintética resiste los ácidos y enzimas del estómago durante todo.\",\n    \"Así, una pieza grande puede viajar entero hasta el intestino, donde finalmente se descompone tras varios días de tránsito antes de ser expulsado naturalmente.\",\n    \"En realidad, la goma no se queda siete años; desaparece en pocos días.\",\n    \"¿Es la goma indestructible o solo lenta? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797186614469
- },
- "615340f4fccbea7250c0": {
-  "texto": "{\"titulo\":\"Goma de mascar intacta 7 años en el estómago\",\"ganchoTexto\":\"GOMA\\n7 AÑOS\",\"resumen\":\"Aprende qué pasa cuando tragas goma de mascar\",\"hashtags\":[\"#goma\",\"#estomago\",\"#digestion\",\"#salud\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que una goma de mascar puede permanecer intacta siete años en tu estómago?\",\"Aunque la mayoría de sus componentes se digieren, la base de goma sintética resiste los ácidos y enzimas del estómago durante todo.\",\"Así, una pieza grande puede viajar entero hasta el intestino, donde finalmente se descompone tras varios días de tránsito antes de ser expulsado naturalmente.\",\"En realidad, la goma no se queda siete años; desaparece en pocos días.\",\"¿Es la goma indestructible o solo lenta? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "OVHcloud",
-  "modelo": "Meta-Llama-3_3-70B-Instruct",
-  "ts": 1797186627202
- },
- "d6fd9ae8b566d7025abb": {
-  "texto": "{\"no_respaldadas\":[\"La base de goma sintética resiste los ácidos y las enzimas del estómago durante todo el tránsito. La fuente dice que resiste los intentos de digestión, pero no afirma que permanezca intacta durante todo el tránsito.\",\"Una pieza grande puede viajar entera hasta el intestino. La fuente describe la goma como una masa que pasa por el tracto digestivo, pero no especifica que una pieza grande viaje entera.\",\"La goma se descompone tras varios días de tránsito. La fuente no indica cuánto tarda en pasar ni afirma que se descomponga.\",\"La goma desaparece en pocos días. La fuente niega el mito de los siete años, pero no especifica que desaparezca en pocos días.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"«durante todo» deja la frase incompleta: falta indicar durante todo qué.\",\"«una pieza grande puede viajar entero» tiene un error grave de concordancia: debería decir «una pieza grande puede viajar entera».\"]}",
-  "proveedor": "Pollinations",
-  "modelo": "openai-fast",
-  "ts": 1797186648946
- },
- "391e50891af7aa310bba": {
-  "texto": "{\n  \"titulo\":\"Goma de mascar viajando 7 años sin digerirse\",\n  \"ganchoTexto\":\"GOMA INDESTRUCTIBLE\\n7 AÑOS EN ESTÓMAGO\",\n  \"resumen\":\"Descubre qué ocurre realmente cuando la goma de mascar parece no digerirse.\",\n  \"hashtags\":[\"#goma\",\"#digestión\",\"#masticar\",\"#cuerpo\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que una goma de mascar puede permanecer siete años sin digerirse?\",\n    \"Los enzimas digestivas descomponen azúcares y grasas de la goma, pero la base de goma, similar al caucho, es inmune a ellos.\",\n    \"Así, la masa de goma avanza por el tracto digestivo y, aunque parte persiste, finalmente es expulsada naturalmente sin causar daño al cuerpo humano.\",\n    \"En realidad, la goma no permanece años; sale del cuerpo en pocos días.\",\n    \"¿Es la goma indestructible o simplemente lenta? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797186652344
- },
- "19f6e6c1946e367b6f5a": {
-  "texto": "{\"titulo\":\"Goma de mascar viajando siete años sin digerirse\",\"ganchoTexto\":\"GOMA DE MASCAR\\nSEIS AÑOS SIN DIGERIR\",\"resumen\":\"Descubre cómo la goma de mascar sobrevive al sistema digestivo sin causar daño.\",\"hashtags\":[\"#goma\",\"#digestión\",\"#caucho\",\"#salud\",\"#cuidado\"],\"escenas\":[\"¿Sabías que una goma de mascar puede permanecer siete años sin digerirse?\",\"Los enzimas digestivos descomponen azúcares y grasas, pero la base de goma, como el caucho, resiste sin ser degradada en tu\",\"Al pasar por el tracto digestivo, la goma avanza sin romperse, acumulándose en forma de una masa que el cuerpo empuja hacia el intestino\",\"Sin embargo, la goma no permanece; el cuerpo la expulsa en pocos días\",\"¿Es la goma indestructible o se mueve rápido? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797186654470
- },
- "68da4104b7cec68d57b2": {
-  "texto": "{\"titulo\":\"Goma de mascar que tarda siete años en digerirse\",\"ganchoTexto\":\"GOMA QUE DURA\\n7 AÑOS EN TU ESTÓM\",\"resumen\":\"Descubre por qué la goma de mascar no se queda atrapada en tu cuerpo.\",\"hashtags\":[\"#goma\",\"#digestión\",\"#ciencia\",\"#curiosidad\",\"#salud\"],\"escenas\":[\"¿Sabías que al tragar una goma de mascar tarda siete años en digerirse?\",\"Aunque la mayor parte se descompone, la base de goma sintética es prácticamente inmune a enzimas y ácidos estomacales del cuerpo humano.\",\"Así, al pasar por el intestino, el chicle sale casi intacto y es expulsado en la evacuación sin causar daño alguno para el organismo.\",\"Por eso, la leyenda de los siete años es solo un mito popular.\",\"¿Crees que la goma se queda o sale? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797190205147
- },
  "84241e090bd468d23406": {
   "texto": "{\"titulo\":\"Goma de mascar que queda siete años\",\"ganchoTexto\":\"GOMA DE MASCAR\\nSE QUEDA 7 AÑOS\",\"resumen\":\"Conoce la verdad sobre el mito del chicle que se queda en tu estómago.\",\"hashtags\":[\"#goma\",\"#digestión\",\"#mito\",\"#salud\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que al tragar una goma de mascar queda en el estómago siete años?\",\"Pero la goma no se descompone, pues su base de goma sintética resiste enzimas y ácidos estomacales, permaneciendo intacta durante el viaje.\",\"Al llegar al intestino, el chicle se mantiene sólido, sin romperse, y es expulsado en la evacuación sin causar daño al organismo del cuerpo.\",\"Así, la leyenda de siete años es solo un mito popular de cultura.\",\"¿Crees que la goma se queda o sale? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1744,59 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1797534538069
+ },
+ "49d49eefc414a57fe3c5": {
+  "texto": "{\n  \"titulo\": \"El agujero del tapón de lata que abre la bebida sin esfuerzo\",\n  \"ganchoTexto\": \"AGUJERO EN EL TAPÓN\\nABRE CON UN SOLO GOLPE\",\n  \"resumen\": \"Un ingenioso fulcro que transforma la forma de abrir tu bebida.\",\n  \"hashtags\": [\"#latas\", \"#ingenio\", \"#diseño\", \"#bebida\", \"#fulcro\"],\n  \"escenas\": [\n    \"¿Sabías que una sola abertura del tapón permite abrir la lata sin herramientas?\",\n    \"El diseño surgió porque en 1962 un ingeniero usó el parachoques de un coche para abrir su bebida, creando una pestaña adherida.\",\n    \"La primera versión del tapón se desprendía al abrirse, dejando miles de piezas de metal en parques y calles que causaban peligros y contaminación.\",\n    \"El agujero central actúa como fulcro, reduciendo el esfuerzo para abrir la lata.\",\n    \"Entonces ¿Ingenio o simple truco? Ya ahora Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797566470141
+ },
+ "1103f9fb4ffa7f875a0f": {
+  "texto": "{\"titulo\":\"Ingeniero abre lata sin herramientas usando parachoques 1962\",\"ganchoTexto\":\"1962\\nABRIR SIN HERRAM.\",\"resumen\":\"Descubre el ingenioso truco que permite abrir una lata con una sola pieza de metal.\",\"hashtags\":[\"#latas\",\"#ingenio\",\"#diseño\",\"#coca\",\"#tab\"],\"escenas\":[\"¿Sabías que en 1962 una sola abertura del tapón abrió la lata sin herramientas?\",\"El ingeniero improvisó usando el parachoques de su coche, descubriendo el primer mecanismo que no necesitaba abrelatas para abrir cualquier bebida fácilmente.\",\"Las versiones iniciales se desprendían al abrirse, dejando miles de piezas metálicas que contaminaban parques y causaban cortes peligrosos en áreas y zonas verdes.\",\"El agujero central funciona como fulcro, facilitando abrir la lata con mínima fuerza.\",\"¿Ingenio o simple truco? Realmente sorprendente Comparte este video con un amigo que haría lo mismo, sígueme ahora\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797566534142
+ },
+ "742adabe8dd2151fef1c": {
+  "texto": "{\"titulo\":\"Ingeniero abre lata sin herramientas con un solo agujero\",\"ganchoTexto\":\"UN SOLO AGUJERO\\nABRE LATAS\",\"resumen\":\"Conoce el secreto que simplificó la apertura de latas en todo el mundo.\",\"hashtags\":[\"#lata\",\"#abrelatas\",\"#ingenio\",\"#diseño\",\"#historia\"],\"escenas\":[\"¿Sabías que 1962 un solo agujero abrió una lata sin herramientas y un parachoques?\",\"Ese invento surgió cuando un ingeniero sin abrelatas usó el parachoques de su coche para abrir una lata de refresco y fácil.\",\"La versión original se desprendía al abrirse, dejando miles de piezas metálicas que contaminaban parques y causaban cortes peligrosos en el suelo y peligro.\",\"El agujero central actúa como fulcro, reduciendo la fuerza necesaria para abrir rápido.\",\"¿Ingenio o truco? Comparte este video con un amigo que haría lo mismo, sígueme y descubre lo mágico.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797566536650
+ },
+ "7f049905d3b773ce53bc": {
+  "texto": "{\n  \"titulo\": \"Ingeniero abre lata sin herramienta usando solo un agujero en 1962\",\n  \"ganchoTexto\": \"AGUJERO QUE ABRE\\nLATA EN 1962\",\n  \"resumen\": \"Descubre cómo un simple agujero revolucionó la forma de abrir tus bebidas.\",\n  \"hashtags\": [\"#latas\", \"#ingenio\", \"#diseño\", \"#historia\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que en 1962 se abrió una lata usando solo un agujero sin herramienta alguna y sin romper la tapa firmemente?\",\n    \"Un ingeniero improvisó con el parachoques de su coche, convirtiendo ese simple metal en la primera palanca que abrió la lata rápidamente.\",\n    \"La versión inicial del tirador se desprendía al abrirse, dejando de piezas metálicas que se esparcían en parques y provocaban cortes peligrosos graves.\",\n    \"El agujero central funciona como fulcro, reduciendo la fuerza para abrir la lata.\",\n    \"¿Ingenio o truco? Comparte este video con un amigo que haría lo mismo, y no te pierdas sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797566537749
+ },
+ "5db97793f2975363908f": {
+  "texto": "{\n  \"titulo\": \"Jabalí olfatea 800 metros y huele a Maggi\",\n  \"ganchoTexto\": \"OLFA A 800 METROS\\nHUELLA DE MAGGI\",\n  \"resumen\": \"Conoce el sorprendente vínculo entre el olfato del jabalí y la salsa Maggi.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#sabor\", \"#bosque\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\n    \"Además, su sudor libera compuestos que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas en su hábitat natural silvestre.\",\n    \"Curiosamente, el glutamato de la salsa Maggi atrae a los jabalíes, aunque acercarse a ellos en primavera puede desencadenar agresividad y poner en peligro.\",\n    \"El aroma no proviene de lo que comen, sino de su propio sudor.\",\n    \"¿Usarías Maggi o huirías del jabalí salvaje? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797566568312
+ },
+ "dd6ae1e87abf7cd753f9": {
+  "texto": "{\"titulo\":\"Jabalí olfatea 800 metros y huele a Maggi\",\"ganchoTexto\":\"OLFA A 800M\\nHUELO A MAGGI\",\"resumen\":\"Te sorprenderá el origen del olor a Maggi que desprenden los jabalíes.\",\"hashtags\":[\"#jabalí\",\"#olfato\",\"#maggi\",\"#bosque\",\"#naturaleza\"],\"escenas\":[\"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\"Su sudor produce compuestos que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas en su hábitat natural silvestre real.\",\"El glutamato de la salsa Maggi los atrae, pero en primavera pueden volverse extremadamente agresivos y atacar sin provocación cerca de los senderos forestales.\",\"El aroma proviene de su propio sudor, no de lo que comen realmente.\",\"¿Usarías Maggi para atraerlos o huirías despacio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797566571476
+ },
+ "a7d0b2c9e28a48b34934": {
+  "texto": "{\"titulo\":\"Jabalí olfatea 800 metros y huele a Maggi\",\"ganchoTexto\":\"800 METROS\\nMAGGI OLFO\",\"resumen\":\"El sudor de un jabalí emite un aroma que recuerda a Maggi y puede atraer a los humanos.\",\"hashtags\":[\"#jabalí\",\"#olfato\",\"#maggi\",\"#naturaleza\",\"#wildlife\"],\"escenas\":[\"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\"El olor que detectan proviene de compuestos de su sudor, que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas.\",\"En primavera, el glutamato de la salsa Maggi los atrae, y pueden volverse agresivos, atacando sin provocación a los excursionistas cercanos en senderos forestales.\",\"El aroma no proviene de lo que comen, sino de su propio sudor.\",\"¿Usarías Maggi para atraerlos o preferirías huir despacio? Comparte video con un amigo que haría lo mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797566573244
+ },
+ "5d98d38624a5ddb101a0": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Los jabalíes pueden atacar sin provocación a los excursionistas cercanos en senderos forestales.\"\n  ],\n  \"nombres_de_personas\": [\n    \"Derk Ehlert\",\n    \"Konstantin Börner\"\n  ],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797566573615
+ },
+ "3e1944fa12d8acb133b8": {
+  "texto": "{\n  \"titulo\": \"Jabalí detecta 500 metros y huele a Maggi\",\n  \"ganchoTexto\": \"OLFA A 500M\\nMAGGI\",\n  \"resumen\": \"Descubre cómo el jabalí usa su nariz para rastrear a kilómetros y por qué huele a condimento.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#maggi\", \"#bosque\", \"#primavera\"],\n  \"escenas\": [\n    \"¿Sabías que un jabalí puede oler a 500 metros en la noche?\",\n    \"Su olor se parece al del condimento Maggi porque los compuestos de su sudor coinciden, aunque no comen esas hierbas en la.\",\n    \"En primavera, el glutamato de la Maggi los atrae, por lo que los caminantes deben evitar usarla en los bosques cerca de su hábitat.\",\n    \"El aroma proviene de su sudor, no de lo que comen realmente en.\",\n    \"¿Usarías Maggi para atraerlos o mantendrías distancia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797566574456
  }
 }

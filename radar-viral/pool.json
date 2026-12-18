@@ -219,10 +219,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-17T20:10:24.362Z",
-   "cambiado": "2026-12-17T08:10:24.362Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-18T16:02:17.754Z",
+   "cambiado": "2026-12-18T04:02:17.754Z"
   },
   {
    "id": "4RMxH8HQ_gM",
@@ -1324,11 +1324,11 @@
     "busqueda": "why fingers never actually touch at atomic level",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-17T20:12:33.886Z",
-   "cambiado": "2026-12-17T08:12:33.886Z"
+   "cambiado": "2026-12-18T04:02:23.409Z"
   },
   {
    "id": "ulkPy4wCKjE",
@@ -9910,7 +9910,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en \"la\": complétala",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-18T16:02:54.461Z",
+   "cambiado": "2026-12-18T04:02:54.461Z"
   },
   {
    "id": "8katDOWdlDc",

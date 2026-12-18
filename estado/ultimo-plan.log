@@ -1,19 +1,23 @@
 publicar=1
-Radar viral: lista de hace 11.0 h, no se gasta cuota.
-Probando tema: Los portaaviones modernos tienen la pista de aterrizaje inclinada para que los aviones que fallan al enganchar puedan despegar sin chocar con los que están estacionados
-  respaldo viral: 1.009.651 vistas · MD Mundo · https://www.youtube.com/shorts/RcP6PjR5BIc
-  Mwmbl (why aircraft carrier flight deck is angled): 8 resultados, 8 relevantes
-    popularmechanics.com: sirve (directo, 1668 letras)
-    simpleflying.com: no habla del tema (2/5 palabras clave)
-    fas.org: no se pudo leer (directo: poco texto; archivo 429; lector 401)
-    theaviationist.com: sirve (directo, 1365 letras)
-    wordlesstech.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    theverge.com: no habla del tema (2/5 palabras clave)
-    bbc.co.uk: sirve (directo, 4343 letras)
-  páginas útiles: 3 (popularmechanics.com, theaviationist.com, bbc.co.uk)
-  fuentes: popularmechanics.com, theaviationist.com, bbc.co.uk
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
+Radar viral: lista de hace 19.9 h, no se gasta cuota.
+Probando tema: Algunas latas de refresco incluyen un pequeño compartimento interno para el sorbete
+  respaldo viral: 20.403.142 vistas · GirlyLoop · https://www.youtube.com/shorts/XV8aOoo09Zs
+  Mwmbl (soda cans secret straw compartment): 1 resultados, 1 relevantes
+  DuckDuckGo (soda cans secret straw compartment): 0 resultados, 0 relevantes
+  DuckDuckGo lite (soda cans secret straw compartment): 10 resultados, 1 relevantes
+  Bing (soda cans secret straw compartment): 10 resultados, 0 relevantes
+    tennessean.com: sirve (lector, 490 letras)
+    tbotech.com: sirve (directo, 16828 letras)
+  Mwmbl (soda cans secret straw compartment explained): 0 resultados, 0 relevantes
+  DuckDuckGo (soda cans secret straw compartment explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (soda cans secret straw compartment explained): 10 resultados, 6 relevantes
+    thecoolist.com: sirve (directo, 7482 letras)
+    usefulbs.com: sirve (directo, 4223 letras)
+  páginas útiles: 4 (tennessean.com, tbotech.com, thecoolist.com, usefulbs.com)
+  fuentes: tennessean.com, tbotech.com, thecoolist.com, usefulbs.com
+  título cambiado porque contaba el giro antes de tiempo ("El agujero del tapón de lata que abre la bebida sin esfuerzo" → "Una sola abertura del tapón permite abrir la lata sin herramientas")
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
 OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
@@ -23,62 +27,54 @@ NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-  título cambiado porque contaba el giro antes de tiempo ("Almirante Cambell y la pista inclinada de 1951" → "En 1951 se diseñó una pista de aterrizaje inclinada para portaaviones")
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 NVIDIA NIM: sin modelo
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en "?" (no la cortes)
-Probando tema: El mentalista utiliza la lectura en frío, una técnica psicológica real para aparentar leer la mente.
-  respaldo viral: 526.586 vistas · DatosCuriosos · https://www.youtube.com/shorts/SPH_q5Fk6X4
-  Mwmbl (cold reading technique): 10 resultados, 10 relevantes
-    skepdic.com: sirve (directo, 19665 letras)
-    bartleby.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    denisdutton.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
-    alchetron.com: sirve (directo, 11713 letras)
-    literarydevices.net: sirve (directo, 8470 letras)
-    hulry.com: no habla del tema (1/3 palabras clave)
-    jasoncrawford.org: no habla del tema (1/3 palabras clave)
-    wp.me: sirve (directo, 29952 letras)
-  páginas útiles: 4 (skepdic.com, alchetron.com, literarydevices.net, wp.me)
-  fuentes: skepdic.com, alchetron.com, literarydevices.net, wp.me
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)
-Probando tema: Un inhalador libera una fina niebla que relaja los músculos bronquiales y abre las vías respiratorias.
-  respaldo viral: 2.691.922 vistas · The Brain Maze · https://www.youtube.com/shorts/1lzxfPyvprk
-  Mwmbl (how inhaler works mechanism): 4 resultados, 4 relevantes
-  DuckDuckGo (how inhaler works mechanism): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how inhaler works mechanism): 10 resultados, 2 relevantes
-    medicalnewstoday.com: sirve (directo, 3359 letras)
-    phys.org: no habla del tema (1/3 palabras clave)
-    respiratorytherapyzone.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
-    medfinder.com: sirve (directo, 6534 letras)
-  Mwmbl (how inhaler works mechanism explained): 6 resultados, 4 relevantes
-  DuckDuckGo (how inhaler works mechanism explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how inhaler works mechanism explained): 10 resultados, 3 relevantes
-  Mwmbl (how inhaler works mechanism facts): 5 resultados, 5 relevantes
-  DuckDuckGo (how inhaler works mechanism facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (how inhaler works mechanism facts): 10 resultados, 3 relevantes
-    kids.kiddle.co: no habla del tema (1/3 palabras clave)
-    knowit.guru: sirve (directo, 1445 letras)
-  páginas útiles: 3 (medicalnewstoday.com, medfinder.com, knowit.guru)
-  fuentes: medicalnewstoday.com, medfinder.com, knowit.guru
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en "?" (no la cortes)
+Probando tema: A nivel atómico, los dedos nunca llegan a tocarse realmente; siempre hay una distancia mínima entre los átomos.
+  respaldo viral: 13.807.577 vistas · MORGAR | Human History · https://www.youtube.com/shorts/aQvq4ajH_oM
+  Mwmbl (why fingers never actually touch at atomic level): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level): 0 resultados, 0 relevantes
+    futurism.com: sirve (directo, 4978 letras)
+  Mwmbl (why fingers never actually touch at atomic level explained): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level explained): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level explained): 10 resultados, 0 relevantes
+  Mwmbl (why fingers never actually touch at atomic level facts): 1 resultados, 1 relevantes
+  DuckDuckGo (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
+  Bing (why fingers never actually touch at atomic level facts): 0 resultados, 0 relevantes
+  páginas útiles: 1 (futurism.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: El jabalí salvaje puede oler alimentos enterrados a dos metros de profundidad.
+  respaldo viral: 1.833.484 vistas · Arjun UK · https://www.youtube.com/shorts/LQ2p3MZ5RS4
+  Mwmbl (wild boar smell depth 2 meters): 1 resultados, 1 relevantes
+  DuckDuckGo (wild boar smell depth 2 meters): 0 resultados, 0 relevantes
+  DuckDuckGo lite (wild boar smell depth 2 meters): 7 resultados, 5 relevantes
+    dearkitty1.wordpress.com: no habla del tema (2/5 palabras clave)
+    travelbook-magazine.com: sirve (lector, 2849 letras)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    mdpi.com: sirve (lector, 42603 letras)
+    sciencedirect.com: no habla del tema (0/5 palabras clave)
+    secretsofthegreengarden.com: sirve (directo, 4894 letras)
+  páginas útiles: 3 (travelbook-magazine.com, mdpi.com, secretsofthegreengarden.com)
+  fuentes: travelbook-magazine.com, mdpi.com, secretsofthegreengarden.com
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
 NVIDIA NIM: sin modelo
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"5c92c72723bb5d7ab473ce60e3593109" }
-OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"fe02fa0917be5e3acf179b4e79078304" }
-OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"e5bd5b4c3d7f7f4c7a06536a66f03401" }
-Todas las IA están en su límite por minuto: se espera 4 s y se reintenta (ronda 2 de 3).
 NVIDIA NIM: sin modelo
-Tema listo: inhalador-que-abre-tus-vias-en-solo-5-minutos-b9c5
-temas=["inhalador-que-abre-tus-vias-en-solo-5-minutos-b9c5"]
-motivo=ok
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en "la": complétala
+No se pudo sembrar ningún tema esta vez.
+[ntfy] Aviso aceptado por ntfy (intento 1).
+temas=[]
+motivo=sin tema
