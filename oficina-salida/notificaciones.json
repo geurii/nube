@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxsz9mmat20g",
+    "fecha": "2026-12-18T12:41:55.906Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 4 video(s) en YouTube, 3 en Facebook, 3 en Instagram, 0 en TikTok. Pendiente: Buffer no responde bien"
+  },
+  {
     "id": "mxsyq3jhzyuv",
     "fecha": "2026-12-18T12:26:44.717Z",
     "canal": "lqns",
@@ -656,13 +665,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 122 rechazados y 202 errores. Próximo ciclo en 3 h."
-  },
-  {
-    "id": "mxf2drtc1okd",
-    "fecha": "2026-12-08T19:00:21.648Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"¿Qué pasó en 1919?\" quedó PÚBLICO ahora mismo: https://youtu.be/7S9Wflx5_UU"
   }
 ]
