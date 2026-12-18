@@ -1,0 +1,285 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2279,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "oceano",
+   "piezas": [
+    {
+     "tipo": "ballena",
+     "id": "ballena0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "peces",
+     "id": "peces1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.231,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "ballena0"
+  },
+  {
+   "desde": 2.231,
+   "hasta": 4.463,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "peces1"
+  },
+  {
+   "desde": 4.463,
+   "hasta": 6.694,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "ballena0"
+  },
+  {
+   "desde": 6.694,
+   "hasta": 9.043,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.043,
+   "hasta": 11.391,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "adn1"
+  },
+  {
+   "desde": 11.391,
+   "hasta": 13.739,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 13.739,
+   "hasta": 16.088,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.088,
+   "hasta": 18.418,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.418,
+   "hasta": 20.748,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 20.748,
+   "hasta": 23.078,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "globo2"
+  },
+  {
+   "desde": 23.078,
+   "hasta": 25.408,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.408,
+   "hasta": 27.738,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 27.738,
+   "hasta": 30.695,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.695,
+   "hasta": 33.652,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 33.652,
+   "hasta": 35.946,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.946,
+   "hasta": 38.24,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "celular1"
+  },
+  {
+   "desde": 38.24,
+   "hasta": 40.534,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "cofre2"
+  },
+  {
+   "desde": 40.534,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 1,
+   "palabra": "Posidonia",
+   "texto": "POSIDONIA",
+   "ancla": "s1.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s1.reloj2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 2,
+   "palabra": "ADN",
+   "texto": "ADN",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "ser",
+   "texto": "SER",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "amigo",
+   "texto": "AMIGO",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 2,
+   "palabra": "180 kilómetros",
+   "texto": "180 kilómetros de longitud"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "PLANTA MARINA\n200 KM² SUBMARINA"
+}
