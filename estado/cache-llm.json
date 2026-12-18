@@ -1,16 +1,4 @@
 {
- "ab2ceff09c9c7247c395": {
-  "texto": "{\n  \"titulo\": \"Tormenta de 120 tornados en Texas cada año\",\n  \"ganchoTexto\": \"120 TORNADOS\\nEN TEXAS\",\n  \"resumen\": \"Entiende el porqué de la increíble cantidad de tornados en Texas.\",\n  \"hashtags\": [\"#tornados\", \"#clima\", \"#meteorologia\", \"#texas\", \"#tormentas\"],\n  \"escenas\": [\n    \"¿Sabías que Texas registra 120 tornados al año en promedio durante la temporada?\",\n    \"En el llamado Tornado Alley, los estados centrales amanecen con tormentas que pueden convertir el cielo en un caos violento y destructivo.\",\n    \"Estas tormentas aparecen cuando el aire cálido y húmedo sube y choca con aire frío y seco, creando una supercelda giratoria que genera vientos.\",\n    \"La geografía crea la combinación de aire cálido y frío en la llanura.\",\n    \"¿Ver la tormenta en vivo o evitarla? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797204816831
- },
- "9d1ca03bbbff95c9a21f": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Tormenta de 120 tornados en Texas cada año\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797204821458
- },
  "99aabff6cdd46585a56b": {
   "texto": "{\"titulo\":\"Luces del avión: ¿Por qué se apagan 30 minutos antes del despegue?\",\"ganchoTexto\":\"LUZES APAGADAS\\n30 MINUTOS DE ANTICIPACIÓN\",\"resumen\":\"Un dato poco conocido sobre la seguridad aérea que te sorprenderá.\",\"hashtags\":[\"#avion\",\"#seguridad\",\"#cabin\",\"#luz\",\"#vuelo\"],\"escenas\":[\"¿Sabías que las luces del avión se apagan 30 minutos antes del despegue?\",\"Durante ese tiempo, los pasajeros adaptan sus ojos a la oscuridad para reaccionar rápido en caso de emergencia.\",\"El ajuste visual permite identificar las luces de salida y el camino de evacuación sin distracciones.\",\"Esta práctica, adoptada por todas las aerolíneas, garantiza una respuesta más eficiente si ocurre un fallo de energía.\",\"¿Es una medida de seguridad o un truco de marketing? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1786,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797614547687
+ },
+ "cbdc306e509bedcf3c72": {
+  "texto": "{\n  \"titulo\":\"Planta marina gigante cubre 200 km² bajo el agua\",\n  \"ganchoTexto\":\"PLANTA MARINA\\n200 KM² SUBMARINA\",\n  \"resumen\":\"La mayor planta clonada del planeta se extiende bajo el mar como un solo ser.\",\n  \"hashtags\":[\"#plantas\",\"#marina\",\"#clonación\",\"#biología\",\"#oceano\"],\n  \"escenas\":[\n    \"¿Sabías que una planta marina cubre 200 kilómetros cuadrados bajo el océano sin interrupción?\",\n    \"Esta especie, conocida como Posidonia australis, nació de una sola semilla hace cuatro mil quinientos años y sigue creciendo en la bahía.\",\n    \"Todo el tapiz, de 180 kilómetros de longitud, está conectado genéticamente, compartiendo el mismo ADN y respirando como un único organismo submarino y vital.\",\n    \"En realidad, no son mil plantas distintas, sino un solo ser vivo gigante.\",\n    \"¿Impresionante o aterrador, este coloso vegetal? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797618112100
+ },
+ "c6afe70eb2a0fdc29a86": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797618112824
  }
 }
