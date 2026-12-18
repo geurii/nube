@@ -1,0 +1,211 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 6951,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 3
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.675,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.675,
+   "hasta": 5.35,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 5.35,
+   "hasta": 7.572,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.572,
+   "hasta": 9.795,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.795,
+   "hasta": 12.018,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.018,
+   "hasta": 14.24,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.24,
+   "hasta": 16.889,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.889,
+   "hasta": 19.537,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 19.537,
+   "hasta": 22.185,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.185,
+   "hasta": 24.834,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 24.834,
+   "hasta": 27.029,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.029,
+   "hasta": 29.225,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "cofre1"
+  },
+  {
+   "desde": 29.225,
+   "hasta": 31.42,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.42,
+   "hasta": 34.183,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.183,
+   "hasta": 36.945,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 36.945,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "MENOS DE 0.5\nMM EN MINAS"
+}
