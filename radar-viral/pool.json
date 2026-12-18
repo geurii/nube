@@ -218,11 +218,11 @@
     "busqueda": "soda cans secret straw compartment",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: relleno \"realmente.\": quita las palabras vacías y agrega otro dato verdadero del texto",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-18T16:02:17.754Z",
-   "cambiado": "2026-12-18T04:02:17.754Z"
+   "cambiado": "2026-12-18T16:21:24.082Z"
   },
   {
    "id": "ivZ4Yg9BUq8",
@@ -9373,9 +9373,9 @@
    },
    "estado": "libre",
    "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T06:13:29.161Z",
-   "cambiado": "2026-12-17T18:13:29.161Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T04:21:27.218Z",
+   "cambiado": "2026-12-18T16:21:27.218Z"
   },
   {
    "id": "RcP6PjR5BIc",
@@ -9409,10 +9409,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T07:08:22.680Z",
-   "cambiado": "2026-12-17T19:08:22.680Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T04:21:45.032Z",
+   "cambiado": "2026-12-18T16:21:45.032Z"
   },
   {
    "id": "XOjhq5dQwJc",
