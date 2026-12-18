@@ -1,0 +1,257 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 8236,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    },
+    {
+     "tipo": "libro",
+     "id": "libro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.815,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.815,
+   "hasta": 5.631,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.631,
+   "hasta": 8.446,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "globo2"
+  },
+  {
+   "desde": 8.446,
+   "hasta": 10.993,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.993,
+   "hasta": 13.539,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 13.539,
+   "hasta": 16.086,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "corazon2"
+  },
+  {
+   "desde": 16.086,
+   "hasta": 18.632,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.632,
+   "hasta": 21.071,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.071,
+   "hasta": 23.509,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 23.509,
+   "hasta": 25.947,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 25.947,
+   "hasta": 28.386,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.386,
+   "hasta": 31.331,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.331,
+   "hasta": 34.276,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "libro1"
+  },
+  {
+   "desde": 34.276,
+   "hasta": 36.588,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.588,
+   "hasta": 38.9,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 38.9,
+   "hasta": 41.212,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 41.212,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "celular1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "minuto",
+   "texto": "MINUTO",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "20 veces",
+   "texto": "20 veces por"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "RESPIRAS SIN VER\n12-20 VEZES POR MIN"
+}

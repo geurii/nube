@@ -1,0 +1,536 @@
+{
+ "duracion": 43.523999999999994,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que tu cuerpo respira entre 12 y 20 veces por minuto? Lo hace sin que lo percibas jamás en reposo.",
+   "inicio": 0.3,
+   "fin": 8.316,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.9125000000000001
+    },
+    {
+     "texto": "que",
+     "inicio": 0.925,
+     "fin": 1.05
+    },
+    {
+     "texto": "tu",
+     "inicio": 1.0625,
+     "fin": 1.175
+    },
+    {
+     "texto": "cuerpo",
+     "inicio": 1.1875,
+     "fin": 1.5375
+    },
+    {
+     "texto": "respira",
+     "inicio": 1.55,
+     "fin": 2.0124999999999997
+    },
+    {
+     "texto": "entre",
+     "inicio": 2.025,
+     "fin": 2.2624999999999997
+    },
+    {
+     "texto": "12",
+     "inicio": 2.275,
+     "fin": 2.6374999999999997
+    },
+    {
+     "texto": "y",
+     "inicio": 2.65,
+     "fin": 2.75
+    },
+    {
+     "texto": "20 veces",
+     "inicio": 2.7624999999999997,
+     "fin": 3.4749999999999996
+    },
+    {
+     "texto": "por",
+     "inicio": 3.4875,
+     "fin": 3.65
+    },
+    {
+     "texto": "minuto",
+     "inicio": 3.6624999999999996,
+     "fin": 4.1125
+    },
+    {
+     "texto": "Lo",
+     "inicio": 4.975,
+     "fin": 5.1875
+    },
+    {
+     "texto": "hace",
+     "inicio": 5.2,
+     "fin": 5.4125
+    },
+    {
+     "texto": "sin",
+     "inicio": 5.425,
+     "fin": 5.6375
+    },
+    {
+     "texto": "que",
+     "inicio": 5.6499999999999995,
+     "fin": 5.7625
+    },
+    {
+     "texto": "lo",
+     "inicio": 5.7749999999999995,
+     "fin": 5.875
+    },
+    {
+     "texto": "percibas",
+     "inicio": 5.8875,
+     "fin": 6.4125
+    },
+    {
+     "texto": "jamás",
+     "inicio": 6.425,
+     "fin": 6.8
+    },
+    {
+     "texto": "en",
+     "inicio": 6.8125,
+     "fin": 6.9125
+    },
+    {
+     "texto": "reposo",
+     "inicio": 6.925,
+     "fin": 7.4375
+    }
+   ]
+  },
+  {
+   "texto": "El tronco encefálico envía impulsos constantes al diafragma y a los músculos intercostales, manteniendo el ritmo respiratorio incluso mientras duermes sin pausa.",
+   "inicio": 8.566,
+   "fin": 18.502000000000002,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 8.666,
+     "fin": 8.8785
+    },
+    {
+     "texto": "tronco",
+     "inicio": 8.891,
+     "fin": 9.191
+    },
+    {
+     "texto": "encefálico",
+     "inicio": 9.2035,
+     "fin": 9.778500000000001
+    },
+    {
+     "texto": "envía",
+     "inicio": 9.791,
+     "fin": 10.0785
+    },
+    {
+     "texto": "impulsos",
+     "inicio": 10.091000000000001,
+     "fin": 10.6285
+    },
+    {
+     "texto": "constantes",
+     "inicio": 10.641000000000002,
+     "fin": 11.278500000000001
+    },
+    {
+     "texto": "al",
+     "inicio": 11.291,
+     "fin": 11.391000000000002
+    },
+    {
+     "texto": "diafragma",
+     "inicio": 11.403500000000001,
+     "fin": 11.953500000000002
+    },
+    {
+     "texto": "y",
+     "inicio": 11.966000000000001,
+     "fin": 12.078500000000002
+    },
+    {
+     "texto": "a",
+     "inicio": 12.091000000000001,
+     "fin": 12.141000000000002
+    },
+    {
+     "texto": "los",
+     "inicio": 12.153500000000001,
+     "fin": 12.3535
+    },
+    {
+     "texto": "músculos",
+     "inicio": 12.366,
+     "fin": 12.8535
+    },
+    {
+     "texto": "intercostales",
+     "inicio": 12.866,
+     "fin": 13.7285
+    },
+    {
+     "texto": "manteniendo",
+     "inicio": 14.0035,
+     "fin": 14.566
+    },
+    {
+     "texto": "el",
+     "inicio": 14.578500000000002,
+     "fin": 14.653500000000001
+    },
+    {
+     "texto": "ritmo",
+     "inicio": 14.666,
+     "fin": 14.991
+    },
+    {
+     "texto": "respiratorio",
+     "inicio": 15.0035,
+     "fin": 15.703500000000002
+    },
+    {
+     "texto": "incluso",
+     "inicio": 15.716000000000001,
+     "fin": 16.1785
+    },
+    {
+     "texto": "mientras",
+     "inicio": 16.191000000000003,
+     "fin": 16.616
+    },
+    {
+     "texto": "duermes",
+     "inicio": 16.628500000000003,
+     "fin": 16.966
+    },
+    {
+     "texto": "sin",
+     "inicio": 16.9785,
+     "fin": 17.166
+    },
+    {
+     "texto": "pausa",
+     "inicio": 17.1785,
+     "fin": 17.641
+    }
+   ]
+  },
+  {
+   "texto": "Puedes hablar, cantar o contener la respiración a voluntad, pero cuando el CO₂ supera el umbral, el cerebro fuerza una inhalación inmediata sin duda.",
+   "inicio": 18.752000000000002,
+   "fin": 28.256,
+   "palabras": [
+    {
+     "texto": "Puedes",
+     "inicio": 18.852000000000004,
+     "fin": 19.177000000000003
+    },
+    {
+     "texto": "hablar",
+     "inicio": 19.189500000000002,
+     "fin": 19.552000000000003
+    },
+    {
+     "texto": "cantar",
+     "inicio": 19.827,
+     "fin": 20.227000000000004
+    },
+    {
+     "texto": "o",
+     "inicio": 20.239500000000003,
+     "fin": 20.302000000000003
+    },
+    {
+     "texto": "contener",
+     "inicio": 20.314500000000002,
+     "fin": 20.827
+    },
+    {
+     "texto": "la",
+     "inicio": 20.8395,
+     "fin": 20.939500000000002
+    },
+    {
+     "texto": "respiración",
+     "inicio": 20.952,
+     "fin": 21.564500000000002
+    },
+    {
+     "texto": "a",
+     "inicio": 21.577,
+     "fin": 21.602000000000004
+    },
+    {
+     "texto": "voluntad",
+     "inicio": 21.614500000000003,
+     "fin": 22.152
+    },
+    {
+     "texto": "pero",
+     "inicio": 22.439500000000002,
+     "fin": 22.652
+    },
+    {
+     "texto": "cuando",
+     "inicio": 22.664500000000004,
+     "fin": 22.914500000000004
+    },
+    {
+     "texto": "el",
+     "inicio": 22.927000000000003,
+     "fin": 23.0145
+    },
+    {
+     "texto": "CO₂",
+     "inicio": 23.027,
+     "fin": 23.289500000000004
+    },
+    {
+     "texto": "supera",
+     "inicio": 23.302000000000003,
+     "fin": 23.664500000000004
+    },
+    {
+     "texto": "el",
+     "inicio": 23.677000000000003,
+     "fin": 23.752000000000002
+    },
+    {
+     "texto": "umbral",
+     "inicio": 23.7645,
+     "fin": 24.1395
+    },
+    {
+     "texto": "el",
+     "inicio": 24.489500000000003,
+     "fin": 24.5895
+    },
+    {
+     "texto": "cerebro",
+     "inicio": 24.602000000000004,
+     "fin": 25.0145
+    },
+    {
+     "texto": "fuerza",
+     "inicio": 25.027,
+     "fin": 25.439500000000002
+    },
+    {
+     "texto": "una",
+     "inicio": 25.452,
+     "fin": 25.6395
+    },
+    {
+     "texto": "inhalación",
+     "inicio": 25.652,
+     "fin": 26.189500000000002
+    },
+    {
+     "texto": "inmediata",
+     "inicio": 26.202,
+     "fin": 26.752000000000002
+    },
+    {
+     "texto": "sin",
+     "inicio": 26.7645,
+     "fin": 26.989500000000003
+    },
+    {
+     "texto": "duda",
+     "inicio": 27.002000000000002,
+     "fin": 27.377000000000002
+    }
+   ]
+  },
+  {
+   "texto": "Así, tu mente alterna entre modo automático y manual según la necesidad total.",
+   "inicio": 28.506,
+   "fin": 34.146,
+   "palabras": [
+    {
+     "texto": "Así",
+     "inicio": 28.606,
+     "fin": 29.0185
+    },
+    {
+     "texto": "tu",
+     "inicio": 29.2935,
+     "fin": 29.3935
+    },
+    {
+     "texto": "mente",
+     "inicio": 29.406,
+     "fin": 29.681
+    },
+    {
+     "texto": "alterna",
+     "inicio": 29.6935,
+     "fin": 30.131
+    },
+    {
+     "texto": "entre",
+     "inicio": 30.1435,
+     "fin": 30.381
+    },
+    {
+     "texto": "modo",
+     "inicio": 30.3935,
+     "fin": 30.6435
+    },
+    {
+     "texto": "automático",
+     "inicio": 30.656,
+     "fin": 31.281
+    },
+    {
+     "texto": "y",
+     "inicio": 31.2935,
+     "fin": 31.3435
+    },
+    {
+     "texto": "manual",
+     "inicio": 31.356,
+     "fin": 31.7185
+    },
+    {
+     "texto": "según",
+     "inicio": 31.731,
+     "fin": 32.056
+    },
+    {
+     "texto": "la",
+     "inicio": 32.0685,
+     "fin": 32.156
+    },
+    {
+     "texto": "necesidad",
+     "inicio": 32.1685,
+     "fin": 32.8185
+    },
+    {
+     "texto": "total",
+     "inicio": 32.831,
+     "fin": 33.281
+    }
+   ]
+  },
+  {
+   "texto": "¿Controlas tu respiración o la dejas al piloto automático? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 34.396,
+   "fin": 42.916,
+   "palabras": [
+    {
+     "texto": "Controlas",
+     "inicio": 34.496,
+     "fin": 35.071
+    },
+    {
+     "texto": "tu",
+     "inicio": 35.0835,
+     "fin": 35.1835
+    },
+    {
+     "texto": "respiración",
+     "inicio": 35.196,
+     "fin": 35.8585
+    },
+    {
+     "texto": "o",
+     "inicio": 35.871,
+     "fin": 35.921
+    },
+    {
+     "texto": "la",
+     "inicio": 35.9335,
+     "fin": 36.021
+    },
+    {
+     "texto": "dejas",
+     "inicio": 36.033500000000004,
+     "fin": 36.421
+    },
+    {
+     "texto": "al",
+     "inicio": 36.4335,
+     "fin": 36.5585
+    },
+    {
+     "texto": "piloto",
+     "inicio": 36.571,
+     "fin": 36.9335
+    },
+    {
+     "texto": "automático",
+     "inicio": 36.946,
+     "fin": 37.646
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 38.5085,
+     "fin": 39.046
+    },
+    {
+     "texto": "este",
+     "inicio": 39.0585,
+     "fin": 39.271
+    },
+    {
+     "texto": "video",
+     "inicio": 39.283500000000004,
+     "fin": 39.658500000000004
+    },
+    {
+     "texto": "con",
+     "inicio": 39.671,
+     "fin": 39.846000000000004
+    },
+    {
+     "texto": "un",
+     "inicio": 39.8585,
+     "fin": 39.971000000000004
+    },
+    {
+     "texto": "amigo",
+     "inicio": 39.9835,
+     "fin": 40.346000000000004
+    },
+    {
+     "texto": "que",
+     "inicio": 40.3585,
+     "fin": 40.4835
+    },
+    {
+     "texto": "haría",
+     "inicio": 40.496,
+     "fin": 40.7585
+    },
+    {
+     "texto": "lo",
+     "inicio": 40.771,
+     "fin": 40.871
+    },
+    {
+     "texto": "mismo",
+     "inicio": 40.8835,
+     "fin": 41.283500000000004
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 41.546,
+     "fin": 42.046
+    }
+   ]
+  }
+ ]
+}
