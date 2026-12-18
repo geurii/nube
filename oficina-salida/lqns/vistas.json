@@ -1,44 +1,50 @@
 {
-  "fecha": "2026-12-17T22:25:10.431Z",
+  "fecha": "2026-12-18T05:49:38.675Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2449,
-  "ganadasDesdeElUltimoCiclo": 186,
+  "total": 2515,
+  "ganadasDesdeElUltimoCiclo": 66,
   "videos": [
+    {
+      "id": "lqNP7ofx7QM",
+      "titulo": "Nematodos diminutos en minas de oro subterráneas",
+      "publicado": "2026-12-18T05:40:07+00:00",
+      "vistas": 5
+    },
     {
       "id": "rjjqcwTGbfA",
       "titulo": "Inhalador que abre tus vías en solo 5 minutos",
       "publicado": "2026-12-17T19:40:50+00:00",
-      "vistas": 0
+      "vistas": 5
     },
     {
       "id": "lY1KzSAlEZA",
       "titulo": "Vape: 70 químicos invisibles que inhalas",
       "publicado": "2026-12-17T10:43:39+00:00",
-      "vistas": 12
+      "vistas": 42
     },
     {
       "id": "mjvSSJd5NBE",
       "titulo": "5 investigadores que modificaron el microbioma sin cambiar la salud",
       "publicado": "2026-12-17T10:40:40+00:00",
-      "vistas": 2
+      "vistas": 7
     },
     {
       "id": "3hxHlrxj-ao",
       "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
       "publicado": "2026-12-17T05:24:26+00:00",
-      "vistas": 11
+      "vistas": 52
     },
     {
       "id": "_wOnD800wp0",
       "titulo": "6 minutos y el alcohol ya cambia la energía del cerebro",
       "publicado": "2026-12-16T22:35:19+00:00",
-      "vistas": 19
+      "vistas": 22
     },
     {
       "id": "X8h8a4L7308",
       "titulo": "Folículo curvo produce rizo en dos planos",
       "publicado": "2026-12-16T16:30:04+00:00",
-      "vistas": 92
+      "vistas": 126
     },
     {
       "id": "LA-HpGMYc88",
@@ -87,19 +93,9 @@
       "titulo": "Estómago retiene comida 4 horas y la transforma en energía",
       "publicado": "2026-12-14T18:43:41+00:00",
       "vistas": 256
-    },
-    {
-      "id": "iCSvBWVXok0",
-      "titulo": "Callo óseo aparece en 5 días tras una fractura",
-      "publicado": "2026-12-14T12:34:28+00:00",
-      "vistas": 57
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-28T08:21:42.525Z",
-      "total": 1697
-    },
     {
       "fecha": "2026-11-28T20:30:23.390Z",
       "total": 1212
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-17T22:25:10.431Z",
       "total": 2449
+    },
+    {
+      "fecha": "2026-12-18T05:49:38.675Z",
+      "total": 2515
     }
   ]
 }
