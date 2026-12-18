@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-18T12:24:42.363Z",
+  "fecha": "2026-12-18T18:53:34.962Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 33,
+  "publicado": 34,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "planta-marina-gigante-cubre-200-km-bajo-el-agua-056f",
+      "titulo": "Planta marina gigante cubre 200 km² bajo el agua",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "tu-cuerpo-respira-entre-12-y-20-veces-por-minuto-b568",
       "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "vasos-sanguineos-rodeando-la-tierra-cuatro-veces-8274",
       "titulo": "Vasos sanguíneos rodeando la Tierra cuatro veces",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "utero-apretado-3-de-cada-4-sufren-calambres-40a0",
-      "titulo": "Útero apretado: 3 de cada 4 sufren calambres",
       "estado": "publicado",
       "motivo": ""
     }
