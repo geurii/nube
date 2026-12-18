@@ -1,64 +1,4 @@
 {
- "84241e090bd468d23406": {
-  "texto": "{\"titulo\":\"Goma de mascar que queda siete años\",\"ganchoTexto\":\"GOMA DE MASCAR\\nSE QUEDA 7 AÑOS\",\"resumen\":\"Conoce la verdad sobre el mito del chicle que se queda en tu estómago.\",\"hashtags\":[\"#goma\",\"#digestión\",\"#mito\",\"#salud\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que al tragar una goma de mascar queda en el estómago siete años?\",\"Pero la goma no se descompone, pues su base de goma sintética resiste enzimas y ácidos estomacales, permaneciendo intacta durante el viaje.\",\"Al llegar al intestino, el chicle se mantiene sólido, sin romperse, y es expulsado en la evacuación sin causar daño al organismo del cuerpo.\",\"Así, la leyenda de siete años es solo un mito popular de cultura.\",\"¿Crees que la goma se queda o sale? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797190207194
- },
- "7ad85b925c4f879911d6": {
-  "texto": "{\"no_respaldadas\":[\"¿Sabías que al tragar una goma de mascar queda en el estómago siete años?\",\"Goma de mascar que queda siete años\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797190207852
- },
- "434b5c8390495f1981e9": {
-  "texto": "{\n  \"titulo\": \"Goma de 9000 años descubierta en sitio arqueológico\",\n  \"ganchoTexto\": \"GOMA DE 9000 AÑOS\\nEN ARQUEOLOGÍA\",\n  \"resumen\": \"Conoce qué le ocurre realmente a la goma de mascar después de tragarla.\",\n  \"hashtags\": [\"#goma\", \"#digestión\", \"#mito\", \"#cuerpo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que se hallaron trozos de goma de 9000 años en restos arqueológicos?\",\n    \"La base de caucho sintético de la goma es prácticamente inmune a las enzimas de la saliva y al ácido del estómago.\",\n    \"Así, la pieza viaja intacta al intestino, se descompone parcialmente y finalmente se elimina en la evacuación sin dañar el organismo ni ni problemas.\",\n    \"Por eso, la creencia de siete años es un mito sin base real.\",\n    \"¿Crees que la goma se queda o sale? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190208980
- },
- "ed771222e39c02784f30": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que se hallaron trozos de goma de 9000 años en restos arqueológicos?\",\n    \"Título: Goma de 9000 años descubierta en sitio arqueológico\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"ni ni problemas\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190209475
- },
- "cac1f5892cc8c0d69363": {
-  "texto": "{\n  \"titulo\": \"Goma que desafía el estómago por siete años\",\n  \"ganchoTexto\": \"GOMA INDESTRUCTIBLE\\n7 AÑOS EN EL ESTÓMAGO\",\n  \"resumen\": \"Aprende la verdad sobre cómo tu cuerpo trata la goma que tragas.\",\n  \"hashtags\": [\"#goma\", \"#digestión\", \"#masticar\", \"#salud\", \"#mitos\"],\n  \"escenas\": [\n    \"¿Sabías que una goma puede permanecer siete años en tu estómago sin ser digerida, aunque tu cuerpo la empuje y expulse?\",\n    \"La base de caucho sintético de la goma es prácticamente inmune a las enzimas de la saliva y al ácido del estómago.\",\n    \"Al tragarla, la goma viaja al intestino, donde los enzimas degradan algunos componentes y el resto se elimina sin causar daño en la evacuación.\",\n    \"Por eso, la creencia de siete años es un mito sin base real.\",\n    \"¿Crees que se queda o sale realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190210691
- },
- "52c691d200c43f00fa66": {
-  "texto": "{\"titulo\":\"Gallina fabrica huevo en 24 horas con 2 g de calcio\",\"ganchoTexto\":\"24 HORAS\\n2 GRAMOS DE CALCIO\",\"resumen\":\"Conoce cómo una gallina fabrica un huevo en menos de un día.\",\"hashtags\":[\"#huevo\",\"#gallina\",\"#biología\",\"#ovario\",\"#calcio\"],\"escenas\":[\"¿Sabías que una gallina tarda 24 horas en formar un huevo, depositando 2 gramos de calcio en la cáscara del proceso?\",\"El óvulo nace en el ovario y viaja 65 centímetros por el oviducto, donde se añaden capas de claras blancas y membranas\",\"En la glándula de la cáscara, la gallina deposita calcio durante 18 a 20 horas, endureciendo la cubierta que protege al futuro polluelo incubado\",\"Todo el proceso ocurre sin gallo, guiado solo por la luz del día.\",\"¿Luz o gallo? Además, descubre más y Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797190221895
- },
- "d0762a8ce2ffc2c57674": {
-  "texto": "{\n  \"titulo\": \"Gallina fabrica huevo en 24 horas con 2 g de calcio\",\n  \"ganchoTexto\": \"HUEVO EN 24H\\n2 G DE CALCIO\",\n  \"resumen\": \"Aprende el sorprendente proceso que transforma un óvulo en un huevo listo para incubar.\",\n  \"hashtags\": [\"#huevo\", \"#gallina\", \"#reproducción\", \"#biología\", \"#cáscara\"],\n  \"escenas\": [\n    \"¿Sabías que una gallina forma un huevo en 24 horas depositando 2 g de calcio?\",\n    \"El óvulo sale del ovario y recorre el largo oviducto, donde se añaden capas de clara y membranas protectoras para el huevo.\",\n    \"En la glándula de la cáscara, la gallina deposita calcio durante 18 a 20 horas, endureciendo la cubierta que protege al futuro polluelo incubado.\",\n    \"Todo el proceso ocurre sin gallo, guiado solo por la luz del día.\",\n    \"¿Prefieres la luz o el gallo? por Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190222980
- },
- "718e0aa5fd3adbba2cd3": {
-  "texto": "{\n  \"titulo\": \"Gallina forma huevo en 24h depositando 2 g de calcio\",\n  \"ganchoTexto\": \"HUEVO EN 24 HRS\\n2 G DE CALCIO\",\n  \"resumen\": \"Explora cómo la luz guía a la gallina a crear un huevo en un día.\",\n  \"hashtags\": [\"#huevo\", \"#gallina\", \"#biología\", \"#reproducción\", \"#calcio\"],\n  \"escenas\": [\n    \"¿Sabías que gallina forma huevo en 24 horas depositando 2 gramos de calcio?\",\n    \"El óvulo sale del ovario y viaja por el oviducto, donde se añaden clara y membranas protectoras al huevo para su desarrollo.\",\n    \"En la glándula de la cáscara, la gallina deposita calcio durante 18 a 20 horas, endureciendo la cubierta que protegerá al futuro polluelo incubado.\",\n    \"Todo el proceso ocurre sin gallo, impulsado solo por la luz diaria natural.\",\n    \"¿Prefieres la luz o el gallo? También comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190223972
- },
- "c71628dabf9479210bc0": {
-  "texto": "{\n  \"titulo\": \"Gallina crea huevo en 24h depositando 2g de calcio\",\n  \"ganchoTexto\": \"HUEVO EN 24 HORAS\\n2 GRAMOS DE CALCIO\",\n  \"resumen\": \"Entérate del sorprendente proceso que permite a una gallina crear un huevo sin gallo.\",\n  \"hashtags\": [\"#huevo\", \"#gallina\", \"#calcio\", \"#oviposición\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que una gallina forma un huevo completo en 24 horas depositando 2 gramos de calcio sin ayuda del gallo solo?\",\n    \"El óvulo sale del ovario y entra al oviducto, donde se añade la clara y varias membranas que protegen al futuro huevo.\",\n    \"En la glándula de la cáscara, la gallina deposita calcio durante 18 a 20 horas, creando una cubierta dura que protege al futuro embrión.\",\n    \"Todo el proceso ocurre sin gallo, impulsado únicamente por la luz diaria natural.\",\n    \"¿Prefieres realmente la luz o el gallo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797190225117
- },
- "89fd7d51e29c3529f388": {
-  "texto": "{\"titulo\":\"50°N: Día de 16h22m y Noche de 8h04m\",\"ganchoTexto\":\"16H22M DE SOL\\n8H04M DE SOMBRA\",\"resumen\":\"Descubre cómo la latitud 50°N transforma el día en 16h22m y la noche en 8h04m.\",\"hashtags\":[\"#sol\",\"#noche\",\"#latitud\",\"#día\",\"#tiempo\"],\"escenas\":[\"¿Sabias que a los 50°N el día dura 16 h 22 m?\",\"Mientras tanto, en el mismo latitud, el invierno solo ofrece 8 h 04 m.\",\"Esta diferencia supera el doble, pero el sol se alinea con la tierra día, moviéndose 1° en su órbita, cambiando la luz que llega.\",\"El secreto: la Tierra gira 1° más día, extendiendo el día 4 minutos.\",\"¿Estás listo para ver 16 h 22 m de sol o prefieres 8 h 04 m de sombra en la noche de? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797190258443
- },
  "64dbb855ec3477498dea": {
   "texto": "{\n  \"titulo\": \"16 h 22 m de luz total cada día en 50°N\",\n  \"ganchoTexto\": \"DÍA DE 16H22M\\nEN 50°N\",\n  \"resumen\": \"Mira cómo la posición de la Tierra cambia la duración del día en distintas latitudes.\",\n  \"hashtags\": [\"#latitud\", \"#astronomía\", \"#día\", \"#sol\", \"#tiempo\"],\n  \"escenas\": [\n    \"¿Sabías que en los 50°N el día dura 16 h 22 m realmente increíble?\",\n    \"En contraste, durante el solsticio de invierno esa misma latitud solo recibe 8 h 04 m de luz, menos de la mitad del verano real.\",\n    \"A 60°N la duración del día aumenta 5.5 minutos cada día alrededor del equinoccio de marzo, mientras en 30°N solo gana 1.8 minutos claramente.\",\n    \"La Tierra avanza 1° en su órbita, lo que suma cuatro minutos día.\",\n    \"¿Prefieres 16 h 22 m de luz total cada día? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1738,65 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797566574456
+ },
+ "a9904f04646be0509afa": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"ohRPoPo3xSw\",\n      \"apto\": true,\n      \"motivo\": \"El video explica un proceso natural del cuerpo humano.\",\n      \"tema\": \"Los oídos se limpian solos gracias al movimiento del cerumen y al crecimiento de la piel del conducto auditivo.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"how ear cleans itself without cotton swabs\"\n    },\n    {\n      \"id\": \"ivZ4Yg9BUq8\",\n      \"apto\": false,\n      \"motivo\": \"Se centra en la digestión de un huevo, pero no incluye un dato concreto sorprendente ni número impactante.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9Cxl1mYUUK0\",\n      \"apto\": true,\n      \"motivo\": \"Muestra la cantidad de piel que pierde una persona al año, dato verificable y sorprendente.\",\n      \"tema\": \"Un ser humano pierde entre 0,5 y 1,5 kg de piel cada año al desprenderse de células muertas.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"how much skin does a human shed per year\"\n    },\n    {\n      \"id\": \"SxoewgrEfWk\",\n      \"apto\": true,\n      \"motivo\": \"Explica la ubicación de órganos, hecho concreto y educativo.\",\n      \"tema\": \"La ubicación exacta del corazón, pulmones y cerebro dentro del cuerpo humano.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformacion\",\n      \"busqueda\": \"human body organ locations diagram\"\n    },\n    {\n      \"id\": \"vzc6ZFeR284\",\n      \"apto\": true,\n      \"motivo\": \"Describe cómo se forma el ombligo, hecho anatómico verificable.\",\n      \"tema\": \"El ombligo es la cicatriz que queda después de que el cordón umbilical se corta y se seca.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"contradiccion\",\n      \"busqueda\": \"how belly button forms after birth\"\n    },\n    {\n      \"id\": \"_TqnqyqMaQg\",\n      \"apto\": false,\n      \"motivo\": \"El video es de entretenimiento en otro idioma y no presenta un hecho concreto verificable en español.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"RYRIsDcOE0c\",\n      \"apto\": true,\n      \"motivo\": \"Explica por qué ocurre la mordedura interna de la mejilla, hecho real y curioso.\",\n      \"tema\": \"Morderse la mejilla ocurre porque la lengua empuja la comida contra los dientes y la mejilla se retrae justo antes del cierre de la mandíbula.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"why do people bite the inside of their cheek\"\n    },\n    {\n      \"id\": \"_3xyqRUo-0U\",\n      \"apto\": false,\n      \"motivo\": \"Promociona un producto (naipes transparentes) y no cuenta un hecho histórico real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9AMR5dBrjyI\",\n      \"apto\": false,\n      \"motivo\": \"Personaje ficticio creado por IA, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ogq9qgSoHQo\",\n      \"apto\": false,\n      \"motivo\": \"Historia de un juicio sin un dato concreto sorprendente ni número verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"zGXPV8AYElA\",\n      \"apto\": true,\n      \"motivo\": \"Hecho histórico real y sorprendente con número concreto.\",\n      \"tema\": \"En 1923, el jinete Frank Hayes murió durante una carrera y su caballo ganó cruzando la meta sin él.\",\n      \"familia\": \"historia\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"Frank Hayes died during horse race 1923\"\n    },\n    {\n      \"id\": \"acdENlAMjAM\",\n      \"apto\": false,\n      \"motivo\": \"Contenido de horror ficticio, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"kWfRL4PihUI\",\n      \"apto\": false,\n      \"motivo\": \"Mensaje motivacional sin hecho concreto ni número verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"LtNZC4Z6HA8\",\n      \"apto\": false,\n      \"motivo\": \"Historia de terror ficticia, no cumple con requisitos de hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"mFA5CynRBKM\",\n      \"apto\": false,\n      \"motivo\": \"Tutorial de reparación, no presenta un hecho sorprendente ni número impactante.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797570145127
+ },
+ "0799b04848b4aeb8bed9": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"1DKDHp1_v6o\",\n      \"apto\": true,\n      \"motivo\": \"Muestra un hecho real y verificable sobre la extracción de oro bajo tierra\",\n      \"tema\": \"Una mina subterránea extrae oro a varios cientos de metros de profundidad\",\n      \"familia\": \"objeto\",\n      \"gancho\": \"número enorme\",\n      \"busqueda\": \"deep underground gold mine depth\"\n    },\n    {\n      \"id\": \"JlVoIGl1aOg\",\n      \"apto\": true,\n      \"motivo\": \"Explica una tecnología médica real y comprobable\",\n      \"tema\": \"La cirugía robótica de próstata permite extirpar el cáncer con precisión milimétrica\",\n      \"familia\": \"ciencia\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"robotic prostate cancer surgery details\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797570146394
+ },
+ "1c1b34fffd66a441d273": {
+  "texto": "{\n  \"titulo\": \"1 órgano oculto: el mesenterio conecta todo tu intestino\",\n  \"ganchoTexto\": \"MESENTERIO\\nORGANO 1\",\n  \"resumen\": \"Un órgano olvidado está cambiando la forma de tratar enfermedades digestivas.\",\n  \"hashtags\": [\"#mesenterio\", \"#anatomía\", \"#medicina\", \"#digestivo\", \"#organos\"],\n  \"escenas\": [\n    \"¿Sabías que existe 1 órgano que antes se creía fragmentado y ahora es reconocido como estructura continua en el cuerpo humano?\",\n    \"Los científicos lo clasificaron oficialmente en una revista médica de nivel y ahora aparece en los libros de anatomía del mundo.\",\n    \"Este hallazgo abre la puerta a grandes avances en el diagnóstico y tratamiento de enfermedades digestivas que antes eran un misterio para la medicina.\",\n    \"El mesenterio es, pues, un órgano continuo que conecta todo el tracto digestivo.\",\n    \"¿Es solo detalle anatómico o clave de curas futuras? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797570167631
+ },
+ "485801e6f5f58692fa73": {
+  "texto": "{\n  \"titulo\": \"Mesenterio: el órgano que une todo tu intestino\",\n  \"ganchoTexto\": \"MESENTERIO\\n1 ÓRGANO CONTINUO\",\n  \"resumen\": \"Un descubrimiento que transforma la visión del sistema digestivo.\",\n  \"hashtags\": [\"#mesenterio\", \"#anatomía\", \"#digestivo\", \"#cuerpo\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el mesenterio ahora cuenta como 1 órgano continuo?\",\n    \"Investigadores lo publicaron en la edición noviembre de The Lancet Gastroenterology & Hepatology y ahora figura en los libros de anatomía mundial.\",\n    \"Este reconocimiento permite estudiar su función y detectar cuándo falla, lo que podría revolucionar el diagnóstico y tratamiento de enfermedades digestivas en el humano.\",\n    \"El mesenterio es un órgano continuo que sostiene todo el tracto digestivo entero.\",\n    \"¿Mesenterio: cura futura o detalle simple anatómico? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797570168740
+ },
+ "f437ffa9d115372216f8": {
+  "texto": "{\"titulo\":\"El mesenterio: el órgano que une todo tu intestino\",\"ganchoTexto\":\"MESENTERIO REVELADO\\n1 ÓRGANO NUEVO\",\"resumen\":\"El mesenterio, reconocido como un órgano continuo, cambia la forma de entender la anatomía digestiva.\",\"hashtags\":[\"#mesenterio\",\"#anatomía\",\"#digestivo\",\"#ciencia\",\"#salud\"],\"escenas\":[\"¿Sabías que el mesenterio es 1 órgano continuo?\",\"Los científicos lo publicaron en edición de noviembre de The Lancet Gastroenterology & Hepatology y lo incluyeron en los textos de anatomía\",\"Con esta clasificación, los estudiantes pueden estudiar su función y detectar fallas, lo que podría revolucionar el diagnóstico y tratamiento de enfermedades digestivas humanas\",\"El mesenterio sostiene todo el tracto digestivo, conectando órganos y vasos sanguíneos internos\",\"¿Es el mesenterio hallazgo o pieza clave? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797570170815
+ },
+ "394420c99122649fafb9": {
+  "texto": "{\n  \"titulo\": \"El mesenterio: el órgano que une todo tu intestino\",\n  \"ganchoTexto\": \"MESENTERIO CLASIF.\\nEN 2026\",\n  \"resumen\": \"Un descubrimiento que cambia cómo vemos el sistema digestivo.\",\n  \"hashtags\": [\"#mesenterio\", \"#anatomía\", \"#digestivo\", \"#medicina\", \"#organos\"],\n  \"escenas\": [\n    \"¿Sabías que en 2026 el mesenterio fue reconocido como órgano continuo?\",\n    \"Los investigadores publicaron el hallazgo en la edición de noviembre de The Lancet Gastroenterology & Hepatology y libros de medicina lo añadieron.\",\n    \"Esta clasificación permite a los estudiantes investigar la función del mesenterio y detectar fallas, lo que podría revolucionar diagnóstico y tratamiento de enfermedades digestivas.\",\n    \"El mesenterio sostiene todo el tracto digestivo, enlazando órganos y vasos sanguíneos internos.\",\n    \"¿Orgánicamente esencial o simple tejido de apoyo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797570171787
+ },
+ "848fe09fed6c6dfc01bf": {
+  "texto": "{\"titulo\":\"Nematodos de 0.5 mm sobreviven a cientos de metros bajo tierra\",\"ganchoTexto\":\"NEMATODOS\\n0.5 MM EN MINA\",\"resumen\":\"Mira cómo diminutos seres viven donde nadie pensó que pudiera haber vida.\",\"hashtags\":[\"#minería\",\"#biósfera\",\"#nematodos\",\"#subterráneo\",\"#ciencia\"],\"escenas\":[\"¿Sabías que hay nematodos de menos de 0.5 mm a cientos de metros bajo tierra?\",\"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo, también ahora sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797570220925
+ },
+ "dc87bd1d9c8ff59d8363": {
+  "texto": "{\"titulo\":\"Nematodos de menos de medio milímetro en minas de oro subterráneas\",\"ganchoTexto\":\"Nematodos\\nDe oro subterráneo\",\"resumen\":\"Descubre cómo diminutos gusanos sobreviven en las profundidades de una mina de oro sudafricana.\",\"hashtags\":[\"#minería\",\"#oro\",\"#nematodos\",\"#vida\",\"#subterráneo\"],\"escenas\":[\"¿Sabías que hay nematodos de menos de medio milímetro?\",\"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo y compartir sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797570222859
+ },
+ "d99cacfc831d80592b9f": {
+  "texto": "{\n  \"titulo\": \"Nematodos diminutos en minas de oro subterráneas\",\n  \"ganchoTexto\": \"MENOS DE 0.5\\nMM EN MINAS\",\n  \"resumen\": \"La naturaleza encuentra su camino incluso en los túneles más profundos de una mina de oro.\",\n  \"hashtags\": [\"#minería\", \"#oro\", \"#nematodos\", \"#subterráneo\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que existen nematodos de menos de medio milímetro en minas de oro?\",\n    \"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\n    \"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\n    \"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\n    \"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797570223585
+ },
+ "93d6c5dbf80f2645d41e": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797570223954
  }
 }
