@@ -1,22 +1,4 @@
 {
- "99aabff6cdd46585a56b": {
-  "texto": "{\"titulo\":\"Luces del avión: ¿Por qué se apagan 30 minutos antes del despegue?\",\"ganchoTexto\":\"LUZES APAGADAS\\n30 MINUTOS DE ANTICIPACIÓN\",\"resumen\":\"Un dato poco conocido sobre la seguridad aérea que te sorprenderá.\",\"hashtags\":[\"#avion\",\"#seguridad\",\"#cabin\",\"#luz\",\"#vuelo\"],\"escenas\":[\"¿Sabías que las luces del avión se apagan 30 minutos antes del despegue?\",\"Durante ese tiempo, los pasajeros adaptan sus ojos a la oscuridad para reaccionar rápido en caso de emergencia.\",\"El ajuste visual permite identificar las luces de salida y el camino de evacuación sin distracciones.\",\"Esta práctica, adoptada por todas las aerolíneas, garantiza una respuesta más eficiente si ocurre un fallo de energía.\",\"¿Es una medida de seguridad o un truco de marketing? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797204841647
- },
- "ec813f7ae7cb050cbbd8": {
-  "texto": "{\"titulo\":\"Luces del avión: ¿30 minutos antes del despegue?\",\"ganchoTexto\":\"30 MINUTOS\\nDE OSCURIDAD\",\"resumen\":\"La práctica de bajar las luces antes del despegue protege a los pasajeros en caso de emergencia.\",\"hashtags\":[\"#aeropuerto\",\"#seguridad\",\"#vuelo\",\"#luces\",\"#cabin\"],\"escenas\":[\"¿Sabías que las luces del avión se apagan 30 minutos antes del despegue?\",\"Esto ayuda a que tus ojos se adapten al oscuro antes de la emergencia.\",\"Así, en caso de apagón, verás las luces de salida sin distracción.\",\"El truco no es solo comodidad; es una maniobra de supervivencia. Cuando las luces bajan, los pasajeros ya están acostumbrados a la penumbra, lo que facilita la detección de las señales de salida y las rutas de escape en un instante crítico. Los estudios muestran que la adaptación visual puede tardar hasta 30 minutos, pero la práctica de bajar las luces en los últimos minutos prepara a todos para reaccionar sin perder tiempo.\",\"¿Es una estrategia de seguridad o un truco ingenioso? Comparte video con amigo que haría lo mismo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797204863753
- },
- "eeffa1d5a888aba8d2e7": {
-  "texto": "{\n  \"titulo\": \"Luces del avión atenuadas 5 minutos antes del despegue\",\n  \"ganchoTexto\": \"LUZ ATENUADA\\n5 MINUTOS\",\n  \"resumen\": \"Entiende el misterio detrás de la tenue iluminación en el momento crítico del vuelo.\",\n  \"hashtags\": [\"#aviones\", \"#seguridad\", \"#luces\", \"#aviación\", \"#viaje\"],\n  \"escenas\": [\n    \"¿Sabías que las luces del avión se atenúan durante 5 minutos antes del despegue?\",\n    \"Esta oscuridad permite que tus ojos se acostumbren al nivel de luz necesario para ver señales de emergencia en caso de evacuación.\",\n    \"Al estar ya medio a oscuras, el contraste con las luces de salida y los pasillos iluminados destaca inmediatamente, reduciendo el tiempo de reacción.\",\n    \"Todo es una medida de seguridad para los momentos más críticos del vuelo.\",\n    \"¿Es comodidad o una estrategia de supervivencia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797204880656
- },
  "08840d774e42a3cfb887": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"las luces del avión se atenúan durante 5 minutos antes del despegue\",\n    \"LUZ ATENUADA / 5 MINUTOS\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1780,23 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797618112824
+ },
+ "3f1967596e0e19ac8fc4": {
+  "texto": "{\n  \"titulo\": \"Persona perdiendo 0.09 g de piel cada hora\",\n  \"ganchoTexto\": \"PÉLIZCO DE 0.09G\\nCADA HORA\",\n  \"resumen\": \"Descubre cuánta piel pierdes sin darte cuenta y qué ocurre con ella.\",\n  \"hashtags\": [\"#piel\", \"#cuerpo\", \"#polvo\", \"#ácidos\", \"#hábitos\"],\n  \"escenas\": [\n    \"¿Sabías que cada hora perdemos hasta 0.09 gramos de piel?\",\n    \"Eso equivale a perder entre 30 000 y 40 000 células cada hora, casi un millón al día en tu cuerpo sin que notas\",\n    \"En un año, esa pérdida supera los 3.6 kilogramos, casi el peso de un gato y se acumula en el polvo de tu casa\",\n    \"Ese polvo contiene tu propia piel, alimentando a millones de ácaros domésticos invisibles\",\n    \"¿Te asombra o te repugna saberlo realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797636220210
+ },
+ "b4d02769b89c1b27ee07": {
+  "texto": "{\"titulo\":\"Persona perdiendo 0.09 g de piel cada hora\",\"ganchoTexto\":\"PERDIDA DE PIEL\\n0.09 GRAMOS/HORA\",\"resumen\":\"Conoce cuántos kilos de piel pierdes sin notarlo.\",\"hashtags\":[\"#piel\",\"#polvo\",\"#células\",\"#desgaste\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que cada hora perdemos hasta 0.09 gramos de piel?\",\"Eso equivale a perder entre 30,000 y 40,000 células cada hora, casi un millón al día sin que lo notes tu cuerpo.\",\"En un año, esa pérdida supera los 3.6 kilogramos, casi el peso de un gato, y se acumula en el polvo de tu casa.\",\"Ese polvo está formado por tu piel, alimentando a millones de ácaros invisibles.\",\"¿Te realmente asombra o te repugna saberlo? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797636223664
+ },
+ "e04bbf2ce2065481df24": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797636224706
  }
 }

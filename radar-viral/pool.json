@@ -4707,10 +4707,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-18T20:04:44.060Z",
-   "cambiado": "2026-12-18T08:04:44.060Z"
+   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 7 palabras clave: human, pierd, 05, 15, despr, celul, muert)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-19T11:23:44.713Z",
+   "cambiado": "2026-12-18T23:23:44.713Z"
   },
   {
    "id": "EqjyjoHKXj4",
@@ -7301,11 +7301,11 @@
     "busqueda": "how motion works inside a moving car",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"60\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la cifra \"60\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-18T22:18:01.827Z",
-   "cambiado": "2026-12-18T10:18:01.827Z"
+   "cambiado": "2026-12-18T23:23:49.507Z"
   },
   {
    "id": "XEA5jsskFyc",
@@ -8309,11 +8309,11 @@
     "busqueda": "Io volcano count",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-18T22:18:33.345Z",
-   "cambiado": "2026-12-18T10:18:33.345Z"
+   "cambiado": "2026-12-18T23:23:53.615Z"
   },
   {
    "id": "du-qTybhQBg",
