@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-18T05:39:03.904Z",
+  "fecha": "2026-12-18T12:24:42.363Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 32,
+  "publicado": 33,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "tu-cuerpo-respira-entre-12-y-20-veces-por-minuto-b568",
+      "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "nematodos-diminutos-en-minas-de-oro-subterraneas-9334",
       "titulo": "Nematodos diminutos en minas de oro subterráneas",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "utero-apretado-3-de-cada-4-sufren-calambres-40a0",
       "titulo": "Útero apretado: 3 de cada 4 sufren calambres",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "cerebro-consumiendo-20-de-energia-mientras-duerm-1f78",
-      "titulo": "Cerebro consumiendo 20% de energía mientras duermes",
       "estado": "publicado",
       "motivo": ""
     }
