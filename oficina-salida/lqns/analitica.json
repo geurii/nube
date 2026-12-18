@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-18T13:21:49.423Z",
+  "fecha": "2026-12-18T22:26:46.810Z",
   "ultimos28Dias": {
-    "views": 10468,
-    "estimatedMinutesWatched": 3258,
-    "averageViewDuration": 41,
-    "averageViewPercentage": 63.81,
-    "subscribersGained": 18,
-    "subscribersLost": 2
+    "views": 12210,
+    "estimatedMinutesWatched": 3432,
+    "averageViewDuration": 37,
+    "averageViewPercentage": 60.86,
+    "subscribersGained": 19,
+    "subscribersLost": 3
   },
   "meta": {
     "suscriptores": 57,
     "faltanSuscriptores": 943,
-    "horas12Meses": 66.2,
-    "faltanHoras": 3933.8,
-    "vistasShorts90": 13631,
-    "faltanVistasShorts": 9986369,
+    "horas12Meses": 69.1,
+    "faltanHoras": 3930.9,
+    "vistasShorts90": 15368,
+    "faltanVistasShorts": 9984632,
     "requisitos": "1.000 suscriptores y (4.000 horas en 12 meses o 10 millones de vistas de Shorts en 90 días)"
   },
   "porVideo": [
@@ -67,6 +67,22 @@
       "suscriptoresGanados": 4
     },
     {
+      "id": "VDlp79mXR2c",
+      "vistas": 928,
+      "retencionPct": 32,
+      "duracionMediaSeg": 12,
+      "minutos": 73,
+      "suscriptoresGanados": 0
+    },
+    {
+      "id": "KFQwB_r6QTY",
+      "vistas": 676,
+      "retencionPct": 30.5,
+      "duracionMediaSeg": 11,
+      "minutos": 77,
+      "suscriptoresGanados": 1
+    },
+    {
       "id": "ujvVWAyrSUg",
       "vistas": 625,
       "retencionPct": 21.2,
@@ -92,7 +108,7 @@
     },
     {
       "id": "m4vfNlQIYqU",
-      "vistas": 459,
+      "vistas": 460,
       "retencionPct": 25.1,
       "duracionMediaSeg": 13,
       "minutos": 56,
@@ -121,22 +137,6 @@
       "duracionMediaSeg": 76,
       "minutos": 268,
       "suscriptoresGanados": 2
-    },
-    {
-      "id": "MGLP0D1jggY",
-      "vistas": 384,
-      "retencionPct": 75.3,
-      "duracionMediaSeg": 42,
-      "minutos": 137,
-      "suscriptoresGanados": 3
-    },
-    {
-      "id": "3kh__YJF5RY",
-      "vistas": 322,
-      "retencionPct": 29.8,
-      "duracionMediaSeg": 18,
-      "minutos": 56,
-      "suscriptoresGanados": 0
     }
   ]
 }
