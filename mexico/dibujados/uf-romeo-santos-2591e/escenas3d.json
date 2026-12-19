@@ -1,0 +1,252 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2363,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-romeo-santos"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 5,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-romeo-santos"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-romeo-santos"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 5,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-romeo-santos"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-romeo-santos"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.19,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.19,
+   "hasta": 4.379,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 4.379,
+   "hasta": 6.569,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.569,
+   "hasta": 8.758,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "persona1"
+  },
+  {
+   "desde": 8.758,
+   "hasta": 10.841,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.841,
+   "hasta": 12.925,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.925,
+   "hasta": 15.008,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.008,
+   "hasta": 17.785,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.785,
+   "hasta": 20.562,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 20.562,
+   "hasta": 22.717,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.717,
+   "hasta": 24.873,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 24.873,
+   "hasta": 27.028,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.028,
+   "hasta": 29.135,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.135,
+   "hasta": 31.241,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.241,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Romeo",
+   "texto": "ROMEO SANTOS",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "Prince",
+   "texto": "PRINCE ROYCE",
+   "ancla": "s0.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Santos",
+   "texto": "ROMEO SANTOS",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Royce",
+   "texto": "PRINCE ROYCE",
+   "ancla": "s2.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "1.4 millones",
+   "texto": "14 MILLONES",
+   "ancla": "s3.monedas1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 3,
+   "palabra": "1.4 millones",
+   "texto": "14 millones de reproducciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Bachata que rompe internet"
+}
