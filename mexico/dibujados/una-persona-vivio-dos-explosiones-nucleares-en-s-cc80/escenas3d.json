@@ -1,0 +1,239 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 3463,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 3
+    },
+    {
+     "tipo": "avion",
+     "id": "avion1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3
+    },
+    {
+     "tipo": "auto",
+     "id": "auto1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "saltar",
+     "variante": 3
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.819,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.819,
+   "hasta": 5.638,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.638,
+   "hasta": 7.854,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.854,
+   "hasta": 10.071,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "avion1"
+  },
+  {
+   "desde": 10.071,
+   "hasta": 12.287,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "volcan2"
+  },
+  {
+   "desde": 12.287,
+   "hasta": 14.504,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.504,
+   "hasta": 16.732,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.732,
+   "hasta": 18.961,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "auto1"
+  },
+  {
+   "desde": 18.961,
+   "hasta": 21.189,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.189,
+   "hasta": 23.418,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "auto1"
+  },
+  {
+   "desde": 23.418,
+   "hasta": 26.231,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.231,
+   "hasta": 29.044,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 29.044,
+   "hasta": 31.727,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.727,
+   "hasta": 34.409,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 34.409,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "bombilla2"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "persona",
+   "texto": "PERSONA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "avión",
+   "texto": "AVIÓN",
+   "ancla": "s1.avion1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "DOS BOMBAS\nEN 3 DÍAS"
+}
