@@ -1,0 +1,288 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 6864,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "bombilla",
+     "id": "bombilla0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "adn",
+     "id": "adn2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "saltar",
+     "variante": 0
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.867,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "bombilla0"
+  },
+  {
+   "desde": 2.867,
+   "hasta": 5.734,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.734,
+   "hasta": 7.933,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.933,
+   "hasta": 10.131,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 10.131,
+   "hasta": 12.329,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.329,
+   "hasta": 14.528,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 14.528,
+   "hasta": 17.207,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.207,
+   "hasta": 19.885,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 19.885,
+   "hasta": 22.564,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "adn2"
+  },
+  {
+   "desde": 22.564,
+   "hasta": 25.242,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.242,
+   "hasta": 27.851,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.851,
+   "hasta": 30.46,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 30.46,
+   "hasta": 32.736,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.736,
+   "hasta": 35.012,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 35.012,
+   "hasta": 37.288,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 37.288,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "celular1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "bomba",
+   "texto": "BOMBA",
+   "ancla": "s0.bombilla0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "pozo",
+   "texto": "POZO",
+   "ancla": "s1.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "carga",
+   "texto": "CARGA",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "explosión",
+   "texto": "EXPLOSIÓN",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "23 segundos",
+   "texto": "23 SEGUNDOS",
+   "ancla": "s3.reloj2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 4,
+   "palabra": "Bomba",
+   "texto": "BOMBA",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "1064 días",
+   "texto": "1064 días"
+  },
+  {
+   "frase": 2,
+   "palabra": "5000 pies",
+   "texto": "5000 pies"
+  },
+  {
+   "frase": 2,
+   "palabra": "1500 metros",
+   "texto": "1500 metros"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "NÚMERO INCREÍBLE\n30 KILOTONES"
+}
