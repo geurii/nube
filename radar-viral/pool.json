@@ -523,8 +523,9 @@
     "busqueda": "2012 cyanide poisoning case mother son",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "descartado",
+   "motivoEstado": "el texto fuente es muy violento (9 menciones de muerte o violencia)",
+   "cambiado": "2026-12-19T13:12:17.565Z"
   },
   {
    "id": "41UzbuW6wJs",
@@ -1022,7 +1023,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T01:13:04.610Z",
+   "cambiado": "2026-12-19T13:13:04.610Z"
   },
   {
    "id": "3xvOTjai8ps",
@@ -1445,7 +1449,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T01:13:37.068Z",
+   "cambiado": "2026-12-19T13:13:37.068Z"
   },
   {
    "id": "iziL-7A7uOI",
