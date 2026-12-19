@@ -1,4 +1,30 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 22 min.
-temas=[]
-motivo=descanso de cuotas
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: 6 búsquedas (~606 unidades), 16 Shorts virales nuevos, 7 aptos.
+Probando tema: Los jeans son tan rígidos porque el denim se trata con altas temperaturas y tensiones que endurecen las fibras de algodón.
+  respaldo viral: 24.524.208 vistas · Clip Rotter · https://www.youtube.com/shorts/gUhzrsuwpPo
+  Mwmbl (why are denim jeans stiff treatment process): 1 resultados, 1 relevantes
+  DuckDuckGo (why are denim jeans stiff treatment process): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why are denim jeans stiff treatment process): 10 resultados, 10 relevantes
+    thecoolist.com: sirve (directo, 15933 letras)
+    diznewjeans.com: sirve (directo, 7649 letras)
+    wikijeans.org: sirve (directo, 8849 letras)
+    shunvogue.com: sirve (lector, 19201 letras)
+  páginas útiles: 4 (thecoolist.com, diznewjeans.com, wikijeans.org, shunvogue.com)
+  fuentes: thecoolist.com, diznewjeans.com, wikijeans.org, shunvogue.com
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Tema listo: denim-rigido-y-sus-marcas-unicas-tras-mas-de-dos-35cf
+temas=["denim-rigido-y-sus-marcas-unicas-tras-mas-de-dos-35cf"]
+motivo=ok

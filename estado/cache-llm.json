@@ -1,40 +1,4 @@
 {
- "08840d774e42a3cfb887": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"las luces del avión se atenúan durante 5 minutos antes del despegue\",\n    \"LUZ ATENUADA / 5 MINUTOS\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797204895641
- },
- "330738b2d5af151aaafe": {
-  "texto": "{\"titulo\":\"Luces del avión se atenúan 5 minutos antes del despegue\",\"ganchoTexto\":\"LUZ 5 MIN\\nPara tu vista\",\"resumen\":\"Conoce por qué las luces del avión se atenúan antes del despegue y cómo protege a los pasajeros.\",\"hashtags\":[\"#avión\",\"#seguridad\",\"#luces\",\"#vuelo\",\"#cabin\"],\"escenas\":[\"¿Sabías que las luces del avión se atenúan durante 5 minutos antes del despegue?\",\"Esto deja que tus ojos se adapten al oscuro ambiente y detecten mejor las señales de emergencia en caso de evacuación inesperada.\",\"Cuando la luz se reduce, los indicadores de salida se resaltan, facilitando la orientación rápida para pasajeros y tripulación en situaciones de emergencia urgente.\",\"El objetivo es que al apagarse energía, ojos vean las luces de evacuación.\",\"¿Es seguridad o confort? Comparte este video con un amigo que haría lo mismo, sígueme para su vuelo.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797204912427
- },
- "8d9569429e0f138264cb": {
-  "texto": "{\"no_respaldadas\":[\"las luces del avión se atenúan durante 5 minutos antes del despegue\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797204937711
- },
- "2c82748af50ec660ef20": {
-  "texto": "{\n  \"titulo\":\"Avión que frena con 6.3 toneladas de presión\",\n  \"ganchoTexto\":\"FRENADO CON AIRE\\n6.3 TONELADAS\",\n  \"resumen\":\"Descubre cómo la presión del tren de aterrizaje activa un freno de aire en los jets.\",\n  \"hashtags\":[\"#avión\",\"#frenado\",\"#reversor\",\"#presión\",\"#aerodinámica\"],\n  \"escenas\":[\n    \"¿Sabías que un avión requiere 6.3 toneladas de presión en cada tren para frenar?\",\n    \"Los sistemas usan un interruptor de peso en las ruedas que solo cierra al comprimirse el amortiguador al tocar el suelo inmediatamente.\",\n    \"En un A320, la lógica informática impide activar los spoilers y el reversor hasta que se detecten 6.3 toneladas en cada pata del avión.\",\n    \"El reversor invierte el aire del motor, generando empuje que frena el avión.\",\n    \"¿Crees que el avión debería usar aire? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797220995117
- },
- "ba8b15f6bedbc2172221": {
-  "texto": "{\"no_respaldadas\":[\"El reversor invierte el aire del motor, generando empuje que frena el avión.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797221016390
- },
- "3d7b964b07af19dff8e3": {
-  "texto": "{\"titulo\":\"Avión que frena con 6.3 toneladas de presión\",\"ganchoTexto\":\"FRENADO EXTREMO\\n6.3 TONELADAS\",\"resumen\":\"Conoce el ingenioso sistema que permite a los aviones frenar solo al tocar pista.\",\"hashtags\":[\"#aviones\",\"#frenado\",\"#tecnología\",\"#aeronautica\",\"#seguridad\"],\"escenas\":[\"¿Sabías que un avión necesita 6.3 toneladas de presión en cada tren para frenar?\",\"Un interruptor de peso en las ruedas se cierra sólo cuando el amortiguador se comprime al tocar el suelo inmediatamente del avión.\",\"En el Airbus A320, la computadora impide activar los spoilers y el reversor hasta que detecta al menos 6.3 toneladas en cada pata del.\",\"El reversor redirige el empuje del motor hacia adelante para frenar el avión.\",\"¿Usar aire o empuje para frenar? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797221019077
- },
  "58170fb6000c454e504a": {
   "texto": "{\"titulo\":\"Avión que frena con 6.3 toneladas de presión\",\"ganchoTexto\":\"6.3 TONELADAS\\nEN CADA PATA\",\"resumen\":\"Un sistema secreto que solo permite frenar cuando la presión alcanza 6.3 toneladas.\",\"hashtags\":[\"#aeronautica\",\"#reversor\",\"#seguridad\",\"#avion\",\" #pilotaje\"],\"escenas\":[\"¿Sabías que un avión necesita 6.3 toneladas de presión en cada pata para activar su freno de reversor?\",\"Solo cuando el amortiguador se comprime al tocar el suelo el interruptor de peso se cierra y la computadora lo detecta.\",\"En el Airbus A320 la lógica impide que los spoilers y el reversor se activen hasta que cada pata alcance al menos 6.3 toneladas de carga.\",\"El reversor redirige el empuje del motor hacia adelante, creando una fuerza de frenado enorme.\",\"¿Usar aire o empuje para frenar? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1762,41 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797636224706
+ },
+ "6efd69b70123d0317d71": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"x8AvkLaqEMw\",\n      \"apto\": false,\n      \"motivo\": \"El video se centra en una detención y no presenta un hecho concreto verificable de cuerpo humano o ciencia.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9_bNCwyahqw\",\n      \"apto\": true,\n      \"motivo\": \"Cuenta una estafa histórica real: vendía crestas de gallo sin tener gallos.\",\n      \"tema\": \"En el París de 1850 un hombre vendía crestas de gallo hechas con paladar de vaca sin poseer gallos.\",\n      \"familia\": \"historia\",\n      \"gancho\": \"estafa ingeniosa\",\n      \"busqueda\": \"1850 Paris rooster crest fraud cow palate\"\n    },\n    {\n      \"id\": \"uBQdyluVZjo\",\n      \"apto\": false,\n      \"motivo\": \"Título ambiguo, no se deduce un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"WkXq5BMwk9A\",\n      \"apto\": false,\n      \"motivo\": \"Contenido de videojuegos y lore, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"rt82-8naSSY\",\n      \"apto\": false,\n      \"motivo\": \"Video de fútbol, no cumple con los criterios de hecho real científico o histórico.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"Fns4BVCgEHo\",\n      \"apto\": false,\n      \"motivo\": \"Historia anecdótica de un tiburón, difícil de comprobar y no encaja en los temas permitidos.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"1RBaERZVKiQ\",\n      \"apto\": false,\n      \"motivo\": \"Video de edición de películas, no presenta un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"uBJOFNdJt04\",\n      \"apto\": false,\n      \"motivo\": \"Contenido de spoilers de Marvel, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"HPH2fgpmtnA\",\n      \"apto\": false,\n      \"motivo\": \"Narrativa romántica sin hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"j8SRldOJH1M\",\n      \"apto\": true,\n      \"motivo\": \"Explica por qué los aviones no tienen forma rectangular, un hecho de ingeniería aerodinámica.\",\n      \"tema\": \"Los aviones no son rectangulares porque la forma aerodinámica reduce la resistencia y mejora la eficiencia del vuelo.\",\n      \"familia\": \"ciencia\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"why are airplanes not rectangular shape aerodynamics\"\n    },\n    {\n      \"id\": \"3qEoyGVez0A\",\n      \"apto\": false,\n      \"motivo\": \"Se centra en un comportamiento social sin un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ev2_2k7oezQ\",\n      \"apto\": true,\n      \"motivo\": \"Describe por qué diferentes edificios responden distinto a un terremoto, hecho científico verificable.\",\n      \"tema\": \"Los edificios responden de forma diferente a los terremotos porque sus frecuencias naturales varían según su altura y materiales.\",\n      \"familia\": \"ciencia\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"why buildings react differently earthquake frequency natural frequency\"\n    },\n    {\n      \"id\": \"gUhzrsuwpPo\",\n      \"apto\": true,\n      \"motivo\": \"Explica la rigidez de los jeans, hecho de materiales y fabricación.\",\n      \"tema\": \"Los jeans son tan rígidos porque el denim se trata con altas temperaturas y tensiones que endurecen las fibras de algodón.\",\n      \"familia\": \"objeto\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"why are denim jeans stiff treatment process\"\n    },\n    {\n      \"id\": \"zLU4BrywWNw\",\n      \"apto\": true,\n      \"motivo\": \"Presenta un hecho biológico comprobable sobre la leche materna.\",\n      \"tema\": \"La leche materna contiene anticuerpos y factores de crecimiento que fortalecen el sistema inmunológico del bebé.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"breast milk contains antibodies growth factors benefits infant\"\n    },\n    {\n      \"id\": \"MVYDZ6Gl51I\",\n      \"apto\": true,\n      \"motivo\": \"Describe un comportamiento real de los peces betta al descansar sobre hojas.\",\n      \"tema\": \"Los betta a veces duermen sobre hojas flotantes porque les brinda un refugio seguro y les permite respirar aire directamente.\",\n      \"familia\": \"animal\",\n      \"gancho\": \"curiosidad\",\n      \"busqueda\": \"betta fish sleep on leaves behavior\"\n    }\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797653340792
+ },
+ "c730a8680724a0f88f93": {
+  "texto": "{\"items\":[{\"id\":\"ODyUFkzCE9M\",\"apto\":true,\"motivo\":\"El video explica un comportamiento real y verificable de los gatos\",\"tema\":\"Los gatos hacen un movimiento ondulatorio antes de saltar para calibrar su salto y equilibrar su cuerpo\",\"familia\":\"animal\",\"gancho\":\"pregunta imposible\",\"busqueda\":\"why do cats wiggle before jumping\"}]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797653426528
+ },
+ "b0daa7d76ffcedb94186": {
+  "texto": "{\"titulo\":\"Jeans que son dos veces más rígidos que el algodón\",\"ganchoTexto\":\"DOS VECES MÁS RÍGIDO\\nEL SECRETO DEL DENIM\",\"resumen\":\"Descubre por qué tus jeans nuevos se sienten como una armadura.\",\"hashtags\":[\"#denim\",\"#jeans\",\"#rigidez\",\"#moda\",\"#textil\"],\"escenas\":[\"¿Sabías que los jeans pueden ser hasta dos veces más rígidos que los usados?\",\"Este rigor proviene del almidón llamado 'sizing' que se aplica antes del tejido, protegiendo las fibras bajo alta tensión durante el proceso.\",\"Además, el hilo de trama se tiñe de índigo, creando el azul exterior, mientras la rigidez intencional permite que el desgaste produzca marcas únicas.\",\"Esa dureza no es defecto, es la base para crear tus desgastes personalizados.\",\"¿Prefieres jeans veces rígidos para estilo o comodidad? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797653444268
+ },
+ "e9c33de297ceed765771": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Los jeans pueden ser hasta dos veces más rígidos que los usados\",\n    \"Dos veces más rígido que el algodón\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso del término en inglés \\\"sizing\\\"\",\n    \"Frase incompleta o poco clara: \\\"jeans veces rígidos\\\"\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797653444821
+ },
+ "96f54ea4703fbc73e8f9": {
+  "texto": "{\n  \"titulo\": \"Denim rígido y sus marcas únicas tras más de dos décadas\",\n  \"ganchoTexto\": \"DENIM RÍGIDO\\nMAS DE 2 DÉCADAS\",\n  \"resumen\": \"Aprende el secreto detrás de la dureza de tus jeans y su impacto en tu look.\",\n  \"hashtags\": [\"#denim\", \"#jeans\", \"#algodón\", \"#textil\", \"#moda\"],\n  \"escenas\": [\n    \"¿Sabías que el almidón 'sizing' se usa en denim durante más de dos décadas?\",\n    \"Este recubrimiento protege las fibras bajo alta tensión en el telar, evitando roturas y creando una tela rígida para futuros diseños únicos.\",\n    \"El hilo de trama se tiñe de índigo, mientras el tejido rígido permite que el desgaste produzca marcas de desvanecimiento únicas en cada par.\",\n    \"Esa dureza es la base para crear tus propios desgastes personalizados únicos auténticos.\",\n    \"¿Prefieres jeans rígidos para estilo o comodidad? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797653445726
+ },
+ "c45c94020e3eb992ba7d": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797653446622
  }
 }
