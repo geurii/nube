@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-19T14:44:17.997Z",
+  "fecha": "2026-12-19T20:37:25.628Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 36,
+  "publicado": 37,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "una-bomba-nuclear-apago-un-fuego-que-ardia-1064--59c2",
+      "titulo": "Una bomba nuclear apagó un fuego que ardía 1064 días",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "una-persona-vivio-dos-explosiones-nucleares-en-s-cc80",
       "titulo": "Una persona vivió dos explosiones nucleares en solo 3 días",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "6-minutos-y-el-alcohol-ya-cambia-la-energia-del--6b7d",
       "titulo": "6 minutos y el alcohol ya cambia la energía del cerebro",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "foliculo-curvo-produce-rizo-en-dos-planos-6f94",
-      "titulo": "Folículo curvo produce rizo en dos planos",
       "estado": "publicado",
       "motivo": ""
     }
