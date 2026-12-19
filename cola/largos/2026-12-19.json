@@ -1,8 +1,8 @@
 {
-  "estado": "produciendo",
+  "estado": "fallido",
   "intentos": 1,
-  "motivo": "",
+  "motivo": "la introducción y el cierre no pasaron las reglas: la introducción tiene 41 palabras (deben ser entre 45 y 110)",
   "motivoAnterior": "",
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19T08:10:17.101Z"
+  "actualizado": "2026-12-19T08:15:13.559Z"
 }

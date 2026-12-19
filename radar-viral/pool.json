@@ -142,7 +142,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T20:13:05.994Z",
+   "cambiado": "2026-12-19T08:13:05.994Z"
   },
   {
    "id": "MlFwPnc2-Jc",
@@ -408,8 +411,9 @@
     "busqueda": "why do cats wiggle before jumping",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-19",
+   "cambiado": "2026-12-19T08:13:26.398Z"
   },
   {
    "id": "zhcEJ4O8o1s",
@@ -1806,11 +1810,11 @@
     "busqueda": "human body organ locations diagram",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: no pasó las reglas ni la verificación: tiene 149 palabras (deben ser entre 175 y 245)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-19T05:20:07.681Z",
-   "cambiado": "2026-12-18T17:20:07.681Z"
+   "cambiado": "2026-12-19T08:12:58.941Z"
   },
   {
    "id": "WkXq5BMwk9A",
@@ -1920,8 +1924,9 @@
     "busqueda": "betta fish sleep on leaves behavior",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-19",
+   "cambiado": "2026-12-19T08:13:36.290Z"
   },
   {
    "id": "icXfcR-UTYI",
@@ -3933,7 +3938,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T20:13:01.331Z",
+   "cambiado": "2026-12-19T08:13:01.331Z"
   },
   {
    "id": "xGwMQrKV1wY",
@@ -9301,7 +9309,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T20:13:55.824Z",
+   "cambiado": "2026-12-19T08:13:55.824Z"
   },
   {
    "id": "zGXPV8AYElA",
@@ -9752,11 +9763,11 @@
     "busqueda": "how a cigarette works inside",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 0 de 6 palabras clave: funci, cigar, quema, produ, vapor, tabac)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-19",
    "fallos": 2,
    "aplazadoHasta": "2026-12-18T23:18:28.966Z",
-   "cambiado": "2026-12-18T11:18:28.966Z"
+   "cambiado": "2026-12-19T08:14:14.056Z"
   },
   {
    "id": "cJLPMDZM9ng",
@@ -9917,11 +9928,11 @@
     "busqueda": "why aircraft carriers pilots throttle up on landing",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: sin 2 fuentes web",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-19T04:21:27.218Z",
-   "cambiado": "2026-12-18T16:21:27.218Z"
+   "cambiado": "2026-12-19T08:14:17.456Z"
   },
   {
    "id": "RcP6PjR5BIc",
@@ -9954,11 +9965,11 @@
     "busqueda": "why aircraft carrier flight deck is angled",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-19",
    "fallos": 2,
    "aplazadoHasta": "2026-12-19T04:21:45.032Z",
-   "cambiado": "2026-12-18T16:21:45.032Z"
+   "cambiado": "2026-12-19T08:14:29.511Z"
   },
   {
    "id": "XOjhq5dQwJc",
@@ -10547,11 +10558,11 @@
     "busqueda": "cold reading technique",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-19",
    "fallos": 2,
    "aplazadoHasta": "2026-12-19T05:21:41.270Z",
-   "cambiado": "2026-12-18T17:21:41.270Z"
+   "cambiado": "2026-12-19T08:15:11.811Z"
   },
   {
    "id": "FLl7qm-Wqgs",
