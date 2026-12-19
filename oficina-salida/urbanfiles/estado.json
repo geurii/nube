@@ -287,6 +287,15 @@
       "turno": "2026-12-19-9",
       "estado": "listo",
       "fecha": "2026-12-19T14:29:01.067Z"
+    },
+    {
+      "slug": "uf-daddy-yankee-a5eb9",
+      "titulo": "Niña poseída en Gasolina",
+      "texto": "¿Sabías que Daddy Yankee inspiró un video viral donde una niña parece poseída cantando Gasolina en PortAventura el verano? El clip alcanzó 14,225,485 visualizaciones desde su publicación en diciembre 2026, convirtiéndose en tendencia global en plataformas de entretenimiento. La audiencia lo ve por la energía desbordante, la nostalgia del himno y la extraña actuación de la niña que cautiva a todos. Según El Diario de Coahuila, la niña baila como si estuviera bajo un hechizo musical, sin mencionar a su familia. No te pierdas este fenómeno viral que está rompiendo internet . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Daddy Yankee",
+      "turno": "2026-12-19-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-19T19:16:16.277Z"
     }
   ],
   "slots": {
@@ -413,6 +422,9 @@
     "2026-12-19-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-19-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -536,7 +548,11 @@
     "Romeo Santos y Prince Royce rinden homenaje póstumo a Alex Bueno - www.superregional.com",
     "Romeo Santos y Prince Royce lanzan video musical con dedicatoria póstuma - www.superregional.com",
     "De cantar Obsesión con Romeo Santos a luchar por su propio espacio en la bachata: la historia de Rubén de la Rosa - Noticias Telemicro",
-    "Maluma demuestra su 'amor' por Romeo Santos y desata la locura en redes, mira lo que le dijo - Televicentro"
+    "Maluma demuestra su 'amor' por Romeo Santos y desata la locura en redes, mira lo que le dijo - Televicentro",
+    "Daddy Yankee baila salsa con su mamá - El Diario de Coahuila",
+    "Daddy Yankee - La Tribuna de Albacete",
+    "Daddy Yankee estrena ‘Rosa Live’ con un video musical junto a su madre - El Diario NY",
+    "De qué trata ‘Rosa Live’, el nuevo tema de Daddy Yankee donde baila con su mamá - Claro Sports"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -556,6 +572,7 @@
     "Upwv_9hJbAs",
     "MRKGL2LC8rQ",
     "PFwFIoC7knw",
-    "orEaBAoZoTk"
+    "orEaBAoZoTk",
+    "2hd16RLyjmQ"
   ]
 }
