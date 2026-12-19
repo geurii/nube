@@ -1,10 +1,16 @@
 {
-  "estado": "produciendo",
+  "estado": "revisado",
   "intentos": 2,
   "motivo": "",
   "motivoAnterior": "la introducción y el cierre no pasaron las reglas: la introducción tiene 41 palabras (deben ser entre 45 y 110)",
   "fecha": "2026-12-19",
-  "actualizado": "2026-12-19T08:42:45.859Z",
+  "actualizado": "2026-12-19T12:08:12.163Z",
   "titulo": "5 gatos que hacen el wiggle antes de saltar",
-  "slug": "largo-2026-12-19"
+  "slug": "largo-2026-12-19",
+  "datos": {
+    "duracion": 535.6,
+    "mb": 171.7,
+    "volumenMedio": -20.3,
+    "volumenMax": -2.2
+  }
 }
