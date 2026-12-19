@@ -1,0 +1,203 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 1351,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "globo",
+     "id": "globo0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.135,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "globo0"
+  },
+  {
+   "desde": 2.135,
+   "hasta": 4.271,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "globo0"
+  },
+  {
+   "desde": 4.271,
+   "hasta": 6.406,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "globo0"
+  },
+  {
+   "desde": 6.406,
+   "hasta": 8.803,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.803,
+   "hasta": 11.199,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.199,
+   "hasta": 13.596,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.596,
+   "hasta": 15.992,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.992,
+   "hasta": 18.341,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.341,
+   "hasta": 20.689,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.689,
+   "hasta": 23.038,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.038,
+   "hasta": 25.386,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.386,
+   "hasta": 27.477,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.477,
+   "hasta": 29.569,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.569,
+   "hasta": 31.66,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.66,
+   "hasta": 33.9,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.9,
+   "hasta": 36.14,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.14,
+   "hasta": 38.38,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 38.38,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "DENIM RÍGIDO\nMAS DE 2 DÉCADAS"
+}
