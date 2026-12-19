@@ -1,4 +1,60 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 1 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 10.1 h, no se gasta cuota.
+Probando tema: Por qué Chile es tan largo y estrecho
+  respaldo viral: 36.070.923 vistas · GeoGlobeTales · https://www.youtube.com/shorts/mB1U5W8nwTg
+  Mwmbl (why is Chile so long and thin): 10 resultados, 4 relevantes
+  DuckDuckGo (why is Chile so long and thin): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why is Chile so long and thin): 7 resultados, 7 relevantes
+    datagubbe.se: no nombra chile: no habla de este hecho
+    wired.com: no nombra chile: no habla de este hecho
+    unchartedterritories.tomaspueyo.com: sirve (directo, 6749 letras)
+    news.ycombinator.com: sirve (lector, 109604 letras)
+    geographys.com: no se pudo leer (directo 410; archivo 429; lector: poco texto)
+    slate.com: sirve (directo, 3235 letras)
+    chile-travel-and-news.com: sirve (directo, 4208 letras)
+  páginas útiles: 4 (unchartedterritories.tomaspueyo.com, news.ycombinator.com, slate.com, chile-travel-and-news.com)
+  fuentes: unchartedterritories.tomaspueyo.com, news.ycombinator.com, slate.com, chile-travel-and-news.com
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  título cambiado porque contaba el giro antes de tiempo ("Chile: 4300 km entre Andes y Pacífico" → "Chile mide 4300 km de norte a sur")
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):
+Probando tema: Un hombre sobrevivió a dos detonaciones nucleares y sigue vivo
+  respaldo viral: 25.801.460 vistas · FactoHolic · https://www.youtube.com/shorts/xhdUWA01TYw
+  Mwmbl (man survived two nuclear blasts): 5 resultados, 0 relevantes
+  DuckDuckGo (man survived two nuclear blasts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (man survived two nuclear blasts): 9 resultados, 5 relevantes
+  Bing (man survived two nuclear blasts): 7 resultados, 0 relevantes
+    nationalinterest.org: sirve (lector, 4398 letras)
+    historycollection.com: sirve (directo, 3754 letras)
+    dailymail.com: sirve (directo, 14061 letras)
+    discover.hubpages.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    siasat.com: sirve (directo, 4786 letras)
+  páginas útiles: 4 (nationalinterest.org, historycollection.com, dailymail.com, siasat.com)
+  fuentes: nationalinterest.org, historycollection.com, dailymail.com, siasat.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+  título cambiado porque contaba el giro antes de tiempo ("Ingeniero sobrevive a dos bombas en 3 días" → "Una persona vivió dos explosiones nucleares en solo 3 días")
+NVIDIA NIM: sin modelo
+Tema listo: una-persona-vivio-dos-explosiones-nucleares-en-s-cc80
+temas=["una-persona-vivio-dos-explosiones-nucleares-en-s-cc80"]
+motivo=ok

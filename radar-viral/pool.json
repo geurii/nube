@@ -1753,7 +1753,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T02:13:48.760Z",
+   "cambiado": "2026-12-19T14:13:48.760Z"
   },
   {
    "id": "ELgb78svm9k",
@@ -2528,8 +2531,9 @@
     "busqueda": "man survived two nuclear blasts",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "una-persona-vivio-dos-explosiones-nucleares-en-s-cc80",
+   "cambiado": "2026-12-19T14:14:07.516Z"
   },
   {
    "id": "SoD4p4M-E70",

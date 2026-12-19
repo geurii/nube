@@ -1,64 +1,4 @@
 {
- "014c79ba09c63987de0e": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Este nivel de lujo supera cualquier avión comercial actual.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797246444024
- },
- "bea152c7f3849f050099": {
-  "texto": "{\n  \"titulo\": \"Etch A Sketch controlado por motores de 12V\",\n  \"ganchoTexto\": \"MOTORES DE 12V\\nDIBUJO AUTOMÁTICO\",\n  \"resumen\": \"Observa el sorprendente proceso que transforma un Etch A Sketch en robot dibujante.\",\n  \"hashtags\": [\"#etchasketch\", \"#robótica\", \"#arduino\", \"#motor\", \"#ingenio\"],\n  \"escenas\": [\n    \"¿Sabías que un Etch A Sketch puede ser controlado por motores de 12 voltios? Los motores giran ejes para crear líneas.\",\n    \"Un Arduino dirige los motores y una fuente de alimentación de computadora suministra los 12 voltios necesarios para mover el dibujo preciso.\",\n    \"El dispositivo se inclina para borrar la pantalla, usando interruptores de mercurio que detectan la posición y permiten voltear el juguete de forma automática.\",\n    \"Así, el Etch A Sketch se transforma en una impresora robótica de arte.\",\n    \"¿Crees que es puro ingenio o truco? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797250027433
- },
- "ab254cbfbb3418f23078": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797250027912
- },
- "a8ad49711093a6b147f5": {
-  "texto": "{\n  \"titulo\": \"Callo óseo aparece en 5 días tras fractura\",\n  \"ganchoTexto\": \"CALL0 OSEO\\nAPARECE EN 5 DÍAS\",\n  \"resumen\": \"Descubre cómo tu cuerpo transforma una fractura en nuevo hueso en pocos días.\",\n  \"hashtags\": [\"#hueso\", \"#fractura\", \"#curación\", \"#callo\", \"#medicina\"],\n  \"escenas\": [\n    \"¿Sabías que el callo óseo comienza a formarse alrededor del día 5?\",\n    \"En aproximadamente una semana, la sangre se coagula y se crea un hematoma que inicia la fase inflamatoria y atrae células que limpian el tejido dañado para preparar la reparación.\",\n    \"A los 12 días aparece un callo blando de fibrocartílago, sosteniendo los fragmentos óseos aunque aún es frágil y no puede soportar peso alguno.\",\n    \"Después, el callo se mineraliza y se vuelve hueso en torno al día 19.\",\n    \"¿Verdad o mito, ingeniero o mago? Comparte este video con un amigo que haría lo mismo, sígueme también\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797250034011
- },
- "d5630b8aec96887d11ef": {
-  "texto": "{\"no_respaldadas\":[\"En aproximadamente una semana, la sangre se coagula y se crea un hematoma que inicia la fase inflamatoria y atrae células que limpian el tejido dañado para preparar la reparación.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"CALL0 OSEO (uso del cero en lugar de la letra O)\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797250035529
- },
- "6379934768c8cfc7fddd": {
-  "texto": "{\n  \"titulo\":\"Callo óseo se forma en 5 días tras fractura\",\n  \"ganchoTexto\":\"CALL0 ÓSEO\\nA LOS 5 DÍAS\",\n  \"resumen\":\"Observa el sorprendente proceso que tu esqueleto activa justo después de una fractura.\",\n  \"hashtags\":[\"#hueso\",\"#fractura\",\"#curación\",\"#callo\",\"#biología\"],\n  \"escenas\":[\n    \"¿Sabías que el callo óseo empieza a formarse alrededor del día cinco tras fractura?\",\n    \"Primero, la sangre se acumula y forma coágulo que detiene el sangrado y atrae células reparadoras al sitio para iniciar la curación.\",\n    \"A los doce días aparece un callo blando de fibrocartílago que une los fragmentos, aunque aún es demasiado frágil para soportar peso de manera.\",\n    \"Al día diecinueve, el callo se mineraliza en hueso y no deja cicatriz.\",\n    \"¿Crees que el cuerpo actúa como ingeniero o como mago? Comparte este video con amigo que haría, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797250039966
- },
- "3a712c2303316c2d8b86": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Al día diecinueve, el callo se mineraliza en hueso y no deja cicatriz.\",\n    \"¿Crees que el cuerpo actúa como ingeniero o como mago?\",\n    \"Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"en el punto 3 la frase termina incompleta: \\\"para soportar peso de manera\\\" carece de complemento.\",\n    \"el titular usa el número \\\"0\\\" en lugar de la letra O (\\\"CALL0 ÓSEO\\\"), lo cual es una incorrección ortográfica.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797250040459
- },
- "40c9887550b134cd966d": {
-  "texto": "{\n  \"titulo\": \"Callo óseo aparece en 5 días tras una fractura\",\n  \"ganchoTexto\": \"CALL0 ÓSEO EN 5 DÍAS\\nREPARACIÓN RÁPIDA\",\n  \"resumen\": \"Descubre cómo tu cuerpo inicia la reparación ósea en solo unos días.\",\n  \"hashtags\": [\"#fractura\", \"#hueso\", \"#callo\", \"#curación\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que el callo óseo comienza a formarse a los cinco días?\",\n    \"Primero, la sangre se acumula en la fractura formando un coágulo que detiene el sangrado y atrae células reparadoras hacia el sitio.\",\n    \"Aproximadamente a los doce días surge un callo blando de fibrocartílago que une los fragmentos, aunque aún es demasiado frágil para soportar carga significativa.\",\n    \"A los diecinueve días el callo endurece y la remodelación inicia tras cuarenta‑cinco.\",\n    \"¿Prefieres que el hueso sane en semanas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797250041203
- },
- "dd37a857a4b95568247f": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797250041786
- },
- "906ecd364314ef9c3093": {
-  "texto": "{\n  \"titulo\": \"Stent que abre arteria 70% bloqueada\",\n  \"ganchoTexto\": \"STENT\\nABRE 70%\",\n  \"resumen\": \"Un pequeño tubo de alambre puede salvar tu corazón en minutos.\",\n  \"hashtags\": [\"#stent\", \"#corazón\", \"#cardiología\", \"#angioplastia\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un stent puede abrir una arteria hasta un 70% bloqueada?\",\n    \"El stent es un tubo de malla de alambre que se coloca con un catéter y un globo que lo expande rápidamente.\",\n    \"Una vez expandido, el globo se desinfla y se retira, dejando el stent permanente que mantiene la arteria abierta durante años sin riesgo adicional.\",\n    \"El stent también libera fármacos que reducen la re‑obstrucción de la arteria crónica.\",\n    \"¿Stent solo o con fármaco integrado ahora? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797271771206
- },
  "941a028f59be28d8bacf": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"dejando el stent permanente que mantiene la arteria abierta durante años sin riesgo adicional\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Groq",
@@ -1798,5 +1738,65 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797686017062
+ },
+ "6fa41412d6fe2e4861e7": {
+  "texto": "{\"titulo\":\"Chile: 4 300 km de carretera imposible\",\"ganchoTexto\":\"4 300 KILÓMETROS\\nDE NORDES A SUR\",\"resumen\":\"Descubre por qué Chile se extiende como una cinta entre montaña y océano.\",\"hashtags\":[\"#Chile\",\"#Geografía\",\"#Andes\",\"#Climas\",\"#Longitud\"],\"escenas\":[\"¿Sabías que Chile mide 4 300 kilómetros de norte a sur realmente?\",\"Ese alargamiento se debe a la cordillera de los Andes, que obliga a franja de tierra a extenderse entre montaña y mar.\",\"Por eso, en su interior conviven desiertos hiperáridos, valles fértiles y glaciares patagónicos, creando todos los climas increíblemente diversos posibles en un solo país.\",\"Esta franja obliga a mayoría de chilenos a vivir en el valle central.\",\"¿Prefieres 4 300 km en coche o caminarlo? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797689623593
+ },
+ "3447a9bb81472ba4c343": {
+  "texto": "{\"titulo\":\"Chile: 4 300 km de carretera imposible\",\"ganchoTexto\":\"4 300 KM DE NORTE A SUR\\nLONGITUD INCREÍBLE\",\"resumen\":\"Conoce cómo un país de 4 300 km puede ser tan estrecho y diverso\",\"hashtags\":[\"#Chile\",\"#Geografia\",\"#Longitud\",\"#Patagonia\",\"#Desierto\"],\"escenas\":[\"¿Sabías que Chile mide 4 300 kilómetros de norte a sur?\",\"Esta longitud equivale a recorrer todo el continente europeo de norte a sur, y su anchura media es 177 km solo 177 km.\",\"Entre sus extremos se encuentran el desierto más seco del planeta y la Patagonia, con glaciares que cubren más del 70 % del país del país.\",\"Su forma se debe a la colisión de placa Nazca con la sudamericana.\",\"¿Prefieres recorrer 4 300 km en coche o caminarlo? Comparte video con un amigo que haría lo mismo, para sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797689625689
+ },
+ "444cefc98db444b4b700": {
+  "texto": "{\n  \"titulo\": \"Conductor recorriendo 4300 km a lo largo de Chile\",\n  \"ganchoTexto\": \"4300 KILÓMETROS\\nEN CHILE\",\n  \"resumen\": \"Conoce la razón de la increíble longitud de Chile y sus extremos opuestos.\",\n  \"hashtags\": [\"#Chile\", \"#Geografía\", \"#Andes\", \"#Desierto\", \"#Patagonia\"],\n  \"escenas\": [\n    \"¿Sabías que alguien podría conducir 4300 km sin parar?\",\n    \"Esa distancia equivale a la suma de Estados Unidos y Canadá, y supera la longitud total de Europa de norte a sur.\",\n    \"En su interior Chile alberga todos los climas posibles: desde el desierto de Atacama, el más seco, hasta los glaciares patagónicos del sur extremo.\",\n    \"Eso es posible porque Chile se estrecha entre los Andes y el Pacífico.\",\n    \"¿Preferirías conducir 4300 km o caminarlo parar? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689627027
+ },
+ "e11985a6f0769d889bd8": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que alguien podría conducir 4300 km sin parar?\",\n    \"Conductor recorriendo 4300 km a lo largo de Chile\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"caminarlo parar\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689627473
+ },
+ "72a76095f884081765cc": {
+  "texto": "{\n  \"titulo\": \"Chile: 4 300 km entre Andes y Pacífico\",\n  \"ganchoTexto\": \"CHILE\\n4 300 KM\",\n  \"resumen\": \"Explora cómo la forma de Chile alberga todos los climas en una estrecha franja.\",\n  \"hashtags\": [\"#Chile\", \"#Geografía\", \"#Climas\", \"#Andes\", \"#Pacífico\"],\n  \"escenas\": [\n    \"¿Sabías que Chile mide 4 300 km de norte a sur? Es una franja estrecha que atraviesa todo el continente sudamericano sin interrupciones.\",\n    \"Su longitud equivale a la suma de Estados Unidos y Canadá, y supera la distancia total de Europa de norte a sur.\",\n    \"En su territorio se encuentran los climas posibles, desde el desierto de Atacama, más árido del mundo, hasta los glaciares patagónicos del extremo sur.\",\n    \"Porque Chile está atrapado entre los Andes y el Pacífico en franja estrecha.\",\n    \"¿Recorrerías 4 300 km en coche o a pie? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689628417
+ },
+ "70299dd5bd238356e8fc": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Su longitud equivale a la suma de Estados Unidos y Canadá\",\n    \"supera la distancia total de Europa de norte a sur\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Porque Chile está atrapado entre los Andes y el Pacífico en franja estrecha (falta artículo: \\\"en una franja estrecha\\\")\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689628756
+ },
+ "8d4de866d2e096a13bf9": {
+  "texto": "{\"titulo\":\"Hombre sobrevive a dos bombas nucleares en 3 días\",\"ganchoTexto\":\"DOS BOMBAS\\nEN 3 DÍAS\",\"resumen\":\"Descubre cómo un ingeniero escapó milagrosamente de los dos bombardeos atómicos de la Segunda Guerra Mundial.\",\"hashtags\":[\"#Hiroshima\",\"#Nagasaki\",\"#BombaAtómica\",\"#Superviviente\",\"#Historia\"],\"escenas\":[\"¿Sabías que una persona sobrevivió a dos bombas nucleares en menos de 3 días?\",\"Estaba a menos de dos kilómetros del epicentro de Hiroshima y, al sentir la explosión, se tiró a una zanja de tierra.\",\"Sobrevivió a la onda de choque, salió con quemaduras graves y sordera, y logró llegar en tren a Nagasaki para reunirse con su familia.\",\"Tres días después, la bomba cayó en su ciudad natal y él sobrevivió.\",\"Entonces, ¿Crees que fue suerte o entrenamiento? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797689644967
+ },
+ "97de1dc20f042dad77bd": {
+  "texto": "{\"no_respaldadas\":[\"Estaba a menos de dos kilómetros del epicentro de Hiroshima\"],\"nombres_de_personas\":[\"Tsutomu Yamaguchi\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797689645759
+ },
+ "381c1bc3c6090a13c723": {
+  "texto": "{\n  \"titulo\": \"Ingeniero sobrevive a dos bombas en 3 días\",\n  \"ganchoTexto\": \"DOS BOMBAS\\nEN 3 DÍAS\",\n  \"resumen\": \"Conoce la increíble historia de supervivencia ante dos explosiones nucleares.\",\n  \"hashtags\": [\"#hibakusha\", \"#nuclear\", \"#supervivencia\", \"#historia\", \"#japon\"],\n  \"escenas\": [\n    \"¿Sabías que una persona vivió dos explosiones nucleares en solo 3 días?\",\n    \"Al oír el avión, su entrenamiento naval lo impulsó a lanzarse a una zanja, taparse instintivamente los ojos y bloquear los oídos.\",\n    \"Sufrió quemaduras y ruptura de tímpanos, pasó horas en refugio y tomó tren que lo llevó a Nagasaki para reencontrar pronto a su familia.\",\n    \"Tres días después, la bomba cayó en su ciudad natal y sobrevivió nuevamente.\",\n    \"¿Crees que fue suerte o entrenamiento? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689647043
+ },
+ "7283245659034bd3b381": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797689647511
  }
 }
