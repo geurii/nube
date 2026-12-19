@@ -1,0 +1,194 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 45,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.783,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.783,
+   "hasta": 5.566,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.566,
+   "hasta": 7.867,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.867,
+   "hasta": 10.167,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.167,
+   "hasta": 12.468,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.468,
+   "hasta": 14.768,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.768,
+   "hasta": 17.509,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.509,
+   "hasta": 20.25,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.25,
+   "hasta": 22.883,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.883,
+   "hasta": 25.516,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.516,
+   "hasta": 27.687,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.687,
+   "hasta": 29.857,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.857,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Daddy",
+   "texto": "DADDY YANKEE",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "14,225,485 visualizaciones",
+   "texto": "14225485 visualizaciones"
+  },
+  {
+   "frase": 1,
+   "palabra": "diciembre 2026",
+   "texto": "diciembre 2026"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Video viral impacta"
+}
