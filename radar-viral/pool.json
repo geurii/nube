@@ -11780,7 +11780,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T23:12:31.410Z",
+   "cambiado": "2026-12-19T11:12:31.410Z"
   },
   {
    "id": "5cC2vhNranc",
@@ -12462,7 +12465,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T23:12:57.169Z",
+   "cambiado": "2026-12-19T11:12:57.169Z"
   },
   {
    "id": "_d1Zv-8q3x8",
@@ -12952,7 +12958,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 termina a medias (\"…limitada? Verdaderamente sorprendente\"): escribe la frase completa y ciérrala con punto o signo",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-19T23:13:45.747Z",
+   "cambiado": "2026-12-19T11:13:45.747Z"
   },
   {
    "id": "79m2v3h1F0A",
