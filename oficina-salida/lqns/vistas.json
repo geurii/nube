@@ -1,20 +1,32 @@
 {
-  "fecha": "2026-12-18T22:22:32.023Z",
+  "fecha": "2026-12-19T12:42:02.890Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2918,
-  "ganadasDesdeElUltimoCiclo": 502,
+  "total": 2870,
+  "ganadasDesdeElUltimoCiclo": 0,
   "videos": [
+    {
+      "id": "zwtTHOjUTsE",
+      "titulo": "5 gatos que hacen el wiggle antes de saltar",
+      "publicado": "2026-12-19T12:09:53+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "M25BnPzla5Q",
+      "titulo": "Denim rígido y sus marcas únicas tras más de dos décadas",
+      "publicado": "2026-12-19T04:47:41+00:00",
+      "vistas": 28
+    },
     {
       "id": "LaTikZgcYOg",
       "titulo": "Planta marina gigante cubre 200 km² bajo el agua",
       "publicado": "2026-12-18T18:54:44+00:00",
-      "vistas": 86
+      "vistas": 117
     },
     {
       "id": "x-LyUbcnyow",
       "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
       "publicado": "2026-12-18T12:25:34+00:00",
-      "vistas": 434
+      "vistas": 450
     },
     {
       "id": "O7yddzKUAa0",
@@ -26,13 +38,13 @@
       "id": "lqNP7ofx7QM",
       "titulo": "Nematodos diminutos en minas de oro subterráneas",
       "publicado": "2026-12-18T05:40:07+00:00",
-      "vistas": 72
+      "vistas": 80
     },
     {
       "id": "rjjqcwTGbfA",
       "titulo": "Inhalador que abre tus vías en solo 5 minutos",
       "publicado": "2026-12-17T19:40:50+00:00",
-      "vistas": 8
+      "vistas": 11
     },
     {
       "id": "lY1KzSAlEZA",
@@ -50,7 +62,7 @@
       "id": "3hxHlrxj-ao",
       "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
       "publicado": "2026-12-17T05:24:26+00:00",
-      "vistas": 76
+      "vistas": 77
     },
     {
       "id": "_wOnD800wp0",
@@ -81,25 +93,9 @@
       "titulo": "Vasos sanguíneos rodeando la Tierra cuatro veces",
       "publicado": "2026-12-16T05:00:32+00:00",
       "vistas": 873
-    },
-    {
-      "id": "pwZNwA9j8rY",
-      "titulo": "Útero apretado: 3 de cada 4 sufren calambres",
-      "publicado": "2026-12-15T18:49:52+00:00",
-      "vistas": 14
-    },
-    {
-      "id": "-xULYyfmNFM",
-      "titulo": "Cerebro consumiendo 20% de energía mientras duermes",
-      "publicado": "2026-12-15T13:46:21+00:00",
-      "vistas": 121
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-11-29T20:49:53.123Z",
-      "total": 2217
-    },
     {
       "fecha": "2026-11-30T08:55:31.835Z",
       "total": 1855
@@ -335,8 +331,10 @@
     {
       "fecha": "2026-12-18T22:22:32.023Z",
       "total": 2918
+    },
+    {
+      "fecha": "2026-12-19T12:42:02.890Z",
+      "total": 2870
     }
-  ],
-  "error": "feed 503",
-  "fechaError": "2026-12-19T05:39:51.435Z"
+  ]
 }
