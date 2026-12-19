@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxuj4w3exglr",
+    "fecha": "2026-12-19T14:45:53.402Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Una persona vivió dos explosiones nucleares en solo 3 días\": Buffer pidió esperar (límite de uso): reintenta en 275027 s"
+  },
+  {
+    "id": "mxuj3frxcp9w",
+    "fecha": "2026-12-19T14:44:45.597Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Una persona vivió dos explosiones nucleares en solo 3 días\" quedó PÚBLICO ahora mismo: https://youtu.be/EmkL1oiHYyk"
+  },
+  {
     "id": "mxudk1zvwja8",
     "fecha": "2026-12-19T12:09:43.195Z",
     "canal": "lqns",
@@ -646,23 +662,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 4 video(s) en YouTube, 4 en Facebook, 4 en Instagram, 4 en TikTok. Pendiente: Falló \"Oficina\" en GitHub"
-  },
-  {
-    "id": "mxgv9hb2jrf1",
-    "fecha": "2026-12-10T01:16:36.446Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 124 rechazados y 206 errores. Próximo ciclo en 1 h."
-  },
-  {
-    "id": "mxgv8mz74zvl",
-    "fecha": "2026-12-10T01:15:57.139Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material no menciona que el cielo se volvió rojo sangre; solo habla de una neblina de azufre (\"Laki haze\"). Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 124 rechazados y 205 errores. No se publica. Próximo ciclo en 1 h."
   }
 ]
