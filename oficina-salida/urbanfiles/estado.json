@@ -278,6 +278,15 @@
       "turno": "2026-12-18-21",
       "estado": "listo",
       "fecha": "2026-12-19T01:10:26.732Z"
+    },
+    {
+      "slug": "uf-romeo-santos-2591e",
+      "titulo": "La Última Bachata arrasa",
+      "texto": "¿Sabías que Romeo Santos y Prince Royce lanzaron su video 'La Última Bachata' el 17 de diciembre, alcanzando un masivo 1.451.114 vistas? El tema rinde homenaje póstumo a Alex Bueno, según Superregional, y celebra la unión de dos íconos musicales y cultural de la bachata. La gente lo ve por la emotiva colaboración, la nostalgia de Aventura y la química única y su conexión entre Santos y Royce. Con 1.4 millones de reproducciones, el video se vuelve tendencia en plataformas, impulsado por fans que celebran la bachata moderna. Este éxito celebra la unión bachatera y conquista. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Romeo Santos",
+      "turno": "2026-12-19-9",
+      "estado": "pendiente",
+      "fecha": "2026-12-19T14:29:01.067Z"
     }
   ],
   "slots": {
@@ -400,6 +409,9 @@
     "2026-12-18-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-19-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -519,7 +531,11 @@
     "Starlite reúne a Juan Luis Guerra y Álvaro de Luna - Diario de Sevilla",
     "Guillermo Ochoa disfruta de su retiro del futbol y asiste a concierto de Juan Luis Guerra - MARCA",
     "Starlite Madrid hoy: Juan Luis Guerra, horario y cómo llegar - Modo Festival",
-    "Juan Luis Guerra conquers Madrid after the Presidente Festival - De Último Minuto"
+    "Juan Luis Guerra conquers Madrid after the Presidente Festival - De Último Minuto",
+    "Romeo Santos y Prince Royce rinden homenaje póstumo a Alex Bueno - www.superregional.com",
+    "Romeo Santos y Prince Royce lanzan video musical con dedicatoria póstuma - www.superregional.com",
+    "De cantar Obsesión con Romeo Santos a luchar por su propio espacio en la bachata: la historia de Rubén de la Rosa - Noticias Telemicro",
+    "Maluma demuestra su 'amor' por Romeo Santos y desata la locura en redes, mira lo que le dijo - Televicentro"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -538,6 +554,7 @@
     "-D8KCG4RIqw",
     "Upwv_9hJbAs",
     "MRKGL2LC8rQ",
-    "PFwFIoC7knw"
+    "PFwFIoC7knw",
+    "orEaBAoZoTk"
   ]
 }
