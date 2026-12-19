@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxuvqxlqxjy4",
+    "fecha": "2026-12-19T20:38:57.182Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Una bomba nuclear apagó un fuego que ardía 1064 días\": Buffer pidió esperar (límite de uso): reintenta en 253843 s"
+  },
+  {
+    "id": "mxuvpddebywy",
+    "fecha": "2026-12-19T20:37:44.306Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Una bomba nuclear apagó un fuego que ardía 1064 días\" quedó PÚBLICO ahora mismo: https://youtu.be/w4REpZCp7Ss"
+  },
+  {
     "id": "mxuj4w3exglr",
     "fecha": "2026-12-19T14:45:53.402Z",
     "canal": "lqns",
@@ -644,23 +660,5 @@
     "tipo": "reporte",
     "titulo": "Video subido a YouTube",
     "texto": "\"El escándalo que cambió la industria\" quedó PÚBLICO ahora mismo: https://youtu.be/6InBhwhRP-E"
-  },
-  {
-    "id": "mxgyxa215rfy",
-    "fecha": "2026-12-10T02:59:05.641Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/48446572552"
-  },
-  {
-    "id": "mxgyxa20s0pk",
-    "fecha": "2026-12-10T02:59:05.640Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 4 video(s) en YouTube, 4 en Facebook, 4 en Instagram, 4 en TikTok. Pendiente: Falló \"Oficina\" en GitHub"
   }
 ]
