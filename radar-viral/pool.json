@@ -33,7 +33,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T00:13:24.695Z",
+   "cambiado": "2026-12-19T12:13:24.695Z"
   },
   {
    "id": "3qEoyGVez0A",
@@ -5111,11 +5114,11 @@
     "busqueda": "how much skin does a human shed per year",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 7 palabras clave: human, pierd, 05, 15, despr, celul, muert)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-19T11:23:44.713Z",
-   "cambiado": "2026-12-18T23:23:44.713Z"
+   "cambiado": "2026-12-19T12:12:12.314Z"
   },
   {
    "id": "EqjyjoHKXj4",
@@ -13769,7 +13772,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T00:13:10.443Z",
+   "cambiado": "2026-12-19T12:13:10.443Z"
   }
  ],
  "ultimoIntento": {
