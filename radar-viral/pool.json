@@ -3174,7 +3174,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T07:14:33.858Z",
+   "cambiado": "2026-12-19T19:14:33.858Z"
   },
   {
    "id": "RM7LqswTZRM",
@@ -3905,7 +3908,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T07:14:41.728Z",
+   "cambiado": "2026-12-19T19:14:41.728Z"
   },
   {
    "id": "zLU4BrywWNw",
@@ -4610,8 +4616,9 @@
     "busqueda": "Soviet nuclear bomb extinguish gas well 1966",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "una-bomba-nuclear-apago-un-fuego-que-ardia-1064--59c2",
+   "cambiado": "2026-12-19T19:15:52.489Z"
   },
   {
    "id": "q27-CXs4Ato",

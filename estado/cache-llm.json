@@ -1,16 +1,4 @@
 {
- "941a028f59be28d8bacf": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"dejando el stent permanente que mantiene la arteria abierta durante años sin riesgo adicional\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797271772335
- },
- "48c472e3a789976fa798": {
-  "texto": "{\n  \"titulo\":\"Stent que abre arteria 70% bloqueada en minutos\",\n  \"ganchoTexto\":\"ARTERIA 70% BLOQ\\nSTENT EN MINUTOS\",\n  \"resumen\":\"Descubre cómo un pequeño tubo metálico puede salvar tu corazón en cuestión de minutos.\",\n  \"hashtags\":[\"#stent\",\"#corazón\",\"#cardiología\",\"#angioplastia\",\"#salud\"],\n  \"escenas\":[\n    \"¿Sabías que un stent puede abrir una arteria con 70% de obstrucción? Así funciona en minutos sin cirugía para salvar vidas.\",\n    \"El dispositivo es un tubo de malla que se monta en un catéter con balón y se introduce por la arteria femoral.\",\n    \"Al llegar al sitio estrecho, el médico infla el balón, expandiendo la malla que sostiene la pared y restablece el flujo de sangre coronario.\",\n    \"Algunos stents liberan fármacos que reducen la re‑obstrucción, llamados de liberación controlada efectiva.\",\n    \"¿Qué prefieres, arteria 70% bloqueada o stent? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797271776889
- },
  "d4b6a0760e47dd484d9c": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"Algunos stents liberan fármacos que reducen la re-obstrucción, llamados de liberación controlada efectiva.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"La frase \\\"llamados de liberación controlada efectiva\\\" es gramaticalmente incorrecta y poco clara.\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1786,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797689647511
+ },
+ "631584b420dd7bd7b662": {
+  "texto": "{\"titulo\":\"Bomba nuclear apaga fuego de 1 064 días en Uzbekistán\",\"ganchoTexto\":\"NÚMERO INCREÍBLE\\n30 KILOTONES\",\"resumen\":\"Una explosión nuclear detuvo un incendio que duró casi tres años, una hazaña sorprendente.\",\"hashtags\":[\"#nuclear\",\"#gas\",\"#soviéticos\",\"#explosión\",\"#UrtaBulak\"],\"escenas\":[\"¿Sabías que una bomba nuclear apagó un fuego que ardía 1 064 días?\",\"El incendio surgió en el pozo Urta‑Bulak de Uzbekistán y consumía gas sin control, y amenazaba con destruir la zona circundante.\",\"Para detenerlo, los soviéticos perforaron un pozo de 5 000 pies y colocaron una carga de 30 kilotones exactamente a 1 500 metros bajo la superficie.\",\"La explosión selló el pozo y el fuego se extinguió en 23 segundos.\",\"¿Bomba nuclear para apagar fuego o para crear caos? Comparte video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797707751977
+ },
+ "156e80ce3fe48b5ab754": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797707752483
  }
 }
