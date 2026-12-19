@@ -1,15 +1,7 @@
-Radar viral: lista de hace 4.1 h, no se gasta cuota.
-Tema del largo: historias que ya fueron virales en Shorts (33 candidatos)
-  Mwmbl (human body organ locations diagram): 8 resultados, 8 relevantes
-    phillyvoice.com: sirve (directo, 1342 letras)
-    pngwing.com: sirve (lector, 5507 letras)
-    acsh.org: no habla del tema (1/5 palabras clave)
-    jokojokes.com: sirve (directo, 8488 letras)
-    shine.cn: sirve (lector, 3960 letras)
-  páginas útiles: 4 (phillyvoice.com, pngwing.com, jokojokes.com, shine.cn)
-Secreto 1: probando "La ubicación exacta del corazón, pulmones y cerebro dentro del cuerpo humano." (viral: 14.303.040 vistas, https://www.youtube.com/shorts/SxoewgrEfWk) · fuentes: phillyvoice.com, pngwing.com, jokojokes.com, shine.cn
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
+Tema del largo: historias que ya fueron virales en Shorts (0 candidatos)
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/prime-intellect/intellect-4:free: JSON roto (vacío)
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
@@ -19,158 +11,18 @@ Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key,
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  aplazado 12 h: no pasó las reglas ni la verificación: tiene 149 palabras (deben ser entre 175 y 245)
-  Mwmbl (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
-  DuckDuckGo (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
-  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
-  Bing (breast milk contains antibodies growth factors benefits infant): 10 resultados, 0 relevantes
-  Mwmbl (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
-  DuckDuckGo (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
-  Bing (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
-  Mwmbl (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
-  DuckDuckGo (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
-  Bing (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
-  páginas útiles: 0
-  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
-  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
-  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
-  Mwmbl (why buildings react differently earthquake frequency natural frequency): 0 resultados, 0 relevantes
-  DuckDuckGo (why buildings react differently earthquake frequency natural frequency): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why buildings react differently earthquake frequency natural frequency): 0 resultados, 0 relevantes
-  Bing (why buildings react differently earthquake frequency natural frequency): 0 resultados, 0 relevantes
-  Mwmbl (why buildings react differently earthquake frequency natural frequency explained): 0 resultados, 0 relevantes
-  DuckDuckGo (why buildings react differently earthquake frequency natural frequency explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why buildings react differently earthquake frequency natural frequency explained): 0 resultados, 0 relevantes
-  Bing (why buildings react differently earthquake frequency natural frequency explained): 10 resultados, 0 relevantes
-  Mwmbl (why buildings react differently earthquake frequency natural frequency facts): 0 resultados, 0 relevantes
-  DuckDuckGo (why buildings react differently earthquake frequency natural frequency facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why buildings react differently earthquake frequency natural frequency facts): 0 resultados, 0 relevantes
-  Bing (why buildings react differently earthquake frequency natural frequency facts): 6 resultados, 0 relevantes
-  páginas útiles: 0
-  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
-  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
-  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
-  Mwmbl (why do cats wiggle before jumping): 3 resultados, 3 relevantes
-  DuckDuckGo (why do cats wiggle before jumping): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why do cats wiggle before jumping): 9 resultados, 8 relevantes
-    petmd.com: sirve (directo, 3883 letras)
-    petkeen.com: sirve (lector, 6899 letras)
-    livescience.com: sirve (directo, 172770 letras)
-    catster.com: sirve (lector, 6899 letras)
-  páginas útiles: 4 (petmd.com, petkeen.com, livescience.com, catster.com)
-Secreto 1: probando "Los gatos hacen un movimiento ondulatorio antes de saltar para calibrar su salto y equilibrar su cuerpo" (viral: 13.797.873 vistas, https://www.youtube.com/shorts/ODyUFkzCE9M) · fuentes: petmd.com, petkeen.com, livescience.com, catster.com
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (betta fish sleep on leaves behavior): 0 resultados, 0 relevantes
-  DuckDuckGo (betta fish sleep on leaves behavior): 0 resultados, 0 relevantes
-  DuckDuckGo lite (betta fish sleep on leaves behavior): 8 resultados, 8 relevantes
-    bettacareguide.com: sirve (directo, 2837 letras)
-    planetfish.org: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    tropicalfishandaquariums.com: sirve (directo, 7784 letras)
-    spectrumcare.pet: sirve (directo, 5444 letras)
-    bettadreams.com: sirve (lector, 5646 letras)
-  páginas útiles: 4 (bettacareguide.com, tropicalfishandaquariums.com, spectrumcare.pet, bettadreams.com)
-Secreto 2: probando "Los betta a veces duermen sobre hojas flotantes porque les brinda un refugio seguro y les permite respirar aire directamente." (viral: 12.511.108 vistas, https://www.youtube.com/shorts/MVYDZ6Gl51I) · fuentes: bettacareguide.com, tropicalfishandaquariums.com, spectrumcare.pet, bettadreams.com
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-  Mwmbl (why are airplanes not rectangular shape aerodynamics): 3 resultados, 2 relevantes
-  DuckDuckGo (why are airplanes not rectangular shape aerodynamics): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why are airplanes not rectangular shape aerodynamics): 8 resultados, 5 relevantes
-    apple.slashdot.org: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    laughingsquid.com: sirve (directo, 667 letras)
-    pilotteacher.com: sirve (directo, 12826 letras)
-    aviation.stackexchange.com: sirve (lector, 5655 letras)
-    theflyingengineer.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    skyteamaviation.com: sirve (directo, 9174 letras)
-  páginas útiles: 4 (laughingsquid.com, pilotteacher.com, aviation.stackexchange.com, skyteamaviation.com)
-Secreto 3: probando "Los aviones no son rectangulares porque la forma aerodinámica reduce la resistencia y mejora la eficiencia del vuelo." (viral: 1.195.779 vistas, https://www.youtube.com/shorts/j8SRldOJH1M) · fuentes: laughingsquid.com, pilotteacher.com, aviation.stackexchange.com, skyteamaviation.com
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-  aplazado 12 h: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:
-  Mwmbl (how a cigarette works inside): 10 resultados, 7 relevantes
-    insidehighered.com: no habla del tema (1/3 palabras clave)
-    avohq.io: sirve (directo, 7461 letras)
-    github.com: no habla del tema (0/3 palabras clave)
-    fortune.com: sirve (directo, 21459 letras)
-    stackoverflow.com: sirve (lector, 1950 letras)
-    planetary.org: no habla del tema (0/3 palabras clave)
-    jalopnik.com: no se pudo leer (directo 404; archivo 429; lector: poco texto)
-  páginas útiles: 3 (avohq.io, fortune.com, stackoverflow.com)
-Secreto 3: probando "Cómo funciona un cigarrillo al quemarse y producir vapor de tabaco." (viral: 759.894 vistas, https://www.youtube.com/shorts/HX0URhDuvno) · fuentes: avohq.io, fortune.com, stackoverflow.com
+Guion: 1111 palabras, 27 escenas, revelación en la escena 17
+Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
+slug=largo-2026-12-19
+titulo=5 gatos que hacen el wiggle antes de saltar
+largo 3D: 54 frases (1111 palabras)
+voz del largo de 462.9 s: se repite a -14% de velocidad
+voz ok 535.66 s, 54 frases
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-  Mwmbl (why aircraft carriers pilots throttle up on landing): 0 resultados, 0 relevantes
-  DuckDuckGo (why aircraft carriers pilots throttle up on landing): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why aircraft carriers pilots throttle up on landing): 0 resultados, 0 relevantes
-  Bing (why aircraft carriers pilots throttle up on landing): 9 resultados, 0 relevantes
-  Mwmbl (why aircraft carriers pilots throttle up on landing explained): 0 resultados, 0 relevantes
-  DuckDuckGo (why aircraft carriers pilots throttle up on landing explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why aircraft carriers pilots throttle up on landing explained): 0 resultados, 0 relevantes
-  Bing (why aircraft carriers pilots throttle up on landing explained): 8 resultados, 0 relevantes
-  Mwmbl (why aircraft carriers pilots throttle up on landing facts): 0 resultados, 0 relevantes
-  DuckDuckGo (why aircraft carriers pilots throttle up on landing facts): 0 resultados, 0 relevantes
-  DuckDuckGo lite (why aircraft carriers pilots throttle up on landing facts): 0 resultados, 0 relevantes
-  Bing (why aircraft carriers pilots throttle up on landing facts): 9 resultados, 0 relevantes
-  páginas útiles: 0
-  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
-  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
-  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
-  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
-  Mwmbl (why aircraft carrier flight deck is angled): 8 resultados, 8 relevantes
-    popularmechanics.com: sirve (directo, 1668 letras)
-    simpleflying.com: no habla del tema (2/5 palabras clave)
-    fas.org: sirve (lector, 51179 letras)
-    theaviationist.com: sirve (directo, 1365 letras)
-    wordlesstech.com: sirve (lector, 748 letras)
-  páginas útiles: 4 (popularmechanics.com, fas.org, theaviationist.com, wordlesstech.com)
-Secreto 4: probando "Los portaaviones modernos tienen la pista de aterrizaje inclinada para que los aviones que fallan al enganchar puedan despegar sin chocar con los que están estacionados" (viral: 1.009.651 vistas, https://www.youtube.com/shorts/RcP6PjR5BIc) · fuentes: popularmechanics.com, fas.org, theaviationist.com, wordlesstech.com
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (cold reading technique): 10 resultados, 10 relevantes
-    coldreadingseries.com: sirve (directo, 2543 letras)
-    skepdic.com: sirve (directo, 19665 letras)
-    bartleby.com: no se pudo leer (directo 403; archivo sin respuesta; lector: poco texto)
-    denisdutton.com: no se pudo leer (directo: TypeError; archivo sin respuesta; lector 422)
-    alchetron.com: sirve (directo, 11713 letras)
-    literarydevices.net: sirve (directo, 3681 letras)
-  páginas útiles: 4 (coldreadingseries.com, skepdic.com, alchetron.com, literarydevices.net)
-Secreto 5: probando "El mentalista utiliza la lectura en frío, una técnica psicológica real para aparentar leer la mente." (viral: 526.586 vistas, https://www.youtube.com/shorts/SPH_q5Fk6X4) · fuentes: coldreadingseries.com, skepdic.com, alchetron.com, literarydevices.net
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-LARGO FALLÓ: la introducción y el cierre no pasaron las reglas: la introducción tiene 41 palabras (deben ser entre 45 y 110)
-[ntfy] Aviso aceptado por ntfy (intento 1).
+plan 3d (Cerebras/gpt-oss-120b + reglas): campo[gato+gato] | ciudad[persona:hablar+gato+cohete] | oceano[peces+celular] | laboratorio[persona:hablar+cerebro] | cielo[persona:saltar] | selva[gato+gato] | desierto[gato+gato] | cielo[gato] | espacio[gato+cerebro] | laboratorio[cerebro+gato] | campo[gato+auto] | ciudad[persona:sorpresa+gato] | campo[gato] | montana[persona:hablar] | oceano[peces] | campo[peces] | ciudad[peces] | selva[peces] | desierto[peces] | montana[peces] | espacio[cerebro] | laboratorio[cerebro] | cielo[cerebro] | ciudad[cerebro] | laboratorio[cerebro] | casa[cerebro] | laboratorio[cerebro] | ciudad[cerebro] | laboratorio[persona:sorpresa+reloj+cofre] | espacio[persona:hablar+cerebro+globo] | ciudad[persona:senalar+gato+celular] | campo[persona:hablar+avion+volcan] | espacio[reloj] | montana[persona:hablar+reloj+bombilla] | cielo[persona:sorpresa+avion+volcan] | desierto[persona:caminar+cofre+monedas] | casa[persona:hablar+cerebro+reloj] | selva[persona:sorpresa+mono+gallina] | laboratorio[persona:caminar+adn+reloj] | espacio[persona:hablar+cohete+globo] | ciudad[persona:senalar+libro+bombilla] | casa[persona:hablar+libro+celular] | selva[persona:hablar+gato] | campo[persona:sorpresa+reloj] | ciudad[persona:caminar+gato+globo] | laboratorio[persona:senalar+cerebro] | espacio[persona:correr+cohete] | oceano[persona:saltar+ballena] | cielo[persona:sorpresa+pajaro] | desierto[persona:hablar] | montana[persona:caminar+oso] | casa[persona:senalar+libro] | ciudad[persona:hablar+bombilla] | casa[persona:correr+celular]; 217 tomas, 35 rotulos, 1 cifras
