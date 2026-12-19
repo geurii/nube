@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxtxu5t711w0",
+    "fecha": "2026-12-19T04:49:40.843Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Denim rígido y sus marcas únicas tras más de dos décadas\": Buffer pidió esperar (límite de uso): reintenta en 310799 s"
+  },
+  {
+    "id": "mxtxr6ekjxim",
+    "fecha": "2026-12-19T04:47:21.644Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Denim rígido y sus marcas únicas tras más de dos décadas\" quedó PÚBLICO ahora mismo: https://youtu.be/M25BnPzla5Q"
+  },
+  {
     "id": "mxtj41j7s99i",
     "fecha": "2026-12-18T21:57:27.620Z",
     "canal": "lqns",
@@ -647,23 +663,5 @@
     "tipo": "reporte",
     "titulo": "Video subido a YouTube",
     "texto": "\"Escapismo y misterio del protagonista\" quedó PÚBLICO ahora mismo: https://youtu.be/EnSFAwie3t4"
-  },
-  {
-    "id": "mxg3ud0bz2ig",
-    "fecha": "2026-12-09T12:29:01.403Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 123 rechazados y 205 errores. Próximo ciclo en 13 h."
-  },
-  {
-    "id": "mxg3tkimznk1",
-    "fecha": "2026-12-09T12:28:24.478Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material menciona la emisión de 120 millones de toneladas de dióxido de azufre, pero no indica que el cielo se volvió rojo. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 123 rechazados y 204 errores. No se publica. Próximo ciclo en 13 h."
   }
 ]
