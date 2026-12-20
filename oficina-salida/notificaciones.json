@@ -1,5 +1,14 @@
 [
   {
+    "id": "mxw42jktytyi",
+    "fecha": "2026-12-20T17:19:41.981Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Buffer no responde bien",
+    "texto": "Buffer respondió 429. TikTok no se publicará hasta arreglarlo: revisa la clave BUFFER_API_KEY y que el canal de TikTok siga conectado en Buffer."
+  },
+  {
     "id": "mxw2n340wxhg",
     "fecha": "2026-12-20T16:39:41.184Z",
     "canal": "lqns",
@@ -649,13 +658,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en TikTok",
     "texto": "\"5 secretos de robos legendarios que dejaron millones sin rastro\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
-  },
-  {
-    "id": "mxiq1g8zgob2",
-    "fecha": "2026-12-11T08:25:56.099Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"5 secretos de robos legendarios que dejaron millones sin rastro\" quedó PÚBLICO ahora mismo: https://youtu.be/bQwJuTgrwQU"
   }
 ]
