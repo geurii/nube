@@ -1,0 +1,521 @@
+{
+ "duracion": 38.675999999999995,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que el óvulo que eres nació cuando tu abuela tenía siete semanas?",
+   "inicio": 0.3,
+   "fin": 5.292,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.925
+    },
+    {
+     "texto": "que",
+     "inicio": 0.9375,
+     "fin": 1.0625
+    },
+    {
+     "texto": "el",
+     "inicio": 1.075,
+     "fin": 1.2
+    },
+    {
+     "texto": "óvulo",
+     "inicio": 1.2125,
+     "fin": 1.5375
+    },
+    {
+     "texto": "que",
+     "inicio": 1.55,
+     "fin": 1.7
+    },
+    {
+     "texto": "eres",
+     "inicio": 1.7125000000000001,
+     "fin": 1.95
+    },
+    {
+     "texto": "nació",
+     "inicio": 1.9625000000000001,
+     "fin": 2.3
+    },
+    {
+     "texto": "cuando",
+     "inicio": 2.3125,
+     "fin": 2.5999999999999996
+    },
+    {
+     "texto": "tu",
+     "inicio": 2.6125,
+     "fin": 2.6999999999999997
+    },
+    {
+     "texto": "abuela",
+     "inicio": 2.7125,
+     "fin": 3.0374999999999996
+    },
+    {
+     "texto": "tenía",
+     "inicio": 3.05,
+     "fin": 3.4124999999999996
+    },
+    {
+     "texto": "siete",
+     "inicio": 3.425,
+     "fin": 3.7624999999999997
+    },
+    {
+     "texto": "semanas",
+     "inicio": 3.775,
+     "fin": 4.4125
+    }
+   ]
+  },
+  {
+   "texto": "Entre un millón y dos millones de óvulos nacen, pero solo cuatrocientos y quinientos maduran, los demás permanecen dormidos.",
+   "inicio": 5.542,
+   "fin": 13.774,
+   "palabras": [
+    {
+     "texto": "Entre",
+     "inicio": 5.6419999999999995,
+     "fin": 5.9795
+    },
+    {
+     "texto": "un",
+     "inicio": 5.992,
+     "fin": 6.117
+    },
+    {
+     "texto": "millón",
+     "inicio": 6.1295,
+     "fin": 6.4544999999999995
+    },
+    {
+     "texto": "y",
+     "inicio": 6.467,
+     "fin": 6.5169999999999995
+    },
+    {
+     "texto": "dos",
+     "inicio": 6.5295,
+     "fin": 6.7669999999999995
+    },
+    {
+     "texto": "millones",
+     "inicio": 6.7795,
+     "fin": 7.217
+    },
+    {
+     "texto": "de",
+     "inicio": 7.2295,
+     "fin": 7.317
+    },
+    {
+     "texto": "óvulos",
+     "inicio": 7.3294999999999995,
+     "fin": 7.7545
+    },
+    {
+     "texto": "nacen",
+     "inicio": 7.7669999999999995,
+     "fin": 8.167
+    },
+    {
+     "texto": "pero",
+     "inicio": 8.4545,
+     "fin": 8.654499999999999
+    },
+    {
+     "texto": "solo",
+     "inicio": 8.667,
+     "fin": 8.9545
+    },
+    {
+     "texto": "cuatrocientos",
+     "inicio": 8.966999999999999,
+     "fin": 9.6795
+    },
+    {
+     "texto": "y",
+     "inicio": 9.692,
+     "fin": 9.7545
+    },
+    {
+     "texto": "quinientos",
+     "inicio": 9.767,
+     "fin": 10.3045
+    },
+    {
+     "texto": "maduran",
+     "inicio": 10.317,
+     "fin": 10.767
+    },
+    {
+     "texto": "los",
+     "inicio": 11.117,
+     "fin": 11.242
+    },
+    {
+     "texto": "demás",
+     "inicio": 11.2545,
+     "fin": 11.5795
+    },
+    {
+     "texto": "permanecen",
+     "inicio": 11.591999999999999,
+     "fin": 12.242
+    },
+    {
+     "texto": "dormidos",
+     "inicio": 12.2545,
+     "fin": 12.904499999999999
+    }
+   ]
+  },
+  {
+   "texto": "Ese óvulo se formó en el ovario de tu madre mientras ella crecía en el útero de tu abuela, conectando tres generaciones y trazando la línea de vida.",
+   "inicio": 14.024,
+   "fin": 23.048,
+   "palabras": [
+    {
+     "texto": "Ese",
+     "inicio": 14.123999999999999,
+     "fin": 14.424
+    },
+    {
+     "texto": "óvulo",
+     "inicio": 14.436499999999999,
+     "fin": 14.774
+    },
+    {
+     "texto": "se",
+     "inicio": 14.786499999999998,
+     "fin": 14.924
+    },
+    {
+     "texto": "formó",
+     "inicio": 14.936499999999999,
+     "fin": 15.274
+    },
+    {
+     "texto": "en",
+     "inicio": 15.286499999999998,
+     "fin": 15.373999999999999
+    },
+    {
+     "texto": "el",
+     "inicio": 15.3865,
+     "fin": 15.5115
+    },
+    {
+     "texto": "ovario",
+     "inicio": 15.524,
+     "fin": 15.873999999999999
+    },
+    {
+     "texto": "de",
+     "inicio": 15.8865,
+     "fin": 15.998999999999999
+    },
+    {
+     "texto": "tu",
+     "inicio": 16.011499999999998,
+     "fin": 16.124
+    },
+    {
+     "texto": "madre",
+     "inicio": 16.136499999999998,
+     "fin": 16.448999999999998
+    },
+    {
+     "texto": "mientras",
+     "inicio": 16.4615,
+     "fin": 16.9115
+    },
+    {
+     "texto": "ella",
+     "inicio": 16.924,
+     "fin": 17.136499999999998
+    },
+    {
+     "texto": "crecía",
+     "inicio": 17.149,
+     "fin": 17.5865
+    },
+    {
+     "texto": "en",
+     "inicio": 17.599,
+     "fin": 17.6865
+    },
+    {
+     "texto": "el",
+     "inicio": 17.698999999999998,
+     "fin": 17.8365
+    },
+    {
+     "texto": "útero",
+     "inicio": 17.849,
+     "fin": 18.136499999999998
+    },
+    {
+     "texto": "de",
+     "inicio": 18.149,
+     "fin": 18.261499999999998
+    },
+    {
+     "texto": "tu",
+     "inicio": 18.274,
+     "fin": 18.349
+    },
+    {
+     "texto": "abuela",
+     "inicio": 18.3615,
+     "fin": 18.749
+    },
+    {
+     "texto": "conectando",
+     "inicio": 19.024,
+     "fin": 19.6115
+    },
+    {
+     "texto": "tres",
+     "inicio": 19.624,
+     "fin": 19.874
+    },
+    {
+     "texto": "generaciones",
+     "inicio": 19.886499999999998,
+     "fin": 20.636499999999998
+    },
+    {
+     "texto": "y",
+     "inicio": 20.649,
+     "fin": 20.7115
+    },
+    {
+     "texto": "trazando",
+     "inicio": 20.724,
+     "fin": 21.198999999999998
+    },
+    {
+     "texto": "la",
+     "inicio": 21.2115,
+     "fin": 21.3115
+    },
+    {
+     "texto": "línea",
+     "inicio": 21.323999999999998,
+     "fin": 21.6615
+    },
+    {
+     "texto": "de",
+     "inicio": 21.674,
+     "fin": 21.7865
+    },
+    {
+     "texto": "vida",
+     "inicio": 21.799,
+     "fin": 22.174
+    }
+   ]
+  },
+  {
+   "texto": "Así, ya existías dentro de tu bisabuela antes de nacer, una conexión física entre tú y tu ancestro que trasciende el tiempo.",
+   "inicio": 23.298,
+   "fin": 31.409999999999997,
+   "palabras": [
+    {
+     "texto": "Así",
+     "inicio": 23.398,
+     "fin": 23.798
+    },
+    {
+     "texto": "ya",
+     "inicio": 24.098,
+     "fin": 24.2355
+    },
+    {
+     "texto": "existías",
+     "inicio": 24.247999999999998,
+     "fin": 24.822999999999997
+    },
+    {
+     "texto": "dentro",
+     "inicio": 24.8355,
+     "fin": 25.135499999999997
+    },
+    {
+     "texto": "de",
+     "inicio": 25.148,
+     "fin": 25.260499999999997
+    },
+    {
+     "texto": "tu",
+     "inicio": 25.273,
+     "fin": 25.372999999999998
+    },
+    {
+     "texto": "bisabuela",
+     "inicio": 25.385499999999997,
+     "fin": 25.973
+    },
+    {
+     "texto": "antes",
+     "inicio": 25.9855,
+     "fin": 26.298
+    },
+    {
+     "texto": "de",
+     "inicio": 26.310499999999998,
+     "fin": 26.385499999999997
+    },
+    {
+     "texto": "nacer",
+     "inicio": 26.398,
+     "fin": 26.7355
+    },
+    {
+     "texto": "una",
+     "inicio": 27.072999999999997,
+     "fin": 27.223
+    },
+    {
+     "texto": "conexión",
+     "inicio": 27.2355,
+     "fin": 27.747999999999998
+    },
+    {
+     "texto": "física",
+     "inicio": 27.7605,
+     "fin": 28.185499999999998
+    },
+    {
+     "texto": "entre",
+     "inicio": 28.198,
+     "fin": 28.460499999999996
+    },
+    {
+     "texto": "tú",
+     "inicio": 28.473,
+     "fin": 28.647999999999996
+    },
+    {
+     "texto": "y",
+     "inicio": 28.6605,
+     "fin": 28.7355
+    },
+    {
+     "texto": "tu",
+     "inicio": 28.747999999999998,
+     "fin": 28.835499999999996
+    },
+    {
+     "texto": "ancestro",
+     "inicio": 28.848,
+     "fin": 29.310499999999998
+    },
+    {
+     "texto": "que",
+     "inicio": 29.323,
+     "fin": 29.448
+    },
+    {
+     "texto": "trasciende",
+     "inicio": 29.460499999999996,
+     "fin": 29.9855
+    },
+    {
+     "texto": "el",
+     "inicio": 29.997999999999998,
+     "fin": 30.098
+    },
+    {
+     "texto": "tiempo",
+     "inicio": 30.1105,
+     "fin": 30.548
+    }
+   ]
+  },
+  {
+   "texto": "¿Genio o magia? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 31.659999999999997,
+   "fin": 38.068,
+   "palabras": [
+    {
+     "texto": "Genio",
+     "inicio": 31.759999999999998,
+     "fin": 32.209999999999994
+    },
+    {
+     "texto": "o",
+     "inicio": 32.2225,
+     "fin": 32.2975
+    },
+    {
+     "texto": "magia",
+     "inicio": 32.309999999999995,
+     "fin": 32.785
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 33.66,
+     "fin": 34.1975
+    },
+    {
+     "texto": "este",
+     "inicio": 34.209999999999994,
+     "fin": 34.4225
+    },
+    {
+     "texto": "video",
+     "inicio": 34.434999999999995,
+     "fin": 34.809999999999995
+    },
+    {
+     "texto": "con",
+     "inicio": 34.8225,
+     "fin": 34.997499999999995
+    },
+    {
+     "texto": "un",
+     "inicio": 35.01,
+     "fin": 35.122499999999995
+    },
+    {
+     "texto": "amigo",
+     "inicio": 35.135,
+     "fin": 35.497499999999995
+    },
+    {
+     "texto": "que",
+     "inicio": 35.51,
+     "fin": 35.635
+    },
+    {
+     "texto": "haría",
+     "inicio": 35.647499999999994,
+     "fin": 35.91
+    },
+    {
+     "texto": "lo",
+     "inicio": 35.9225,
+     "fin": 36.022499999999994
+    },
+    {
+     "texto": "mismo",
+     "inicio": 36.035,
+     "fin": 36.434999999999995
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 36.6975,
+     "fin": 37.1975
+    }
+   ]
+  }
+ ]
+}
