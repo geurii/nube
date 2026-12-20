@@ -1,44 +1,62 @@
 {
-  "fecha": "2026-12-19T21:37:58.266Z",
+  "fecha": "2026-12-20T12:47:26.659Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 1941,
-  "ganadasDesdeElUltimoCiclo": 0,
+  "total": 2765,
+  "ganadasDesdeElUltimoCiclo": 824,
   "videos": [
+    {
+      "id": "Fu80ciWTxXA",
+      "titulo": "5 científicos que fabrican materiales en el vacío del espacio",
+      "publicado": "2026-12-20T10:52:36+00:00",
+      "vistas": 0
+    },
+    {
+      "id": "7MmRwj8_Qm0",
+      "titulo": "Hawaianos construyen laguna de 88 acres con puertas de piedra",
+      "publicado": "2026-12-20T10:36:27+00:00",
+      "vistas": 10
+    },
+    {
+      "id": "FdqyVifBBuo",
+      "titulo": "Los ingenieros dedican cientos de miles de horas a diseñar un ala",
+      "publicado": "2026-12-20T05:29:55+00:00",
+      "vistas": 154
+    },
     {
       "id": "w4REpZCp7Ss",
       "titulo": "Una bomba nuclear apagó un fuego que ardía 1064 días",
       "publicado": "2026-12-19T20:38:04+00:00",
-      "vistas": 36
+      "vistas": 746
     },
     {
       "id": "EmkL1oiHYyk",
       "titulo": "Una persona vivió dos explosiones nucleares en solo 3 días",
       "publicado": "2026-12-19T14:45:11+00:00",
-      "vistas": 863
+      "vistas": 864
     },
     {
       "id": "zwtTHOjUTsE",
       "titulo": "5 gatos que hacen el wiggle antes de saltar",
       "publicado": "2026-12-19T12:09:53+00:00",
-      "vistas": 40
+      "vistas": 55
     },
     {
       "id": "M25BnPzla5Q",
       "titulo": "Denim rígido y sus marcas únicas tras más de dos décadas",
       "publicado": "2026-12-19T04:47:41+00:00",
-      "vistas": 33
+      "vistas": 44
     },
     {
       "id": "LaTikZgcYOg",
       "titulo": "Planta marina gigante cubre 200 km² bajo el agua",
       "publicado": "2026-12-18T18:54:44+00:00",
-      "vistas": 124
+      "vistas": 159
     },
     {
       "id": "x-LyUbcnyow",
       "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
       "publicado": "2026-12-18T12:25:34+00:00",
-      "vistas": 450
+      "vistas": 472
     },
     {
       "id": "O7yddzKUAa0",
@@ -50,13 +68,13 @@
       "id": "lqNP7ofx7QM",
       "titulo": "Nematodos diminutos en minas de oro subterráneas",
       "publicado": "2026-12-18T05:40:07+00:00",
-      "vistas": 81
+      "vistas": 112
     },
     {
       "id": "rjjqcwTGbfA",
       "titulo": "Inhalador que abre tus vías en solo 5 minutos",
       "publicado": "2026-12-17T19:40:50+00:00",
-      "vistas": 13
+      "vistas": 15
     },
     {
       "id": "lY1KzSAlEZA",
@@ -74,32 +92,10 @@
       "id": "3hxHlrxj-ao",
       "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
       "publicado": "2026-12-17T05:24:26+00:00",
-      "vistas": 77
-    },
-    {
-      "id": "_wOnD800wp0",
-      "titulo": "6 minutos y el alcohol ya cambia la energía del cerebro",
-      "publicado": "2026-12-16T22:35:19+00:00",
-      "vistas": 25
-    },
-    {
-      "id": "X8h8a4L7308",
-      "titulo": "Folículo curvo produce rizo en dos planos",
-      "publicado": "2026-12-16T16:30:04+00:00",
-      "vistas": 139
-    },
-    {
-      "id": "LA-HpGMYc88",
-      "titulo": "5 científicos que hicieron levitar brazos sin tocar",
-      "publicado": "2026-12-16T11:54:04+00:00",
-      "vistas": 4
+      "vistas": 78
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-01T03:02:23.758Z",
-      "total": 1474
-    },
     {
       "fecha": "2026-12-02T03:25:50.029Z",
       "total": 1486
@@ -335,8 +331,10 @@
     {
       "fecha": "2026-12-19T21:37:58.266Z",
       "total": 1941
+    },
+    {
+      "fecha": "2026-12-20T12:47:26.659Z",
+      "total": 2765
     }
-  ],
-  "error": "feed 503",
-  "fechaError": "2026-12-20T05:33:19.911Z"
+  ]
 }
