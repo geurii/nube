@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-20T10:35:50.935Z",
+  "fecha": "2026-12-20T16:37:08.399Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 39,
+  "publicado": 40,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c",
+      "titulo": "El óvulo que naciste cuando tu abuela tenía siete semanas",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "hawaianos-construyen-laguna-de-88-acres-con-puer-eae2",
       "titulo": "Hawaianos construyen laguna de 88 acres con puertas de piedra",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "inhalador-que-abre-tus-vias-en-solo-5-minutos-b9c5",
       "titulo": "Inhalador que abre tus vías en solo 5 minutos",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "vape-70-quimicos-invisibles-que-inhalas-470f",
-      "titulo": "Vape: 70 químicos invisibles que inhalas",
       "estado": "publicado",
       "motivo": ""
     }
