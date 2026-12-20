@@ -314,6 +314,15 @@
       "turno": "2026-12-20-9",
       "estado": "listo",
       "fecha": "2026-12-20T13:07:53.333Z"
+    },
+    {
+      "slug": "uf-anuel-aa-994df",
+      "titulo": "Anuel AA - Neblina",
+      "texto": "¿Sabías que Anuel AA lanzó 'Neblina' con Ovy On The Drums? El visualizer ya supera 29 millones de vistas en la plataforma exclusivo. El tema salió a principios de 2026 y rápidamente alcanzó 29.989.752 reproducciones, convirtiéndose en uno de los videos más vistos del año actual. Su letra habla de una relación peligrosa y adictiva, lo que atrapa a la audiencia que busca emociones intensas y melodías románticas auténticas. Su energía en vivo, como el concierto en Chile, impulsa a fans a buscar el visualizer para revivir la experiencia. Descubre más sobre Anuel AA y su estilo, sus polémicas y éxitos. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Anuel AA",
+      "turno": "2026-12-20-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-20T19:10:36.827Z"
     }
   ],
   "slots": {
@@ -452,6 +461,9 @@
     "2026-12-20-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-20-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -587,7 +599,11 @@
     "Bad Bunny lidera el dominio musical en español en 2026 - Diario El Mundo",
     "Bad Bunny, el artista con mayor crecimiento en búsquedas globales de 2026 - Foro3D",
     "Bad Bunny lidera el dominio de la música en español - sipse.com",
-    "Bad Bunny se consagró en la música en español durante el 2026 - Diario Primicia"
+    "Bad Bunny se consagró en la música en español durante el 2026 - Diario Primicia",
+    "Anuel AA anuncia que será papá en concierto en vivo; tendrá un varón - Revista Fama",
+    "¡Chile es su segunda casa! Anuel AA desató la locura en su tercer round en el Santander Arena - La Hora",
+    "El cantante Anuel AA al parecer está muy mal de salud y será internado para su recuperación! #anuelprrrrr #telemundo #salud #celebrity #CaughtOnCamera - NewsBreak: Local News & Alerts",
+    "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2 - Dosya Haber"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -610,6 +626,7 @@
     "orEaBAoZoTk",
     "2hd16RLyjmQ",
     "KOR-TmrYCrM",
-    "51mXh5bWtwY"
+    "51mXh5bWtwY",
+    "TCShwfX8oJI"
   ]
 }
