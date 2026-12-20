@@ -1,0 +1,491 @@
+{
+ "duracion": 39.324,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que los ingenieros dedican cientos de miles de horas a diseñar un ala?",
+   "inicio": 0.3,
+   "fin": 5.364,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.925
+    },
+    {
+     "texto": "que",
+     "inicio": 0.9375,
+     "fin": 1.0375
+    },
+    {
+     "texto": "los",
+     "inicio": 1.05,
+     "fin": 1.2
+    },
+    {
+     "texto": "ingenieros",
+     "inicio": 1.2125,
+     "fin": 1.75
+    },
+    {
+     "texto": "dedican",
+     "inicio": 1.7625,
+     "fin": 2.2125
+    },
+    {
+     "texto": "cientos",
+     "inicio": 2.225,
+     "fin": 2.625
+    },
+    {
+     "texto": "de",
+     "inicio": 2.6374999999999997,
+     "fin": 2.7125
+    },
+    {
+     "texto": "miles",
+     "inicio": 2.7249999999999996,
+     "fin": 3.0749999999999997
+    },
+    {
+     "texto": "de",
+     "inicio": 3.0875,
+     "fin": 3.175
+    },
+    {
+     "texto": "horas",
+     "inicio": 3.1875,
+     "fin": 3.525
+    },
+    {
+     "texto": "a",
+     "inicio": 3.5374999999999996,
+     "fin": 3.5749999999999997
+    },
+    {
+     "texto": "diseñar",
+     "inicio": 3.5875,
+     "fin": 4.0625
+    },
+    {
+     "texto": "un",
+     "inicio": 4.075,
+     "fin": 4.2
+    },
+    {
+     "texto": "ala",
+     "inicio": 4.2125,
+     "fin": 4.5
+    }
+   ]
+  },
+  {
+   "texto": "Esa dedicación incluye pruebas en túneles de viento y simulaciones que evalúan sustentación y resistencia bajo distintas velocidades para cada modelo.",
+   "inicio": 5.614,
+   "fin": 14.686,
+   "palabras": [
+    {
+     "texto": "Esa",
+     "inicio": 5.7139999999999995,
+     "fin": 5.9765
+    },
+    {
+     "texto": "dedicación",
+     "inicio": 5.989,
+     "fin": 6.564
+    },
+    {
+     "texto": "incluye",
+     "inicio": 6.5765,
+     "fin": 7.0015
+    },
+    {
+     "texto": "pruebas",
+     "inicio": 7.013999999999999,
+     "fin": 7.414
+    },
+    {
+     "texto": "en",
+     "inicio": 7.4265,
+     "fin": 7.576499999999999
+    },
+    {
+     "texto": "túneles",
+     "inicio": 7.589,
+     "fin": 8.014
+    },
+    {
+     "texto": "de",
+     "inicio": 8.0265,
+     "fin": 8.1015
+    },
+    {
+     "texto": "viento",
+     "inicio": 8.114,
+     "fin": 8.439
+    },
+    {
+     "texto": "y",
+     "inicio": 8.4515,
+     "fin": 8.489
+    },
+    {
+     "texto": "simulaciones",
+     "inicio": 8.5015,
+     "fin": 9.264
+    },
+    {
+     "texto": "que",
+     "inicio": 9.2765,
+     "fin": 9.4015
+    },
+    {
+     "texto": "evalúan",
+     "inicio": 9.414,
+     "fin": 9.838999999999999
+    },
+    {
+     "texto": "sustentación",
+     "inicio": 9.8515,
+     "fin": 10.5515
+    },
+    {
+     "texto": "y",
+     "inicio": 10.564,
+     "fin": 10.6265
+    },
+    {
+     "texto": "resistencia",
+     "inicio": 10.639,
+     "fin": 11.3265
+    },
+    {
+     "texto": "bajo",
+     "inicio": 11.338999999999999,
+     "fin": 11.564
+    },
+    {
+     "texto": "distintas",
+     "inicio": 11.5765,
+     "fin": 12.1265
+    },
+    {
+     "texto": "velocidades",
+     "inicio": 12.139,
+     "fin": 12.8265
+    },
+    {
+     "texto": "para",
+     "inicio": 12.838999999999999,
+     "fin": 13.064
+    },
+    {
+     "texto": "cada",
+     "inicio": 13.0765,
+     "fin": 13.338999999999999
+    },
+    {
+     "texto": "modelo",
+     "inicio": 13.3515,
+     "fin": 13.814
+    }
+   ]
+  },
+  {
+   "texto": "Se crean alas rectangulares para entrenar, alas elípticas para eficiencia y alas delta para alta velocidad, cada una con ventajas únicas en el vuelo.",
+   "inicio": 14.936,
+   "fin": 24.512,
+   "palabras": [
+    {
+     "texto": "Se",
+     "inicio": 15.036,
+     "fin": 15.261
+    },
+    {
+     "texto": "crean",
+     "inicio": 15.2735,
+     "fin": 15.5735
+    },
+    {
+     "texto": "alas",
+     "inicio": 15.586,
+     "fin": 15.8485
+    },
+    {
+     "texto": "rectangulares",
+     "inicio": 15.861,
+     "fin": 16.5735
+    },
+    {
+     "texto": "para",
+     "inicio": 16.586,
+     "fin": 16.761
+    },
+    {
+     "texto": "entrenar",
+     "inicio": 16.7735,
+     "fin": 17.236
+    },
+    {
+     "texto": "alas",
+     "inicio": 17.486,
+     "fin": 17.761
+    },
+    {
+     "texto": "elípticas",
+     "inicio": 17.7735,
+     "fin": 18.3485
+    },
+    {
+     "texto": "para",
+     "inicio": 18.361,
+     "fin": 18.5485
+    },
+    {
+     "texto": "eficiencia",
+     "inicio": 18.561,
+     "fin": 19.211
+    },
+    {
+     "texto": "y",
+     "inicio": 19.2235,
+     "fin": 19.3735
+    },
+    {
+     "texto": "alas",
+     "inicio": 19.386,
+     "fin": 19.661
+    },
+    {
+     "texto": "delta",
+     "inicio": 19.6735,
+     "fin": 19.9735
+    },
+    {
+     "texto": "para",
+     "inicio": 19.986,
+     "fin": 20.261
+    },
+    {
+     "texto": "alta",
+     "inicio": 20.2735,
+     "fin": 20.4985
+    },
+    {
+     "texto": "velocidad",
+     "inicio": 20.511,
+     "fin": 21.0985
+    },
+    {
+     "texto": "cada",
+     "inicio": 21.3735,
+     "fin": 21.6235
+    },
+    {
+     "texto": "una",
+     "inicio": 21.636,
+     "fin": 21.8485
+    },
+    {
+     "texto": "con",
+     "inicio": 21.861,
+     "fin": 22.0235
+    },
+    {
+     "texto": "ventajas",
+     "inicio": 22.036,
+     "fin": 22.5985
+    },
+    {
+     "texto": "únicas",
+     "inicio": 22.611,
+     "fin": 23.036
+    },
+    {
+     "texto": "en",
+     "inicio": 23.0485,
+     "fin": 23.136
+    },
+    {
+     "texto": "el",
+     "inicio": 23.1485,
+     "fin": 23.261
+    },
+    {
+     "texto": "vuelo",
+     "inicio": 23.2735,
+     "fin": 23.636
+    }
+   ]
+  },
+  {
+   "texto": "La forma elegida equilibra sustentación, resistencia y la misión del avión en etapa.",
+   "inicio": 24.762,
+   "fin": 30.594,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 24.862000000000002,
+     "fin": 25.037
+    },
+    {
+     "texto": "forma",
+     "inicio": 25.049500000000002,
+     "fin": 25.3745
+    },
+    {
+     "texto": "elegida",
+     "inicio": 25.387,
+     "fin": 25.812
+    },
+    {
+     "texto": "equilibra",
+     "inicio": 25.8245,
+     "fin": 26.287
+    },
+    {
+     "texto": "sustentación",
+     "inicio": 26.299500000000002,
+     "fin": 27.0745
+    },
+    {
+     "texto": "resistencia",
+     "inicio": 27.3245,
+     "fin": 28.049500000000002
+    },
+    {
+     "texto": "y",
+     "inicio": 28.062,
+     "fin": 28.1245
+    },
+    {
+     "texto": "la",
+     "inicio": 28.137,
+     "fin": 28.2495
+    },
+    {
+     "texto": "misión",
+     "inicio": 28.262,
+     "fin": 28.6495
+    },
+    {
+     "texto": "del",
+     "inicio": 28.662,
+     "fin": 28.8245
+    },
+    {
+     "texto": "avión",
+     "inicio": 28.837,
+     "fin": 29.1245
+    },
+    {
+     "texto": "en",
+     "inicio": 29.137,
+     "fin": 29.237000000000002
+    },
+    {
+     "texto": "etapa",
+     "inicio": 29.2495,
+     "fin": 29.712
+    }
+   ]
+  },
+  {
+   "texto": "¿Rectangular o elíptica prefieres para tu avión? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 30.844,
+   "fin": 38.716,
+   "palabras": [
+    {
+     "texto": "Rectangular",
+     "inicio": 30.944000000000003,
+     "fin": 31.619
+    },
+    {
+     "texto": "o",
+     "inicio": 31.631500000000003,
+     "fin": 31.694000000000003
+    },
+    {
+     "texto": "elíptica",
+     "inicio": 31.706500000000002,
+     "fin": 32.219
+    },
+    {
+     "texto": "prefieres",
+     "inicio": 32.231500000000004,
+     "fin": 32.731500000000004
+    },
+    {
+     "texto": "para",
+     "inicio": 32.744,
+     "fin": 32.9565
+    },
+    {
+     "texto": "tu",
+     "inicio": 32.969,
+     "fin": 33.0565
+    },
+    {
+     "texto": "avión",
+     "inicio": 33.069,
+     "fin": 33.4565
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 34.319,
+     "fin": 34.856500000000004
+    },
+    {
+     "texto": "este",
+     "inicio": 34.869,
+     "fin": 35.0815
+    },
+    {
+     "texto": "video",
+     "inicio": 35.094,
+     "fin": 35.469
+    },
+    {
+     "texto": "con",
+     "inicio": 35.481500000000004,
+     "fin": 35.6565
+    },
+    {
+     "texto": "un",
+     "inicio": 35.669000000000004,
+     "fin": 35.7815
+    },
+    {
+     "texto": "amigo",
+     "inicio": 35.794000000000004,
+     "fin": 36.1565
+    },
+    {
+     "texto": "que",
+     "inicio": 36.169000000000004,
+     "fin": 36.294000000000004
+    },
+    {
+     "texto": "haría",
+     "inicio": 36.3065,
+     "fin": 36.569
+    },
+    {
+     "texto": "lo",
+     "inicio": 36.5815,
+     "fin": 36.6815
+    },
+    {
+     "texto": "mismo",
+     "inicio": 36.694,
+     "fin": 37.094
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 37.356500000000004,
+     "fin": 37.856500000000004
+    }
+   ]
+  }
+ ]
+}

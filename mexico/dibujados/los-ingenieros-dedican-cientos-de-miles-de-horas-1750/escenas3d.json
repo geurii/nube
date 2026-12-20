@@ -1,0 +1,226 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 8832,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "avion",
+     "id": "avion0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "sorpresa",
+     "variante": 0
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.747,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.747,
+   "hasta": 5.494,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.494,
+   "hasta": 7.825,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.825,
+   "hasta": 10.155,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 10.155,
+   "hasta": 12.486,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.486,
+   "hasta": 14.816,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 14.816,
+   "hasta": 17.273,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "avion0"
+  },
+  {
+   "desde": 17.273,
+   "hasta": 19.729,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona1"
+  },
+  {
+   "desde": 19.729,
+   "hasta": 22.185,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "avion0"
+  },
+  {
+   "desde": 22.185,
+   "hasta": 24.642,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 24.642,
+   "hasta": 27.683,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.683,
+   "hasta": 30.724,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 30.724,
+   "hasta": 33.591,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.591,
+   "hasta": 36.457,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular1"
+  },
+  {
+   "desde": 36.457,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "ingenieros",
+   "texto": "INGENIEROS",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "alas",
+   "texto": "ALAS",
+   "ancla": "s2.avion0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "amigo",
+   "texto": "AMIGO",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "CIENTOS MIL HORAS\nDISEÑO ALA"
+}
