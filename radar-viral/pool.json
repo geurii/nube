@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T04:08:55.342Z",
+ "actualizado": "2026-12-20T04:02:28.967Z",
  "candidatos": [
   {
    "id": "IMxztbEh8dk",
@@ -145,10 +145,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-19T20:13:05.994Z",
-   "cambiado": "2026-12-19T08:13:05.994Z"
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-20T16:04:04.356Z",
+   "cambiado": "2026-12-20T04:04:04.356Z"
   },
   {
    "id": "MlFwPnc2-Jc",
@@ -3958,10 +3958,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-19T20:13:01.331Z",
-   "cambiado": "2026-12-19T08:13:01.331Z"
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-20T16:02:35.302Z",
+   "cambiado": "2026-12-20T04:02:35.302Z"
   },
   {
    "id": "xGwMQrKV1wY",
@@ -7075,6 +7075,56 @@
    "motivoEstado": "Se trata de datos ficticios de una obra de fantasía, no es un hecho real verificable."
   },
   {
+   "id": "AfYbZDkgdDE",
+   "url": "https://www.youtube.com/shorts/AfYbZDkgdDE",
+   "titulo": "El increíble dato biológico sobre tu origen #curiosidades #ciencia #shorts",
+   "canal": "Bioverso",
+   "canalId": "UCqYkAPkcYkNI9qK2-SGJt0A",
+   "descripcion": "¿Sabías que ya existías dentro de tu abuela? Descubre la curiosa realidad biológica que conecta tu origen con las generaciones anteriores.\n\nEste video explica el fascinante proceso de la formación de los óvulos humanos. Durante el embarazo, cuando tu abuela gestaba a tu madre, esta ya portaba en sus ovarios millones de óvulos en formación. Esto significa que una parte de tu carga genética estuvo presente mucho antes de que tus padres se conocieran, marcando un hito en la biología del desarrollo.\n\nComprender cómo funciona la herencia biológica nos ayuda a valorar la continuidad de la vida a tra",
+   "etiquetas": [
+    "cuerpo humano",
+    "ingeniería humana",
+    "biología humana",
+    "capacidades extraordinarias del cuerpo",
+    "secretos del cuerpo humano",
+    "maravillas del cuerpo humano",
+    "máquina humana",
+    "funcionamiento del cuerpo humano",
+    "ciencia del cuerpo humano",
+    "resistencia humana",
+    "cerebro humano",
+    "sistema nervioso"
+   ],
+   "idioma": "es-419",
+   "categoria": "27",
+   "vistas": 668822,
+   "likes": 24400,
+   "comentarios": 392,
+   "publicado": "2026-12-18T19:00:00Z",
+   "duracionS": 51,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-20T04:02:28.967Z",
+   "suscriptores": 7690,
+   "vistasPorDia": 485795,
+   "ratio": 86.97,
+   "puntaje": 19.281,
+   "ia": {
+    "apto": true,
+    "motivo": "Describe un hecho biológico real y comprobable sobre la transmisión de material genético a través de generaciones.",
+    "tema": "Los óvulos humanos pueden contener material genético de tu bisabuela, lo que significa que ya existías dentro de ella.",
+    "familia": "cuerpo",
+    "gancho": "pregunta imposible",
+    "busqueda": "human egg contains grandmother DNA fact",
+    "por": "Cerebras"
+   },
+   "estado": "libre",
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Corrige estos errores de español (frases completas y naturales, como las diria un narrador latino; manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-20T16:03:59.012Z",
+   "cambiado": "2026-12-20T04:03:59.012Z"
+  },
+  {
    "id": "-zvSx-BrhS0",
    "url": "https://www.youtube.com/shorts/-zvSx-BrhS0",
    "titulo": "MrBeast ENSEÑO TODOS sus COCHES 😱 #mrbeast #curiosidades #datoscuriosos",
@@ -8018,6 +8068,40 @@
    "motivoEstado": "Lista de datos sobre frutas, no un hecho singular verificable."
   },
   {
+   "id": "g5ilPHZxeJM",
+   "url": "https://www.youtube.com/shorts/g5ilPHZxeJM",
+   "titulo": "This Avatar Theory Is Insane 🥶🔥",
+   "canal": "Facts Fate",
+   "canalId": "UCw3WgZJXGSme3ppoQ8vpt5g",
+   "descripcion": "",
+   "etiquetas": [],
+   "idioma": "en",
+   "categoria": "22",
+   "vistas": 3792900,
+   "likes": 170575,
+   "comentarios": 3069,
+   "publicado": "2026-07-27T18:43:44Z",
+   "duracionS": 55,
+   "consulta": "insane facts",
+   "ventanaDias": 400,
+   "consultado": "2026-12-20T04:02:28.967Z",
+   "suscriptores": 183000,
+   "vistasPorDia": 26088,
+   "ratio": 20.73,
+   "puntaje": 18.911,
+   "ia": {
+    "apto": false,
+    "motivo": "El contenido parece ser una teoría de ficción sin base científica verificable.",
+    "tema": "",
+    "familia": "otro",
+    "gancho": "",
+    "busqueda": "",
+    "por": "Cerebras"
+   },
+   "estado": "no-apto",
+   "motivoEstado": "El contenido parece ser una teoría de ficción sin base científica verificable."
+  },
+  {
    "id": "U8f_hUTN8mI",
    "url": "https://www.youtube.com/shorts/U8f_hUTN8mI",
    "titulo": "Why Do I Know",
@@ -8522,6 +8606,47 @@
    "estado": "usado",
    "motivoEstado": "respiracion-automatica-12-inhalaciones-por-minut-21ea",
    "cambiado": "2026-12-14T05:03:11.649Z"
+  },
+  {
+   "id": "PM_ipo7eHso",
+   "url": "https://www.youtube.com/shorts/PM_ipo7eHso",
+   "titulo": "¡3 Secretos Increíbles de los Cangrejos! #shorts",
+   "canal": "Animalitos del Mundo",
+   "canalId": "UCbuNcolEF8g06Vu0LR2fR3w",
+   "descripcion": "¡Los cangrejos son más sorprendentes de lo que imaginas! 😱🦀 ¿Conocías estos increíbles secretos?\n\n#Cangrejos #DatosCuriosos #Animales #Curiosidades #MundoAnimal #Shortsfeed",
+   "etiquetas": [
+    "spain",
+    "peru",
+    "Venezuela",
+    "mexico",
+    "united states",
+    "spanish"
+   ],
+   "idioma": "es",
+   "categoria": "27",
+   "vistas": 1355948,
+   "likes": 12997,
+   "comentarios": 14,
+   "publicado": "2026-11-23T16:21:46Z",
+   "duracionS": 28,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-20T04:02:28.967Z",
+   "suscriptores": 21000,
+   "vistasPorDia": 51194,
+   "ratio": 64.57,
+   "puntaje": 18.79,
+   "ia": {
+    "apto": false,
+    "motivo": "El título y la descripción son genéricos y no indican un hecho concreto verificable.",
+    "tema": "",
+    "familia": "otro",
+    "gancho": "",
+    "busqueda": "",
+    "por": "Cerebras"
+   },
+   "estado": "no-apto",
+   "motivoEstado": "El título y la descripción son genéricos y no indican un hecho concreto verificable."
   },
   {
    "id": "JU46mm1k24U",
@@ -13797,14 +13922,22 @@
   }
  ],
  "ultimoIntento": {
-  "fecha": "2026-12-19T04:08:55.342Z",
+  "fecha": "2026-12-20T04:02:28.967Z",
   "busquedas": 6,
   "unidades": 606,
-  "nuevos": 16,
-  "aptos": 7,
+  "nuevos": 3,
+  "aptos": 1,
   "errores": []
  },
  "historial": [
+  {
+   "fecha": "2026-12-20T04:02:28.967Z",
+   "busquedas": 6,
+   "unidades": 606,
+   "nuevos": 3,
+   "aptos": 1,
+   "errores": []
+  },
   {
    "fecha": "2026-12-19T04:08:55.342Z",
    "busquedas": 6,

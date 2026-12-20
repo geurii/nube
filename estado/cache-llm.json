@@ -1,46 +1,4 @@
 {
- "d4b6a0760e47dd484d9c": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Algunos stents liberan fármacos que reducen la re-obstrucción, llamados de liberación controlada efectiva.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"La frase \\\"llamados de liberación controlada efectiva\\\" es gramaticalmente incorrecta y poco clara.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797271777512
- },
- "453049f3a6e35c4b927b": {
-  "texto": "{\n  \"titulo\": \"Arteria 70% bloqueada y el stent que la abre\",\n  \"ganchoTexto\": \"STENT\\nABRE 70%\",\n  \"resumen\": \"Un sencillo tubo de metal transforma una arteria casi cerrada en vida.\",\n  \"hashtags\": [\"#stent\", \"#corazón\", \"#arteria\", \"#cardiología\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que un stent de malla metálica puede abrir una arteria con hasta setenta por ciento de obstrucción en pocos minutos?\",\n    \"El médico inserta por la arteria femoral un catéter con balón que lleva el stent hasta el punto estrecho del vaso coronario.\",\n    \"Al inflar el balón, la malla se expande, sosteniendo la pared arterial y restaurando el flujo sanguíneo al músculo cardíaco de manera inmediata total.\",\n    \"El stent queda permanentemente y se prescribe anticoagulante para evitar coágulos en el.\",\n    \"¿Prefieres arteria 70% bloqueada o usar stent? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797271778627
- },
- "2d666d274fe11283bba1": {
-  "texto": "{\"titulo\":\"Stent de 70%: la máquina que abre arterias\",\"ganchoTexto\":\"STENT 70%\\nABRE ARTERIAS\",\"resumen\":\"Un tubo de malla metálica puede restaurar el flujo sanguíneo en segundos.\",\"hashtags\":[\"#stent\",\"#coronaria\",\"#cirugía\",\"#cardiología\",\"#salud\"],\"escenas\":[\"¿Sabías que un stent puede abrir una arteria bloqueada en 70% en minutos?\",\"El médico introduce un catéter con balón por la arteria femoral hasta la zona estrecha.\",\"Al inflar el balón, la malla se expande, sosteniendo la pared arterial y devolviendo el flujo sanguíneo.\",\"El stent queda permanente y se prescribe anticoagulante para prevenir coágulos.\",\"¿Prefieres una arteria 70% bloqueada o un stent? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797271779352
- },
- "07942961b7d8b39912d6": {
-  "texto": "{\"titulo\":\"El estómago retiene comida 4 horas: ¿Qué pasa después?\",\"ganchoTexto\":\"ESTÓMAGO 4 HORA\\nCOMIDA EN TUBO\",\"resumen\":\"Descubre cómo tu cuerpo transforma la comida en menos de 72 horas.\",\"hashtags\":[\"#digestión\",\"#estómago\",\"#intestino\",\"#nutrientes\",\"#salud\"],\"escenas\":[\"¿Sabías que el estómago retiene comida durante 2 a 4 horas?\",\"En ese tiempo, el ácido gástrico convierte los alimentos en una mezcla líquida.\",\"Luego el intestino delgado, con miles de vellos, absorbe nutrientes esenciales.\",\"Todo esto ocurre en menos de 72 horas, un proceso casi invisible.\",\"¿Te atreves a dejar tu comida 4 horas? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797271794165
- },
- "2e84b457ebc3eb9d7c92": {
-  "texto": "{\n  \"titulo\": \"Estómago retiene comida 4 horas y la transforma en energía\",\n  \"ganchoTexto\": \"ESTÓMAGO 4 HORAS\\nDIGESTIÓN EN VIVO\",\n  \"resumen\": \"Observa el sorprendente viaje de la comida dentro de tu cuerpo.\",\n  \"hashtags\": [\"#digestión\", \"#estómago\", \"#intestinos\", \"#nutrición\", \"#saliva\"],\n  \"escenas\": [\n    \"¿Sabías que el estómago puede retener alimentos hasta 4 horas? Ese tiempo permite que la digestión química comience lentamente en el estómago.\",\n    \"Mientras masticas, la saliva contiene amilasa que inicia la descomposición de los carbohidratos antes de llegar al estómago y ayuda al proceso.\",\n    \"En el intestino delgado, los vellosidades aumentan la superficie a unos 250 metros cuadrados, absorbiendo glucosa, aminoácidos y grasas para el torrente sanguíneo rápidamente.\",\n    \"Todo este recorrido puede durar hasta 72 horas antes de la eliminación final.\",\n    \"¿Prefieres que digiera rápido o que tarde? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797271795157
- },
- "53deb76e49b7de864047": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797271795530
- },
- "666018161cd6050d6e56": {
-  "texto": "{\"titulo\":\"Dientes torcidos: 75 % de la gente y la evolución de la mandíbula\",\"ganchoTexto\":\"75 % DE LA GENTE\\nDENTES TORCIDOS\",\"resumen\":\"Descubre por qué la mayoría de nosotros lleva una sonrisa imperfecta y qué la causa.\",\"hashtags\":[\"#dientes\",\"#ortodoncia\",\"#genética\",\"#mandíbula\",\"#salud\"],\"escenas\":[\"¿Sabías que hasta el 75 % de la gente tiene los dientes torcidos desde infancia?\",\"Esto ocurre porque nuestras mandíbulas se encogen al dejar de masticar alimentos duros, reduciendo el espacio disponible para los dientes en nuestros.\",\"La genética también influye: si heredamos una mandíbula pequeña o dientes demasiado grandes, los dientes se superponen y se vuelven irregulares con el tiempo.\",\"Por eso, aunque parezca imposible, los dientes pueden desplazarse durante toda la vida.\",\"¿Aceptas la evolución o prefieres la ortodoncia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797289929692
- },
  "ee30dc74c93c9bbd8c92": {
   "texto": "{\"titulo\":\"El 75 % de la gente nace con dientes torcidos\",\"ganchoTexto\":\"75 % dientes torcidos\\n¿Te lo crees?\",\"resumen\":\"Un dato que cambia la forma de ver tu sonrisa.\",\"hashtags\":[\"#dientes\",\"#maloclusión\",\"#genética\",\"#mandíbula\",\"#ortodoncia\"],\"escenas\":[\"¿Sabías que el 75 % de la gente nace con los dientes torcidos?\",\"Esto sucede cuando la mandíbula se encoge al dejar de masticar alimentos duros, reduciendo el espacio disponible para cada diente de su.\",\"La genética también influye: si heredamos una mandíbula pequeña o dientes demasiado grandes, los dientes se superponen y se vuelven irregulares con el tiempo.\",\"Por eso, aunque parezca imposible, los dientes pueden desplazarse durante toda la vida.\",\"¿Evolución o ortodoncia? Comparte este video con un amigo que haría lo mismo, sígueme para probarlo y mira\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1756,47 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1797707752483
+ },
+ "33089e26be044568132e": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"PM_ipo7eHso\",\n      \"apto\": false,\n      \"motivo\": \"El título y la descripción son genéricos y no indican un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"AfYbZDkgdDE\",\n      \"apto\": true,\n      \"motivo\": \"Describe un hecho biológico real y comprobable sobre la transmisión de material genético a través de generaciones.\",\n      \"tema\": \"Los óvulos humanos pueden contener material genético de tu bisabuela, lo que significa que ya existías dentro de ella.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"human egg contains grandmother DNA fact\"\n    },\n    {\n      \"id\": \"g5ilPHZxeJM\",\n      \"apto\": false,\n      \"motivo\": \"El contenido parece ser una teoría de ficción sin base científica verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797739352487
+ },
+ "6ea66ae29859d02a1739": {
+  "texto": "{\"titulo\":\"Mujer lleva 6 millones de óvulos de su bisabuela\",\"ganchoTexto\":\"6 MILLONES DE ÓVULOS\\nEN TU ABUELO\",\"resumen\":\"Descubre cómo una sola mujer contiene la reserva reproductiva de tres generaciones.\",\"hashtags\":[\"#ovulos\",\"#genética\",\"#embarazo\",\"#biología\",\"#mujer\"],\"escenas\":[\"¿Sabías que un feto femenino lleva 6 millones de óvulos a los cuatro meses?\",\"Estos óvulos se desarrollan en el útero de su madre, antes de que ella nazca, y serán su única reserva reproductiva para.\",\"Así, una mujer lleva en su interior los futuros óvulos de sus nietas, creando una conexión biológica entre tres generaciones simultáneas desde el embarazo.\",\"Los óvulos se forman mientras la madre está en vientre de su abuela.\",\"¿Magia o biología? ¿Te sorprende realmente hoy? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797739433172
+ },
+ "a389479be7b60d643370": {
+  "texto": "{\"titulo\":\"Mujer lleva 6 millones de óvulos de su bisabuela\",\"ganchoTexto\":\"6 MILLONES DE ÓVULOS\\nEN TU VIENTRE\",\"resumen\":\"Descubre cómo una mujer lleva dentro los futuros óvulos de sus nietas, conectando tres generaciones en un solo cuerpo.\",\"hashtags\":[\"#ovulos\",\"#generaciones\",\"#biologia\",\"#maternidad\",\"#descubrimiento\"],\"escenas\":[\"¿Sabías que un feto femenino lleva 6 millones de óvulos a los cuatro meses exactos?\",\"Estos óvulos se forman mientras la madre está en su vientre, antes de nacer, y serán la única reserva reproductiva que tendrá.\",\"Así, una mujer lleva dentro los futuros óvulos de sus nietas, creando una conexión biológica entre tres generaciones simultáneas dentro de su propio cuerpo.\",\"Los óvulos se forman mientras la madre está en vientre de su abuela.\",\"¿Genio o engaño? Comparte este video con un amigo que haría lo mismo, sígueme ahora para ver más.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797739436160
+ },
+ "10551840ebfd7c0825b6": {
+  "texto": "{\n  \"titulo\": \"Mujer lleva 6 millones de óvulos de su bisabuela\",\n  \"ganchoTexto\": \"6 MILLONES DE ÓVULOS\\nEN TU ABUELA\",\n  \"resumen\": \"Una sorprendente conexión biológica une a madre, hija y nieta desde el vientre.\",\n  \"hashtags\": [\"#ovulos\", \"#generaciones\", \"#biología\", \"#embarazo\", \"#mujer\"],\n  \"escenas\": [\n    \"¿Sabias que un feto femenino lleva seis millones de óvulos a los cuatro meses?\",\n    \"Estos óvulos se forman mientras la madre está en su vientre, antes de nacer, y serán la única reserva reproductiva que tendrá.\",\n    \"Así, una mujer lleva dentro los futuros óvulos de sus nietas, creando una conexión biológica entre tres generaciones simultáneas dentro de su propio cuerpo.\",\n    \"Los óvulos se forman mientras la madre está en vientre de su abuela.\",\n    \"¿Crees que es asombroso o aterrador? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797739436782
+ },
+ "7b80fb747765082142aa": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Título: \\\"Mujer lleva 6 millones de óvulos de su bisabuela\\\" (la afirmación de que los óvulos provienen de la bisabuela no está respaldada por el texto fuente)\",\n    \"Titular en pantalla: \\\"6 MILLONES DE ÓVULOS / EN TU ABUELA\\\" (implica que los óvulos están en la abuela, lo cual no se afirma en el texto fuente)\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"¿Sabias que...\\\" debería ser \\\"¿Sabías que...\\\"\",\n    \"Frase \\\"Los óvulos se forman mientras la madre está en vientre de su abuela\\\" suena incompleta; se esperaría \\\"en el vientre\\\"\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797739437352
+ },
+ "a68585854c3e553c3c94": {
+  "texto": "{\n  \"titulo\": \"Feto femenino lleva 7 millones de óvulos a los cuatro meses\",\n  \"ganchoTexto\": \"7 MILLONES DE ÓVULOS\\nEN CUATRO MESES\",\n  \"resumen\": \"Explora el sorprendente proceso que ocurre dentro del vientre materno antes del nacimiento.\",\n  \"hashtags\": [\"#ovulos\", \"#embarazo\", \"#biología\", \"#generaciones\", \"#fertilidad\"],\n  \"escenas\": [\n    \"¿Sabías que un feto femenino lleva 7 millones de óvulos a los cuatro meses? Ocurre antes de que nazca la madre.\",\n    \"Al nacer, la niña ya posee entre un millón y dos millones de óvulos, los cuales disminuirán durante su vida reproductiva total.\",\n    \"Así, una mujer lleva dentro los futuros óvulos de sus nietas, creando una conexión biológica entre tres generaciones simultáneas dentro de su cuerpo propio.\",\n    \"Los óvulos se forman cuando la madre está en vientre de su abuela.\",\n    \"¿Realmente asombroso o inquietante para ti, verdaderamente? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797739438563
+ },
+ "0bb03777fb715514b68e": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta artículo en \\\"en vientre de su abuela\\\" (debe ser \\\"en el vientre de su abuela\\\").\",\n    \"Frase redundante y de relleno: \\\"¿Realmente asombroso o inquietante para ti, verdaderamente?\\\" contiene palabras de relleno \\\"realmente\\\" y \\\"verdaderamente\\\".\",\n    \"Pregunta sin sujeto claro en \\\"¿Realmente asombroso o inquietante para ti, verdaderamente?\\\".\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797739439007
  }
 }

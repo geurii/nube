@@ -1,15 +1,12 @@
 {
+ "fecha": "2026-12-20",
  "usadas": {
-  "Cerebras": 34,
-  "Groq": 30,
-  "OVHcloud": 2
+  "Cerebras": 5,
+  "Groq": 2
  },
  "limites": {
-  "Cohere": 24,
-  "OpenRouter": 4,
-  "Groq": 20,
-  "Cerebras": 2
+  "Cohere": 3,
+  "Groq": 2
  },
- "agotados": {},
- "fecha": "2026-12-19"
+ "agotados": {}
 }
