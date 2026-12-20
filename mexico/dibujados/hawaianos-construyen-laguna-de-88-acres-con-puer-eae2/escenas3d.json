@@ -1,0 +1,210 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 1574,
+ "origen": "Gemini/gemini-flash-latest",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "oceano",
+   "piezas": [
+    {
+     "tipo": "peces",
+     "id": "peces0",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "peces",
+     "id": "peces1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "peces",
+     "id": "peces1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "celular",
+     "id": "celular0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "sorpresa",
+     "variante": 2
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.891,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.891,
+   "hasta": 5.782,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 5.782,
+   "hasta": 8.034,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "peces0"
+  },
+  {
+   "desde": 8.034,
+   "hasta": 10.287,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "peces0"
+  },
+  {
+   "desde": 10.287,
+   "hasta": 12.54,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "peces0"
+  },
+  {
+   "desde": 12.54,
+   "hasta": 14.792,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "peces0"
+  },
+  {
+   "desde": 14.792,
+   "hasta": 17.152,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.152,
+   "hasta": 19.513,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "peces1"
+  },
+  {
+   "desde": 19.513,
+   "hasta": 21.873,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.873,
+   "hasta": 24.234,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "peces1"
+  },
+  {
+   "desde": 24.234,
+   "hasta": 27.311,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.311,
+   "hasta": 30.388,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "peces1"
+  },
+  {
+   "desde": 30.388,
+   "hasta": 33.071,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "celular0"
+  },
+  {
+   "desde": 33.071,
+   "hasta": 35.753,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona1"
+  },
+  {
+   "desde": 35.753,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 2,
+   "palabra": "peces",
+   "texto": "PECES",
+   "ancla": "s2.peces1.cuerpo",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "88 ACRES DE PIEDRA\nPORTAS MÁKĀHĀ"
+}
