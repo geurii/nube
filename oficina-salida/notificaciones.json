@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxvpow3jmpjl",
+    "fecha": "2026-12-20T10:37:10.399Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Hawaianos construyen laguna de 88 acres con puertas de piedra\": Buffer pidió esperar (límite de uso): reintenta en 203549 s"
+  },
+  {
+    "id": "mxvpnflrh68s",
+    "fecha": "2026-12-20T10:36:02.367Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Hawaianos construyen laguna de 88 acres con puertas de piedra\" quedó PÚBLICO ahora mismo: https://youtu.be/7MmRwj8_Qm0"
+  },
+  {
     "id": "mxveryyck5i8",
     "fecha": "2026-12-20T05:31:38.292Z",
     "canal": "lqns",
@@ -644,21 +660,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 125 rechazados y 209 errores. Próximo ciclo en 10 h."
-  },
-  {
-    "id": "mxhej074cq6w",
-    "fecha": "2026-12-10T10:15:53.536Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"ESCUCHA EL ENIGMA\n¿QUIÉN LO HACÍA?\" quedó PÚBLICO ahora mismo: https://youtu.be/zJWP7BAfinE"
-  },
-  {
-    "id": "mxhbmg2idj1m",
-    "fecha": "2026-12-10T08:54:35.226Z",
-    "canal": "lqns",
-    "tipo": "alerta",
-    "titulo": "No se pudo publicar en TikTok",
-    "texto": "\"5 secretos que cambiaron la historia de fraudes y tesoros\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
   }
 ]
