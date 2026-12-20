@@ -1,28 +1,4 @@
 {
- "4b60616346ee34dad7ac": {
-  "texto": "{\"titulo\":\"Ampolla de sangre muestra tres colores sorprendentes\",\"ganchoTexto\":\"AMPOLLA DE SANGRE\\nTRES COLORES\",\"resumen\":\"Descubre por qué las ampollas de sangre cambian de color y qué ocurre bajo tu piel.\",\"hashtags\":[\"#ampollas\",\"#sangre\",\"#piel\",\"#salud\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que una ampolla de sangre puede mostrarse en tres colores diferentes?\",\"Cuando los capilares se rompen bajo la epidermis, la sangre se acumula formando una burbuja protectora que parece una ampolla rojiza inmediata.\",\"Estas ampollas aparecen por fricción o golpes bruscos, frecuentemente en dedos, pies o áreas óseas, y el organismo las mantiene intactas para evitar infecciones.\",\"Su interior es estéril; romperla solo aumenta el riesgo de infección grave inmediato.\",\"¿Dejarla intacta o romperla? Tú decides. Comparte este video con un amigo que haría lo mismo, ahora sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797308067998
- },
- "a457abf7e200a7031c25": {
-  "texto": "{\n  \"titulo\": \"Ampolla de sangre en dos partes del cuerpo\",\n  \"ganchoTexto\": \"AMPOLLA DE SANGRE\\nEN DOS LUGARES\",\n  \"resumen\": \"Aprende el sorprendente mecanismo que protege tu piel y el riesgo de romperla.\",\n  \"hashtags\": [\"#ampollas\", \"#sangre\", \"#piel\", \"#salud\", \"#prevención\"],\n  \"escenas\": [\n    \"¿Sabías que una ampolla de sangre puede formarse en dos lugares diferentes del cuerpo?\",\n    \"Cuando los capilares bajo la epidermis se rompen, la sangre llena la burbuja creando una ampolla rojiza o morada al instante visual.\",\n    \"Estas ampollas aparecen por fricción fuerte o golpes bruscos, sobre dedos, pies o áreas óseas, y el cuerpo las protege para evitar infecciones serias.\",\n    \"Su interior es estéril; romperla solo aumenta el riesgo de infección grave inmediata.\",\n    \"¿Dejarla intacta o romperla ahora sin dudar? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797308068959
- },
- "fe810e92aa57af383ead": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Una ampolla de sangre puede formarse en dos lugares diferentes del cuerpo\",\n    \"Ampolla de sangre en dos partes del cuerpo\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797308069435
- },
- "81e892cd3e1543ba90f6": {
-  "texto": "{\"titulo\":\"Ampolla de sangre: 2 lugares secretos en el pie\",\"ganchoTexto\":\"AMPOLLA DE SANGRE\\n2 LUGARES SECRETO\",\"resumen\":\"Aprende cómo se forman y por qué no debes romper una ampolla de sangre.\",\"hashtags\":[\"#sangre\",\"#blister\",\"#pie\",\"#salud\",\"#curiosidad\"],\"escenas\":[\"¿Sabías que una ampolla de sangre puede aparecer en dos lugares del pie?\",\"Cuando los capilares bajo la epidermis se rompen, la sangre llena la burbuja, cambiando su color a rojo oscuro y es una.\",\"Se manifiestan principalmente en el dedo gordo y el dedo meñique, pero también pueden aparecer en el anteojo del pie de la toma del.\",\"El interior permanece estéril; romperla expone a bacterias y aumenta infección de la.\",\"¿Dejarla intacta o romperla? Comparte este video con un amigo que haría lo mismo, sígueme para el riesgo.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797308071591
- },
  "bdd27b904f5add29db55": {
   "texto": "{\"titulo\":\"Un pie que crea una ampolla roja en dos lugares\",\"ganchoTexto\":\"AMPOLLA DE SANGRE\\nEN DOS LUGARES\",\"resumen\":\"Descubre cómo una ampolla de sangre se forma y dónde aparece en el pie.\",\"hashtags\":[\"#blister\",\"#sangre\",\"#pie\",\"#curacion\",\"#infeccion\"],\"escenas\":[\"¿Sabías que una ampolla de sangre puede aparecer en dos lugares del pie?\",\"Cuando los capilares bajo la epidermis se rompen, la sangre llena la burbuja y cambia a rojo oscuro y permanece estéril solo.\",\"Se manifiestan en parte superior de los dedos, especialmente el meñique, y también en la inferior del dedo gordo y la bola del pie.\",\"Interior permanece estéril; romperla expone a bacterias y aumenta riesgo de infección total.\",\"¿Dejarla intacta o romperla? Comparte este video con un amigo que haría lo mismo, sígueme en esa situación.\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1774,29 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797761187591
+ },
+ "cfff71b53f99c85f61ba": {
+  "texto": "{\"titulo\":\"Óvulo creado en el útero de tu abuela a las siete semanas\",\"ganchoTexto\":\"ÓVULO DE 7 SEMANAS\\nEN TU ABUELA\",\"resumen\":\"Descubre cómo una sola célula une a tres generaciones en tu cuerpo.\",\"hashtags\":[\"#óvulos\",\"#biología\",\"#genética\",\"#mujeres\",\"#continuidad\"],\"escenas\":[\"¿Sabías que el óvulo que eres nació cuando tu abuela tenía siete semanas?\",\"Todas las mujeres nacen con entre un millón y dos millones de óvulos reservados y listas para la vida.\",\"De esos, solo entre cuatrocientos y quinientos llegarán a madurar y ser liberados.\",\"Ese óvulo fue creado dentro del ovario de tu madre mientras ella crecía en el útero de tu abuela, conectando tres generaciones en un solo instante histórico.\",\"¿Crees que es magia o pura biología? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797782849577
+ },
+ "e21f4832c318645afa09": {
+  "texto": "{\"titulo\":\"El óvulo que eres nació cuando tu abuela tenía siete semanas\",\"ganchoTexto\":\"¿SABÍAS QUE\\nEL OVULO NACE EN 7 SEMANAS?\",\"resumen\":\"Un dato biológico que conecta tres generaciones en un instante.\",\"hashtags\":[\"#biología\",\"#genética\",\"#ovulación\",\"#reproducción\",\"#ciencia\"],\"escenas\":[\"¿Sabías que el óvulo que eres nació cuando tu abuela tenía siete semanas?\",\"Todas las mujeres nacen con entre un millón y dos millones de óvulos, pero solo entre cuatrocientos y quinientos alcanzan la maduración.\",\"Ese óvulo se formó dentro del ovario de tu madre mientras ella crecía en el útero de tu abuela, conectando tres generaciones en un solo instante. \",\"El óvulo que te creó fue generado por tu bisabuela, lo que significa que ya existías dentro de ella antes de nacer. \",\"¿Genio o magia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797782850270
+ },
+ "d7eed69b3135c1f72aed": {
+  "texto": "{\"titulo\":\"El óvulo que naciste cuando tu abuela tenía siete semanas\",\"ganchoTexto\":\"NUEVE GENERACIONES\\nÓVULO ANCESTRAL\",\"resumen\":\"Conoce la sorprendente verdad sobre cómo tus óvulos se formaron antes de nacer\",\"hashtags\":[\"#ovulo\",\"#generaciones\",\"#biologia\",\"#genetica\",\"#ciencia\"],\"escenas\":[\"¿Sabías que el óvulo que eres nació cuando tu abuela tenía siete semanas?\",\"Entre un millón y dos millones de óvulos nacen, pero solo cuatrocientos y quinientos maduran, los demás permanecen dormidos.\",\"Ese óvulo se formó en el ovario de tu madre mientras ella crecía en el útero de tu abuela, conectando tres generaciones y trazando la línea de vida.\",\"Así, ya existías dentro de tu bisabuela antes de nacer, una conexión física entre tú y tu ancestro que trasciende el tiempo.\",\"¿Genio o magia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797782851832
+ },
+ "a84439f906664bca9994": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797782852326
  }
 }

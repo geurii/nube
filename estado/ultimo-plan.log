@@ -1,18 +1,41 @@
 publicar=1
-Radar viral: lista de hace 6.0 h, no se gasta cuota.
-Probando tema: Cómo actúa la anestesia local bloqueando los nervios en el cuerpo.
-  respaldo viral: 654.917 vistas · Dr. Healthcare  · https://www.youtube.com/shorts/L5wgtDjUGwU
-  Mwmbl (how local anesthesia works inside the body): 6 resultados, 6 relevantes
-    sciencefriday.com: sirve (directo, 19223 letras)
-    futurity.org: no habla del tema (2/5 palabras clave)
-    slideshare.net: no se pudo leer (directo: poco texto; archivo 429; lector 401)
-    github.com: no habla del tema (0/5 palabras clave)
-    fortune.com: sirve (directo, 21459 letras)
-    scientificamerican.com: sirve (directo, 21236 letras)
-  páginas útiles: 3 (sciencefriday.com, fortune.com, scientificamerican.com)
-  fuentes: sciencefriday.com, fortune.com, scientificamerican.com
-Gemini/gemini-flash-latest: The operation was aborted due to timeout
-Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: lista de hace 12.1 h, no se gasta cuota.
+Probando tema: La leche materna contiene anticuerpos y factores de crecimiento que fortalecen el sistema inmunológico del bebé.
+  respaldo viral: 17.820.756 vistas · Doctor Myro · https://www.youtube.com/shorts/zLU4BrywWNw
+  Mwmbl (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
+  DuckDuckGo (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
+  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
+  Bing (breast milk contains antibodies growth factors benefits infant): 0 resultados, 0 relevantes
+  Mwmbl (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
+  DuckDuckGo (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
+  Bing (breast milk contains antibodies growth factors benefits infant explained): 0 resultados, 0 relevantes
+  Mwmbl (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
+  DuckDuckGo (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
+  Bing (breast milk contains antibodies growth factors benefits infant facts): 0 resultados, 0 relevantes
+  páginas útiles: 0
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Los óvulos humanos pueden contener material genético de tu bisabuela, lo que significa que ya existías dentro de ella.
+  respaldo viral: 668.822 vistas · Bioverso · https://www.youtube.com/shorts/AfYbZDkgdDE
+  Mwmbl (human egg contains grandmother DNA fact): 0 resultados, 0 relevantes
+  DuckDuckGo (human egg contains grandmother DNA fact): 0 resultados, 0 relevantes
+  DuckDuckGo lite (human egg contains grandmother DNA fact): 8 resultados, 3 relevantes
+  Bing (human egg contains grandmother DNA fact): 0 resultados, 0 relevantes
+    au.lifestyle.yahoo.com: sirve (directo, 4791 letras)
+    extendfertility.com: sirve (directo, 5098 letras)
+    bbc.com: sirve (directo, 11409 letras)
+  páginas útiles: 3 (au.lifestyle.yahoo.com, extendfertility.com, bbc.com)
+  fuentes: au.lifestyle.yahoo.com, extendfertility.com, bbc.com
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
 OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
 OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
@@ -23,55 +46,11 @@ NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 400 · {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_
-NVIDIA NIM: sin modelo
-  título cambiado porque contaba el giro antes de tiempo ("Anestesiólogo cuenta 10 y bloquea el dolor" → "El anestesiólogo cuenta del 10 antes de que pierdas memoria")
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  título cambiado porque contaba el giro antes de tiempo ("Anestesia: cuenta del 10 y bloquea el dolor" → "La anestesia hace que cuentes del 10 y pierdas la memoria")
-NVIDIA NIM: sin modelo
-  aplazado 12 h: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):
-Probando tema: Los antiguos hawaianos construyeron círculos de piedra en la costa para crear piscinas de lava que permiten que los peces jóvenes entren y crezcan protegidos
-  respaldo viral: 22.406.229 vistas · SelfBuilt · https://www.youtube.com/shorts/IMxztbEh8dk
-  Mwmbl (hawaiian stone fish ponds purpose): 2 resultados, 2 relevantes
-  DuckDuckGo (hawaiian stone fish ponds purpose): 0 resultados, 0 relevantes
-  DuckDuckGo lite (hawaiian stone fish ponds purpose): 9 resultados, 8 relevantes
-    laughingsquid.com: no habla del tema (2/5 palabras clave)
-    doi.org: no habla del tema (1/5 palabras clave)
-    nps.gov: no se pudo leer (directo 500; archivo 429; lector cerrado)
-    hawaii-guide.com: sirve (directo, 9347 letras)
-    alakaialoha.com: sirve (directo, 10029 letras)
-    fisheries.noaa.gov: sirve (directo, 5659 letras)
-    islandhopperguides.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    grokipedia.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
-    islandhopperguides.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
-    wildlifemanagement.institute: no se pudo leer (directo 403; archivo 429; lector cerrado)
-  páginas útiles: 3 (hawaii-guide.com, alakaialoha.com, fisheries.noaa.gov)
-  fuentes: hawaii-guide.com, alakaialoha.com, fisheries.noaa.gov
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
-Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
-OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"65d7d449080ac20aeec9a37623d0e75b" }
-OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"a3f2b06c57aca77dc470c70236e0d869" }
-OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"90eff207ccca1436f7216a59bdce5c16" }
-Todas las IA están en su límite por minuto: se espera 9 s y se reintenta (ronda 2 de 3).
+  título cambiado porque contaba el giro antes de tiempo ("Óvulo creado en el útero de tu abuela a las siete semanas" → "El óvulo que eres nació cuando tu abuela tenía siete semanas")
 NVIDIA NIM: sin modelo
 Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
-Todas las IA están en su límite por minuto: se espera 5 s y se reintenta (ronda 3 de 3).
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per network. Retry after 
-Pollinations: limite gratis por IP; descansa 1 minuto.
-Todas las IA están en su límite por minuto: se espera 6 s y se reintenta (ronda 2 de 3).
-NVIDIA NIM: sin modelo
-Tema listo: hawaianos-construyen-laguna-de-88-acres-con-puer-eae2
-temas=["hawaianos-construyen-laguna-de-88-acres-con-puer-eae2"]
+Tema listo: el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c
+temas=["el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c"]
 motivo=ok

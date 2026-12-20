@@ -3957,11 +3957,11 @@
     "busqueda": "breast milk contains antibodies growth factors benefits infant",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-20T16:02:35.302Z",
-   "cambiado": "2026-12-20T04:02:35.302Z"
+   "cambiado": "2026-12-20T16:06:51.356Z"
   },
   {
    "id": "xGwMQrKV1wY",
@@ -7118,11 +7118,11 @@
     "busqueda": "human egg contains grandmother DNA fact",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Corrige estos errores de español (frases completas y naturales, como las diria un narrador latino; manten el total de palabras):",
+   "estado": "usado",
+   "motivoEstado": "el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c",
    "fallos": 1,
    "aplazadoHasta": "2026-12-20T16:03:59.012Z",
-   "cambiado": "2026-12-20T04:03:59.012Z"
+   "cambiado": "2026-12-20T16:07:32.333Z"
   },
   {
    "id": "-zvSx-BrhS0",
