@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxw2n340wxhg",
+    "fecha": "2026-12-20T16:39:41.184Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"El óvulo que naciste cuando tu abuela tenía siete semanas\": Buffer pidió esperar (límite de uso): reintenta en 181799 s"
+  },
+  {
+    "id": "mxw2k5z8a5r5",
+    "fecha": "2026-12-20T16:37:24.932Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"El óvulo que naciste cuando tu abuela tenía siete semanas\" quedó PÚBLICO ahora mismo: https://youtu.be/1sztQu-WcaU"
+  },
+  {
     "id": "mxvt1fusbakv",
     "fecha": "2026-12-20T12:10:54.724Z",
     "canal": "lqns",
@@ -641,23 +657,5 @@
     "tipo": "reporte",
     "titulo": "Video subido a YouTube",
     "texto": "\"5 secretos de robos legendarios que dejaron millones sin rastro\" quedó PÚBLICO ahora mismo: https://youtu.be/bQwJuTgrwQU"
-  },
-  {
-    "id": "mxigp2s56vxw",
-    "fecha": "2026-12-11T04:04:22.229Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 210 errores. Próximo ciclo en 21 h."
-  },
-  {
-    "id": "mxigo8mfbfqe",
-    "fecha": "2026-12-11T04:03:43.143Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 4 intentos: El material menciona la emisión de 120 millones de toneladas de SO₂ y su efecto en cosechas europeas, pero no afirma que el cielo se volvió amarillento. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 209 errores. No se publica. Próximo ciclo en 21 h."
   }
 ]
