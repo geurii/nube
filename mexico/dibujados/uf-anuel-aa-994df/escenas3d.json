@@ -1,0 +1,239 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2872,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-anuel-aa"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-anuel-aa"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-anuel-aa"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-anuel-aa"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-anuel-aa"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.391,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.391,
+   "hasta": 4.783,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 4.783,
+   "hasta": 7.174,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.174,
+   "hasta": 9.468,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.468,
+   "hasta": 11.763,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.763,
+   "hasta": 14.058,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.058,
+   "hasta": 16.352,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.352,
+   "hasta": 18.459,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.459,
+   "hasta": 20.567,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.567,
+   "hasta": 22.674,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.674,
+   "hasta": 25.439,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.439,
+   "hasta": 28.204,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.204,
+   "hasta": 30.551,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.551,
+   "hasta": 32.897,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 32.897,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Anuel",
+   "texto": "ANUEL AA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "29 millones",
+   "texto": "29 MILLONES",
+   "ancla": "s0.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "Anuel",
+   "texto": "ANUEL AA",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Descubre",
+   "texto": "DESCUBRE",
+   "ancla": "s4.bombilla1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "29 millones",
+   "texto": "29 millones de vistas"
+  },
+  {
+   "frase": 1,
+   "palabra": "2026",
+   "texto": "2026"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Neblina viral ahora"
+}

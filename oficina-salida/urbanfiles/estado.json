@@ -321,7 +321,7 @@
       "texto": "¿Sabías que Anuel AA lanzó 'Neblina' con Ovy On The Drums? El visualizer ya supera 29 millones de vistas en la plataforma exclusivo. El tema salió a principios de 2026 y rápidamente alcanzó 29.989.752 reproducciones, convirtiéndose en uno de los videos más vistos del año actual. Su letra habla de una relación peligrosa y adictiva, lo que atrapa a la audiencia que busca emociones intensas y melodías románticas auténticas. Su energía en vivo, como el concierto en Chile, impulsa a fans a buscar el visualizer para revivir la experiencia. Descubre más sobre Anuel AA y su estilo, sus polémicas y éxitos. Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Anuel AA",
       "turno": "2026-12-20-15",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-20T19:10:36.827Z"
     }
   ],
@@ -463,7 +463,8 @@
       "hecho": true
     },
     "2026-12-20-15": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
