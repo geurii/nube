@@ -1,38 +1,44 @@
 {
-  "fecha": "2026-12-20T12:47:26.659Z",
+  "fecha": "2026-12-20T21:53:31.373Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 2765,
-  "ganadasDesdeElUltimoCiclo": 824,
+  "total": 3930,
+  "ganadasDesdeElUltimoCiclo": 1165,
   "videos": [
+    {
+      "id": "1sztQu-WcaU",
+      "titulo": "El óvulo que naciste cuando tu abuela tenía siete semanas",
+      "publicado": "2026-12-20T16:37:36+00:00",
+      "vistas": 1009
+    },
     {
       "id": "Fu80ciWTxXA",
       "titulo": "5 científicos que fabrican materiales en el vacío del espacio",
       "publicado": "2026-12-20T10:52:36+00:00",
-      "vistas": 0
+      "vistas": 1
     },
     {
       "id": "7MmRwj8_Qm0",
       "titulo": "Hawaianos construyen laguna de 88 acres con puertas de piedra",
       "publicado": "2026-12-20T10:36:27+00:00",
-      "vistas": 10
+      "vistas": 60
     },
     {
       "id": "FdqyVifBBuo",
       "titulo": "Los ingenieros dedican cientos de miles de horas a diseñar un ala",
       "publicado": "2026-12-20T05:29:55+00:00",
-      "vistas": 154
+      "vistas": 208
     },
     {
       "id": "w4REpZCp7Ss",
       "titulo": "Una bomba nuclear apagó un fuego que ardía 1064 días",
       "publicado": "2026-12-19T20:38:04+00:00",
-      "vistas": 746
+      "vistas": 739
     },
     {
       "id": "EmkL1oiHYyk",
       "titulo": "Una persona vivió dos explosiones nucleares en solo 3 días",
       "publicado": "2026-12-19T14:45:11+00:00",
-      "vistas": 864
+      "vistas": 855
     },
     {
       "id": "zwtTHOjUTsE",
@@ -44,13 +50,13 @@
       "id": "M25BnPzla5Q",
       "titulo": "Denim rígido y sus marcas únicas tras más de dos décadas",
       "publicado": "2026-12-19T04:47:41+00:00",
-      "vistas": 44
+      "vistas": 187
     },
     {
       "id": "LaTikZgcYOg",
       "titulo": "Planta marina gigante cubre 200 km² bajo el agua",
       "publicado": "2026-12-18T18:54:44+00:00",
-      "vistas": 159
+      "vistas": 161
     },
     {
       "id": "x-LyUbcnyow",
@@ -87,19 +93,9 @@
       "titulo": "5 investigadores que modificaron el microbioma sin cambiar la salud",
       "publicado": "2026-12-17T10:40:40+00:00",
       "vistas": 9
-    },
-    {
-      "id": "3hxHlrxj-ao",
-      "titulo": "Entre 150 y 250 personas donan cuerpo a la ciencia cada año",
-      "publicado": "2026-12-17T05:24:26+00:00",
-      "vistas": 78
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-02T03:25:50.029Z",
-      "total": 1486
-    },
     {
       "fecha": "2026-12-03T08:07:47.001Z",
       "total": 1487
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-20T12:47:26.659Z",
       "total": 2765
+    },
+    {
+      "fecha": "2026-12-20T21:53:31.373Z",
+      "total": 3930
     }
   ]
 }
