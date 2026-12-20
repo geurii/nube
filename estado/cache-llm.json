@@ -1,16 +1,4 @@
 {
- "0a948a0c516bd6eeacf7": {
-  "texto": "{\"titulo\":\"Alcohol altera genes cerebrales en solo 6 minutos\",\"ganchoTexto\":\"CAMBIO GENÉTICO\\nEN 6 MINUTOS\",\"resumen\":\"Una simple copa puede reprogramar tu cerebro antes de que lo notes.\",\"hashtags\":[\"#alcohol\",\"#cerebro\",\"#genética\",\"#neurociencia\",\"#adicción\"],\"escenas\":[\"¿Sabías que en solo 6 minutos el alcohol ya altera la actividad genética cerebral?\",\"Incluso antes de que percibas la embriaguez, el cerebro empieza a usar el alcohol como fuente de energía en lugar de glucosa.\",\"Este cambio rápido modifica los receptores de dopamina, alterando la memoria y la respuesta de recompensa, lo que explica los antojos intensos en el.\",\"En realidad, el alcohol no solo afecta al cerebro, también reprograma genes temporales.\",\"¿Es ventaja evolutiva o trampa mortal? Comparte este video con un amigo que haría lo mismo, también sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797329910140
- },
- "d77802721c938daa7bca": {
-  "texto": "{\"titulo\":\"El alcohol reprograma tu ADN en solo 6 minutos\",\"ganchoTexto\":\"ALCOHOL EN 6 MIN\\nREPROGRAMA GENOMA\",\"resumen\":\"Una sola bebida transforma tu cerebro en cuestión de minutos.\",\"hashtags\":[\"alcohol\",\"genética\",\"cerebro\",\"neurociencia\",\"adictivo\"],\"escenas\":[\"¿Sabías que en solo 6 minutos el alcohol ya altera la actividad genética cerebral?\",\"Antes de sentir la embriaguez, tu cerebro empieza a quemar el alcohol como energía, dejando de usar la glucosa habitual para funcionar\",\"Ese rápido cambio modifica los receptores de dopamina, alterando la memoria y la respuesta de recompensa, lo que intensifica los antojos de bebida inmediata\",\"En realidad, el alcohol reprograma la expresión de genes relacionados con la motivación\",\"¿Es control mental o trampa biológica real? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797329913494
- },
  "6c7f618c6bb5710c6b91": {
   "texto": "{\n  \"titulo\": \"En solo 6 minutos el alcohol ya altera la actividad genética cerebral\",\n  \"ganchoTexto\": \"ALCOHOL\\nEN 6 MINUTOS\",\n  \"resumen\": \"Mira cómo el alcohol reprograma tu cerebro en apenas minutos.\",\n  \"hashtags\": [\"#alcohol\", \"#genes\", \"#cerebro\", \"#adicción\", \"#neurociencia\"],\n  \"escenas\": [\n    \"¿Sabias que en solo 6 minutos el alcohol ya altera la actividad genética cerebral?\",\n    \"Antes de sentir la embriaguez, tu cerebro empieza a quemar el alcohol como energía, dejando de usar la glucosa habitual para funcionar.\",\n    \"Ese rápido cambio modifica los receptores de dopamina, alterando la memoria y la respuesta de recompensa, lo que intensifica los antojos de bebida inmediata.\",\n    \"En realidad, el alcohol reprograma la expresión de genes relacionados con la motivación.\",\n    \"¿Es control mental o trampa biológica real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1786,17 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1797804617782
+ },
+ "c04dc2ad2ff42156ca4a": {
+  "texto": "{\n  \"titulo\": \"Chile 4,300 km de franja entre Andes y Pacífico\",\n  \"ganchoTexto\": \"CHILE 4,300 KM\\nFRANJA INCREÍBLE\",\n  \"resumen\": \"Conoce el secreto detrás de la forma única de Chile.\",\n  \"hashtags\": [\"#Chile\", \"#Geografía\", \"#Andes\", \"#Pacífico\", \"#Longitud\"],\n  \"escenas\": [\n    \"¿Sabías que Chile mide 4,300 km de norte a sur en el mundo?\",\n    \"Su ancho promedio es apenas 180 km, casi una franja entre dos océanos que separa continentes y limita la expansión de población.\",\n    \"Ese estrecho corredor contiene todos los climas del planeta, desde el desierto hiperseco del norte hasta los glaciares perpetuos y bosques lluviosos del sur.\",\n    \"Los Andes al este y el Pacífico al oeste impusieron esa estrecha franja.\",\n    \"¿4,300 km, maratón o viaje sin parar? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797808267485
+ },
+ "6c972caed7a4e887c431": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797808267803
  }
 }
