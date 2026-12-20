@@ -305,6 +305,15 @@
       "turno": "2026-12-19-21",
       "estado": "listo",
       "fecha": "2026-12-20T01:03:05.576Z"
+    },
+    {
+      "slug": "uf-bad-bunny-0aef6",
+      "titulo": "Camilo y su crédito inesperado en Bad Bunny",
+      "texto": "¿Sabías que Camilo tiene un crédito en “Si Estuviésemos Juntos” de Bad Bunny, aunque no coescribió la canción? El productor Tainy usó un sample de la voz de Camilo, grabado en una sesión previa, y le otorgó el crédito. Un video viral mostró a Camilo explicando la historia; ya supera 707 mil vistas y genera gran curiosidad online. Según Diario El Mundo, Bad Bunny lidera la música en español en 2026, lo que impulsa el interés por cada detalle de sus colaboraciones. Así quedó claro que su nombre apareció por un sample. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Bad Bunny",
+      "turno": "2026-12-20-9",
+      "estado": "pendiente",
+      "fecha": "2026-12-20T13:07:53.333Z"
     }
   ],
   "slots": {
@@ -439,6 +448,9 @@
     "2026-12-19-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-20-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -570,7 +582,11 @@
     "Shakira lleva el look de leggings negros y botas de tacón cubano que es perfecto para fin de año 2026 - Vogue México",
     "NV | Cancelan la fiesta de Año Nuevo de Shakira en Brasil - Howl.link",
     "Cancelan la fiesta de Año Nuevo de Shakira en Brasil - El Nuevo Día",
-    "Cancelan el concierto de Shakira para Año Nuevo en Brasil: la productora local argumentó incumplimientos contractuales - Infobae"
+    "Cancelan el concierto de Shakira para Año Nuevo en Brasil: la productora local argumentó incumplimientos contractuales - Infobae",
+    "Bad Bunny lidera el dominio musical en español en 2026 - Diario El Mundo",
+    "Bad Bunny, el artista con mayor crecimiento en búsquedas globales de 2026 - Foro3D",
+    "Bad Bunny lidera el dominio de la música en español - sipse.com",
+    "Bad Bunny se consagró en la música en español durante el 2026 - Diario Primicia"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -592,6 +608,7 @@
     "PFwFIoC7knw",
     "orEaBAoZoTk",
     "2hd16RLyjmQ",
-    "KOR-TmrYCrM"
+    "KOR-TmrYCrM",
+    "51mXh5bWtwY"
   ]
 }
