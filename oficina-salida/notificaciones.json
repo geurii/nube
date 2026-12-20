@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxveryyck5i8",
+    "fecha": "2026-12-20T05:31:38.292Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"Los ingenieros dedican cientos de miles de horas a diseñar un ala\": Buffer pidió esperar (límite de uso): reintenta en 221882 s"
+  },
+  {
+    "id": "mxvepfxmoxbx",
+    "fecha": "2026-12-20T05:29:40.331Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"Los ingenieros dedican cientos de miles de horas a diseñar un ala\" quedó PÚBLICO ahora mismo: https://youtu.be/FdqyVifBBuo"
+  },
+  {
     "id": "mxux219p5tvn",
     "fecha": "2026-12-19T21:15:34.765Z",
     "canal": "lqns",
@@ -644,22 +660,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en TikTok",
     "texto": "\"5 secretos que cambiaron la historia de fraudes y tesoros\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
-  },
-  {
-    "id": "mxhbhw5gwcmt",
-    "fecha": "2026-12-10T08:51:02.788Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"5 secretos que cambiaron la historia de fraudes y tesoros\" quedó PÚBLICO ahora mismo: https://youtu.be/QypZr-2rjfE"
-  },
-  {
-    "id": "mxhb3z1ql2ol",
-    "fecha": "2026-12-10T08:40:13.358Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: 1902 eruption of Mount Pelée",
-    "texto": "El Verificador no aprobó \"1902 eruption of Mount Pelée\" tras 4 intentos: Antes de la invitación a seguir debe haber una pregunta natural relacionada con el tema. Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 125 rechazados y 207 errores. No se publica. Próximo ciclo en 17 h."
   }
 ]
