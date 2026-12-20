@@ -1,93 +1,91 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "tema": "historias que ya fueron virales en Shorts",
  "secciones": [
   {
    "n": 1,
-   "tituloSecreto": "El enigma del wiggle felino",
-   "texto": "Secreto número uno. ¿Qué oculta ese pequeño temblor antes del salto? Los gatos, al acechar una presa, se agachan y mueven su trasero como si prepararan una danza. Según los expertos, esa sacudida sirve para probar la firmeza del suelo y asegurarse de que sus poderosas piernas traseras tengan el agarre necesario antes de impulsarse. Cuando caminan, sus patas traseras se alternan, pero al pounce utilizan ambas al mismo tiempo, lo que requiere una base estable. El wiggle también funciona como un breve calentamiento muscular, estirando los grupos que generarán la fuerza del salto. En el proceso, el cerebro libera dopamina, una sustancia que brinda placer y motivación, lo que hace que el gesto sea divertido y libere energía acumulada. Incluso los grandes felinos, leones y tigres, repiten este ritual antes de la caza, lo que sugiere que es una conducta heredada desde la infancia, cuando los gatitos practican sus primeras embestidas. Lo más sorprendente es que, pese a la abundancia de videos en redes, la ciencia aún no ha estudiado a fondo este fenómeno, dejando que el misterio del wiggle siga alimentando la curiosidad de los amantes de los gatos.",
-   "fuente": "why do cats wiggle before jumping",
+   "tituloSecreto": "El error de predicción del cerebro",
+   "texto": "Secreto número uno. Un misterioso fallo en la forma en que el cerebro evalúa recompensas podría explicar por qué algunos usuarios de cocaína siguen dañándose. Estudios de neuroimagen revelan que el consumo crónico de cocaína atenúa la señal de error de predicción, esa chispa que guía el aprendizaje y la adaptación. Sin esa señal, el cerebro no corrige decisiones equivocadas y mantiene conductas que no aportan beneficio inmediato. La dopamina, sobrecargada por la droga, interfiere con este cálculo esencial, mientras que el glutamato también parece participar. Como resultado, los usuarios tienen dificultad para estimar el valor real de otras acciones y permanecen atrapados en un ciclo de consumo. Lo más sorprendente es que este déficit no es solo una cuestión de voluntad; es una alteración biológica que debilita la capacidad de aprender de la experiencia, como evitar tocar una estufa caliente. Si el cerebro no puede actualizar sus predicciones, la adicción se vuelve una sombra persistente, difícil de disipar. ¿Qué otras funciones ocultas podrían estar comprometidas por este silencioso error interno?",
+   "fuente": "how cocaine affects brain reward system",
    "urls": [
-    "https://www.petmd.com/cat/behavior/why-do-cats-wiggle-before-they-pounce",
-    "https://petkeen.com/why-do-cats-wiggle-before-they-pounce/",
-    "https://www.livescience.com/64950-why-cats-wiggle-butts-before-pouncing.html",
-    "https://www.catster.com/cat-behavior/why-do-cats-wiggle-before-they-pounce/"
+    "https://neurosciencenews.com/cud-rreward-system-24989/",
+    "http://www.sciencedaily.com/news/mind_brain/cocaine/",
+    "https://www.medicalnewstoday.com/articles/effects-of-cocaine-on-your-brain",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851032/"
    ],
    "respaldoViral": {
-    "url": "https://www.youtube.com/shorts/ODyUFkzCE9M",
-    "vistas": 13797873,
-    "canal": "PawThoughts",
-    "consultado": "2026-12-19T04:08:55.342Z"
-   }
-  },
-  {
-   "n": 2,
-   "tituloSecreto": "Descanso en hojas",
-   "texto": "Secreto número dos. ¿Sabías que el simple acto de un betta posado en una hoja revela mucho sobre su salud? Cuando el pez llega a una hoja amplia, respira con calma y se aleja por su propia voluntad, suele estar descansando. Observa si el movimiento es deliberado, si vuelve a nadar sin dificultad y si sus branquias se mueven despacio; esos son signos de un reposo normal. Un cambio repentino en la actividad, respiración laboriosa o incapacidad para mantenerse erguido indica un problema urgente. Los bettas no cierran los ojos, pero durante la noche se quedan inmóviles sobre el sustrato, una hoja o entre raíces, con los colores ligeramente más pálidos. Su respiración se vuelve más lenta y, de vez en cuando, suben a la superficie para tomar aire con el órgano laberinto. Si el pez permanece en la hoja todo el día, con aletas encogidas, pérdida de color o respiración rápida, hay que revisar amoníaco, nitritos, temperatura y la corriente del filtro. Lo más sorprendente es que, a diferencia de lo que muchos creen, un betta que parece estar “dormido” con los ojos abiertos sigue respirando activamente y puede volver a nadar en segundos cuando la luz o la comida lo estimulan. ¿Qué otro comportamiento cotidiano podría estar ocultando la verdadera condición de tu betta?",
-   "fuente": "betta fish sleep on leaves behavior",
-   "urls": [
-    "https://bettacareguide.com/betta-fish-resting-on-leaves",
-    "https://tropicalfishandaquariums.com/betta/do-betta-fish-sleep/",
-    "https://spectrumcare.pet/fish/betta-fish/behavior/betta-fish-resting-on-leaf-hammock",
-    "https://bettadreams.com/care/do-betta-fish-sleep/"
-   ],
-   "respaldoViral": {
-    "url": "https://www.youtube.com/shorts/MVYDZ6Gl51I",
-    "vistas": 12511108,
-    "canal": "Giovani Gonzalez",
-    "consultado": "2026-12-19T04:08:55.342Z"
-   }
-  },
-  {
-   "n": 3,
-   "tituloSecreto": "El poder oculto de la IA interna",
-   "texto": "Secreto número tres. Descubre cómo la inteligencia artificial se esconde dentro de las herramientas que usamos sin darnos cuenta. En una plataforma de desarrollo, la IA se integra directamente en la aplicación, permitiendo que cualquier miembro del equipo consulte datos con palabras simples, modifique registros y ejecute acciones predefinidas, todo bajo las mismas políticas que ya existen. La interacción ocurre sin cambios hasta que el usuario pulsa Confirmar, y la autorización se limita al token concedido. Cada modelo añadido genera una API JSON documentada, garantizando que los agentes y las integraciones sigan las mismas reglas. Mientras tanto, una gran empresa tecnológica lanzó un servicio de sincronización que falló estrepitosamente, provocando la ira de su líder, quien convocó al equipo a una sala para exigir respuestas. Tras la crítica, el grupo fue reorganizado y, pese al revuelo, el servicio se transformó en la solución que la compañía exigía. La combinación de ambos casos revela un patrón: la IA y la disciplina corporativa pueden convertir un desastre en una herramienta poderosa, siempre que exista un control estricto y una confirmación humana. ¿Qué otros sistemas cotidianos esconden una inteligencia similar esperando ser activada?",
-   "fuente": "how a cigarette works inside",
-   "urls": [
-    "https://avohq.io/ai",
-    "https://fortune.com/article/inside-apple/",
-    "https://stackoverflow.com/q/2923644"
-   ],
-   "respaldoViral": {
-    "url": "https://www.youtube.com/shorts/HX0URhDuvno",
-    "vistas": 759894,
-    "canal": "3D Simplified",
+    "url": "https://www.youtube.com/shorts/KTu2V65Iiho",
+    "vistas": 4420247,
+    "canal": "Kurzgesagt – In a Nutshell",
     "consultado": "2026-12-14T10:04:03.188Z"
    }
   },
   {
-   "n": 4,
-   "tituloSecreto": "El ángulo que salvó la cubierta",
-   "texto": "Secreto número cuatro. Un diseño que cambió la forma de lanzar aviones desde el mar. En los años cincuenta la Marina buscaba una solución para que los jets despegaran y aterrizaran rápido sin perder espacio de estacionamiento. La respuesta llegó con la pista angular, una idea presentada en 1951 por un almirante de la Royal Navy. Ese simple ángulo permite que, si un avión aborta el aterrizaje, tenga suficiente aire y distancia para volver a despegar, evitando colisiones con los aviones que aún están en cubierta. Además, la cubierta mantiene toda su capacidad de estacionamiento porque la pista no se superpone a los hangares. La práctica se adoptó rápidamente y sigue vigente en los portaaviones modernos. Lo curioso es que, a diferencia de otras organizaciones de alta complejidad, la Marina logra mantener esta operación bajo condiciones extremas con una tripulación joven y una rotación de oficiales que alcanza la mitad cada año, mientras la nave se reconstruye cada dieciocho meses. Este ritmo constante de cambio y reconstrucción plantea la pregunta: ¿qué otros secretos esconden los diseños aparentemente simples que sostienen a la mayor máquina de guerra del mundo?",
-   "fuente": "why aircraft carrier flight deck is angled",
+   "n": 2,
+   "tituloSecreto": "El pasadizo lacrimal oculto",
+   "texto": "Secreto número dos. ¿Sabías que tus lágrimas viajan por un pasadizo secreto que une tus ojos con la nariz? Cada parpadeo envía el líquido lacrimal a través de diminutos orificios llamados puncta, situados en la esquina interna del ojo. De allí, los conductos canaliculi lo conducen a una pequeña bolsa llamada saco lacrimal, que se estrecha formando el conducto nasolacrimal. Este tubo de menos de cuatro centímetros recorre el hueso maxilar y desemboca en la cavidad nasal, justo bajo el hueso nasal inferior. Un velo mucoso llamado válvula de Hasner se abre solo bajo la presión del flujo, garantizando que el movimiento sea unidireccional: de ojo a nariz. Así, el exceso de lágrimas se mezcla con la mucosa nasal, se reabsorbe o se traga sin que el aire regrese al ojo. El cuerpo produce entre quince y treinta galones de lágrimas al año, y todo ese volumen debe pasar por este diminuto canal. Cuando la vía se obstruye, el líquido se acumula, provocando dolor, inflamación y el famoso “lagrimeo” sin razón aparente. Lo más sorprendente es que, aunque parece una simple tubería, su diseño evita que la nariz influya en la presión ocular, manteniendo la visión estable. ¿Qué otros misterios ocultos guarda tu cuerpo?",
+   "fuente": "lacrimal point connects eyes and nose",
    "urls": [
-    "https://www.popularmechanics.com/military/navy-ships/a28881/aircraft-carriers-angle-runway/",
-    "https://fas.org/man/dod-101/sys/ship/docs/art7su98.htm",
-    "https://theaviationist.com/2012/01/12/kuznetsov/",
-    "https://wordlesstech.com/aircraft-carrier-flight-deck-controlled-chaos/"
+    "https://www.allaboutvision.com/eye-care/eye-anatomy/eye-structure/tear-duct/",
+    "https://www.science4school.com/are-eyes-and-nose-connected-the-tear-duct-anatomy-most-people-miss-6ec080a63f919c9cdcc2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8657734/",
+    "https://www.kenhub.com/en/library/anatomy/lacrimal-apparatus"
    ],
    "respaldoViral": {
-    "url": "https://www.youtube.com/shorts/RcP6PjR5BIc",
-    "vistas": 1009651,
-    "canal": "MD Mundo",
-    "consultado": "2026-12-15T08:15:35.584Z"
+    "url": "https://www.youtube.com/shorts/cOawcMgc6kc",
+    "vistas": 1099121,
+    "canal": "Lo Que No Sabías",
+    "consultado": "2026-12-13T13:11:52.527Z"
+   }
+  },
+  {
+   "n": 3,
+   "tituloSecreto": "Corteza y Cerebro Ocultos",
+   "texto": "Secreto número tres. ¿Qué oculta la mente cuando combina palabras? En la Tierra primitiva, la corteza arqueana se formó bajo procesos que ya no existen, dejando una capa delgada de treinta y cinco a cuarenta kilómetros, sin estratificación y con un Moho abrupto. En contraste, las regiones posteriores presentan una corteza más gruesa, de cuarenta y seis a cincuenta kilómetros, y un Moho complejo. Esa diferencia revela cómo la historia geológica moldea los límites internos del planeta. En el cerebro humano, los tipos de recompensa activan distintas áreas del núcleo basal ganglia. Los alimentos favorecen el hemisferio izquierdo, los estímulos eróticos estimulan el globo lateral derecho y el caudado izquierdo, mientras que el dinero involucra ambos hemisferios, incluso la zona más anterior del núcleo accumbens. Pero lo que sorprende a los neurocientíficos es cómo el cerebro construye el sentido de frases completas. Al registrar la actividad cerebral de ocho personas que leían un capítulo de Harry Potter and the Sorcerer's Stone, se descubrió que ciertas regiones procesan tanto palabras aisladas como combinaciones, mientras que otras solo responden a palabras individuales. Además, la magnetoencefalografía, una herramienta prometedora para neurotecnología portátil, no captó la señal del significado combinado, lo que limita su uso futuro. Así, la misma capacidad que nos permite descifrar la historia profunda de la Tierra también es la que oculta el verdadero significado de nuestras palabras, dejando un misterio listo para ser revelado.",
+   "fuente": "brain processes unique to humans",
+   "urls": [
+    "https://hdl.handle.net/10919%2F24271",
+    "https://github.com/tock/tock/pull/1588",
+    "https://neurosciencenews.com/reward-processing-15550/",
+    "http://www.sciencedaily.com/releases/2022/11/221129112658.htm"
+   ],
+   "respaldoViral": {
+    "url": "https://www.youtube.com/shorts/7slMv6j42v0",
+    "vistas": 1361851,
+    "canal": "Dankev",
+    "consultado": "2026-12-13T13:11:52.527Z"
+   }
+  },
+  {
+   "n": 4,
+   "tituloSecreto": "Fabricación Oculta en Órbita",
+   "texto": "Secreto número cuatro. ¿Qué misterios se esconden detrás de la silenciosa actividad en el espacio? En la órbita baja, la comunidad de exploradores ha puesto en marcha una nave diminuta que demuestra la viabilidad de la vela solar para CubeSats, una tecnología que permite que diminutos satélites se deslicen sin combustible, impulsados solo por la luz del Sol. Al mismo tiempo, la Estación Espacial Internacional se ha convertido en un laboratorio flotante donde la microgravedad abre puertas a la creación de materiales avanzados. Más de sesenta millones de dólares han sido invertidos en más de veinte proyectos que buscan producir en el espacio productos útiles para la Tierra, siguiendo una estrategia que avanza desde la prueba de concepto hasta la producción a escala comercial. Lo sorprendente es que, pese a la complejidad de coordinar tripulaciones internacionales, vehículos de lanzamiento y operaciones en órbita, la iniciativa ya está generando prototipos que podrían revolucionar la industria terrestre. Cada paso revela que el vacío cósmico, lejos de ser un vacío, es un taller silencioso donde se forjan futuros inesperados, dejando al descubierto cuán cerca estamos de convertir el cosmos en una fábrica en marcha.",
+   "fuente": "true darkness in space fact",
+   "urls": [
+    "https://www.space.com/7843-avatar-director-talks-space-fact-fiction-nasa-chief.html",
+    "https://www.planetary.org/video/rsf-45",
+    "https://www.nasa.gov/inspa"
+   ],
+   "respaldoViral": {
+    "url": "https://www.youtube.com/shorts/MAEHaH5CgoA",
+    "vistas": 1330767,
+    "canal": "Hist Myst",
+    "consultado": "2026-12-12T17:03:41.739Z"
    }
   },
   {
    "n": 5,
-   "tituloSecreto": "El arte del frío lector",
-   "texto": "Secreto número cinco. Un método que transforma palabras en misterios. En Vancouver existe un evento que reúne a escritores y actores para leer guiones al instante, sin ensayar. Allí, los participantes se presentan con su nombre, pronombres y una frase de tres palabras, y reciben el texto en el momento. La clave no está en la memorización, sino en la capacidad de improvisar y dejar que el lector descubra el significado. Este proceso revela cómo el lector frío usa pistas como la postura, la ropa o la forma de hablar para lanzar afirmaciones de alta probabilidad. El manipulador sabe que la gente busca sentido y recuerda los aciertos, olvidando los errores. Así, combina con sutileza preguntas vagas y observaciones generales, mientras el sujeto llena los vacíos con su propia interpretación. Cada lectura termina con una fiesta, reforzando la comunidad y el intercambio de ideas. Lo sorprendente es que, sin datos previos, el lector logra que la audiencia sienta que conoce detalles íntimos, gracias a la tendencia humana a aceptar lo que desea ser verdad. ¿Qué otras verdades ocultas pueden emerger cuando la mente se vuelve cómplice del lector?",
-   "fuente": "cold reading technique",
+   "tituloSecreto": "Regeneración eterna del axolotl",
+   "texto": "Secreto número cinco. Un enigma que desafía al tiempo y a la ciencia. El axolotl mexicano mantiene una capacidad regenerativa impresionante durante toda su vida, a diferencia de la mayoría de los vertebrados que pierden esa facultad al madurar. Este salamandro acuático puede volver a formar extremidades completas, así como órganos internos como el corazón, el cerebro y los pulmones, sin dejar cicatrices visibles. Los estudios resaltan que su sistema inmune y la señalización nerviosa juegan roles críticos en la reparación de tejidos, mientras que modificaciones epigenéticas como la metilación del ADN y la regulación por miARN afinan la respuesta regenerativa. Curiosamente, este organismo rara vez desarrolla enfermedades relacionadas con la edad y muestra una notable resistencia al cáncer, lo que sugiere que sus mecanismos de regeneración también pueden proteger contra la proliferación descontrolada de células. Aunque la edad influye en la eficiencia de la regeneración, el axolotl sigue superando a muchos mamíferos al conservar su vigor regenerativo. El dato más sorprendente es que, mientras la mayoría de los animales pierden la capacidad de volver a crecer estructuras complejas, el axolotl mantiene esa magia viva, ofreciendo una ventana única para comprender cómo podríamos reparar nuestros propios tejidos en el futuro.",
+   "fuente": "axolotl regeneration ability scientific article",
    "urls": [
-    "https://www.coldreadingseries.com/",
-    "http://skepdic.com/coldread.html",
-    "https://alchetron.com/Cold-reading",
-    "https://literarydevices.net/skimming/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7214127/",
+    "https://ijdb.ehu.eus/article/240111yl"
    ],
    "respaldoViral": {
-    "url": "https://www.youtube.com/shorts/SPH_q5Fk6X4",
-    "vistas": 526586,
-    "canal": "DatosCuriosos",
+    "url": "https://www.youtube.com/shorts/cSKONWDswD0",
+    "vistas": 523665,
+    "canal": "Sin Ficción",
     "consultado": "2026-12-13T13:11:52.527Z"
    }
   }

@@ -1,9 +1,21 @@
-Reutilizo los 5 secretos ya verificados de hoy (estado/largo-secciones.json).
-Tema del largo: historias que ya fueron virales en Shorts (0 candidatos)
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
-OpenRouter/prime-intellect/intellect-4:free: JSON roto (vacío)
+Radar viral: lista de hace 4.1 h, no se gasta cuota.
+Tema del largo: historias que ya fueron virales en Shorts (19 candidatos)
+  Mwmbl (how cocaine affects brain reward system): 3 resultados, 3 relevantes
+  DuckDuckGo (how cocaine affects brain reward system): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how cocaine affects brain reward system): 8 resultados, 8 relevantes
+    neurosciencenews.com: sirve (directo, 7397 letras)
+    sciencedaily.com: sirve (lector, 8188 letras)
+    sciencegate.app: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    medicalnewstoday.com: sirve (directo, 5335 letras)
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 25776 letras)
+  páginas útiles: 4 (neurosciencenews.com, sciencedaily.com, medicalnewstoday.com, pmc.ncbi.nlm.nih.gov)
+Secreto 1: probando "La cocaína produce una intensa euforia al activar el sistema de recompensa del cerebro" (viral: 4.420.247 vistas, https://www.youtube.com/shorts/KTu2V65Iiho) · fuentes: neurosciencenews.com, sciencedaily.com, medicalnewstoday.com, pmc.ncbi.nlm.nih.gov
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
 OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
 SambaNova: bloqueado 6 horas por HTTP 402.
 NVIDIA NIM: sin modelo
@@ -11,13 +23,108 @@ Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key,
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 NVIDIA NIM: sin modelo
-Guion: 1111 palabras, 27 escenas, revelación en la escena 17
+  Mwmbl (lacrimal point connects eyes and nose): 0 resultados, 0 relevantes
+  DuckDuckGo (lacrimal point connects eyes and nose): 0 resultados, 0 relevantes
+  DuckDuckGo lite (lacrimal point connects eyes and nose): 9 resultados, 9 relevantes
+    britannica.com: no se pudo leer (directo 403; archivo 429; lector 403)
+    reviewofophthalmology.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    allaboutvision.com: sirve (directo, 5591 letras)
+    science4school.com: sirve (directo, 7899 letras)
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 60549 letras)
+    kenhub.com: sirve (directo, 8938 letras)
+  páginas útiles: 4 (allaboutvision.com, science4school.com, pmc.ncbi.nlm.nih.gov, kenhub.com)
+Secreto 2: probando "El punto lagrimal conecta ojos y nariz, causando goteo cuando lloras" (viral: 1.099.121 vistas, https://www.youtube.com/shorts/cOawcMgc6kc) · fuentes: allaboutvision.com, science4school.com, pmc.ncbi.nlm.nih.gov, kenhub.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  Mwmbl (brain processes unique to humans): 10 resultados, 10 relevantes
+    hdl.handle.net: sirve (directo, 943 letras)
+    medicalxpress.com: no habla del tema (1/4 palabras clave)
+    github.com: sirve (directo, 1146 letras)
+    neurosciencenews.com: sirve (directo, 5064 letras)
+    sciencedaily.com: sirve (directo, 3617 letras)
+  páginas útiles: 4 (hdl.handle.net, github.com, neurosciencenews.com, sciencedaily.com)
+Secreto 3: probando "El cerebro puede hacer procesos que otros no pueden" (viral: 1.361.851 vistas, https://www.youtube.com/shorts/7slMv6j42v0) · fuentes: hdl.handle.net, github.com, neurosciencenews.com, sciencedaily.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  Mwmbl (true darkness in space fact): 10 resultados, 7 relevantes
+    space.com: sirve (directo, 174710 letras)
+    redrealities.tumblr.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    adlerplanetarium.org: no se pudo leer (directo 404; archivo 429; lector cerrado)
+    planetary.org: sirve (directo, 1849 letras)
+    techcrunch.com: no habla del tema (0/3 palabras clave)
+    nasa.gov: sirve (directo, 2395 letras)
+  páginas útiles: 3 (space.com, planetary.org, nasa.gov)
+Secreto 4: probando "En el espacio profundo, la ausencia total de luz hace que sea completamente negro." (viral: 1.330.767 vistas, https://www.youtube.com/shorts/MAEHaH5CgoA) · fuentes: space.com, planetary.org, nasa.gov
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+  Mwmbl (axolotl regeneration ability scientific article): 4 resultados, 4 relevantes
+  DuckDuckGo (axolotl regeneration ability scientific article): 0 resultados, 0 relevantes
+  DuckDuckGo lite (axolotl regeneration ability scientific article): 10 resultados, 10 relevantes
+    weforum.org: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    ijdb.ehu.es: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    nature.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    sciencedirect.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 34374 letras)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    ijdb.ehu.eus: sirve (directo, 80188 letras)
+    nature.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    sciencedirect.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    nature.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+  Mwmbl (axolotl regeneration ability scientific article explained): 0 resultados, 0 relevantes
+  DuckDuckGo (axolotl regeneration ability scientific article explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (axolotl regeneration ability scientific article explained): 10 resultados, 10 relevantes
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    sciencedirect.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    orip.nih.gov: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  Mwmbl (axolotl regeneration ability scientific article facts): 0 resultados, 0 relevantes
+  DuckDuckGo (axolotl regeneration ability scientific article facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (axolotl regeneration ability scientific article facts): 10 resultados, 10 relevantes
+  páginas útiles: 2 (pmc.ncbi.nlm.nih.gov, ijdb.ehu.eus)
+Secreto 5: probando "El ajolote puede regenerar una pata, partes del corazón, la médula espinal y hasta fragmentos de su cerebro sin dejar cicatriz." (viral: 523.665 vistas, https://www.youtube.com/shorts/cSKONWDswD0) · fuentes: pmc.ncbi.nlm.nih.gov, ijdb.ehu.eus
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Cerebras/gpt-oss-120b: 429 · {"message":"Requests per minute limit exceeded - too many requests sent.","type":"too_many_requests_error","param":"quota","code":"request_q
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+NVIDIA NIM: sin modelo
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per network. Retry after 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"59164876ce0c65161d2b17200403926c" }
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+Todas las IA están en su límite por minuto: se espera 32 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Guion: 1140 palabras, 26 escenas, revelación en la escena 18
 Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
-slug=largo-2026-12-19
-titulo=5 gatos que hacen el wiggle antes de saltar
-largo 3D: 54 frases (1111 palabras)
-voz del largo de 462.9 s: se repite a -14% de velocidad
-voz ok 535.66 s, 54 frases
+slug=largo-2026-12-20
+titulo=5 científicos que fabrican materiales en el vacío del espacio
+largo 3D: 51 frases (1140 palabras)
+voz del largo de 480.8 s: se repite a -11% de velocidad
+voz ok 538.18 s, 51 frases
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
 NVIDIA NIM: sin modelo
 Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
 Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
@@ -25,6 +132,4 @@ Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a 
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-plan 3d (Cerebras/gpt-oss-120b + reglas): campo[gato+gato] | ciudad[persona:hablar+gato+cohete] | oceano[peces+celular] | laboratorio[persona:hablar+cerebro] | cielo[persona:saltar] | selva[gato+gato] | desierto[gato+gato] | cielo[gato] | espacio[gato+cerebro] | laboratorio[cerebro+gato] | campo[gato+auto] | ciudad[persona:sorpresa+gato] | campo[gato] | montana[persona:hablar] | oceano[peces] | campo[peces] | ciudad[peces] | selva[peces] | desierto[peces] | montana[peces] | espacio[cerebro] | laboratorio[cerebro] | cielo[cerebro] | ciudad[cerebro] | laboratorio[cerebro] | casa[cerebro] | laboratorio[cerebro] | ciudad[cerebro] | laboratorio[persona:sorpresa+reloj+cofre] | espacio[persona:hablar+cerebro+globo] | ciudad[persona:senalar+gato+celular] | campo[persona:hablar+avion+volcan] | espacio[reloj] | montana[persona:hablar+reloj+bombilla] | cielo[persona:sorpresa+avion+volcan] | desierto[persona:caminar+cofre+monedas] | casa[persona:hablar+cerebro+reloj] | selva[persona:sorpresa+mono+gallina] | laboratorio[persona:caminar+adn+reloj] | espacio[persona:hablar+cohete+globo] | ciudad[persona:senalar+libro+bombilla] | casa[persona:hablar+libro+celular] | selva[persona:hablar+gato] | campo[persona:sorpresa+reloj] | ciudad[persona:caminar+gato+globo] | laboratorio[persona:senalar+cerebro] | espacio[persona:correr+cohete] | oceano[persona:saltar+ballena] | cielo[persona:sorpresa+pajaro] | desierto[persona:hablar] | montana[persona:caminar+oso] | casa[persona:senalar+libro] | ciudad[persona:hablar+bombilla] | casa[persona:correr+celular]; 217 tomas, 35 rotulos, 1 cifras
-REVISIÓN DEL LARGO OK (535.6 s, 171.7 MB)
-ok=1
+plan 3d (Cerebras/gpt-oss-120b): laboratorio[persona:sorpresa] | espacio[persona:hablar+globo+cohete] | cielo[persona:senalar+reloj] | ciudad[persona:hablar+cerebro] | campo[persona:senalar+cerebro] | selva[persona:sorpresa+cerebro] | desierto[persona:hablar+cerebro] | montana[persona:senalar+cerebro] | oceano[persona:sorpresa+cerebro] | casa[persona:hablar+cerebro] | ciudad[persona:senalar+cerebro] | laboratorio[persona:hablar+globo] | casa[persona:senalar+globo] | ciudad[persona:hablar+globo] | laboratorio[persona:senalar+globo] | cielo[persona:hablar+bombilla] | campo[persona:sorpresa+globo] | espacio[persona:hablar+reloj] | ciudad[persona:sorpresa+globo] | montana[persona:hablar+bombilla] | ciudad[persona:hablar+globo] | casa[persona:hablar+cerebro] | desierto[persona:hablar+globo] | selva[persona:hablar+globo] | oceano[persona:hablar+globo] | laboratorio[persona:hablar+cerebro] | ciudad[persona:hablar+cerebro] | espacio[persona:hablar+cerebro] | selva[persona:hablar+cerebro] | campo[persona:senalar+bombilla] | ciudad[globo+adn] | laboratorio[persona:sorpresa+reloj] | espacio[cohete+avion] | oceano[persona:caminar+bombilla] | cielo[persona:caminar] | desierto[monedas+cofre] | montana[persona:hablar+reloj] | casa[persona:sorpresa+avion] | ciudad[volcan+cohete] | casa[persona:sorpresa+reloj] | selva[persona:hablar+huevo] | campo[cerebro+corazon] | laboratorio[adn+cerebro+bombilla] | selva[oso+corazon+reloj] | campo[persona:senalar+adn+globo] | desierto[dinosaurio+volcan] | montana[persona:saltar+cofre] | espacio[cohete+globo+cerebro] | ciudad[persona:hablar+libro+celular] | campo[persona:sorpresa+pajaro+reloj] | casa[persona:caminar+auto+gallina]; 216 tomas, 36 rotulos, 0 cifras
