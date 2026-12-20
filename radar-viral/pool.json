@@ -144,11 +144,11 @@
     "busqueda": "why buildings react differently earthquake frequency natural frequency",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-20T16:04:04.356Z",
-   "cambiado": "2026-12-20T04:04:04.356Z"
+   "cambiado": "2026-12-20T22:09:09.057Z"
   },
   {
    "id": "MlFwPnc2-Jc",
@@ -1023,10 +1023,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-20T01:13:04.610Z",
-   "cambiado": "2026-12-19T13:13:04.610Z"
+   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 0 de 3 palabras clave: caida, estru, siglo)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-21T10:10:17.788Z",
+   "cambiado": "2026-12-20T22:10:17.788Z"
   },
   {
    "id": "3xvOTjai8ps",
@@ -13914,11 +13914,11 @@
     "busqueda": "how local anesthesia works inside the body",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: prohibido abrir con un año o una fecha: el gancho es una pregunta imposible con un número (cantidad, precio, tiempo)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-20T22:05:53.146Z",
-   "cambiado": "2026-12-20T10:05:53.146Z"
+   "cambiado": "2026-12-20T22:10:04.599Z"
   }
  ],
  "ultimoIntento": {
