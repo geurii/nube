@@ -1,0 +1,204 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9447,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.423,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.423,
+   "hasta": 4.846,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.846,
+   "hasta": 6.977,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.977,
+   "hasta": 9.109,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.109,
+   "hasta": 11.24,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.24,
+   "hasta": 13.363,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.363,
+   "hasta": 15.487,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.487,
+   "hasta": 17.61,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.61,
+   "hasta": 20.315,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.315,
+   "hasta": 23.02,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.02,
+   "hasta": 26.012,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.012,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Juan",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Juan",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "741 mil",
+   "texto": "741 mil"
+  },
+  {
+   "frase": 1,
+   "palabra": "15 de diciembre",
+   "texto": "15 de diciembre de 2026 bajo"
+  },
+  {
+   "frase": 1,
+   "palabra": "2026 bajo",
+   "texto": "2026 bajo"
+  },
+  {
+   "frase": 1,
+   "palabra": "febrero 2024",
+   "texto": "febrero 2024"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Bachata meets disco"
+}

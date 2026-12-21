@@ -1,6 +1,20 @@
 {
   "videos": [
     {
+      "slug": "uf-juan-luis-guerra-c2a1d",
+      "artista": "Juan Luis Guerra",
+      "titulo": "Juan Luis Guerra – DJ Bachata Disco Visualizer",
+      "descripcion": "El remix de “DJ Bachata Disco” combina bachata y sonidos disco, creando un himno festivo. Descubre por qué está conquistando a millones.",
+      "fuentes": [
+        "https://www.rollingstone.com/music/music-latin/juan-luis-guerra-new-album-literal-844282/",
+        "https://rollinghype.com/juan-luis-guerra-dj-bachata-disco-remix/",
+        "https://getbailar.com/biblioteca/encyclopedia/bachata/origins/mainstreaming-1990s-juan-luis-guerra",
+        "https://www.diariolibre.com/revista/musica/2025/12/11/la-historia-de-amor-de-juan-luis-guerra-detras-de-bachata-rosa/3374360"
+      ],
+      "fecha": "2026-12-21T15:02:57.976Z",
+      "polemica": false
+    },
+    {
       "slug": "uf-maluma-4da73",
       "artista": "Maluma",
       "titulo": "Maluma y su short viral",
@@ -370,17 +384,6 @@
         "https://es.wikipedia.org/wiki/Don_Omar"
       ],
       "fecha": "2026-12-11T19:23:17.497Z",
-      "polemica": true
-    },
-    {
-      "slug": "uf-ozuna-99b22",
-      "artista": "Ozuna",
-      "titulo": "Ozuna y la polémica cafetera",
-      "descripcion": "Ozuna se ve involucrado en una controversia sobre la protección de productores de café. Según Aristegui Noticias, el tema genera debate.",
-      "fuentes": [
-        "https://es.wikipedia.org/wiki/Ozuna"
-      ],
-      "fecha": "2026-12-11T13:30:45.966Z",
       "polemica": true
     }
   ]
