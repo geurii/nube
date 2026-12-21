@@ -4106,11 +4106,11 @@
     "busqueda": "man lived in the middle of a highway",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "largo: sin 2 fuentes web",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-21T20:16:06.962Z",
-   "cambiado": "2026-12-21T08:16:06.962Z"
+   "cambiado": "2026-12-21T21:05:31.746Z"
   },
   {
    "id": "zLU4BrywWNw",
@@ -6093,10 +6093,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-21T20:16:54.066Z",
-   "cambiado": "2026-12-21T08:16:54.066Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-22T09:06:11.881Z",
+   "cambiado": "2026-12-21T21:06:11.881Z"
   },
   {
    "id": "EdxLRR288Z4",
@@ -12597,10 +12597,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-21T20:15:33.634Z",
-   "cambiado": "2026-12-21T08:15:33.634Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"24\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-22T09:04:59.541Z",
+   "cambiado": "2026-12-21T21:04:59.541Z"
   },
   {
    "id": "dAofjijne-0",
