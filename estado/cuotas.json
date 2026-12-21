@@ -1,11 +1,11 @@
 {
  "usadas": {
-  "Cerebras": 9,
-  "Groq": 9
+  "Cerebras": 10,
+  "Groq": 10
  },
  "limites": {
-  "OpenRouter": 3,
-  "Cohere": 9,
+  "OpenRouter": 4,
+  "Cohere": 12,
   "Groq": 2
  },
  "agotados": {},

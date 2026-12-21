@@ -1,16 +1,4 @@
 {
- "61f9f4224c972e0941d4": {
-  "texto": "{\n  \"titulo\": \"Corredor japonés bate 100 m en cuatro patas en 14.55 s\",\n  \"ganchoTexto\": \"JAPÓN\\n14.55 SEGUNDOS\",\n  \"resumen\": \"Mira cómo la biomecánica humana limita la velocidad al correr en cuatro patas.\",\n  \"hashtags\": [\"#cuadrupedalismo\", \"#record\", \"#biomecánica\", \"#carrera\", \"#velocidad\"],\n  \"escenas\": [\n    \"¿Sabías que un corredor japonés completó 100 metros en cuatro patas en 14.55 segundos?\",\n    \"En 2008, Kenichi Ito estableció el primer récord mundial, pero en 2022 Collin McClure lo redujo a 15.66 segundos más rápido significativamente.\",\n    \"Un estudio predijo que en 2048 los corredores cuadrúpedos podrían superar al bípeda más rápido, con tiempos bajo 9.3 segundos en la próxima olímpica.\",\n    \"La pelvis favorece el bipedismo, limitando la velocidad al correr en cuatro patas.\",\n    \"¿Puede entrenamiento real o truco viral lograr? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337013954
- },
- "2f3a83066ee4d8afeea0": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"En 2022 Collin McClure lo redujo a 15.66 segundos más rápido significativamente.\",\n    \"La pelvis favorece el bipedismo, limitando la velocidad al correr en cuatro patas.\",\n    \"¿Puede entrenamiento real o truco viral lograr? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ],\n  \"nombres_de_personas\": [\n    \"Kenichi Ito\",\n    \"Collin McClure\",\n    \"Ryusei Yonee\",\n    \"Usain Bolt\"\n  ],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797337041187
- },
  "8cc1dd58954fc3e30bd6": {
   "texto": "{\n  \"titulo\":\"Ácido úrico: 10% de los cálculos renales y cómo disolverlos\",\n  \"ganchoTexto\":\"10% DE CÁLCULOS\\nÁCIDO ÚRICO\",\n  \"resumen\":\"Descubre por qué una pequeña fracción de tus piedras renales puede desaparecer con un simple ajuste de pH.\",\n  \"hashtags\":[\"#ácido\",\"#riñón\",\"#piedras\",\"#hidratación\",\"#pH\"],\n  \"escenas\":[\n    \"¿Sabías que el 10 % de los cálculos renales son de ácido úrico tu cuerpo?\",\n    \"Ese mismo ácido puede cristalizar dentro de tus articulaciones, provocando inflamación y un dolor tan intenso que parece fuego.\",\n    \"Si esos cristales siguen acumulándose, viajan al riñón, forman una piedra que obstruye el flujo urinario y genera hematuria y dolor agudo inmediatamente crónico.\",\n    \"Sin embargo, elevar el pH urinario a 6.2 disuelve la piedra sin cirugía.\",\n    \"¿Beber 3 L de agua o subir el pH? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Groq",
@@ -1798,5 +1786,17 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797850812411
+ },
+ "cce7cf3a60ff823926e9": {
+  "texto": "{\n  \"titulo\": \"Explorador cruzando Chile de 4 300 km sin parar\",\n  \"ganchoTexto\": \"CHILE\\n4 300 KM\",\n  \"resumen\": \"Conoce cómo Chile reúne desiertos, bosques y glaciares en apenas 177 km de ancho.\",\n  \"hashtags\": [\"#Chile\", \"#Geografía\", \"#Climas\", \"#Andes\", \"#Pacífico\"],\n  \"escenas\": [\n    \"¿Sabías que Chile mide 4 300 km en total de norte a sur?\",\n    \"Ese estrecho territorio se extiende entre la cordillera de los Andes y el Océano Pacífico, con un ancho promedio de 177 km.\",\n    \"Esta franja alberga todos los climas posibles, desde el desierto de Atacama hasta los glaciares patagónicos, creando una diversidad única en todo el país.\",\n    \"Todo se debe a que los Andes bloquean el interior y el Pacífico.\",\n    \"¿Es 4 300 km una hazaña realmente increíble total? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797854486970
+ },
+ "91a26bb0d3ff4cbe2442": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797854487677
  }
 }
