@@ -1,0 +1,263 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 439,
+ "origen": "Cerebras/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "adn",
+     "id": "adn2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "desierto",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.867,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.867,
+   "hasta": 5.734,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 5.734,
+   "hasta": 8.497,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.497,
+   "hasta": 11.261,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 11.261,
+   "hasta": 14.024,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.024,
+   "hasta": 16.522,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.522,
+   "hasta": 19.021,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 19.021,
+   "hasta": 21.519,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "adn2"
+  },
+  {
+   "desde": 21.519,
+   "hasta": 24.018,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.018,
+   "hasta": 26.387,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.387,
+   "hasta": 28.756,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 28.756,
+   "hasta": 31.05,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.05,
+   "hasta": 33.344,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 33.344,
+   "hasta": 35.638,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.638,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "semillas",
+   "texto": "SEMILLAS",
+   "ancla": "s0.globo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "aceite",
+   "texto": "ACEITE",
+   "ancla": "s1.globo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "zinc",
+   "texto": "ZINC",
+   "ancla": "s2.adn1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "magnesio",
+   "texto": "MAGNESIO",
+   "ancla": "s2.adn2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 3,
+   "palabra": "pulpa",
+   "texto": "PULPA",
+   "ancla": "s3.huevo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "amigo",
+   "texto": "AMIGO",
+   "ancla": "s4.celular1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "10000 años",
+   "texto": "10000 años"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "SEMILLAS MILENARIAS\n10000 AÑOS"
+}
