@@ -323,6 +323,15 @@
       "turno": "2026-12-20-15",
       "estado": "listo",
       "fecha": "2026-12-20T19:10:36.827Z"
+    },
+    {
+      "slug": "uf-maluma-4da73",
+      "titulo": "Maluma y su short viral",
+      "texto": "¿Sabías que Maluma lanzó el short “Mi amor verdadero por siempre y para siempre”? El video alcanzó 4.429.191 visualizaciones en pocos días, generando miles de comentarios románticos. Fans comparten el clip porque muestra al cantante soñando con un amor eterno, según su entrevista en Oprah. La canción “Amor de Mi Vida” inspiró el short; él la describe como un deseo de familia y estabilidad. Así que si crees en el amor verdadero, únete al trend y comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Maluma",
+      "turno": "2026-12-20-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-21T01:12:51.298Z"
     }
   ],
   "slots": {
@@ -465,6 +474,9 @@
     "2026-12-20-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-20-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -604,7 +616,11 @@
     "Anuel AA anuncia que será papá en concierto en vivo; tendrá un varón - Revista Fama",
     "¡Chile es su segunda casa! Anuel AA desató la locura en su tercer round en el Santander Arena - La Hora",
     "El cantante Anuel AA al parecer está muy mal de salud y será internado para su recuperación! #anuelprrrrr #telemundo #salud #celebrity #CaughtOnCamera - NewsBreak: Local News & Alerts",
-    "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2 - Dosya Haber"
+    "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2 - Dosya Haber",
+    "Maluma – Loco x Volver – Versión Salsa Ft. Grupo Niche - TrendyHipHop",
+    "Cinco canciones, cinco eras: la evolución de Maluma desde \"Pretty Boy\" hasta Juan Luis - LOS40",
+    "Banda MS ya tiene tres localidades agotadas y Maluma activa su venta general - elsalvador.com",
+    "Maluma está \"Loco X Volver\" a Guatemala y entradas casi se agotan - Soy502"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -628,6 +644,7 @@
     "2hd16RLyjmQ",
     "KOR-TmrYCrM",
     "51mXh5bWtwY",
-    "TCShwfX8oJI"
+    "TCShwfX8oJI",
+    "WXGVWrbq78c"
   ]
 }
