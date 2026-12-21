@@ -1,28 +1,4 @@
 {
- "d68d7bd79432f2febcb0": {
-  "texto": "{\"titulo\":\"Correr en Cuatro Patas en 14.55 Segundos\",\"ganchoTexto\":\"¿Correr 100m en 14.55?\\n¿En cuatro patas?\",\"resumen\":\"Un récord mundial que desafía la lógica humana.\",\"hashtags\":[\"#quadrobics\",\"#runners\",\"#biomecánica\",\"#sprint\",\"#humanos\"],\"escenas\":[\"¿Sabías que un corredor japonés logró 100 metros en 14.55 segundos en cuatro patas?\",\"Ese tiempo es más rápido que la mayoría de los humanos corriendo en dos patas, según registros recientes.\",\"La técnica emplea un gallop transversal con poca inclinación angular, algo que pocos humanos han probado.\",\"La biomecánica muestra que el cuerpo humano puede adaptarse a la locomoción cuadrúpeda con entrenamiento especializado.\",\"¿Es una hazaña física o una ilusión de velocidad? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797337010359
- },
- "43f0fd9549f8b274246e": {
-  "texto": "{\"titulo\":\"Correr 100m en cuatro patas en 14.55 segundos\",\"ganchoTexto\":\"14.55 segundos\\nCuatro patas\",\"resumen\":\"Un récord japonés demuestra que el cuerpo humano puede adaptarse a la locomoción cuadrúpeda con entrenamiento especializado.\",\"hashtags\":[\"#quadrobics\",\"#gallop\",\"#biomecánica\",\"#velocidad\",\"#humanos\"],\"escenas\":[\"¿Sabías que un corredor japonés completó 100 metros en cuatro patas en 14.55 segundos?\",\"Ese récord supera el tiempo bípeda más rápido, 9.58 segundos, pero el gallop transversal permite mayor eficiencia en la distancia para correr\",\"La biomecánica muestra que el cuerpo humano, al entrenar con quadrobics, adapta la pelvis y músculos para un movimiento cuadrúpedo más ágil y rápido\",\"El gallop transversal reduce la inclinación angular, permitiendo pasos largos y velocidad sostenida\",\"¿Es una hazaña física o ilusión de velocidad? Comparte este video con un amigo que haría lo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797337011735
- },
- "20a7e0d52008f3c9950d": {
-  "texto": "{\n  \"titulo\": \"Corredor japonés bate 100m en cuatro patas en 14.55 segundos\",\n  \"ganchoTexto\": \"CUATRO PATAS\\n14.55 SEGUNDOS\",\n  \"resumen\": \"Un atleta japonés logró una velocidad sorprendente usando solo sus cuatro extremidades.\",\n  \"hashtags\": [\"#quadrobics\", \"#velocidad\", \"#carrera\", \"#biomecánica\", \"#récord\"],\n  \"escenas\": [\n    \"¿Sabías que un corredor japonés completó 100 metros en cuatro patas en 14.55 segundos?\",\n    \"Ese récord supera al tiempo bípeda más rápido, 9.58 segundos, pero el gallop transversal permite eficiencia en la distancia para correr.\",\n    \"La biomecánica muestra que al entrenar con quadrobics, el cuerpo humano adapta pelvis y músculos, logrando un movimiento cuadrúpedo más ágil y rápido efectivo.\",\n    \"El gallop transversal reduce la inclinación angular, permitiendo pasos largos y velocidad sostenida.\",\n    \"¿Crees que 14.55 segundos en cuatro patas es mérito o truco? Comparte este video con un amigo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337012493
- },
- "de09885dd55b70cf7553": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Ese récord supera al tiempo bípeda más rápido, 9.58 segundos, pero el gallop transversal permite eficiencia en la distancia para correr.\",\n    \"La biomecánica muestra que al entrenar con quadrobics, el cuerpo humano adapta pelvis y músculos, logrando un movimiento cuadrúpedo más ágil y rápido efectivo.\",\n    \"El gallop transversal reduce la inclinación angular, permitiendo pasos largos y velocidad sostenida.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso del término en inglés \\\"gallop\\\" en lugar de \\\"galope\\\".\",\n    \"Uso del término en inglés \\\"quadrobics\\\" en lugar de la forma en español.\",\n    \"Frase \\\"permite eficiencia en la distancia para correr\\\" es poco clara y carece de artículo.\",\n    \"Expresión \\\"rápido efectivo\\\" resulta gramaticalmente incorrecta.\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337013027
- },
  "61f9f4224c972e0941d4": {
   "texto": "{\n  \"titulo\": \"Corredor japonés bate 100 m en cuatro patas en 14.55 s\",\n  \"ganchoTexto\": \"JAPÓN\\n14.55 SEGUNDOS\",\n  \"resumen\": \"Mira cómo la biomecánica humana limita la velocidad al correr en cuatro patas.\",\n  \"hashtags\": [\"#cuadrupedalismo\", \"#record\", \"#biomecánica\", \"#carrera\", \"#velocidad\"],\n  \"escenas\": [\n    \"¿Sabías que un corredor japonés completó 100 metros en cuatro patas en 14.55 segundos?\",\n    \"En 2008, Kenichi Ito estableció el primer récord mundial, pero en 2022 Collin McClure lo redujo a 15.66 segundos más rápido significativamente.\",\n    \"Un estudio predijo que en 2048 los corredores cuadrúpedos podrían superar al bípeda más rápido, con tiempos bajo 9.3 segundos en la próxima olímpica.\",\n    \"La pelvis favorece el bipedismo, limitando la velocidad al correr en cuatro patas.\",\n    \"¿Puede entrenamiento real o truco viral lograr? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1774,29 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797847311933
+ },
+ "fe0ee460c238f487e0b4": {
+  "texto": "{\n  \"titulo\": \"Borobudur olvidado 500 años bajo la selva\",\n  \"ganchoTexto\": \"BOROBUDUR\\n500 AÑOS OLVIDADO\",\n  \"resumen\": \"Descubre por qué el mayor templo budista quedó enterrado durante siglos.\",\n  \"hashtags\": [\"#borobudur\", \"#historia\", \"#arqueología\", \"#Indonesia\", \"#templo\"],\n  \"escenas\": [\n    \"¿Sabías que Borobudur estuvo sin uso entre los siglos X y XV, 500 años?\",\n    \"Tras la caída del reino de Matarán en el año 929, el apoyo real desapareció y el templo quedó sin mantenimiento continua.\",\n    \"Alrededor del año 1006, la erupción del Monte Merapi cubrió la zona de ceniza, dificultando el acceso y la vida alrededor para los habitantes.\",\n    \"En 1814, el gobernador Raffles ordenó limpiar la colina y reveló el templo.\",\n    \"¿Abandono por política o por volcán? Comparte este video con un amigo que haría lo mismo, todos sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797850807694
+ },
+ "b53f91e831ea96c6a663": {
+  "texto": "{\"titulo\":\"Borobudur bajo ceniza: 500 años de olvido\",\"ganchoTexto\":\"BOROBUDUR\\n500 AÑOS ABANDONADO\",\"resumen\":\"Descubre cómo un templo budista quedó perdido durante siglos antes de ser redescubierto.\",\"hashtags\":[\"#borobudur\",\"#java\",\"#volcán\",\"#arqueología\",\"#historia\"],\"escenas\":[\"¿Sabías que Borobudur estuvo abandonado 500 años entre los siglos X y XV?\",\"Tras la mudanza del corte real a Java Oriental en 929, el templo perdió su patrocinio y quedó sin mantenimiento totalmente definitivo.\",\"Una erupción del Monte Merapi alrededor del año 1006 cubrió el sitio con ceniza, dificultando el acceso y acelerando el olvido del monumento sagrado.\",\"En 1814, el gobernador Raffles mandó limpiar la colina y reveló el templo.\",\"¿Causó la política o la erupción la caída? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797850810048
+ },
+ "6a3cbcb3e9e9de06a079": {
+  "texto": "{\"titulo\":\"Borobudur: 600 años de abandono y la ceniza que lo rescató\",\"ganchoTexto\":\"BOROBUDUR 600 AÑOS\\nEN CENIZA\",\"resumen\":\"El templo que fue olvidado por siglos y luego rescatado tras una erupción.\",\"hashtags\":[\"#borobudur\",\"#java\",\"#merapi\",\"#abandonado\",\"#restauracion\"],\"escenas\":[\"¿Sabías que Borobudur estuvo abandonado 600 años entre los siglos X y XV?\",\"La mudanza del corte real a Java Oriental en 929 dejó el templo sin patrocinio, provocando su abandono gradual y la vegetación.\",\"Una erupción del Monte Merapi en 1006 cubrió el sitio con ceniza, dificultando el acceso y acelerando el olvido del monumento sagrado para la.\",\"En 1814, un ingeniero holandés desenterró la estructura, revelando su magnificencia ante los.\",\"¿Política o erupción? ¿Cuál causó la caída? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797850811489
+ },
+ "dcbb7068ad759bb72b1f": {
+  "texto": "{\n  \"titulo\": \"Borobudur: siglos de abandono y la erupción que lo reveló\",\n  \"ganchoTexto\": \"BOROBUDUR ABANDONO\\nSIGLOS X - XV\",\n  \"resumen\": \"Un templo gigante quedó olvidado por siglos hasta que la tierra lo descubrió.\",\n  \"hashtags\": [\"#borobudur\", \"#java\", \"#historia\", \"#arqueología\", \"#templo\"],\n  \"escenas\": [\n    \"¿Sabías que Borobudur estuvo sin uso entre los siglos X y XV, casi cinco siglos de abandono total en la región?\",\n    \"En 929 la corte real se mudó a Java Oriental, quitando el patrocinio y dejando al templo sumido en selva y olvido.\",\n    \"Una erupción del Monte Merapi en 1006 cubrió Borobudur con gruesas capas de ceniza, dificultando el acceso y acelerando su abandono definitivo para las.\",\n    \"En 1814 un ingeniero holandés removió la tierra, revelando la grandiosidad del templo.\",\n    \"¿Política o erupción, cuál provocó el abandono de Borobudur tras siglos de silencio y olvido en la historia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797850812411
  }
 }
