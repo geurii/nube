@@ -1,22 +1,4 @@
 {
- "cf1d7468c740b838fbef": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"Sabias\\\" (debe ser \\\"¿Sabías?\\\")\",\n    \"Falta de comas en la frase \\\"¿Sabías que en 6 minutos tras beber tres cervezas cambia el cerebro?\\\" para separar la oración subordinada\",\n    \"Construcción poco clara en \\\"en humanos todavía\\\"; debería reordenarse o eliminarse la palabra \\\"todavía\\\"\",\n    \"Frase telegráfica y sin verbo claro en \\\"¿Control o caos, decides tú ahora hoy?\\\"; se sugiere reformular a \\\"¿Control o caos? Decide tú ahora, hoy.\\\"\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394097195
- },
- "2b9bee62ac3729762a05": {
-  "texto": "{\"titulo\":\"Cerebro cambia en 6 minutos tras tres cervezas\",\"ganchoTexto\":\"CEREBRO\\nEN 6 MINUTOS\",\"resumen\":\"En solo seis minutos, el alcohol reprograma tu cerebro y altera tus genes.\",\"hashtags\":[\"#alcohol\",\"#neurociencia\",\"#genes\",\"#cerebro\",\"#cambios\"],\"escenas\":[\"¿Sabías que en 6 minutos tras beber tres cervezas el cerebro ya cambia?\",\"El alcohol hace que el cerebro consuma azúcar del propio líquido en lugar de glucosa, provocando fatiga.\",\"Ese cambio altera la expresión de genes que regulan la dopamina, modificando memoria y recompensa.\",\"Así, el alcohol reprograma tu ADN, moldeando decisiones y hábitos a largo plazo.\",\"¿Control o caos? Decide tú ahora, sígueme y comparte con un amigo que haría lo mismo.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797394097873
- },
- "a605bea1cd1fc5eec804": {
-  "texto": "{\"titulo\":\"El cerebro cambia en 6 minutos tras 3 cervezas\",\"ganchoTexto\":\"6 MINUTOS DE CAMBIO\\n3 CERVEZAS EN ACCIÓN\",\"resumen\":\"Conoce el sorprendente efecto del alcohol sobre tu cerebro\",\"hashtags\":[\"#neurociencia\",\"#genética\",\"#alcohol\",\"#cerebro\",\"#memoria\"],\"escenas\":[\"¿Sabías que en 6 minutos tras beber tres cervezas el cerebro ya cambia?\",\"Ese instante, el cerebro cambia su fuente de energía, usando el alcohol como azúcar en lugar de glucosa, provocando alteraciones inmediatas rápidas.\",\"Esta sustitución activa cambios en la expresión génica, modulando receptores de dopamina y reprogramando memorias de recompensa, afectando decisiones futuras con un impacto profundo.\",\"Así, el alcohol reescribe tu ADN, moldeando hábitos con una sola bebida rápido.\",\"¿Control o caos, eliges la lógica final? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797394100337
- },
  "a5eae685166a60dd1b05": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"Esta sustitución activa cambios en la expresión génica, modulando receptores de dopamina y reprogramando memorias de recompensa, afectando decisiones futuras con un impacto profundo.\",\n    \"Así, el alcohol reescribe tu ADN, moldeando hábitos con una sola bebida rápido.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"uso de \\\"rápido\\\" en lugar de \\\"rápidamente\\\" en la frase \\\"una sola bebida rápido\\\"\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1780,23 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797890757000
+ },
+ "7d9d15fb8555b940a207": {
+  "texto": "{\"titulo\":\"Bala atraviesa cuatro paredes y golpea a espectador\",\"ganchoTexto\":\"BALA 4 PAREDES\\nTRÁJICO IMPACTO\",\"resumen\":\"Una extraña trayectoria de bala cambió para siempre la seguridad en los campos de tiro.\",\"hashtags\":[\"#balística\",\"#forense\",\"#disparo\",\"#Dallas\",\"#seguridad\"],\"escenas\":[\"¿Sabías que una bala atravesó cuatro paredes antes de alcanzar a su objetivo?\",\"En 1991, durante una competencia de tiro en Dallas, un disparo accidental salió disparado durante el retroceso y se elevó inesperadamente hacia.\",\"La bala cruzó el techo, rebotó en una losa y siguió su trayectoria, impactando fatalmente al joven espectador que llevaba un gorro blanco de.\",\"Los peritos demostraron que el disparo vino del pistón de un competidor en.\",\"¿Fue error del tirador o del club? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797894351742
+ },
+ "7e1c4575bbc153c999a4": {
+  "texto": "{\n  \"titulo\":\"Bala atraviesa cuatro paredes y golpea al espectador\",\n  \"ganchoTexto\":\"4 OBJETIVOS\\nBALA IMPACTA\",\n  \"resumen\":\"Una bala tomó un camino imposible en una competencia de tiro, revelando graves fallas de seguridad.\",\n  \"hashtags\":[\"balas\",\"forense\",\"seguridad\",\"tiro\",\"Dallas\"],\n  \"escenas\":[\n    \"¿Sabías que una bala impactó casi cuatro objetivos antes de alcanzar a su víctima?\",\n    \"En 1991, en el Dallas Pistol & Revolver Club, un disparo salió durante el retroceso y se elevó inesperadamente hacia el exterior.\",\n    \"La bala atravesó la pared, golpeó una losa del techo, rebotó y siguió su ruta hasta impactar fatalmente al joven con un gorro blanco.\",\n    \"Los peritos demostraron que el disparo vino del pistón de un competidor principal.\",\n    \"¿Fallo del tirador o negligencia del club? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797894353943
+ },
+ "44084dc67ab5168da743": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Trey Cooley\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797894354846
  }
 }
