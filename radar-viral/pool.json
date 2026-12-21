@@ -4107,10 +4107,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-20T07:14:41.728Z",
-   "cambiado": "2026-12-19T19:14:41.728Z"
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-21T20:16:06.962Z",
+   "cambiado": "2026-12-21T08:16:06.962Z"
   },
   {
    "id": "zLU4BrywWNw",
@@ -5913,8 +5913,9 @@
     "busqueda": "Ötzi murder mystery evidence",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "descartado",
+   "motivoEstado": "largo: el título trae un tema violento o sensible",
+   "cambiado": "2026-12-21T08:16:06.968Z"
   },
   {
    "id": "tSU0VgOoYpA",
@@ -6092,7 +6093,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T20:16:54.066Z",
+   "cambiado": "2026-12-21T08:16:54.066Z"
   },
   {
    "id": "EdxLRR288Z4",
@@ -6560,8 +6564,9 @@
     "busqueda": "deepest mine in the world depth",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-21",
+   "cambiado": "2026-12-21T08:15:51.946Z"
   },
   {
    "id": "e6SQ4JmFzaM",
@@ -7049,7 +7054,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T20:17:13.454Z",
+   "cambiado": "2026-12-21T08:17:13.454Z"
   },
   {
    "id": "HCW-RUvLFW4",
@@ -8120,8 +8128,9 @@
     "busqueda": "most well preserved mummy 1972 168 BC",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-21",
+   "cambiado": "2026-12-21T08:17:18.886Z"
   },
   {
    "id": "9bJz505kFKI",
@@ -9126,7 +9135,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T20:18:08.658Z",
+   "cambiado": "2026-12-21T08:18:08.658Z"
   },
   {
    "id": "rrOgATBcwsc",
@@ -9940,8 +9952,9 @@
     "busqueda": "Frank Hayes died during horse race 1923",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-21",
+   "cambiado": "2026-12-21T08:18:32.537Z"
   },
   {
    "id": "ogq9qgSoHQo",
@@ -10681,8 +10694,9 @@
     "busqueda": "aztec waste sold market Tlatelolco",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-21",
+   "cambiado": "2026-12-21T08:18:59.001Z"
   },
   {
    "id": "yag1GA2sUKs",
@@ -12583,7 +12597,10 @@
     "por": "Cerebras"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T20:15:33.634Z",
+   "cambiado": "2026-12-21T08:15:33.634Z"
   },
   {
    "id": "dAofjijne-0",
@@ -12890,8 +12907,9 @@
     "busqueda": "Montebello lagoon divided Mexico Guatemala",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-21",
+   "cambiado": "2026-12-21T08:15:55.990Z"
   },
   {
    "id": "cTDSkHlfanA",
