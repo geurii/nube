@@ -332,6 +332,15 @@
       "turno": "2026-12-20-21",
       "estado": "listo",
       "fecha": "2026-12-21T01:12:51.298Z"
+    },
+    {
+      "slug": "uf-juan-luis-guerra-c2a1d",
+      "titulo": "Juan Luis Guerra – DJ Bachata Disco Visualizer",
+      "texto": "¿Sabías que Juan Luis Guerra lanzó “DJ Bachata Disco” y supera 741 mil vistas? El remix salió el 15 de diciembre de 2026 bajo Ojoye Records, y el visualizer oficial se publicó en febrero 2024. Janina Rosado produjo, añadiendo piano y sintetizadores, mientras Juan De la Cruz y Rafael Carrasco aportaron bongó y güira auténticos. La energía festiva y la mezcla de bachata con ritmos disco hacen que el video sea irresistible para fans y bailarines. Así que si te atrapó el ritmo, no dudes. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Juan Luis Guerra",
+      "turno": "2026-12-21-9",
+      "estado": "pendiente",
+      "fecha": "2026-12-21T14:04:34.508Z"
     }
   ],
   "slots": {
@@ -478,6 +487,9 @@
     "2026-12-20-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-21-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -621,7 +633,11 @@
     "Maluma – Loco x Volver – Versión Salsa Ft. Grupo Niche - TrendyHipHop",
     "Cinco canciones, cinco eras: la evolución de Maluma desde \"Pretty Boy\" hasta Juan Luis - LOS40",
     "Banda MS ya tiene tres localidades agotadas y Maluma activa su venta general - elsalvador.com",
-    "Maluma está \"Loco X Volver\" a Guatemala y entradas casi se agotan - Soy502"
+    "Maluma está \"Loco X Volver\" a Guatemala y entradas casi se agotan - Soy502",
+    "De Memo Ochoa a Morientes y Rudy Fernández: el deporte se rinde a Juan Luis Guerra en Starlite - MARCA",
+    "El baile viral de Juan Betancourt, Adrián Lastra y Victoria de Marichalar en el concierto de Juan Luis Guerra en Starlite - Qué.es",
+    "Juan Luis Guerra: así se canta (y se baila) un merengue para Dios - La Razón",
+    "El baile viral de Juan Betancourt y Adrián Lastra en el concierto de Juan Luis Guerra en Starlite - Cotilleo"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -646,6 +662,7 @@
     "KOR-TmrYCrM",
     "51mXh5bWtwY",
     "TCShwfX8oJI",
-    "WXGVWrbq78c"
+    "WXGVWrbq78c",
+    "zjyrlHQQWzg"
   ]
 }
