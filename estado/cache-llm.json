@@ -1,64 +1,4 @@
 {
- "9cea3f22fd7e4130514c": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797358769691
- },
- "ccc8db4eee9412a69c0f": {
-  "texto": "{\n  \"titulo\":\"Bebida excesiva: 21 unidades que inflan la cintura\",\n  \"ganchoTexto\":\"ALCOHOL\\n21 UNIDADES + CINTURA\",\n  \"resumen\":\"Descubre cómo el consumo de alcohol afecta tu grasa abdominal.\",\n  \"hashtags\":[\"#alcohol\",\"#obesidad\",\"#cintura\",\"#salud\",\"#nutricion\"],\n  \"escenas\":[\n    \"¿Sabías que consumir 21 unidades de alcohol por semana aumenta la cintura y el riesgo de enfermedades cardiovasculares en hombres mayores?\",\n    \"Incluso el vino, que parece inocente, eleva el índice de masa corporal cuando se bebe en exceso y también agranda la cintura.\",\n    \"Los bebedores de cerveza y licor son los que más aumentan su relación cintura-cadera, superando al de los bebedores de vino en estudios recientes.\",\n    \"El alcohol aumenta grasa abdominal sin importar si se toma con alimentos también.\",\n    \"¿Vale placer la medida? ¿Salud o diversión? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797376978169
- },
- "68ba5b13f6f18d1b432f": {
-  "texto": "{\n  \"titulo\":\"Cerveza y vino: 21 unidades que engordan la cintura\",\n  \"ganchoTexto\":\"21 UNIDADES\\nENGORDAN CINTURA\",\n  \"resumen\":\"El alcohol cambia tu figura y salud de formas que pocos conocen.\",\n  \"hashtags\":[\"#alcohol\",\"#obesidad\",\"#cintura\",\"#salud\",\"#nutricion\"],\n  \"escenas\":[\n    \"¿Sabías que 21 unidades de alcohol a la semana pueden inflar tu cintura?\",\n    \"Incluso el vino, que parece inocente, eleva el índice de masa corporal y aumenta la grasa abdominal rápidamente en hombres mayores también.\",\n    \"Los bebedores de cerveza y licores son los que más aumentan la relación cintura‑cadera, superando al de los que solo beben vino en estudios.\",\n    \"El efecto es igual, haya o no comida acompañando la bebida en todos.\",\n    \"¿Prefieres salud o diversión en tu vida? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797376981172
- },
- "6fcc14203d231ebd7a56": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Incluso el vino, que parece inocente, eleva el índice de masa corporal y aumenta la grasa abdominal rápidamente en hombres mayores también.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797376981623
- },
- "a510918de135ae3e303f": {
-  "texto": "{\n  \"titulo\": \"Cerveza y vino: 21 unidades que inflan la cintura\",\n  \"ganchoTexto\": \"ALCOHOL + 21 UNIDADES\\nENGORDAN LA CINTURA\",\n  \"resumen\": \"Aprende el sorprendente vínculo entre la bebida y el aumento de grasa abdominal.\",\n  \"hashtags\": [\"#alcohol\", \"#obesidad\", \"#cintura\", \"#salud\", \"#estudio\"],\n  \"escenas\": [\n    \"¿Sabías que 21 unidades de alcohol a la semana pueden inflar tu cintura?\",\n    \"Cerveza y licores aumentan más la relación cintura‑cadera; el vino también eleva la grasa abdominal, pero de manera leve mayor en hombres.\",\n    \"Los hombres que beben 21 o más unidades semanales presentan mayor circunferencia de cintura y relación cintura‑cadera, indicadores claros de grasa abdominal en general.\",\n    \"Aumento ocurre igual, sea que alcohol se tome también con o sin alimentos.\",\n    \"¿Prefieres reducir la cintura o seguir disfrutando? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797376982547
- },
- "3ce02eb5f52d1122b71a": {
-  "texto": "{\"titulo\":\"Cerveza y grasa: 21 unidades que inflan la cintura\",\"ganchoTexto\":\"21 unidades\\ninflan cintura\",\"resumen\":\"El alcohol aumenta la grasa abdominal, incluso cuando se consume con comida.\",\"hashtags\":[\"#alcohol\",\"#adipidad\",\"#cintura\",\"#cabeza\",\"#cuerpo\"],\"escenas\":[\"¿Sabías que 21 unidades de alcohol a la semana inflan tu cintura en 0,5 cm?\",\"Los estudios muestran que el aumento es mayor en quienes beben cerveza o licores, pero también en el vino.\",\"Este efecto se mantiene igual si el alcohol se toma con comida o sin ella, según los datos de 3327 hombres.\",\"La grasa central aumenta significativamente, elevando la circunferencia de cintura y la relación cintura-cadera.\",\"¿Estás dispuesto a reducir la cintura o seguir disfrutando? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797376983236
- },
- "46ddb7e7886c37b9fd88": {
-  "texto": "{\n  \"titulo\": \"Corazón al revés: el 1% de la humanidad\",\n  \"ganchoTexto\": \"CORAZON AL REVÉS\\n1% DE LA POBLACIÓN\",\n  \"resumen\": \"Descubre cómo un pequeño porcentaje de personas lleva el corazón al otro lado del pecho.\",\n  \"hashtags\": [\"#dextrocardia\", \"#corazón\", \"#anatomía\", \"#rareza\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 1% de la gente tiene el corazón al revés? Se llama dextrocardia y aparece al inicio del embarazo.\",\n    \"En algunos casos, no solo el corazón, sino todos los órganos están invertidos, una condición conocida como situs inversus en el cuerpo.\",\n    \"Aunque pueden vivir vidas normales, algunos experimentan dificultades respiratorias o problemas inmunológicos que requieren atención médica especializada y mantener su salud a largo plazo.\",\n    \"Así, al jurar sobre el pecho, su palabra puede no ser vinculante legalmente.\",\n    \"¿Crees que es una ventaja o una desventaja? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394071501
- },
- "701619b30d9c76052a62": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797394086854
- },
- "10c1d78d1a020afebc25": {
-  "texto": "{\"titulo\":\"Alcohol y genes: 6 minutos para reprogramar tu cerebro\",\"ganchoTexto\":\"6 MINUTOS\\nCAMBIAN GENES\",\"resumen\":\"Descubre cómo una breve copa puede alterar la química de tu mente\",\"hashtags\":[\"#alcohol\",\"#cerebro\",\"#genes\",\"#neurociencia\",\"#adicción\"],\"escenas\":[\"¿Sabías que en solo 6 minutos tras beber tres cervezas cambian rápidamente genes cerebrales?\",\"El alcohol obliga al cerebro a usar azúcar en lugar de glucosa como energía, reduciendo la capacidad de concentración y aumentando fatiga.\",\"Ese cambio altera la actividad de genes que regulan dopamina, modificando la memoria, la recompensa y la forma en que percibimos placer y riesgo.\",\"Así el alcohol reprograma tu ADN, influyendo en decisiones y hábitos largo plazo.\",\"¿Cuerpo máquina o misterio, qué piensas realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797394095659
- },
- "bb629307ec5572c6a413": {
-  "texto": "{\n  \"titulo\": \"Cerebro en 6 minutos: alcohol reprograma tu ADN\",\n  \"ganchoTexto\": \"6 MINUTOS\\nALCOHOL REPROGRAMA\",\n  \"resumen\": \"Mira cómo el alcohol altera tu cerebro en cuestión de minutos.\",\n  \"hashtags\": [\"#alcohol\", \"#cerebro\", \"#genes\", \"#adicción\", \"#neurociencia\"],\n  \"escenas\": [\n    \"¿Sabias que en 6 minutos tras beber tres cervezas cambia el cerebro?\",\n    \"El alcohol obliga al cerebro a quemar azúcar del propio líquido en lugar de glucosa, reduciendo la concentración y provocando fatiga rápidamente.\",\n    \"Ese proceso altera la expresión de genes que regulan la dopamina, modificando la memoria, la recompensa y la percepción del riesgo en humanos todavía.\",\n    \"Así, el alcohol reprograma tu ADN, moldeando decisiones y hábitos a largo plazo.\",\n    \"¿Control o caos, decides tú ahora hoy? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394096670
- },
  "cf1d7468c740b838fbef": {
   "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"Sabias\\\" (debe ser \\\"¿Sabías?\\\")\",\n    \"Falta de comas en la frase \\\"¿Sabías que en 6 minutos tras beber tres cervezas cambia el cerebro?\\\" para separar la oración subordinada\",\n    \"Construcción poco clara en \\\"en humanos todavía\\\"; debería reordenarse o eliminarse la palabra \\\"todavía\\\"\",\n    \"Frase telegráfica y sin verbo claro en \\\"¿Control o caos, decides tú ahora hoy?\\\"; se sugiere reformular a \\\"¿Control o caos? Decide tú ahora, hoy.\\\"\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1738,65 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797887171876
+ },
+ "58ca9c5fe93c7e5624a5": {
+  "texto": "{\n  \"titulo\":\"Cañón de 27 pies arrastrado sobre tierra 53 días\",\n  \"ganchoTexto\":\"CAÑÓN DE 27 PIES\\nARRASTRADO EN 53 DÍAS\",\n  \"resumen\":\"Un audaz ingenio logró lo imposible y derribó una muralla legendaria.\",\n  \"hashtags\":[\"#cannon\",\"#asedio\",\"#historia\",\"#otomanos\",\"#teodosiano\"],\n  \"escenas\":[\n    \"¿Sabías que el cañón de Orban medía 27 pies y lanzaba proyectiles medio tonelada?\",\n    \"El sultán de 21 años lo compró porque el emperador no pudo pagar, y lo transportó con 60 bueyes y 200 hombres.\",\n    \"Ese monstruo de bronce, llamado la Basilica, disparaba solo siete veces al día, pero destruyó la muralla que había resistido mil años durante siglos.\",\n    \"Así, arrastraron el cañón por tierra, superando la cadena del puerto imperial otorgado.\",\n    \"¿Ingenio o locura? ¿Arrastrar un cañón gigante? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797890735038
+ },
+ "77f4b97a5a271315addf": {
+  "texto": "{\"titulo\":\"El cañón de Orban, 27 pies, lanza medio tonelada\",\"ganchoTexto\":\"Cañón gigante\\nLanza 500 kg\",\"resumen\":\"Conoce cómo un cañón de 27 pies cambió la historia de una ciudad milenaria.\",\"hashtags\":[\"#Orban\",\"#Basilica\",\"#Constantinopla\",\"#Cañón\",\"#Historia\"],\"escenas\":[\"¿Sabías que el cañón de Orban medía 27 pies y lanzaba proyectiles de tonelada?\",\"El sultán de 21 años lo compró cuando el emperador no pudo pagar, y lo arrastró con 60 bueyes y 200 hombres.\",\"Ese monstruo de bronce, llamado la Basilica, disparaba solo siete veces al día, pero destruyó la muralla que había resistido mil años durante siglos.\",\"Arrastraron el cañón por tierra, superando la cadena del puerto imperial en costa.\",\"¿Ingenio o locura? ¿Arrastrar un cañón gigante? Comparte video con un amigo que haría mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797890736925
+ },
+ "6ff352684ed3d347c1cc": {
+  "texto": "{\n  \"titulo\": \"El cañón de Orban: 8 m, medio tonelada, 21 años\",\n  \"ganchoTexto\": \"CAÑÓN DE 8 METROS\\nMEDIO TONELADA\",\n  \"resumen\": \"Un cañón de bronce logró lo imposible frente a una muralla inquebrantable.\",\n  \"hashtags\": [\"#cañón\", \"#orban\", \"#constantinopla\", \"#sultán\", \"#basilica\"],\n  \"escenas\": [\n    \"¿Sabías que el cañón de Orban medía 8 metros y lanzaba medio tonelada?\",\n    \"El sultán de 21 años lo compró cuando el emperador no pudo pagar, y lo arrastró con 60 bueyes y 200 hombres.\",\n    \"Ese monstruo de bronce, llamado la Basilica, solo podía disparar siete veces al día, pero rompió la muralla que había resistido mil años antigua.\",\n    \"Arrastraron el cañón por tierra, superando la cadena del puerto imperial en 1453.\",\n    \"¿Ingenio o locura absoluta, qué prefieres real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890737948
+ },
+ "aac8f52da8a2590a168d": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [\"Orban\"],\n  \"errores_de_idioma\": [\n    \"¿Ingenio o locura absoluta, qué prefieres real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890738421
+ },
+ "9de9b3daa6b03f87b291": {
+  "texto": "{\n  \"titulo\": \"El cañón de Orban: 8 metros, medio tonelada, sultán de 21 años\",\n  \"ganchoTexto\": \"CAÑÓN DE ORBAN\\n8 METROS, ½ TONELADA\",\n  \"resumen\": \"Descubre cómo un cañón gigante cambió el destino de una ciudad milenaria.\",\n  \"hashtags\": [\"#cañón\", \"#Orban\", \"#Mehmed\", \"#Constantinopla\", \"#arte\"],\n  \"escenas\": [\n    \"¿Sabías que el cañón de Orban medía 8 metros y lanzaba medio tonelada?\",\n    \"El sultán de 21 años lo adquirió cuando el emperador no pudo pagar, y lo arrastró con sesenta bueyes y doscientos hombres.\",\n    \"La enorme pieza de bronce, llamada la Basilica, sólo podía disparar siete veces al día, pero rompió la muralla que había resistido mil años.\",\n    \"Arrastraron el cañón por tierra, superando la cadena del puerto en 1453 imperial.\",\n    \"¿Ingenio o locura, el cañón imposible real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890739263
+ },
+ "4c26e212beea1b7f87f5": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [\"Orban\", \"Mehmed\"],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890739722
+ },
+ "d3f888868fc1ba74247a": {
+  "texto": "{\"titulo\":\"Flecha de 30 cm disparada con tubo mágico\",\"ganchoTexto\":\"FLECHA MINI\\n30 CM IMPACTO\",\"resumen\":\"Una diminuta flecha coreana vencía a sus rivales con velocidad asombrosa.\",\"hashtags\":[\"#corea\",\"#arquería\",\"#historia\",\"#armas\",\"#pyeonjeon\"],\"escenas\":[\"¿Sabías que una flecha coreana pequeña medía solo 30 centímetros?\",\"Se lanzaba a través de un tubo de madera llamado tong‑ah, que permitía usar todo el tirón del arco para disparar la\",\"Así, la pequeña proyectil alcanzaba velocidades altísimas y recorría distancias mucho mayores que una flecha tradicional, casi invisible al volar para el enemigo observador\",\"Por eso el enemigo no podía devolverla sin su propio tong‑ah exactamente de\",\"¿Arco o truco? ¿30 cm de muerte o mito? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797890753262
+ },
+ "2b941956fbe7e6fb8260": {
+  "texto": "{\"titulo\":\"Flecha coreana de 30 cm dispara 300 metros con tubo mágico\",\"ganchoTexto\":\"30 cm de velocidad\\n300 metros de alcance\",\"resumen\":\"Una flecha coreana tan corta que su velocidad y alcance rompen los límites tradicionales\",\"hashtags\":[\"#pyeonjeon\",\"#tongah\",\"#arco\",\"#velocidad\",\"#corea\"],\"escenas\":[\"¿Sabías que una flecha coreana de 30 centímetros podía dispararse a más de 300 metros y alcanzar 500 km/h en el aire?\",\"Se disparaba mediante un tubo de madera llamado tong‑ah, que permitía usar todo el tirón del arco para lanzar la pequeña flecha.\",\"Al salir, la flecha volaba tan rápido que era casi invisible, dejando al enemigo sin poder devolverla sin su propio tong‑ah de cualquier enemigo.\",\"El secreto era que el tong‑ah permanecía en la mano del tirador coreano.\",\"¿Arco o truco? ¿30 cm de velocidad o mito? Comparte video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797890755158
+ },
+ "0cd4d7c15902c4ab6fa1": {
+  "texto": "{\n  \"titulo\": \"Flecha coreana de 30 cm que vuela invisible y no puede ser devuelta\",\n  \"ganchoTexto\": \"FLECHA MINI 30CM\\nINVISIBLE Y LETAL\",\n  \"resumen\": \"Aprende el ingenioso método coreano que hacía imposible devolver sus flechas.\",\n  \"hashtags\": [\"#arquearte\", \"#corea\", \"#pyeonjeon\", \"#tongah\", \"#historia\"],\n  \"escenas\": [\n    \"¿Sabías que una flecha coreana medía apenas 30 cm?\",\n    \"Se lanzaba a través de un tubo de madera llamado tong‑ah, que permitía al arquero usar todo el tirón del arco completo.\",\n    \"Al salir, la punta de hierro volaba veloz que se volvía casi invisible, impidiendo que el enemigo la recogiera y la disparara de nuevo.\",\n    \"El tong‑ah permanecía en la mano del arquero, mientras la flecha seguía camino.\",\n    \"¿Arco o truco? Y revisa, comparte este video con un amigo que haría lo mismo, también ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890756171
+ },
+ "e4a04b5055f59befb1bb": {
+  "texto": "{\n  \"titulo\": \"Flecha coreana Pyeonjeon de 30 cm que atraviesa el aire sin ser devuelta\",\n  \"ganchoTexto\": \"FLECHA MINI\\n30 CM IMPOSIBLE\",\n  \"resumen\": \"Conoce el ingenioso mecanismo que hizo imposible devolver una flecha de apenas centímetros.\",\n  \"hashtags\": [\"#archeria\", \"#corea\", \"#pyeonjeon\", \"#tongah\", \"#historia\"],\n  \"escenas\": [\n    \"¿Sabías que la flecha coreana Pyeonjeon medía sólo 30 a 45 cm? Era la más corta jamás usada en combate realmente.\",\n    \"Se colocaba dentro de un tong‑ah, un tubo de madera que guiaba la flecha mientras el arco se tensaba al máximo completamente.\",\n    \"Al liberarse, la pequeña punta de hierro alcanzaba una velocidad extraordinaria, volando casi invisible y dificultando que el enemigo la devolviera sin poder verla.\",\n    \"El tong‑ah quedaba en la mano del arquero mientras la flecha seguía rumbo.\",\n    \"¿Arco tradicional o Pyeonjeon imposible, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797890757000
  }
 }
