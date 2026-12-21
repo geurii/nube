@@ -1,5 +1,21 @@
 [
   {
+    "id": "mxx5uf4mmo1o",
+    "fecha": "2026-12-21T10:57:08.374Z",
+    "canal": "lqns",
+    "tipo": "alerta",
+    "titulo": "No se pudo publicar en TikTok",
+    "texto": "\"5 lugares donde lo imposible se volvió realidad\": Buffer pidió esperar (límite de uso): reintenta en 115951 s"
+  },
+  {
+    "id": "mxx5tz47ij7s",
+    "fecha": "2026-12-21T10:56:47.623Z",
+    "canal": "lqns",
+    "tipo": "reporte",
+    "titulo": "Video subido a YouTube",
+    "texto": "\"5 lugares donde lo imposible se volvió realidad\" quedó PÚBLICO ahora mismo: https://youtu.be/WkhB6iAJDrE"
+  },
+  {
     "id": "mxwu2dxe01de",
     "fecha": "2026-12-21T05:27:24.674Z",
     "canal": "lqns",
@@ -640,23 +656,5 @@
     "tipo": "alerta",
     "titulo": "Guion rechazado: Laki",
     "texto": "El Verificador no aprobó \"Laki\" tras 3 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. No se sustituirán por Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 127 rechazados y 214 errores. No se publica. Próximo ciclo en 20 h."
-  },
-  {
-    "id": "mxj6op8cxhpi",
-    "fecha": "2026-12-11T16:11:54.684Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 126 rechazados y 214 errores. Próximo ciclo en 9 h."
-  },
-  {
-    "id": "mxj475gr7ipf",
-    "fecha": "2026-12-11T15:02:16.683Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "reporte",
-    "titulo": "Resumen del día",
-    "texto": "Últimas 24 h: 3 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 2 en TikTok. Todo en orden."
   }
 ]
