@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxxezwep1vpg",
+    "fecha": "2026-12-21T15:13:20.593Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Buffer no responde bien",
+    "texto": "Buffer respondió 429. TikTok no se publicará hasta arreglarlo: revisa la clave BUFFER_API_KEY y que el canal de TikTok siga conectado en Buffer."
+  },
+  {
+    "id": "mxxezweoqznm",
+    "fecha": "2026-12-21T15:13:20.592Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 3 video(s) en YouTube, 2 en Facebook, 2 en Instagram, 0 en TikTok. Pendiente: Buffer no responde bien"
+  },
+  {
     "id": "mxx5uf4mmo1o",
     "fecha": "2026-12-21T10:57:08.374Z",
     "canal": "lqns",
@@ -639,22 +657,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 127 rechazados y 216 errores. Próximo ciclo en 16 h."
-  },
-  {
-    "id": "mxk1xs9jh3w9",
-    "fecha": "2026-12-12T06:46:46.615Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"Un mono macaco con el 93% de tu ADN\" quedó PÚBLICO ahora mismo: https://youtu.be/MXgnjamyFGg"
-  },
-  {
-    "id": "mxjvu7fvt8yt",
-    "fecha": "2026-12-12T03:56:01.963Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 3 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. No se sustituirán por Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 127 rechazados y 214 errores. No se publica. Próximo ciclo en 20 h."
   }
 ]
