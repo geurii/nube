@@ -1,40 +1,4 @@
 {
- "6c7f618c6bb5710c6b91": {
-  "texto": "{\n  \"titulo\": \"En solo 6 minutos el alcohol ya altera la actividad genética cerebral\",\n  \"ganchoTexto\": \"ALCOHOL\\nEN 6 MINUTOS\",\n  \"resumen\": \"Mira cómo el alcohol reprograma tu cerebro en apenas minutos.\",\n  \"hashtags\": [\"#alcohol\", \"#genes\", \"#cerebro\", \"#adicción\", \"#neurociencia\"],\n  \"escenas\": [\n    \"¿Sabias que en solo 6 minutos el alcohol ya altera la actividad genética cerebral?\",\n    \"Antes de sentir la embriaguez, tu cerebro empieza a quemar el alcohol como energía, dejando de usar la glucosa habitual para funcionar.\",\n    \"Ese rápido cambio modifica los receptores de dopamina, alterando la memoria y la respuesta de recompensa, lo que intensifica los antojos de bebida inmediata.\",\n    \"En realidad, el alcohol reprograma la expresión de genes relacionados con la motivación.\",\n    \"¿Es control mental o trampa biológica real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797329914506
- },
- "244ecf64f74d93f9c766": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"Sabias\\\" (debe ser \\\"¿Sabías?\\\")\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797329915013
- },
- "cbc5b08a63f2f9ca6442": {
-  "texto": "{\"titulo\":\"Alcanzando Genes en 6 Minutos\",\"ganchoTexto\":\"ALCOHOL Y GENES\\nEN 6 MINUTOS\",\"resumen\":\"Descubre cómo un brebaje altera tu cerebro en tiempo récord\",\"hashtags\":[\"#genética\",\"#neurociencia\",\"#alcohol\",\"#cerebro\",\"#recompensa\"],\"escenas\":[\"¿Sabías que en solo 6 minutos el alcohol ya altera la actividad genética cerebral?\",\"Antes de sentir la embriaguez, tu cerebro empieza a quemar el alcohol como energía, dejando de usar la glucosa habitual para funcionar.\",\"Ese rápido cambio modifica los receptores de dopamina, alterando la memoria y la respuesta de recompensa, lo que intensifica los antojos de bebida inmediata.\",\"En realidad, el alcohol reprograma la expresión de genes relacionados con la motivación.\",\"¿Control mental o trampa biológica real? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797329915672
- },
- "6b4bfc3e35376e6575e6": {
-  "texto": "{\"no_respaldadas\":[\"¿Control mental o trampa biológica real?\"],\"nombres_de_personas\":[\"Armin Biller\"],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797329916447
- },
- "2a1b201c87d8c8f101eb": {
-  "texto": "{\n  \"titulo\": \"Alineadores invisibles corrigen 70% de dientes torcidos\",\n  \"ganchoTexto\": \"ALINEADORES\\n70% CORRECCIÓN\",\n  \"resumen\": \"Entiende cómo la evolución dejó a muchos con dientes apiñados.\",\n  \"hashtags\": [\"#dientes\", \"#ortodoncia\", \"#genética\", \"#evolución\", \"#salud\"],\n  \"escenas\": [\n    \"¿Sabías que el 70% de la población tiene los dientes torcidos?\",\n    \"Nuestro mandíbula se redujo tanto que hoy no caben todos los dientes, provocando apiñamiento y reduce la fuerza ejercida al morder diariamente.\",\n    \"Más de veinte regiones genéticas controlan la forma de la mandíbula y la posición de los brotes dentales, heredando así la tendencia al apiñamiento.\",\n    \"La solución moderna son alineadores transparentes que corrigen sin brackets de forma gradual.\",\n    \"¿Brackets $3,000 o alineadores más baratos económicos? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797333373198
- },
- "f02a221447968edebc66": {
-  "texto": "{\n  \"titulo\": \"60% de personas con dientes torcidos y la solución invisible\",\n  \"ganchoTexto\": \"60% DE LA POBLACIÓN\\nDENTES TORCIDOS\",\n  \"resumen\": \"Entiende la razón detrás de la sonrisa torcida y conoce la alternativa moderna.\",\n  \"hashtags\": [\"dientes\", \"ortodoncia\", \"genética\", \"salud\", \"odontología\"],\n  \"escenas\": [\n    \"¿Sabías que el 60% de la población tiene los dientes torcidos?\",\n    \"Nuestra mandíbula se redujo por la dieta blanda, dejando menos espacio y provocando que los dientes se apiñen al crecer en los humanos.\",\n    \"Más de veinte regiones genéticas determinan el tamaño de la mandíbula y la posición de los brotes dentales, heredando la tendencia al apiñamiento crónico.\",\n    \"La solución moderna son alineadores transparentes que corrigen sin brackets y sin dolor.\",\n    \"¿Prefieres alineadores baratos o brackets más costosos? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797333374112
- },
  "4c23bf1497f9d6a8c329": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"La solución moderna son alineadores transparentes que corrigen sin brackets y sin dolor.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Groq",
@@ -1798,5 +1762,41 @@
   "proveedor": "Cerebras",
   "modelo": "gpt-oss-120b",
   "ts": 1797808267803
+ },
+ "ee6657ba37e9dc4d8064": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"BWoEOQK9pHU\",\n      \"apto\": true,\n      \"motivo\": \"Muestra un hecho concreto sobre la calabaza que se puede comprobar.\",\n      \"tema\": \"Al quitar la cáscara a una calabaza se revela su interior lleno de semillas comestibles.\",\n      \"familia\": \"comida\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"pumpkin skin removal reveals seeds fact\"\n    },\n    {\n      \"id\": \"Ia7ptGAEyAM\",\n      \"apto\": true,\n      \"motivo\": \"Explica un experimento casero con pan y leche que tiene un resultado verificable.\",\n      \"tema\": \"Colocar cuatro rebanadas de pan sobre leche hace que el pan absorba el líquido y se vuelva suave y dulce.\",\n      \"familia\": \"comida\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"bread placed on milk experiment result\"\n    },\n    {\n      \"id\": \"glaCrWYNDXQ\",\n      \"apto\": false,\n      \"motivo\": \"El contenido se basa en personajes y mundos de ficción (Doctor Doom, Avengers).\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"XhAmMw7DQog\",\n      \"apto\": false,\n      \"motivo\": \"Promete una transformación imposible (convertirse en agujero negro) que no es real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"B5rljfH4oZw\",\n      \"apto\": true,\n      \"motivo\": \"Relata un hecho histórico verificable sobre la caída de Constantinopla.\",\n      \"tema\": \"Constantinopla cayó cuando un sultán de 21 años usó un cañón que el emperador no pudo pagar para superar la cadena del puerto.\",\n      \"familia\": \"historia\",\n      \"gancho\": \"número enorme\",\n      \"busqueda\": \"Constantinople fall cannon 21 year old sultan\"\n    },\n    {\n      \"id\": \"U_S9g0V8_jA\",\n      \"apto\": false,\n      \"motivo\": \"Se centra en hijos de actores, contenido de celebridades no permitido.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"wUIVFIj1vfs\",\n      \"apto\": false,\n      \"motivo\": \"Habla de hijos de una figura política, contenido no permitido.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"Ns3sWakHcvE\",\n      \"apto\": true,\n      \"motivo\": \"Describe un hecho geográfico concreto y verificable.\",\n      \"tema\": \"Una de las lagunas de Montebello está dividida entre México y Guatemala.\",\n      \"familia\": \"naturaleza\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"Montebello lagoon divided Mexico Guatemala\"\n    },\n    {\n      \"id\": \"iAIGZglzXbg\",\n      \"apto\": false,\n      \"motivo\": \"Es un consejo sobre uso de ChatGPT, no un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"LC5Rs-xdOiI\",\n      \"apto\": false,\n      \"motivo\": \"Se refiere a la vida familiar de una celebridad, contenido no permitido.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"RB71Z-vVvCc\",\n      \"apto\": false,\n      \"motivo\": \"Es un reto de entretenimiento, no un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"w7Y6qBgqAoY\",\n      \"apto\": false,\n      \"motivo\": \"Muestra un accidente de un animatrónico, no es un hecho histórico o científico relevante.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"7dfRc88Hd54\",\n      \"apto\": false,\n      \"motivo\": \"Es un truco de destreza, no un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"aQb8gGYjalU\",\n      \"apto\": true,\n      \"motivo\": \"Expone una innovación de ingeniería indonesia usada en varios países, hecho verificable.\",\n      \"tema\": \"La técnica de construcción 'Sosrobahu' desarrollada en Indonesia se ha implementado en puentes de Filipinas, Malasia, Singapur y EE. UU.\",\n      \"familia\": \"ingenio\",\n      \"gancho\": \"número enorme\",\n      \"busqueda\": \"Sosrobahu technique used abroad countries\"\n    },\n    {\n      \"id\": \"M7d6aPldW94\",\n      \"apto\": false,\n      \"motivo\": \"Título ambiguo sin hecho concreto, no sirve.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797826300347
+ },
+ "40534ece0e88438fb0cb": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"GBR6l4woHKg\",\n      \"apto\": true,\n      \"motivo\": \"Presenta un hecho concreto y verificable sobre la mina más profunda del planeta.\",\n      \"tema\": \"La mina más profunda del planeta se encuentra a más de 4 000 metros bajo la superficie.\",\n      \"familia\": \"ciencia\",\n      \"gancho\": \"número enorme\",\n      \"busqueda\": \"deepest mine in the world depth\"\n    },\n    {\n      \"id\": \"dAofjijne-0\",\n      \"apto\": false,\n      \"motivo\": \"No se desprende un hecho concreto verificable; parece una afirmación anecdótica sin datos claros.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"tt5MU64BoLo\",\n      \"apto\": true,\n      \"motivo\": \"Describe una práctica histórica real y comprobable de los aztecas.\",\n      \"tema\": \"Los aztecas recolectaban la basura humana y la vendían en el mercado de Tlatelolco.\",\n      \"familia\": \"historia\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"aztec waste sold market Tlatelolco\"\n    },\n    {\n      \"id\": \"nZRLdns0HV0\",\n      \"apto\": false,\n      \"motivo\": \"El video se centra en una celebridad y no contiene un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ysCCoD6K_q0\",\n      \"apto\": false,\n      \"motivo\": \"El contenido es una lista de varios billetes raros, no un hecho único concreto.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ng_lEcAHxok\",\n      \"apto\": false,\n      \"motivo\": \"Presenta varios ejemplos de animales sin un hecho singular verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ptZXKWL-iV4\",\n      \"apto\": false,\n      \"motivo\": \"Se basa en una escena ficticia de una serie, no en un hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797826360003
+ },
+ "f3fb739330bcc814ff58": {
+  "texto": "{\"titulo\":\"Calabaza con 10 000 años de semillas comestibles\",\"ganchoTexto\":\"CALABAZA\\n10 000 AÑOS\",\"resumen\":\"La calabaza guarda siglos de beneficios nutricionales en cada semilla.\",\"hashtags\":[\"#calabaza\",\"#semillas\",\"#nutrición\",\"#salud\",\"#cocina\"],\"escenas\":[\"¿Sabías que las semillas de calabaza existen desde hace más de 10 000 años?\",\"No solo son snack, también se pueden prensar para obtener aceite oscuro rico en antioxidantes que protege tus células del daño oxidativo.\",\"Además, su alto contenido de zinc, magnesio y hierro las convierte en un aliado para el sistema inmune y la salud del corazón humano.\",\"Lo único que no se come es la pulpa fibrosa interna del interior.\",\"¿Prefieres aprovechar las partes o desechar la pulpa? Comparte este video con un amigo que lo haría, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797826444082
+ },
+ "1f90e078c837da333117": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Lo único que no se come es la pulpa fibrosa interna del interior.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"snack (palabra en inglés)\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797826444578
+ },
+ "7ca4af94092c8dc8d286": {
+  "texto": "{\n  \"titulo\": \"Calabaza milenaria y sus semillas comestibles\",\n  \"ganchoTexto\": \"SEMILLAS MILENARIAS\\n10 000 AÑOS\",\n  \"resumen\": \"Descubre cómo una simple calabaza guarda miles de años de historia nutritiva.\",\n  \"hashtags\": [\"#calabaza\", \"#semillas\", \"#nutrición\", \"#salud\", \"#historia\"],\n  \"escenas\": [\n    \"¿Sabías que hay semillas de calabaza que se cultivaron hace más de 10 000 años?\",\n    \"Se pueden tostar para obtener un sabor a nuez y también prensar, creando un aceite verde oscuro rico en antioxidantes para salud.\",\n    \"Son una fuente excepcional de zinc, magnesio e hierro, nutrientes que fortalecen el sistema inmune y regulan la presión arterial para cuidar el corazón.\",\n    \"Solo la pulpa y fibrosa del interior se descarta y no se come.\",\n    \"¿Comerías semillas milenarias o las dejarías intactas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797826445457
+ },
+ "c2f79fdd896e5ae36088": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797826446096
  }
 }

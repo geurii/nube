@@ -1,4 +1,67 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 7 min.
-temas=[]
-motivo=descanso de cuotas
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: 6 búsquedas (~606 unidades), 22 Shorts virales nuevos, 7 aptos.
+Probando tema: La técnica de construcción 'Sosrobahu' desarrollada en Indonesia se ha implementado en puentes de Filipinas, Malasia, Singapur y EE. UU.
+  respaldo viral: 8.357.810 vistas · Wait, Really!? · https://www.youtube.com/shorts/aQb8gGYjalU
+  Mwmbl: fetch failed
+  DuckDuckGo (Sosrobahu technique used abroad countries): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Sosrobahu technique used abroad countries): 0 resultados, 0 relevantes
+  Bing (Sosrobahu technique used abroad countries): 8 resultados, 0 relevantes
+  Mwmbl: fetch failed
+  DuckDuckGo (Sosrobahu technique used abroad countries explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Sosrobahu technique used abroad countries explained): 8 resultados, 8 relevantes
+    civil-eng.binus.ac.id: sirve (directo, 2037 letras)
+    everything.explained.today: no se pudo leer (directo 403; archivo 429; lector 401)
+    article.nadiapub.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    scribd.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    sosrobahu.co.id: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    scribd.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    superscout.co: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  Mwmbl: fetch failed
+  DuckDuckGo (Sosrobahu technique used abroad countries facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Sosrobahu technique used abroad countries facts): 7 resultados, 7 relevantes
+    grokipedia.com: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    seasia.co: no habla del tema (2/5 palabras clave)
+    earticle.net: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+  páginas útiles: 1 (civil-eng.binus.ac.id)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Al quitar la cáscara a una calabaza se revela su interior lleno de semillas comestibles.
+  respaldo viral: 938.795 vistas · Algo para ver · https://www.youtube.com/shorts/BWoEOQK9pHU
+  Mwmbl: fetch failed
+  DuckDuckGo (pumpkin skin removal reveals seeds fact): 0 resultados, 0 relevantes
+  DuckDuckGo lite (pumpkin skin removal reveals seeds fact): 9 resultados, 8 relevantes
+    timesfreepress.com: sirve (directo, 1168 letras)
+    verywellhealth.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    webmd.com: sirve (directo, 16707 letras)
+    facts.net: sirve (directo, 6667 letras)
+    chefsresource.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    verywellhealth.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    sustainableamerica.org: sirve (directo, 3039 letras)
+  páginas útiles: 4 (timesfreepress.com, webmd.com, facts.net, sustainableamerica.org)
+  fuentes: timesfreepress.com, webmd.com, facts.net, sustainableamerica.org
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  título cambiado porque contaba el giro antes de tiempo ("Calabaza milenaria y sus semillas comestibles" → "Hay semillas de calabaza que se cultivaron hace más de 10000 años")
+NVIDIA NIM: sin modelo
+Tema listo: hay-semillas-de-calabaza-que-se-cultivaron-hace--2617
+temas=["hay-semillas-de-calabaza-que-se-cultivaron-hace--2617"]
+motivo=ok
