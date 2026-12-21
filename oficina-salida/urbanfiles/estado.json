@@ -341,6 +341,15 @@
       "turno": "2026-12-21-9",
       "estado": "listo",
       "fecha": "2026-12-21T14:04:34.508Z"
+    },
+    {
+      "slug": "uf-ozuna-4a3b8",
+      "titulo": "Ozuna y De La Rose rompen récords con Fanática Sensual",
+      "texto": "¿Sabías que Ozuna lanzó Fanática Sensual con De La Rose? El video oficial, catalogado como INEDITO, ya supera los 2.430.528 reproducciones, mostrando una estética sensual en Puerto Rico. Producción de ElCreadorHenry, mezcla de Kronixmagical, y dirección de Ricky aportan un sonido moderno que rinde homenaje al reggaetón clásico. La combinación de nostalgia de Plan B y la energía de la generación atrae a fans que buscan ritmo contagioso y visuales vibrantes. Según HCH, el tema ya se vuelve tema de conversación en eventos, impulsando su reproducción en clubs y radios locales. Descubre más curiosidades del éxito y únete a la conversación. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Ozuna",
+      "turno": "2026-12-21-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-21T19:05:41.491Z"
     }
   ],
   "slots": {
@@ -491,6 +500,9 @@
     "2026-12-21-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-21-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -638,7 +650,11 @@
     "De Memo Ochoa a Morientes y Rudy Fernández: el deporte se rinde a Juan Luis Guerra en Starlite - MARCA",
     "El baile viral de Juan Betancourt, Adrián Lastra y Victoria de Marichalar en el concierto de Juan Luis Guerra en Starlite - Qué.es",
     "Juan Luis Guerra: así se canta (y se baila) un merengue para Dios - La Razón",
-    "El baile viral de Juan Betancourt y Adrián Lastra en el concierto de Juan Luis Guerra en Starlite - Cotilleo"
+    "El baile viral de Juan Betancourt y Adrián Lastra en el concierto de Juan Luis Guerra en Starlite - Cotilleo",
+    "Concierto de Ozuna en Tegucigalpa: así fue su regreso - HCH",
+    "Marcell Ozuna reacciona a publicación de Acuna Jr. - AhoraMismo.com",
+    "VIDEO| ¿Fue un fracaso? Concierto de Ozuna deja dudas por poca asistencia y el gasto que pagaron los capitalinos - Noticias 24/7",
+    "El dato #3 te dejará sin palabras: 10 cosas que no sabías de Ozuna previo a su concierto en Tegucigalpa - HCH"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -664,6 +680,7 @@
     "51mXh5bWtwY",
     "TCShwfX8oJI",
     "WXGVWrbq78c",
-    "zjyrlHQQWzg"
+    "zjyrlHQQWzg",
+    "xf09qmT96gM"
   ]
 }
