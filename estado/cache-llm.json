@@ -1,22 +1,4 @@
 {
- "8cc1dd58954fc3e30bd6": {
-  "texto": "{\n  \"titulo\":\"Ácido úrico: 10% de los cálculos renales y cómo disolverlos\",\n  \"ganchoTexto\":\"10% DE CÁLCULOS\\nÁCIDO ÚRICO\",\n  \"resumen\":\"Descubre por qué una pequeña fracción de tus piedras renales puede desaparecer con un simple ajuste de pH.\",\n  \"hashtags\":[\"#ácido\",\"#riñón\",\"#piedras\",\"#hidratación\",\"#pH\"],\n  \"escenas\":[\n    \"¿Sabías que el 10 % de los cálculos renales son de ácido úrico tu cuerpo?\",\n    \"Ese mismo ácido puede cristalizar dentro de tus articulaciones, provocando inflamación y un dolor tan intenso que parece fuego.\",\n    \"Si esos cristales siguen acumulándose, viajan al riñón, forman una piedra que obstruye el flujo urinario y genera hematuria y dolor agudo inmediatamente crónico.\",\n    \"Sin embargo, elevar el pH urinario a 6.2 disuelve la piedra sin cirugía.\",\n    \"¿Beber 3 L de agua o subir el pH? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797337066610
- },
- "86bcd39cb3dc854b8d25": {
-  "texto": "{\"titulo\":\"Piedra de ácido úrico: 8% de los cálculos renales y su solución\",\"ganchoTexto\":\"8% DE PIEDRAS RENALES\\npH 6.0 DISUELVE\",\"resumen\":\"Aprende cómo un simple ajuste de pH puede eliminar la piedra sin cirugía.\",\"hashtags\":[\"#renal\",\"#pH\",\"#ácido\",\"#piedra\",\"#salud\"],\"escenas\":[\"¿Sabías que el 8% de las piedras en riñón son de ácido úrico?\",\"El ácido se cristaliza cuando tu orina queda muy ácida, pH bajo.\",\"Si los cristales no se disuelven, viajan al riñón y bloquean la salida.\",\"Al subir el pH a 6.0, la piedra se disuelve sin cirugía.\",\"¿Agua de 3 litros o pH 6.0? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797337067913
- },
- "c22ee580b7dc9c8e4bed": {
-  "texto": "{\n  \"titulo\": \"3 litros de agua vs pH 6.0: la batalla del riñón\",\n  \"ganchoTexto\": \"RIÑON EN GUERRA\\n3 LITROS O 6.0\",\n  \"resumen\": \"Una medida simple evita que el ácido úrico forme dolorosas piedras renales.\",\n  \"hashtags\": [\"#riñón\", \"#ácido\", \"#piedras\", \"#hidratación\", \"#pH\"],\n  \"escenas\": [\n    \"¿Sabías que solo el 8 % de los cálculos renales son de ácido úrico realmente?\",\n    \"Cuando el pH de la orina baja de 5.5, el ácido úrico no se disuelve y forma cristales que forman piedras pequeñas.\",\n    \"Si esas pequeñas piedras no salen, viajan hacia el riñón, bloquean el uréter y provocan dolor intenso y sangre al orinar y malestar grave.\",\n    \"Al elevar el pH de la orina a 6.0, la piedra se disuelve.\",\n    \"¿Prefieres beber 3 litros o subir pH más? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337071191
- },
  "8c4a10541d0185282388": {
   "texto": "{\n  \"titulo\": \"Persona bebiendo 3 litros para elevar pH a 6.0\",\n  \"ganchoTexto\": \"ÚNICO 8%\\nÁCIDO URICO\",\n  \"resumen\": \"Descubre cómo el pH de tu orina decide si una piedra se disuelve o persiste.\",\n  \"hashtags\": [\"acido\", \"riñón\", \"piedras\", \"hidratación\", \"pH\"],\n  \"escenas\": [\n    \"¿Sabías que solo el 8 % de los cálculos renales son de ácido úrico?\",\n    \"Cuando el pH de la orina baja de 5.5, el ácido úrico no se disuelve y se cristaliza formando pequeñas piedras duros.\",\n    \"Si esas piedras no se expulsan, viajan al riñón, bloquean el uréter y causan dolor intenso, sangre al orinar y malestar grave crónico severo.\",\n    \"Elevar el pH de la orina a 6.0 disuelve la piedra de ácido.\",\n    \"¿Preferirías beber 3 litros o pH 6.0? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1780,23 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797854487677
+ },
+ "85bff830ccfbdc27f850": {
+  "texto": "{\n  \"titulo\": \"Ingeniero gira 540 toneladas en 45 minutos\",\n  \"ganchoTexto\": \"540 TONELADAS\\nGIRADAS EN 45 MIN\",\n  \"resumen\": \"Una ingeniosa técnica permite mover enormes estructuras sin detener el tráfico.\",\n  \"hashtags\": [\"#ingeniería\", \"#construcción\", \"#hidráulica\", \"#infraestructura\", \"#Indonesia\"],\n  \"escenas\": [\n    \"¿Sabías que una sola pieza de concreto de 540 toneladas se gira 90 grados?\",\n    \"El dispositivo inyecta aceite hidráulico a 78 kg/cm², creando una fuerza que eleva ligeramente el pilar antes de rotarlo con mínima esfuerzo.\",\n    \"Esta técnica redujo el tiempo de erección de un pilar de dos días a apenas 45 minutos, evitando andamios extensos y cierres de vía.\",\n    \"Se llama Sosrobahu, ‘mil hombros’, inventado en Indonesia en los años 80 década.\",\n    \"¿Ingenio o truco? ¿Realidad o mito? ¿Verdad? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797872638508
+ },
+ "3b6feaed60300cc93395": {
+  "texto": "{\"titulo\":\"540 toneladas giran 90° sin detener tráfico\",\"ganchoTexto\":\"540 TONELADAS\\nGIRAN 90°\",\"resumen\":\"Una revolución hidráulica que permite mover gigantes de concreto en minutos\",\"hashtags\":[\"concreto\",\"hidráulico\",\"ingenio\",\"infraestructura\",\"Indonesia\"],\"escenas\":[\"¿Sabías que pieza de concreto de 540 toneladas gira 90 grados sin detener tráfico?\",\"El dispositivo inyecta aceite hidráulico a 78 kg/cm², levanta ligeramente el pilar y permite rotarlo con apenas 800 kg de fuerza adicional.\",\"Así, el tiempo de erección de un pilar pasó de dos días a solo 45 minutos, eliminando andamios extensos y cierres de vía significativos.\",\"Esta técnica se llama Sosrobahu, ‘mil hombros’, creada en Indonesia durante años ochenta.\",\"¿Ingenio o truco, genialidad o fraude? Comparte este video con un amigo que haría lo mismo, también sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797872641298
+ },
+ "2abbc0f0159fc6d262b0": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797872642189
  }
 }
