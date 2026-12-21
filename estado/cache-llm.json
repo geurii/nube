@@ -1,52 +1,4 @@
 {
- "4c23bf1497f9d6a8c329": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"La solución moderna son alineadores transparentes que corrigen sin brackets y sin dolor.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797333375194
- },
- "3074329683f446a58a2d": {
-  "texto": "{\n  \"titulo\":\"60% de la gente con dientes torcidos por mandíbula pequeña\",\n  \"ganchoTexto\":\"LÁSER EN LA MANDÍBULA\\n60% DIENTES TORCIDOS\",\n  \"resumen\":\"Descubre por qué la mayoría de nosotros lleva la sonrisa apiñada.\",\n  \"hashtags\":[\"#dientes\",\"#mandíbula\",\"#genética\",\"#evolución\",\"#ortodoncia\"],\n  \"escenas\":[\n    \"¿Sabías que el 60% de la población tiene los dientes torcidos, aunque muchos no lo notan en su día a día?\",\n    \"Nuestros ancestros tenían mandíbulas grandes para masticar alimentos duros, pero la dieta blanda redujo su tamaño, dejando poco espacio para los dientes.\",\n    \"Además, entre veinte genes influyen en la forma de la mandíbula y la posición de los brotes dentales, heredando la tendencia al apiñamiento crónico.\",\n    \"La verdadera causa es la reducción de la mandíbula por la alimentación blanda.\",\n    \"¿Crees que la dieta o la genética influye en tu sonrisa? Comparte este video con un amigo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797333379427
- },
- "4e0f6a7fd392b900b452": {
-  "texto": "{\n  \"titulo\": \"60% de personas con dientes torcidos por mandíbula reducida\",\n  \"ganchoTexto\": \"60% DENTES TORCEDOS\\nMÁNDIBULA REDUCIDA\",\n  \"resumen\": \"Descubre por qué la evolución de nuestra mandíbula nos deja los dientes apiñados.\",\n  \"hashtags\": [\"#dientes\", \"#mandíbula\", \"#genética\", \"#evolución\", \"#ortodoncia\"],\n  \"escenas\": [\n    \"¿Sabías que el 60% de la gente tiene los dientes torcidos?\",\n    \"Nuestros ancestros necesitaban mandíbulas poderosas para masticar alimentos duros, pero la dieta moderna blanda redujo su tamaño drásticamente en los últimos siglos.\",\n    \"Además, más de veinte genes diferentes controlan la forma de la mandíbula y la posición de los brotes dentales, heredando la tendencia al apiñamiento.\",\n    \"La verdadera causa es la reducción de la mandíbula por la alimentación blanda.\",\n    \"¿Dieta o genética la que moldea tu sonrisa? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797333380197
- },
- "1ee5ed5a37bfb6d1e8cf": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Nuestros ancestros necesitaban mandíbulas poderosas para masticar alimentos duros, pero la dieta moderna blanda redujo su tamaño drásticamente en los últimos siglos.\",\n    \"La verdadera causa es la reducción de la mandíbula por la alimentación blanda.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797333380654
- },
- "1b256620ee6646560665": {
-  "texto": "{\"titulo\":\"Pierna que se levanta sola tras 30 s contra la pared\",\"ganchoTexto\":\"PIERNA EN ACCIÓN\\n30 SEGUNDOS\",\"resumen\":\"Descubre por qué tu cuerpo puede mover una pierna sin que lo ordenes.\",\"hashtags\":[\"#fenomeno\",\"#neurociencia\",\"#contraccion\",\"#cuerpo\",\"#musculo\"],\"escenas\":[\"¿Sabías que al presionar una pared 30 s tu pierna se levanta sola, sin que la controles, inmediatamente después, de forma asombrosa?\",\"El fenómeno ocurre porque el cerebro mantiene una señal motora después del esfuerzo, creando una contracción involuntaria prolongada y sorprendente en brazo.\",\"Estudios mostraron que al aplicar torques resistivos la actividad muscular aumenta, mientras que torques asistidos la reducen, pero siempre menor que en movimientos voluntarios.\",\"Esto indica que el cuerpo usa control de bajo ganancia, no solo reflejos.\",\"¿Músculo rebelde o truco mental? Comparte este video con un amigo que haría lo mismo, también ahora sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797337001340
- },
- "98be3399ad5e377ee540": {
-  "texto": "{\n  \"titulo\":\"Pierna que se eleva sola tras empujar la pared un minuto\",\n  \"ganchoTexto\":\"PIERNA QUE SE ELEVA\\nUN MINUTO\",\n  \"resumen\":\"Descubre por qué tu pierna puede levantarse sin que la controles después de presionar una pared.\",\n  \"hashtags\":[\"#fenomeno\",\"#contraccion\",\"#neurociencia\",\"#musculacion\",\"#involuntario\"],\n  \"escenas\":[\n    \"¿Sabías que al presionar una pared durante un minuto tu pierna se levanta sola?\",\n    \"El fenómeno ocurre porque el cerebro mantiene una señal motora después del esfuerzo, provocando una contracción involuntaria prolongada en el brazo y.\",\n    \"Al aplicar torques resistivos, la EMG aumenta; con torques asistidos disminuye, aunque siempre es menor que en movimientos voluntarios en comparación con la actividad.\",\n    \"Esto muestra que el cuerpo usa un control central de bajo ganancia sutil.\",\n    \"¿Control real automático o ilusión mental? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797337004447
- },
- "10c730ae34034d881e49": {
-  "texto": "{\n  \"titulo\": \"Pierna que se eleva sola tras empujar la pared 30 segundos\",\n  \"ganchoTexto\": \"30 SEGUNDOS\\nPIERNA EN AIRE\",\n  \"resumen\": \"Observa cómo un simple empuje contra la pared provoca un movimiento inesperado del cuerpo.\",\n  \"hashtags\": [\"#kohnstamm\", \"#fenómeno\", \"#neurología\", \"#contracción\", \"#cuerpo\"],\n  \"escenas\": [\n    \"¿Sabías que al empujar una pared durante 30 segundos tu pierna se levanta sola? Se llama fenómeno Kohnstamm y fascina investigadores globales.\",\n    \"El cerebro mantiene una señal motora tras el esfuerzo, provocando una contracción involuntaria prolongada en el brazo que se eleva lentamente automáticamente.\",\n    \"Al aplicar torques resistivos la EMG aumenta, mientras que con torques asistidos disminuye, aunque siempre es menor que en movimientos voluntarios en comparación clara.\",\n    \"Esto indica que el cuerpo usa un control central de bajo ganancia sutil.\",\n    \"¿Crees que es truco o ciencia? Comparte este video con un amigo que haría también lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337005446
- },
- "73a91fedf8e5c54fea1b": {
-  "texto": "{\n  \"titulo\": \"Pierna que se eleva sola tras empujar la pared 30 s\",\n  \"ganchoTexto\": \"PIERNA EN ALTURA\\n30 SEGUNDOS\",\n  \"resumen\": \"Un extraño fenómeno muscular que levanta la pierna sin que la controles.\",\n  \"hashtags\": [\"#kohnstamm\", \"#fisiología\", \"#contracción\", \"#neurociencia\", \"#efecto\"],\n  \"escenas\": [\n    \"¿Sabías que al empujar una pared durante 30 s tu pierna se levanta sola? es un after‑contraction involuntario que sigue al esfuerzo.\",\n    \"El cerebro mantiene una señal motora central que produce la contracción pese a que la persona está relajada sin requerir esfuerzo consciente.\",\n    \"Al añadir torques resistivos la actividad EMG aumenta, mientras que con torques asistidos disminuye, y siempre es menor que en movimientos voluntarios del estudio.\",\n    \"Esto muestra que el cuerpo usa un control central de bajo ganancia sutil.\",\n    \"¿Crees que es un truco o fisiología? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797337006267
- },
  "d68d7bd79432f2febcb0": {
   "texto": "{\"titulo\":\"Correr en Cuatro Patas en 14.55 Segundos\",\"ganchoTexto\":\"¿Correr 100m en 14.55?\\n¿En cuatro patas?\",\"resumen\":\"Un récord mundial que desafía la lógica humana.\",\"hashtags\":[\"#quadrobics\",\"#runners\",\"#biomecánica\",\"#sprint\",\"#humanos\"],\"escenas\":[\"¿Sabías que un corredor japonés logró 100 metros en 14.55 segundos en cuatro patas?\",\"Ese tiempo es más rápido que la mayoría de los humanos corriendo en dos patas, según registros recientes.\",\"La técnica emplea un gallop transversal con poca inclinación angular, algo que pocos humanos han probado.\",\"La biomecánica muestra que el cuerpo humano puede adaptarse a la locomoción cuadrúpeda con entrenamiento especializado.\",\"¿Es una hazaña física o una ilusión de velocidad? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1750,53 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1797826446096
+ },
+ "4d0f1713f6d170e6e9dd": {
+  "texto": "{\n  \"titulo\": \"Arco coreano lanza flecha de 30 cm a velocidad asombrosa\",\n  \"ganchoTexto\": \"FLECHA MINIATURA\\n30 CENTÍMETROS\",\n  \"resumen\": \"Una diminuta flecha cambió la forma de combatir en la antigua Corea.\",\n  \"hashtags\": [\"#archeria\", \"#corea\", \"#pyeonjeon\", \"#historia\", \"#técnica\"],\n  \"escenas\": [\n    \"¿Sabías que una flecha coreana medía apenas 30 centímetros y volaba como un rayo?\",\n    \"Los arqueros la colocaban dentro de una guía de madera llamada tongah, que permitía tirar del arco a plena longitud sin dificultad.\",\n    \"Al soltar la cuerda, la pequeña flecha se deslizaba por el tubo y alcanzaba distancias mayores que cualquier otra de la época de guerra.\",\n    \"Los enemigos no podían reutilizarla porque sin su tongah la flecha era inútil.\",\n    \"¿Ingenio o truco? ¿Qué prefieres en batalla? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797847264271
+ },
+ "f9d491e8115761ce95fc": {
+  "texto": "{\n  \"titulo\":\"Arco coreano lanza flecha de 30 cm a velocidad asombrosa\",\n  \"ganchoTexto\":\"FLECHA MINI DE 30CM\\nIMPULSO INSTANTÁNEO\",\n  \"resumen\":\"Una técnica milenaria que hizo imposible que el enemigo devolviera sus propias flechas.\",\n  \"hashtags\":[\"#arquería\",\"#corea\",\"#pyeonjeon\",\"#tongah\",\"#historia\"],\n  \"escenas\":[\n    \"¿Sabías que una flecha coreana medía apenas 30 centímetros y volaba como un rayo?\",\n    \"Los arqueros la colocaban dentro de una guía de madera llamada tongah, que permitía tirar del arco a plena longitud sin dificultad.\",\n    \"Al soltar la cuerda, la pequeña flecha se deslizaba por el tubo y alcanzaba distancias mayores que cualquier otra de la época de guerra.\",\n    \"Los enemigos no podían reutilizarla porque sin su tongah la flecha era inútil.\",\n    \"¿Ingenio o truco en batalla? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797847265905
+ },
+ "3c4072952e3793bfc770": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que una flecha coreana medía apenas 30 centímetros y volaba como un rayo?\",\n    \"Al soltar la cuerda, la pequeña flecha se deslizaba por el tubo y alcanzaba distancias mayores que cualquier otra de la época de guerra.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797847266773
+ },
+ "04041c9e99683f69300b": {
+  "texto": "{\n  \"titulo\": \"Arco coreano dispara flecha de 30 cm con guía\",\n  \"ganchoTexto\": \"FLECHA DE 30 CM\\nDISPARADA SIN GUIA\",\n  \"resumen\": \"Conoce el secreto que permitió a Corea disparar flechas diminutas a gran alcance.\",\n  \"hashtags\": [\"#arquearía\", \"#corea\", \"#pyeonjeon\", \"#tonga\", \"#historia\"],\n  \"escenas\": [\n    \"¿Sabías que una flecha coreana medía solo 30 cm y podía volar a gran velocidad?\",\n    \"Los arqueros la insercían en una guía de madera llamada tong‑ah, que les permitía extraer todo el arco sin dificultad y almacenar.\",\n    \"Al liberarse, la flecha ligera alcanzaba velocidades enormes, recorriendo distancias que superaban a las de otras armas de la época en campo de batalla.\",\n    \"Sin su tong‑ah, el enemigo no podía volver a disparar la flecha nuevamente.\",\n    \"¿Ingenio letal o simple truco militar auténtico? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797847267615
+ },
+ "38830e07b3aa5c14614a": {
+  "texto": "{\n  \"titulo\": \"Flecha coreana de 30 cm que viaja a velocidad invisible\",\n  \"ganchoTexto\": \"FLECHA DE 30CM\\nVELOCIDAD INVISIBLE\",\n  \"resumen\": \"Una técnica milenaria que dejó a sus rivales sin respuesta.\",\n  \"hashtags\": [\"#archeria\", \"#Corea\", \"#historia\", \"#tonga\", \"#pyeonjeon\"],\n  \"escenas\": [\n    \"¿Sabías que una flecha coreana de 30 cm podía volar tan rápido?\",\n    \"Los arqueros la colocaban dentro de un tubo llamado tong‑ah, que les permitía extraer el arco y lanzar la flecha pequeña ligera.\",\n    \"Al soltarse, la flecha recorría distancias sorprendentes, mucho más que las flechas normales, y su velocidad la hacía casi totalmente invisible en el aire.\",\n    \"Sin el tong‑ah, el enemigo no podía volver a disparar esa flecha exacta.\",\n    \"¿Realmente arma ingeniosa o truco fácil? Comparte este video con un amigo que haría lo mismo, ahora sígueme\"\n  ]\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797847268309
+ },
+ "00e30097ffc860879c33": {
+  "texto": "{\"no_respaldadas\":[\"La afirmación de que la flecha es \\\"invisible\\\" en el aire no está respaldada por el texto fuente.\",\"La expresión \\\"realmente arma ingeniosa o truco fácil\\\" es un relleno que no aporta información verificable y no está respaldada por el texto fuente.\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"realmente\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797847269173
+ },
+ "aeca6d028c9688e09759": {
+  "texto": "{\"titulo\":\"Bala que cruzó 4 objetivos y mató a un espectador\",\"ganchoTexto\":\"BALA\\n4 OBJETIVOS\",\"resumen\":\"Una extraña trayectoria de bala cambió la historia de un club de tiro.\",\"hashtags\":[\"#balas\",\"#forense\",\"#tiro\",\"#seguridad\",\"#reconstrucción\"],\"escenas\":[\"¿Sabías que una bala impactó casi cuatro objetivos antes de matar a Trey?\",\"El disparo salió de la pistola de un competidor y, tras el retroceso, la mira se elevó inesperadamente, cambiando la trayectoria final.\",\"La bala cruzó el rango exterior, rebotó en la pared del club y atravesó la ventana, alcanzando al joven detrás del puesto de aire.\",\"Ese rebote mostró un diseño defectuoso del rango, que luego fue clausurado inmediatamente.\",\"¿Fallo del club o culpa del tirador? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797847311494
+ },
+ "eec8ac64dd33a0485fc9": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Cerebras",
+  "modelo": "gpt-oss-120b",
+  "ts": 1797847311933
  }
 }

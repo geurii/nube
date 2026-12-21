@@ -12874,7 +12874,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T22:01:09.179Z",
+   "cambiado": "2026-12-21T10:01:09.179Z"
   },
   {
    "id": "Ns3sWakHcvE",
@@ -14648,7 +14651,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 0 de 3 palabras clave: asesi, evide, foren)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-21T22:01:51.940Z",
+   "cambiado": "2026-12-21T10:01:51.940Z"
   },
   {
    "id": "XvugWBWPLNM",
