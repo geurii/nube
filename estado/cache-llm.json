@@ -1,88 +1,4 @@
 {
- "a5eae685166a60dd1b05": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Esta sustitución activa cambios en la expresión génica, modulando receptores de dopamina y reprogramando memorias de recompensa, afectando decisiones futuras con un impacto profundo.\",\n    \"Así, el alcohol reescribe tu ADN, moldeando hábitos con una sola bebida rápido.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"uso de \\\"rápido\\\" en lugar de \\\"rápidamente\\\" en la frase \\\"una sola bebida rápido\\\"\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394100739
- },
- "13256d0976b0d79ef497": {
-  "texto": "{\n  \"titulo\": \"Vasos sanguíneos rodeando la Tierra cuatro veces\",\n  \"ganchoTexto\": \"VASCULOS EN LA TIERRA\\nCUATRO VECES\",\n  \"resumen\": \"Descubre cuán increíble es el recorrido de tu sangre por dentro.\",\n  \"hashtags\": [\"#cuerpo\", \"#sangre\", \"#pulmones\", \"#corazón\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que los vasos sanguíneos de un adulto podrían rodear la Tierra cuatro veces?\",\n    \"Cada día, tu corazón late alrededor de 100,000 veces, impulsando más de 7,500 litros de sangre por todo tu cuerpo sin parar.\",\n    \"Mientras tanto, tus pulmones transportan oxígeno a cada célula, pero el pulmón izquierdo es un 10% más pequeño que el derecho y funciona igual.\",\n    \"Todo ese circuito funciona sin que lo notes, manteniéndote vivo cada segundo ininterrumpidamente.\",\n    \"¿Quieres ser máquina perfecta o misterio eterno? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394105007
- },
- "fc8017d983cca430fbb5": {
-  "texto": "{\n  \"titulo\": \"Vasos sanguíneos rodeando la Tierra cuatro veces\",\n  \"ganchoTexto\": \"VASCULOS\\n4 VECES\",\n  \"resumen\": \"Descubre cuán increíble es el recorrido de tu sangre por el planeta.\",\n  \"hashtags\": [\"#cuerpo\", \"#sangre\", \"#corazón\", \"#pulmones\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabias que los vasos sanguíneos de un adulto podrían rodear la Tierra cuatro veces?\",\n    \"Cada día tu corazón late alrededor de cien mil veces, impulsando más de siete mil quinientos litros de sangre por tu cuerpo.\",\n    \"Además, tus pulmones transportan oxígeno a célula, aunque el pulmón izquierdo es un diez por ciento más pequeño que el derecho y funciona igual.\",\n    \"Todo este circuito opera silenciosamente, manteniéndote vivo sin que lo percibas en todo.\",\n    \"¿Es tu cuerpo una máquina perfecta real? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797394105812
- },
- "57d350d0079aef4b1684": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797394121044
- },
- "960f88520ba343f452fb": {
-  "texto": "{\"titulo\":\"Palanca levanta 10,000 libras sin motor\",\"ganchoTexto\":\"LEVANTA 10,000\\nLIBRAS SIN ENERGÍA\",\"resumen\":\"Descubre cómo una simple palanca puede mover toneladas sin energía eléctrica.\",\"hashtags\":[\"#palanca\",\"#levante\",\"#cadenas\",\"#mecanismo\",\"#industria\"],\"escenas\":[\"¿Sabías que el 68% de líneas de procesamiento usan una palanca para levantar cargas? y funciona sin electricidad ni hidráulicos adicionales.\",\"Cada movimiento del brazo impulsa un tren de engranajes de trinquete que avanza la cadena paso a paso, como un reloj mecánico.\",\"Esta precisión permite levantar hasta diez mil libras sin riesgo de sobrecarga, pero su verdadera ventaja es la total independencia de energía eléctrica externa.\",\"En realidad, es una polea de cadena manual con palanca y freno automático.\",\"¿Prefieres fuerza sin motor o velocidad con electricidad? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797416000473
- },
- "2e91700413b8e7ab47f4": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Esta precisión permite levantar hasta diez mil libras sin riesgo de sobrecarga\",\n    \"En realidad, es una polea de cadena manual con palanca y freno automático\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"¿Sabías que el 68% de líneas de procesamiento usan una palanca para levantar cargas? y funciona sin electricidad ni hidráulicos adicionales.\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797416002289
- },
- "1a6cede41f49d56186db": {
-  "texto": "{\n  \"titulo\": \"El 68% de líneas usan una palanca para levantar cargas\",\n  \"ganchoTexto\": \"68% DE LÍNEAS\\nUSAN PALANCA\",\n  \"resumen\": \"Una simple palanca logra mover cientos de kilogramos sin ningún motor.\",\n  \"hashtags\": [\"#levante\", \"#palanca\", \"#carga\", \"#seguridad\", \"#industrial\"],\n  \"escenas\": [\n    \"¿Sabías que el 68% de líneas usan una palanca para levantar cargas?\",\n    \"Cada tirón del brazo mueve un tren de engranajes de trinquete que avanza la cadena, como el tic de un reloj mecánico.\",\n    \"Aunque puede elevar cientos de kilogramos, su mayor ventaja es operar sin energía externa, cumpliendo normas de seguridad en atmósferas explosivas y sin riesgo.\",\n    \"En realidad, es una polea de cadena con palanca y freno de carga.\",\n    \"¿Prefieres fuerza sin motor o velocidad con electricidad? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797416003266
- },
- "11509bf48849dc6f9ff6": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta el artículo definido en \\\"¿Sabías que el 68% de líneas usan una palanca...\\\"; debería ser \\\"el 68% de **las** líneas\\\".\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797416003698
- },
- "dba56b0278340c83b727": {
-  "texto": "{\"titulo\":\"Palanca de cadena: 68% de líneas industriales levantan sin electricidad\",\"ganchoTexto\":\"PALANCA DE CADENA\\n68% DE LÍNEAS\",\"resumen\":\"Mira cómo una simple palanca convierte el esfuerzo humano en un levantamiento preciso y seguro.\",\"hashtags\":[\"#palanca\",\"#hoist\",\"#seguridad\",\"#industria\",\"#mecanica\"],\"escenas\":[\"¿Sabías que el 68% de las líneas usan una palanca para levantar cargas?\",\"Cada tirón convierte el movimiento lineal del brazo en un ascenso vertical, como el tic de un reloj sin motor mecánico.\",\"Aunque puede levantar hasta 10.000 kg, su mayor ventaja es su fiabilidad sin energía, cumpliendo normas para atmósferas explosivas en cualquier entorno industrial y seguro.\",\"El secreto: un tren de engranajes de doble trinquete controla cada movimiento exacto.\",\"¿Prefieres un levantador sin motor o uno eléctrico que acelera la carga en cualquier entorno de trabajo industrial?\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797416005256
- },
- "0766cd3f425ac74460e1": {
-  "texto": "{\n  \"titulo\": \"El 68% de líneas industriales levanta cargas con solo el brazo\",\n  \"ganchoTexto\": \"LEVANTAN CARGAS\\n68% SOLO CON BRAZO\",\n  \"resumen\": \"Una simple palanca logra lo que la energía eléctrica no puede.\",\n  \"hashtags\": [\"#levantamiento\", \"#palanca\", \"#industria\", \"#mecanica\", \"#seguridad\"],\n  \"escenas\": [\n    \"¿Sabías que el 68% de líneas industriales levanta cargas solo con el brazo?\",\n    \"Cada tirón de la palanca transforma el movimiento lineal del antebrazo en un ascenso vertical, como el tictac de un reloj mecánico.\",\n    \"Puede levantar hasta 10 000 kg, pero su mayor ventaja es operar sin electricidad, cumpliendo normas explosivas y evitando cualquier caída de energía en el entorno.\",\n    \"Un tren de engranajes doble trinquete controla cada paso, garantizando movimiento exacto seguro.\",\n    \"¿Prefieres usar fuerza humana o energía eléctrica? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797416006242
- },
- "8e30477e6b2e377f9f91": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Puede levantar hasta 10000 kg\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797416006648
- },
- "1866bf9017655647070d": {
-  "texto": "{\"titulo\":\"Ducha de platos: 130°C y 3‑5 litros por ciclo\",\"ganchoTexto\":\"¿Sabías que\\n130°C de agua\",\"resumen\":\"Un vistazo al proceso secreto que hace que tus platos salgan relucientes en menos de 30 segundos.\",\"hashtags\":[\"#lavavajillas\",\"#cocina\",\"#tecnología\",\"#limpieza\",\"#eficiencia\"],\"escenas\":[\"¿Sabías que 130°C de agua limpia platos en 3‑5 litros?\",\"El agua entra, se calienta y se dispara a alta presión sobre cada plato.\",\"Los brazos giratorios crean chorros que eliminan restos sin tocar el utensilio.\",\"El sistema controla la temperatura y la presión para maximizar la limpieza.\",\"¿Calor o presión? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797416012085
- },
- "3683d8da45c9e7e7f78c": {
-  "texto": "{\n  \"titulo\": \"Dos brazos giratorios y la presión que limpia platos\",\n  \"ganchoTexto\": \"2 BRAZOS GIRA\\nLIMPIAN PLATOS\",\n  \"resumen\": \"Descubre cómo dos simples brazos y la presión hacen magia en tu cocina.\",\n  \"hashtags\": [\"#lavavajillas\", \"#agua\", \"#presión\", \"#limpieza\", \"#cocina\"],\n  \"escenas\": [\n    \"¿Sabías que solo dos brazos giratorios limpian todo el interior de un lavavajillas? y el detergente se mezcla en el fondo.\",\n    \"Al cerrar la puerta, la válvula de entrada permite que el agua llegue al compartimento inferior, donde el elemento calefactor la calienta.\",\n    \"Las bombas impulsan el agua a través de los tubos hasta los dos brazos, que giran como rociadores y expulsan chorros que golpean plato.\",\n    \"Un sensor monitorea la temperatura y la presión, ajustando el ciclo para eficiencia.\",\n    \"¿Temperatura o presión, cuál controla la limpieza? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797416013439
- },
- "f083a8c23d02ffb09c4d": {
-  "texto": "{\"no_respaldadas\":[\"el detergente se mezcla en el fondo\",\"Un sensor monitorea la temperatura y la presión, ajustando el ciclo para eficiencia\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797416032781
- },
  "6fca025efc99242aace2": {
   "texto": "{\"titulo\":\"Dos brazos giratorios que limpian todo el interior del lavavajillas\",\"ganchoTexto\":\"DOS BRAZOS\\nLIMPIAN TODO\",\"resumen\":\"Un lavavajillas usa dos brazos giratorios y agua caliente para eliminar residuos sin mover los platos.\",\"hashtags\":[\"#lavavajillas\",\"#paddles\",\"#calor\",\"#spray\",\"#limpieza\"],\"escenas\":[\"¿Sabías que el lavavajillas usa solo dos brazos giratorios para limpiar en todo el interior?\",\"Al cerrar la puerta, la válvula abre y el agua caliente entra en la cuba inferior, donde se calienta el agua durante.\",\"El elemento calefactor eleva la temperatura a 130 °C, luego una bomba impulsa el agua hacia dos brazos que giran como rociadores sobre los platos.\",\"Los chorros golpean cada plato, eliminando residuos sin que se muevan técnicamente efectivo.\",\"¿Giros o chorros, cuál decide la limpieza? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1714,89 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1797894354846
+ },
+ "4c69353dab31eae21798": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"fJ_sqosUyhM\",\n      \"apto\": false,\n      \"motivo\": \"El título es vago y no indica un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"CciRNpj_Lzs\",\n      \"apto\": true,\n      \"motivo\": \"Presenta un hecho real: los humanos nacen indefensos comparado con otras especies.\",\n      \"tema\": \"Los humanos nacen completamente indefensos, a diferencia de la mayoría de los animales que pueden moverse al nacer.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"why are human babies born helpless compared to other animals\"\n    },\n    {\n      \"id\": \"vE7hgI4YRRQ\",\n      \"apto\": true,\n      \"motivo\": \"Explica un fenómeno fisiológico real sobre la temperatura de manos y pies.\",\n      \"tema\": \"En climas fríos, la sangre se desvía de manos y pies hacia órganos vitales, manteniéndolos más fríos.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"why hands and feet get cold more than rest of body\"\n    },\n    {\n      \"id\": \"f1ud5yFOYHw\",\n      \"apto\": true,\n      \"motivo\": \"Describe un proceso real del cerebro durante el despertar después del sueño REM.\",\n      \"tema\": \"Al despertarse, el cerebro sigue activo durante el sueño REM enviando señales que provocan cambios corporales al iniciar el día.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"brain activity changes when waking up from REM sleep\"\n    },\n    {\n      \"id\": \"jnX1h7XAVg8\",\n      \"apto\": false,\n      \"motivo\": \"Se centra en una figura pública (Pele) y no en un hecho verificable sin nombrar personas.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"tF6JvMjdM7Y\",\n      \"apto\": false,\n      \"motivo\": \"El video es de horror basado en una historia vaga y no ofrece un hecho concreto comprobable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9M4bjFRfrh8\",\n      \"apto\": true,\n      \"motivo\": \"Muestra el proceso real de formación del huevo dentro de una gallina.\",\n      \"tema\": \"Dentro de una gallina, el huevo se forma capa a capa en el oviducto antes de ser puesto.\",\n      \"familia\": \"animal\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"how is an egg formed inside a chicken\"\n    },\n    {\n      \"id\": \"9Uscr58gu1E\",\n      \"apto\": true,\n      \"motivo\": \"Explica de forma concreta cómo los frutos actúan en la digestión y el sistema inmunológico.\",\n      \"tema\": \"Los frutos liberan compuestos que mejoran la digestión y estimulan la respuesta inmunitaria al ser absorbidos.\",\n      \"familia\": \"comida\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"how fruits affect digestion and immunity\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912409649
+ },
+ "980d4b8171c788489090": {
+  "texto": "{\"titulo\":\"Bebé humano indefenso durante 9 meses\",\"ganchoTexto\":\"9 MESES VULNERABLES\\nINTELIGENCIA HUMANA\",\"resumen\":\"Entiende cómo la indefensión al nacer impulsó la evolución humana.\",\"hashtags\":[\"#infancia\",\"#evolución\",\"#cerebro\",\"#nacimiento\",\"#humanos\"],\"escenas\":[\"¿Sabías que un bebé humano tarda 9 meses en nacer y nace indefenso?\",\"A diferencia de una cría de caballo que puede ponerse en pie en horas, el recién nacido apenas sostiene su propia cabeza.\",\"Este retraso permite que el cerebro crezca tanto que el canal de parto se estrecha, obligando al parto prematuro y a una larga infancia.\",\"Paradoja: esa vulnerabilidad inicial es la base de nuestra inteligencia dominante y global.\",\"¿Desventaja o ventaja evolutiva para la especie? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912456776
+ },
+ "95516d90d4f43c3ec237": {
+  "texto": "{\n  \"titulo\":\"Bebé indefenso que nace tras 9 meses y domina el mundo\",\n  \"ganchoTexto\":\"9 MESES INDEFENSO\\nINTELIGENCIA GLOBAL\",\n  \"resumen\":\"Entiende por qué la vulnerabilidad al nacer es la clave de nuestra supremacía evolutiva.\",\n  \"hashtags\":[\"#bebés\",\"#evolución\",\"#cerebro\",\"#infancia\",\"#inteligencia\"],\n  \"escenas\":[\n    \"¿Sabías que un bebé necesita 9 meses para nacer y aun así nace indefenso?\",\n    \"A diferencia de una cría de caballo que se pone en pie en horas, el recién nacido humano apenas sostiene su cabeza.\",\n    \"Este retraso permite que el cerebro crezca tanto que el canal de parto se estrecha, obligando a nacimiento prematuro y a una infancia prolongada.\",\n    \"Esa vulnerabilidad inicial es la base de nuestra inteligencia y dominio global humano.\",\n    \"¿Desventaja evolutiva o ventaja estratégica para humanos? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912459337
+ },
+ "f5bdf644e80c2854071e": {
+  "texto": "{\"no_respaldadas\":[\"obligando a nacimiento prematuro\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912460360
+ },
+ "693fefe1035af8824624": {
+  "texto": "{\"titulo\":\"Un bebé necesita 9 meses para nacer y aun así nace indefenso\",\"ganchoTexto\":\"9 MESES DE NACIMIENTO\\nINDEFENSO AL LLEGAR\",\"resumen\":\"El nacimiento humano es la clave de nuestra inteligencia y dominio global.\",\"hashtags\":[\"#humano\",\"#cerebro\",\"#nacimiento\",\"#evolución\",\"#infancia\"],\"escenas\":[\"¿Sabías que un bebé necesita 9 meses para nacer y aún así nace indefenso?\",\"Mientras un caballo nace y camina en pocas horas, el recién nacido humano apenas sostiene su cabeza y su visión se ajusta.\",\"La razón es que el cerebro humano crece tan grande que el canal de parto se estrecha, forzando un nacimiento prematuro y infancia prolongada.\",\"Esta vulnerabilidad inicial es la base de nuestra inteligencia y dominio global humano.\",\"¿Desventaja evolutiva o ventaja estratégica para humanos? Comparte este video con un amigo que haría lo mismo, sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912462020
+ },
+ "21d4b38bda5b485fc145": {
+  "texto": "{\"titulo\":\"Bebé que nace 9 meses y sigue indefenso\",\"ganchoTexto\":\"9 MESES DE ESPERA\\nNACIMIENTO INDEF\",\"resumen\":\"Conoce por qué los bebés humanos nacen tan indefensos y cómo esto impulsa nuestra inteligencia.\",\"hashtags\":[\"#infancia\",\"#evolución\",\"#cerebro\",\"#nacimiento\",\"#humano\"],\"escenas\":[\"¿Sabías que un bebé necesita 9 meses para nacer y aún así nace indefenso?\",\"Mientras un caballo nace y camina en pocas horas, el recién nacido humano apenas sostiene su cabeza y su visión se ajusta.\",\"La razón es que el cerebro humano crece tan grande que el canal de parto se estrecha, forzando un nacimiento prematuro y infancia prolongada.\",\"Esta vulnerabilidad inicial es la base de nuestra inteligencia y dominio global humano.\",\"¿Desventaja evolutiva o ventaja estratégica para humanos? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912463645
+ },
+ "9c131bc3550df435a558": {
+  "texto": "{\"no_respaldadas\":[\"El bebé necesita 9 meses para nacer (el texto fuente no menciona la duración exacta del embarazo)\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912490590
+ },
+ "3f86a85b64eeeeaf74b7": {
+  "texto": "{\"titulo\":\"El plural de 'foot' y el número de manos y pies\",\"ganchoTexto\":\"DUPLICADOS EN CUERPO\\nNUMERO 2\",\"resumen\":\"Descubre cómo la evolución lingüística cambió el plural de una palabra esencial del idioma inglés.\",\"hashtags\":[\"#linguistica\",\"#etimologia\",\"#gramatica\",\"#idioma\",\"#palabras\"],\"escenas\":[\"¿Sabías que el cuerpo humano tiene dos manos y dos pies en la anatomía?\",\"Pero, según los estudios, la palabra 'piedra' en inglés cambió su plural a 'feet' por mutación llamada i-umlaut, salto de vocal.\",\"Esta mutación hizo que la forma plural de 'foot' se transformara en 'feet', mientras que 'hand' mantuvo su plural regular 'hands', sin cambio simple.\",\"La evolución lingüística puede ser tan inesperada como la vida en cualquier.\",\"¿Cambio de plural: curiosidad lingüística o misterio de evolución? Comparte video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912501443
+ },
+ "688e8475ef9332d21bd4": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Según los estudios, la palabra 'piedra' en inglés cambió su plural a 'feet' por mutación llamada i-umlaut, salto de vocal.\",\n    \"La evolución lingüística puede ser tan inesperada como la vida en cualquier.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Mezcla de idiomas: se menciona 'palabra \\\"piedra\\\" en inglés', lo cual es incorrecto.\",\n    \"Frase incompleta: \\\"la vida en cualquier\\\" carece de sustantivo que complete la idea.\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912509717
+ },
+ "0cfcd656a4575c4a4992": {
+  "texto": "{\"titulo\":\"Manos y pies con plurales imposibles: 2 y 2\",\"ganchoTexto\":\"DOS MANOS\\nDOS PIES\",\"resumen\":\"Descubre por qué el plural de 'hand' y 'foot' siguen caminos diferentes\",\"hashtags\":[\"#lengua\",\"#gramática\",\"#plural\",\"#etimología\",\"#idioma\"],\"escenas\":[\"¿Sabías que tus dos manos y dos pies tienen orígenes diferentes?\",\"En inglés antiguo, 'hand' tenía el plural 'handa', que luego cambió a 'hands' sin alteraciones mayores a lo largo de la evolución.\",\"Por el mismo proceso, la palabra 'foot' sufrió una i‑mutation que elevó la vocal y creó el plural irregular 'feet' en el inglés temprano.\",\"Así, la diferencia plural se debe solo a un cambio fonético histórico antiguo.\",\"¿Manos o pies, cuál muestra la curiosidad? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912646615
+ },
+ "57977a5cc76cf2622ef8": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"1. ¿Sabías que tus dos manos y dos pies tienen orígenes diferentes?\",\n    \"4. Así, la diferencia plural se debe solo a un cambio fonético histórico antiguo.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912647591
+ },
+ "63265ceda5c6aa14b92a": {
+  "texto": "{\"titulo\":\"El plural que cambió de foots a feet en 3 segundos\",\"ganchoTexto\":\"PLURAL\\nDE FOOT\",\"resumen\":\"Descubre cómo un solo cambio fonético convirtió a foots en feet en el inglés antiguo.\",\"hashtags\":[\"#lingüística\",\"#etimología\",\"#gramática\",\"#historia\",\"#idioma\"],\"escenas\":[\"¿Sabías que el plural de 'foot' cambió de foots a feet por i‑mutation, un proceso que también afectó a man y toth?\",\"En inglés antiguo, 'hand' tenía el plural 'handa', que evolucionó a 'handen' y luego a 'hands' sin cambios fonéticos mayores.\",\"La misma i‑mutation que transformó foot a feet también alteró palabras como tooth a teeth, goose a goose, y louse a lice.\",\"El cambio de vocal creó el plural irregular y eliminó la terminación -s, dejando solo la vocal cambiada.\",\"¿Mano o pie, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912648595
+ },
+ "96a67c65777f3a83ef4d": {
+  "texto": "{\"titulo\":\"2 plurales diferentes para el pie en inglés antiguo\",\"ganchoTexto\":\"PLURALES EN INGLÉS\\n2 FORMAS PARA PIE\",\"resumen\":\"Explora el curioso origen del plural irregular de 'pie' en inglés.\",\"hashtags\":[\"#inglés\",\"#gramática\",\"#lingüística\",\"#etimología\",\"#plural\"],\"escenas\":[\"¿Sabías que en inglés antiguo existían 2 plurales diferentes para 'pie'? Este cambio surgió por la influencia de un sonido vocal.\",\"En inglés antiguo, la mano tenía el plural 'handa'. Con el tiempo evolucionó a 'handen' y finalmente a 'hands' sin mayor alteración.\",\"La i‑mutación también transformó 'tooth' en 'teeth' y 'goose' en 'geese'. Incluso palabras como 'mouse' cambiaron a 'mice' por el mismo proceso lingüístico antiguo.\",\"El cambio de vocal reemplazó la terminación -s, dejando solo la nueva vocal.\",\"¿Prefieres manos o pies en el idioma? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1797912681490
+ },
+ "1cf4e2c36152fd8a2fd2": {
+  "texto": "{\"no_respaldadas\":[\"1. ¿Sabías que en inglés antiguo existían 2 plurales diferentes para 'pie'?\"],\"nombres_de_personas\":[\"John Martinez\",\"Quinn Myers\",\"Ashton Kemerling\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1797912682308
  }
 }
