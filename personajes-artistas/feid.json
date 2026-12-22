@@ -1,0 +1,73 @@
+{
+ "slug": "feid",
+ "descripcion": "Feid en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": false,
+  "aros": true,
+  "tatuajes": false,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#382c21",
+   "#634d3b",
+   "#97765a",
+   "#ca9e78",
+   "#dfb693",
+   "#e7c5a6"
+  ],
+  "pelo": "corto",
+  "barba": "sombra",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "pava",
+  "capColor": [
+   "#40423e",
+   "#858880",
+   "#d6dcce",
+   "#e1e6dc"
+  ],
+  "uniforme": [
+   "#1a280c",
+   "#355119",
+   "#558228",
+   "#76b537",
+   "#97e846"
+  ],
+  "peloColor": [
+   "#1c110a",
+   "#3a2414",
+   "#5e3a21",
+   "#8b715f"
+  ],
+  "cara": {
+   "ancho": 1.024313725490196,
+   "alto": 0.99252,
+   "mandibula": 0.44792470588235295,
+   "ojo": 0.9401274509803921,
+   "sep": 0.9716470588235294,
+   "nariz": 1.0388235294117647,
+   "ceja": 1.0154901960784313
+  },
+  "ojoColor": [
+   101,
+   67,
+   33
+  ],
+  "cejaColor": [
+   58,
+   36,
+   20
+  ]
+ }
+}
