@@ -1,0 +1,196 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 472,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-peso-pluma"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-peso-pluma"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0,
+     "ficha": "uf-peso-pluma"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0,
+     "ficha": "uf-peso-pluma"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-peso-pluma"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.027,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.027,
+   "hasta": 4.054,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.054,
+   "hasta": 6.745,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.745,
+   "hasta": 9.437,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.437,
+   "hasta": 12.128,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.128,
+   "hasta": 14.299,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.299,
+   "hasta": 16.471,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.471,
+   "hasta": 18.642,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.642,
+   "hasta": 20.927,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.927,
+   "hasta": 23.212,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.212,
+   "hasta": 25.303,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.303,
+   "hasta": 27.393,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.393,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Peso",
+   "texto": "PESO PLUMA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Peso",
+   "texto": "PESO PLUMA",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "17,737,984 reproducciones",
+   "texto": "17737984 reproducciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Visualizador que rompe récords"
+}
