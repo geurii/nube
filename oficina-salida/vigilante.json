@@ -1,18 +1,19 @@
 {
   "alertas": {
-    "buffer": "2026-12-22T13:57:25.821Z"
+    "sin-publicar": "2026-12-22T23:03:30.698Z"
   },
-  "fecha": "2026-12-22T13:57:25.950Z",
+  "fecha": "2026-12-22T23:03:30.865Z",
   "ok": [
     "YouTube conectado",
     "analítica autorizada",
     "Groq responde",
     "Gemini responde",
     "Windsor responde",
-    "hay publicaciones recientes"
+    "Buffer responde",
+    "sin corridas fallidas en 24 h"
   ],
   "problemas": [
-    "Buffer no responde bien"
+    "Llevan más de 36 horas sin publicar"
   ],
   "resumenDia": "2026-12-22"
 }
