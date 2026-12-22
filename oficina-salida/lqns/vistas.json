@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-22T14:31:33.891Z",
+  "fecha": "2026-12-22T23:29:07.090Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 5219,
-  "ganadasDesdeElUltimoCiclo": 41,
+  "total": 5226,
+  "ganadasDesdeElUltimoCiclo": 7,
   "videos": [
     {
       "id": "WkhB6iAJDrE",
       "titulo": "5 lugares donde lo imposible se volvió realidad",
       "publicado": "2026-12-21T10:57:18+00:00",
-      "vistas": 56
+      "vistas": 57
     },
     {
       "id": "SYCE0xRpQpY",
@@ -56,7 +56,7 @@
       "id": "zwtTHOjUTsE",
       "titulo": "5 gatos que hacen el wiggle antes de saltar",
       "publicado": "2026-12-19T12:09:53+00:00",
-      "vistas": 56
+      "vistas": 62
     },
     {
       "id": "M25BnPzla5Q",
@@ -96,10 +96,6 @@
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-04T01:50:02.490Z",
-      "total": 1482
-    },
     {
       "fecha": "2026-12-04T08:07:07.439Z",
       "total": 1492
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-22T14:31:33.891Z",
       "total": 5219
+    },
+    {
+      "fecha": "2026-12-22T23:29:07.090Z",
+      "total": 5226
     }
   ]
 }
