@@ -1,0 +1,66 @@
+{
+ "slug": "uf-peso-pluma",
+ "descripcion": "Peso Pluma en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": false,
+  "plata": false,
+  "colgante": false,
+  "aretes": false,
+  "aretesPlata": false,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": false,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#392a22",
+   "#654b3d",
+   "#9a715c",
+   "#cf987c",
+   "#e3b296",
+   "#eac1a9"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#070707",
+   "#0e0f0e",
+   "#161816",
+   "#1f221e",
+   "#282c26"
+  ],
+  "peloColor": [
+   "#0a0705",
+   "#140e0b",
+   "#211612",
+   "#5f5754"
+  ],
+  "cara": {
+   "ancho": 0.9266823529411764,
+   "alto": 1.0796823529411765,
+   "mandibula": 0.4861741176470588,
+   "ojo": 0.954656862745098,
+   "sep": 0.9789411764705882,
+   "nariz": 0.9969411764705882,
+   "ceja": 0.9774509803921568
+  },
+  "ojoColor": [
+   75,
+   53,
+   36
+  ],
+  "cejaColor": [
+   20,
+   14,
+   11
+  ]
+ }
+}
