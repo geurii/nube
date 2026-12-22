@@ -1,33 +1,35 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y emojis, y publicar el primer episodio el 5 de diciembre: Departamento de Producción: Generar al menos 3,000 vistas y 200 suscriptores nuev",
-    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre fenómenos raros, y optimizar la publicación a los días de mayor actividad (lunes y jueves): Departamento de Diseño y Marketing: Aumentar la retención",
-    "Implementar una llamada a la acción clara en cada video (suscribirse, comentar) y medir la retención para ajustes en tiempo real, con reportes diarios a la dirección: Departamento de Análisis y Optimización: Incrementar la tasa de suscripci"
+    "1. Lanzar serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos en formato numérico y misterioso (ej.: \"5 casos de zumbidos que cambiaron la historia\"). Responsable: Producción de contenido. Meta monetización: generar al me",
+    "2. Crear y publicar miniaturas A/B con colores contrastantes y textos legibles para la serie sobre fenómenos raros, optimizando la tasa de clics en un 15% respecto a la media actual. Responsable: Diseño gráfico. Meta monetización: aumentar ",
+    "3. Programar publicación de los tres episodios de la serie con intervalos de 1‑2 días, alineados con los días de mayor actividad de la audiencia, y añadir una llamada a la acción clara (suscribirse, comentar). Responsable: Community Manager"
   ],
   "ganchos": [
     "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo resaltado",
-    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua con luz emergiendo",
-    "¿Qué [TEMA] realmente ocurrió cuando [CIFRA] se hizo realidad? | Imagen de un reloj de arena con la arena formando un número",
-    "¿Conoces la historia de [TEMA] que cambió cuando [CIFRA] se cumplió? | Imagen de un viejo libro abierto con páginas que brillan",
-    "¿Qué misterioso evento [TEMA] se desencadenó al alcanzar [CIFRA]? | Imagen de una brújula antigua apuntando a un punto marcado"
+    "¿Te imaginas que [TEMA] se reveló justo cuando [CIFRA] se hizo realidad? | Imagen de una puerta antigua con un candado abierto",
+    "¿Qué sucede cuando [TEMA] se combina con [CIFRA]? | Imagen de un objeto histórico enmarcado con luces dramáticas",
+    "¿Cómo cambió el mundo cuando [TEMA] y [CIFRA] se cruzaron? | Imagen de un reloj de arena con arena que se detiene",
+    "¿Qué historia se oculta detrás de [TEMA] y [CIFRA]? | Imagen de una caja de madera antigua con un candado medio abierto"
   ],
   "mejorasGuion": [
-    "1. Cambia el gancho inicial por una pregunta más directa y emotiva, por ejemplo: \"¿Sabías que un zumbido inexplicable ha asustado a 2 % de una ciudad en los 90?\" para captar la curiosidad de inmediato y cumplir el límite"
+    "1. Gancho inicial más impactante y específico: sustituir “¿Has oído el zumbido que solo algunos perciben?” por algo como “🔊 ¿Te han escuchado un zumbido que nadie más percibe? Descubre por qué en Taos.” Esto aumenta cur",
+    "2. Ritmo y estructura: dividir el guion en secciones claras (introducción, testimonio, teorías, conclusión) y usar transiciones breves como “Primero… Luego… Finalmente…”. Esto mantiene la atención y facilita la edición d",
+    "3. Llamada a la acción y cierre: agregar al final una pregunta interactiva (“¿Crees que es un fenómeno natural o algo sobrenatural? Comenta abajo”) y un recordatorio de suscripción (“No olvides suscribirte para más enigm"
   ],
   "temas": [
-    "The Mystery of the Voynich Manuscript",
-    "The Enigma of the Oak Island Treasure",
-    "The Phenomenon of the Bizarre Sinking of the Mary Celeste",
-    "The Curious Case of the Tunguska Event",
-    "The Unexplained Disappearance of the Bimini Road"
+    "The Enfield Poltergeist",
+    "The Dyatlov Pass Incident",
+    "The Voynich Manuscript",
+    "The Taos Hum",
+    "The Bloop"
   ],
   "titulos": [
-    "¿Cuántas veces viviste? 🗓️",
-    "¿Qué pasó cuando…? ❓",
-    "¿Cómo se…? 🔍",
-    "¿Sabías que…? 🤔"
+    "Una [objeto] vivió/experimentó [evento] en solo [tiempo]",
+    "El [objeto] que [acción] cuando [condición]",
+    "Hay [objeto] que se [acción] hace más de [tiempo]",
+    "Tu [cuerpo] [acción] entre [número] y [número] veces por [unidad]"
   ],
-  "fecha": "2026-12-21T16:03:00.635Z",
+  "fecha": "2026-12-22T00:57:47.132Z",
   "iniciativas": [
     "Valentina (Directora de contenido): Crear un documento de visión creativa con ejemplos de estilo y tono que guíen al equipo mientras recopilamos métricas.",
     "Carolina (Coordinador de producción): Diseñar un timeline detallado con hitos de 4 h y buffers de tiempo, y asignar recordatorios automáticos a cada responsable.",
