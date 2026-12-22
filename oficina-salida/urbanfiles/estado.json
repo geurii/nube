@@ -366,7 +366,7 @@
       "texto": "¿Sabías que Daddy Yankee encabezó un espectáculo épico en vivo durante los Latin Grammy 2026, atrayendo millones de espectadores y su energía contagió. El show contó con Feid, Bad Gyal, Bizarrap y LL Cool J, y el video alcanzó 10537526 reproducciones en cuestión de minutos de viral. Se presentó en el MGM Grand Garden Arena de Las Vegas el 12 de noviembre, rindiendo homenaje a su madre con la canción Rosa Live emocionante. La audiencia lo ve por la nostalgia de sus clásicos, la energía de los invitados y la expectativa de momentos inéditos. Así que no te pierdas el replay y revive la fiesta. Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Daddy Yankee",
       "turno": "2026-12-22-9",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-22T13:26:28.576Z"
     }
   ],
@@ -528,7 +528,8 @@
       "hecho": true
     },
     "2026-12-22-9": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [

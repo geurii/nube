@@ -1,0 +1,233 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 4237,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-feid"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-daddy-yankee"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.391,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.391,
+   "hasta": 4.783,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 4.783,
+   "hasta": 7.174,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.174,
+   "hasta": 9.921,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.921,
+   "hasta": 12.669,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona1"
+  },
+  {
+   "desde": 12.669,
+   "hasta": 15.416,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 15.416,
+   "hasta": 17.523,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.523,
+   "hasta": 19.631,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.631,
+   "hasta": 21.738,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.738,
+   "hasta": 24.443,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.443,
+   "hasta": 27.148,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.148,
+   "hasta": 30.236,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.236,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Daddy",
+   "texto": "DADDY YANKEE",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s0.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "Feid",
+   "texto": "FEID",
+   "ancla": "s1.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "minutos",
+   "texto": "MINUTOS",
+   "ancla": "s1.reloj2.centro",
+   "color": "verde"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "2026",
+   "texto": "2026"
+  },
+  {
+   "frase": 1,
+   "palabra": "10537526 reproducciones",
+   "texto": "10537526 reproducciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Espectáculo épico en vivo"
+}
