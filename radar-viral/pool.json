@@ -7174,11 +7174,11 @@
     "busqueda": "1850 Paris rooster crest fraud cow palate",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-22T10:04:43.938Z",
-   "cambiado": "2026-12-21T22:04:43.938Z"
+   "cambiado": "2026-12-22T10:08:50.174Z"
   },
   {
    "id": "HCW-RUvLFW4",
@@ -9255,11 +9255,11 @@
     "busqueda": "Constantinople fall cannon 21 year old sultan",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Quita estos nombres de personas reales (usa descripciones como \"un pintor\", \"un ladron\", \"un cientifico\") del guion, el titulo y los hashtags: Orban, Me",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 9 palabras clave: const, sulta, 21, canon, emper, pagar, super, caden, puert)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-22T10:05:39.730Z",
-   "cambiado": "2026-12-21T22:05:39.730Z"
+   "cambiado": "2026-12-22T10:09:39.938Z"
   },
   {
    "id": "rrOgATBcwsc",
@@ -13102,11 +13102,11 @@
     "busqueda": "Korean pyeonjeon arrows could not be returned",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: relleno \"realmente.\": quita las palabras vacías y agrega otro dato verdadero del texto",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: relleno \"realmente?\": quita las palabras vacías y agrega otro dato verdadero del texto",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-22T10:05:57.006Z",
-   "cambiado": "2026-12-21T22:05:57.006Z"
+   "cambiado": "2026-12-22T10:11:05.870Z"
   },
   {
    "id": "Ns3sWakHcvE",
