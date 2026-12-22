@@ -6213,11 +6213,11 @@
     "busqueda": "Buddy mascot no CGI behind the scenes",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la escena 5 es UNA sola pregunta de dos opciones que termina en \"?\" y justo después el llamado fijo (nada más en medio)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-22T09:06:11.881Z",
-   "cambiado": "2026-12-21T21:06:11.881Z"
+   "cambiado": "2026-12-22T09:09:10.385Z"
   },
   {
    "id": "EdxLRR288Z4",
@@ -12825,11 +12825,11 @@
     "busqueda": "bread placed on milk experiment result",
     "por": "Cerebras"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la cifra \"24\" no aparece en la fuente: bórrala o escríbela como está en la fuente",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 9 palabras clave: coloc, cuatr, reban, leche, absor, liqui, vuelv, suave, dulce)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-22T09:04:59.541Z",
-   "cambiado": "2026-12-21T21:04:59.541Z"
+   "cambiado": "2026-12-22T09:07:45.778Z"
   },
   {
    "id": "dAofjijne-0",
