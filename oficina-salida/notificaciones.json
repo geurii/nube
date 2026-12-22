@@ -1,5 +1,23 @@
 [
   {
+    "id": "mxyrq4laft0i",
+    "fecha": "2026-12-22T13:57:25.822Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Buffer no responde bien",
+    "texto": "Buffer respondió 429. TikTok no se publicará hasta arreglarlo: revisa la clave BUFFER_API_KEY y que el canal de TikTok siga conectado en Buffer."
+  },
+  {
+    "id": "mxyrq4l9qep5",
+    "fecha": "2026-12-22T13:57:25.821Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Buffer no responde bien"
+  },
+  {
     "id": "mxxezwep1vpg",
     "fecha": "2026-12-21T15:13:20.593Z",
     "canal": "lqns",
@@ -639,23 +657,5 @@
     "tipo": "reporte",
     "titulo": "Video subido a YouTube",
     "texto": "\"Alguien saltó desde 7620 metros sin paracaídas\" quedó PÚBLICO ahora mismo: https://youtu.be/nTSbwJO3iks"
-  },
-  {
-    "id": "mxk7tql6mfwb",
-    "fecha": "2026-12-12T09:31:35.514Z",
-    "canal": "lqns",
-    "canalNombre": "Vigilante",
-    "tipo": "alerta",
-    "titulo": "Falló \"Oficina\" en GitHub",
-    "texto": "1 corrida(s) fallida(s) en 24 h; la última: https://github.com/geurii/nube/actions/runs/48950314643"
-  },
-  {
-    "id": "mxk4t637u1ul",
-    "fecha": "2026-12-12T08:07:10.099Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "La oficina falló",
-    "texto": "No se encontró una referencia viral verificable; se detiene el ciclo sin repetir la misma búsqueda. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 127 rechazados y 216 errores. Próximo ciclo en 16 h."
   }
 ]
