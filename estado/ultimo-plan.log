@@ -1,4 +1,97 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 10 min.
+Radar viral: lista de hace 1.0 h, no se gasta cuota.
+Probando tema: La técnica de construcción 'Sosrobahu' desarrollada en Indonesia se ha implementado en puentes de Filipinas, Malasia, Singapur y EE. UU.
+  respaldo viral: 8.357.810 vistas · Wait, Really!? · https://www.youtube.com/shorts/aQb8gGYjalU
+  Mwmbl (Sosrobahu technique used abroad countries): 1 resultados, 1 relevantes
+  DuckDuckGo (Sosrobahu technique used abroad countries): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Sosrobahu technique used abroad countries): 8 resultados, 8 relevantes
+    legal-dictionary.thefreedictionary.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    researchgate.net: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    sosrobahu.co.id: no habla del tema (2/5 palabras clave)
+    article.nadiapub.com: no se pudo leer (directo: poco texto; archivo 429; lector 422)
+    earticle.net: sirve (lector, 1281 letras)
+    ojs.aaresearchindex.com: no habla del tema (2/5 palabras clave)
+    linkedin.com: sirve (directo, 23427 letras)
+    sersc.org: no se pudo leer (directo: TypeError; archivo 429; lector 422)
+    civil-eng.binus.ac.id: sirve (directo, 2037 letras)
+  páginas útiles: 3 (earticle.net, linkedin.com, civil-eng.binus.ac.id)
+  fuentes: earticle.net, linkedin.com, civil-eng.binus.ac.id
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/scaledown/toolcall-fast:free: 400 · {"error":{"message":"response_format is not supported by the toolcall model, which only returns tool calls","code":400,"metadata":{"provider
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 5 palabras clave: tecni, const, desar, imple, puent)
+Probando tema: Los frutos liberan compuestos que mejoran la digestión y estimulan la respuesta inmunitaria al ser absorbidos.
+  respaldo viral: 882.231 vistas · Healthy Food Talking Tamil · https://www.youtube.com/shorts/9Uscr58gu1E
+  Mwmbl (how fruits affect digestion and immunity): 6 resultados, 6 relevantes
+    greatist.com: sirve (directo, 7311 letras)
+    healthline.com: sirve (directo, 3958 letras)
+    nationalgeographic.com: sirve (directo, 10118 letras)
+    nature.com: sirve (lector, 1168 letras)
+  páginas útiles: 4 (greatist.com, healthline.com, nationalgeographic.com, nature.com)
+  fuentes: greatist.com, healthline.com, nationalgeographic.com, nature.com
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 402 · {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per network. Retry after 
+Pollinations: limite gratis por IP; descansa 1 minuto.
+OVHcloud/Meta-Llama-3_3-70B-Instruct: 429 · { "message":"API rate limit exceeded", "request_id":"a746c924e192fb3b65de3f3ca7dcbf5c" }
+OVHcloud/Qwen3.6-27B: JSON roto (vacío)
+OVHcloud/Qwen3.8-27B: JSON roto (vacío)
+Todas las IA están en su límite por minuto: se espera 19 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase tiene 21 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en "?" (no la cortes)
+Probando tema: Dentro de una gallina, el huevo se forma capa a capa en el oviducto antes de ser puesto.
+  respaldo viral: 8.469.949 vistas · A Simple Vista · https://www.youtube.com/shorts/9M4bjFRfrh8
+  Mwmbl (how is an egg formed inside a chicken): 10 resultados, 4 relevantes
+  DuckDuckGo (how is an egg formed inside a chicken): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how is an egg formed inside a chicken): 0 resultados, 0 relevantes
+  Bing (how is an egg formed inside a chicken): 10 resultados, 0 relevantes
+    engadget.com: sirve (directo, 1847 letras)
+    ucdavis.edu: sirve (lector, 3623 letras)
+    mashable.com: sirve (directo, 1013 letras)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo sin respuesta; lector: poco texto)
+  páginas útiles: 3 (engadget.com, ucdavis.edu, mashable.com)
+  fuentes: engadget.com, ucdavis.edu, mashable.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+Pollinations/openai-fast: 400 · {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BA
+OVHcloud/Qwen3.6-27B: 429 · { "message":"API rate limit exceeded", "request_id":"ea05f810dd657b24d71e6a1a6e6c2a5e" }
+OVHcloud/Qwen3.8-27B: 429 · { "message":"API rate limit exceeded", "request_id":"26c44d1c38c76d61337533592a3e5106" }
+Todas las IA están en su límite por minuto: se espera 4 s y se reintenta (ronda 2 de 3).
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-plus-05-2026: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+Cohere/command-a-reasoning-08-2025: 429 · {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free o
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la revelación empieza al 59 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)
+No se pudo sembrar ningún tema esta vez.
 temas=[]
-motivo=descanso de cuotas
+motivo=sin tema
