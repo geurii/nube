@@ -377,6 +377,15 @@
       "turno": "2026-12-22-15",
       "estado": "listo",
       "fecha": "2026-12-22T20:14:44.105Z"
+    },
+    {
+      "slug": "uf-yailin-la-mas-viral-e644f",
+      "titulo": "Yailin MOFIA Remix Explota",
+      "texto": "¿Sabías que Yailin La Más Viral lanzó el remix MOFIA con Demente1212? El video oficial acumula 1.302.431 reproducciones, salió recientemente y muestra a Yailin bailando con energía urbana y pasión. Fans lo ven por la combinación de beats intensos, la estética visual vibrante y la polémica presencia de la influencer dominicana. El remix fue producido por el colectivo MOFIA, añadiendo sonidos electrónicos al estilo urbano de Yailin que capturó a la audiencia global. Siente el ritmo que arrasa y no te pierdas este hit. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Yailin La Más Viral",
+      "turno": "2026-12-22-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-23T01:17:51.472Z"
     }
   ],
   "slots": {
@@ -543,6 +552,9 @@
     "2026-12-22-15": {
       "intentos": 2,
       "hecho": true
+    },
+    "2026-12-22-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -706,7 +718,9 @@
     "Bad Bunny encabeza el ranking global de Spotify en 2026 - Cuballama",
     "Bad Bunny cierra el 2026 con un récord mundial que ningún otro artista ha conseguido - Tome pal pinto",
     "¡BTS CONQUISTA LA TAQUILLA MUNDIAL! SUPERA A BAD BUNNY Y THE WEEKND EN EL RANKING DE 2026 - En blanco y Negro | Noticias de Chihuahua",
-    "Bad Bunny conquistó el 2026 con récords, premios y momentos inolvidables - El Nuevo Día"
+    "Bad Bunny conquistó el 2026 con récords, premios y momentos inolvidables - El Nuevo Día",
+    "Yailin La Más Viral enfrenta críticas tras cancelar dos fechas de su gira por Europa - Yahoo en Español Vida y Estilo",
+    "Muere Shakira, amiga íntima de Yailin La Más Viral, tras tragedia en discoteca Jet Set - Televicentro"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -736,6 +750,7 @@
     "xf09qmT96gM",
     "oaJ2VndfY40",
     "YSceJfZ-h0w",
-    "n44VUNH2u4k"
+    "n44VUNH2u4k",
+    "tv2qvMSVuB0"
   ]
 }
