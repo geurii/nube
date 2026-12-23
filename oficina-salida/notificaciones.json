@@ -1,5 +1,14 @@
 [
   {
+    "id": "my0qchfps2kz",
+    "fecha": "2026-12-23T22:54:22.021Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Llevan más de 36 horas sin publicar",
+    "texto": "El último video público salió hace 60 horas. La meta exige constancia."
+  },
+  {
     "id": "my06q09ev62p",
     "fecha": "2026-12-23T13:45:00.626Z",
     "canal": "lqns",
@@ -650,14 +659,5 @@
     "tipo": "alerta",
     "titulo": "La oficina falló",
     "texto": "Cuotas de IA agotadas; ciclo detenido para no consumir más solicitudes. Este proceso: 0 aprobados, 0 rechazados y 1 errores. Histórico acumulado: 16 aprobados, 128 rechazados y 219 errores. Próximo ciclo en 23 h."
-  },
-  {
-    "id": "mxl89yax491a",
-    "fecha": "2026-12-13T02:31:58.185Z",
-    "canal": "lqns",
-    "canalNombre": "Lo Que No Sabías",
-    "tipo": "alerta",
-    "titulo": "Guion rechazado: Laki",
-    "texto": "El Verificador no aprobó \"Laki\" tras 1 intentos: No se generaron imágenes específicas para las escenas: Los pintores no generaron pixel art para las escenas: 0, 1, 2, 3, 4, 5. No se sustituirán por fotos.. No  Este proceso: 0 aprobados, 1 rechazados y 0 errores. Histórico acumulado: 16 aprobados, 128 rechazados y 218 errores. No se publica. Próximo ciclo en 23 h."
   }
 ]
