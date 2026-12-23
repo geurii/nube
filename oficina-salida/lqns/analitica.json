@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-23T14:19:35.263Z",
+  "fecha": "2026-12-23T23:30:17.847Z",
   "ultimos28Dias": {
-    "views": 14777,
-    "estimatedMinutesWatched": 3783,
-    "averageViewDuration": 32,
-    "averageViewPercentage": 53.949999999999996,
+    "views": 15650,
+    "estimatedMinutesWatched": 3900,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 50.74000000000001,
     "subscribersGained": 27,
     "subscribersLost": 6
   },
   "meta": {
     "suscriptores": 64,
     "faltanSuscriptores": 936,
-    "horas12Meses": 80.2,
-    "faltanHoras": 3919.8,
-    "vistasShorts90": 20156,
-    "faltanVistasShorts": 9979844,
+    "horas12Meses": 82.2,
+    "faltanHoras": 3917.8,
+    "vistasShorts90": 20984,
+    "faltanVistasShorts": 9979016,
     "requisitos": "1.000 suscriptores y (4.000 horas en 12 meses o 10 millones de vistas de Shorts en 90 días)"
   },
   "porVideo": [
@@ -36,11 +36,19 @@
     },
     {
       "id": "EmkL1oiHYyk",
-      "vistas": 1061,
+      "vistas": 1059,
       "retencionPct": 39,
       "duracionMediaSeg": 14,
       "minutos": 138,
       "suscriptoresGanados": 5
+    },
+    {
+      "id": "1sztQu-WcaU",
+      "vistas": 1052,
+      "retencionPct": 39.5,
+      "duracionMediaSeg": 15,
+      "minutos": 146,
+      "suscriptoresGanados": 1
     },
     {
       "id": "AbkKfz6Rucc",
@@ -48,14 +56,6 @@
       "retencionPct": 29.6,
       "duracionMediaSeg": 17,
       "minutos": 119,
-      "suscriptoresGanados": 1
-    },
-    {
-      "id": "1sztQu-WcaU",
-      "vistas": 1031,
-      "retencionPct": 39.9,
-      "duracionMediaSeg": 15,
-      "minutos": 145,
       "suscriptoresGanados": 1
     },
     {
@@ -92,18 +92,26 @@
     },
     {
       "id": "KFQwB_r6QTY",
-      "vistas": 873,
+      "vistas": 874,
       "retencionPct": 30.7,
       "duracionMediaSeg": 11,
       "minutos": 105,
       "suscriptoresGanados": 1
     },
     {
+      "id": "SYCE0xRpQpY",
+      "vistas": 855,
+      "retencionPct": 31.5,
+      "duracionMediaSeg": 11,
+      "minutos": 84,
+      "suscriptoresGanados": 0
+    },
+    {
       "id": "w4REpZCp7Ss",
-      "vistas": 748,
+      "vistas": 740,
       "retencionPct": 35.8,
       "duracionMediaSeg": 14,
-      "minutos": 95,
+      "minutos": 93,
       "suscriptoresGanados": 1
     },
     {
@@ -129,14 +137,6 @@
       "duracionMediaSeg": 23,
       "minutos": 86,
       "suscriptoresGanados": 6
-    },
-    {
-      "id": "x-LyUbcnyow",
-      "vistas": 471,
-      "retencionPct": 31.6,
-      "duracionMediaSeg": 13,
-      "minutos": 74,
-      "suscriptoresGanados": 0
     }
   ]
 }
