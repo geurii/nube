@@ -2801,11 +2801,11 @@
     "busqueda": "how is an egg formed inside a chicken",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: total de palabras 119 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-23T05:13:56.932Z",
-   "cambiado": "2026-12-22T17:13:56.932Z"
+   "cambiado": "2026-12-23T06:00:54.284Z"
   },
   {
    "id": "SoD4p4M-E70",
@@ -10804,11 +10804,11 @@
     "busqueda": "why hands and feet get cold more than rest of body",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 0 de 9 palabras clave: clima, frios, sangr, desvi, manos, hacia, organ, vital, mante)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-23T05:12:35.437Z",
-   "cambiado": "2026-12-22T17:12:35.437Z"
+   "cambiado": "2026-12-23T05:59:44.377Z"
   },
   {
    "id": "CnrTtbYg7Vo",
@@ -13914,11 +13914,11 @@
     "busqueda": "how fruits affect digestion and immunity",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-23T05:13:24.852Z",
-   "cambiado": "2026-12-22T17:13:24.852Z"
+   "cambiado": "2026-12-23T06:00:14.117Z"
   },
   {
    "id": "VeVORGa8T5A",

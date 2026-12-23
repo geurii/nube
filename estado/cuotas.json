@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-23",
  "usadas": {
-  "Groq": 3,
-  "Cohere": 2
+  "Groq": 8,
+  "Cohere": 8
  },
  "limites": {
-  "OpenRouter": 1,
-  "Groq": 2
+  "OpenRouter": 2,
+  "Groq": 6
  },
- "agotados": {}
+ "agotados": {},
+ "fecha": "2026-12-23"
 }

@@ -1,70 +1,4 @@
 {
- "834b19ccac099c6981a4": {
-  "texto": "{\"titulo\":\"Vape: 70 químicos invisibles que te rodean\",\"ganchoTexto\":\"70 QUÍMICOS\\nEN LA NUBE\",\"resumen\":\"Explora por qué la nube de vape no es vapor y qué sustancias invisibles te rodean.\",\"hashtags\":[\"#aerosol\",\"#vape\",\"#químicos\",\"#salud\",\"#ciencia\"],\"escenas\":[\"¿Sabías que una nube de vape contiene más de 70 compuestos químicos diferentes?\",\"No es vapor de agua, es niebla de partículas líquidas que se forman al calentar e-líquido y se dispersan en el aire.\",\"Estas diminutas gotas pueden viajar miles de metros y penetrar hasta los bronquios más profundos del pulmón, llegando a los alvéolos de todas las capas del cuerpo.\",\"El aerosol revela nicotina, metales y compuestos volátiles que pueden quedar en superficies.\",\"¿Crees que es inofensivo o peligroso? Comparte este video con un amigo que haría lo mismo, sígueme tú\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797502205272
- },
- "182003c61d308589611e": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Estas diminutas gotas pueden viajar miles de metros\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"inofesivo\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797502205619
- },
- "f97602c7c43f1db025f8": {
-  "texto": "{\n  \"titulo\": \"Vape: 70 químicos invisibles que inhalas\",\n  \"ganchoTexto\": \"NUBE DE VAPE\\nCON 70 QUÍMICOS\",\n  \"resumen\": \"Conoce la verdadera composición de la nube que sale de tu vape.\",\n  \"hashtags\": [\"#vape\", \"#aerosol\", \"#quimicos\", \"#salud\", \"#niebla\"],\n  \"escenas\": [\n    \"¿Sabías que una nube de vape contiene más de 70 compuestos químicos?\",\n    \"No es vapor de agua, sino niebla de partículas líquidas que se forma al calentar e‑líquido y se dispersa en el aire.\",\n    \"Estas diminutas partículas pueden penetrar hasta los bronquios más profundos y llegar a los alvéolos, depositándose en los pulmones y de forma invisible total.\",\n    \"El aerosol revela nicotina, metales y compuestos volátiles que quedan adheridos a superficies.\",\n    \"¿Inocuo o nocivo? Comparte este video con un amigo que haría lo mismo y decide ahora por sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797502206627
- },
- "6f86b664bad4e22655c4": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797502206910
- },
- "ed5d2ea8be81624bcf61": {
-  "texto": "{\"titulo\":\"Lever hoist levanta 2.5 pulgadas sin motor\",\"ganchoTexto\":\"LEVANTA 2.5 PULG\\nSIN MOTOR\",\"resumen\":\"Descubre cómo una simple palanca mueve toneladas con solo unos centímetros de cadena.\",\"hashtags\":[\"#palanca\",\"#cadenas\",\"#levante\",\"#industrial\",\"#mecanica\"],\"escenas\":[\"¿Sabías que una sola pulsación del lever levanta hasta 2.5 pulgadas de cadena?\",\"Ese movimiento proviene de un tren de engranajes planetarios que reduce la velocidad entre 16 y 32 veces, multiplicando la fuerza humana.\",\"Con una cadena de aleación grado 80, probada a 2.5 veces su límite de carga, puede levantar entre 250 y 3,000 kilogramos con precisión.\",\"El secreto es el ratchet‑pawl que bloquea la cadena al detener el lever.\",\"¿Prefieres levantar 2.5 pulgadas con tu fuerza o usar una máquina? Comparte este video, con un amigo sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797523975236
- },
- "69ab9b7ebb9b8004bf3e": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Puede levantar entre 250 y 3,000 kilogramos con precisión.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso del término inglés \\\"lever\\\" en \\\"pulsación del lever\\\" y en el título.\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797523976495
- },
- "1a71f36b2641e59bc6d6": {
-  "texto": "{\"titulo\":\"Lever hoist que mueve 2.5 pulgadas sin motor\",\"ganchoTexto\":\"LEVERS QUE MUEVEN 2.5 PULGADAS\\nSIN MOTOR NI ELECTRICIDAD\",\"resumen\":\"Aprende cómo un lever manual puede levantar toneladas con solo 2.5 pulgadas de movimiento\",\"hashtags\":[\"#lever\",\"#hoist\",\"#engranajes\",\"#manipulacion\",\"#industrial\"],\"escenas\":[\"¿Sabías que una sola pulsación del lever mueve 2.5 pulgadas de cadena?\",\"Ese movimiento proviene de un tren de engranajes planetarios que reduce la velocidad entre 16 y 32 veces, multiplicando la fuerza humana.\",\"Con una cadena de aleación grado 80, probada a 2.5 veces su límite de carga, puede levantar entre 250 y 3,000 kilogramos sin electricidad.\",\"El secreto es el ratchet-pawl que bloquea la cadena al detener el lever.\",\"¿Preferirías usar un lever para levantar 2.5 pulgadas o una máquina eléctrica? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797523978130
- },
- "2ce9a4b7fa46f7b4a575": {
-  "texto": "{\"titulo\":\"Lever que mueve 2.5 pulgadas sin motor\",\"ganchoTexto\":\"2.5 PULGADAS\\nSIN MOTOR\",\"resumen\":\"Descubre cómo un lever manual puede levantar cargas de hasta 3,000 kg sin electricidad\",\"hashtags\":[\"#lever\",\"#engranaje\",\"#carga\",\"#manual\",\"#levante\"],\"escenas\":[\"¿Sabías que una sola pulsación del lever mueve 2.5 pulgadas de cadena?\",\"Ese movimiento proviene de un tren de engranajes planetarios que reduce la velocidad entre 16 y 32 veces, multiplicando la fuerza humana.\",\"Con una cadena de aleación grado 80, probada a 2.5 veces su límite de carga, puede levantar entre 250 y 3,000 kilogramos sin electricidad.\",\"El secreto es el ratchet-pawl que bloquea la cadena al detener el lever.\",\"¿Preferirías usar un lever para levantar 2.5 pulgadas o una máquina eléctrica? Comparte este video con un amigo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797523980021
- },
- "9fc425d56d597c38fe04": {
-  "texto": "{\n  \"titulo\": \"Lever que eleva 2.5 pulgadas de cadena sin motor ni electricidad\",\n  \"ganchoTexto\": \"ELEVA CADENA\\n2.5 PULGADAS\",\n  \"resumen\": \"Un simple lever transforma la fuerza humana para mover toneladas en segundos.\",\n  \"hashtags\": [\"#levantamiento\", \"#engranajes\", \"#cadenas\", \"#industrial\", \"#mecanica\"],\n  \"escenas\": [\n    \"¿Sabías que una pulsación del lever eleva 2.5 pulgadas de cadena sin motor alguno?\",\n    \"Este salto proviene de un tren de engranajes planetarios que reduce la velocidad entre 16 y 32 veces, multiplicando la fuerza humana.\",\n    \"La cadena es aleación grado 80, probada a 2.5 veces su límite de carga, permitiendo levantar entre 250 y 3,000 kilogramos sin electricidad segura.\",\n    \"El secreto es el ratchet‑pawl que bloquea la cadena al detener el lever.\",\n    \"¿Preferirías elevar 2.5 pulgadas con lever o con máquina? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797523981226
- },
- "3d1845d83c9d6da97f23": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"permitiendo levantar entre 250 y 3,000 kilogramos sin electricidad segura\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"uso de la palabra inglesa \\\"lever\\\" en lugar de un término en español\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797523981739
- },
- "8ff8dede08c99bd5f87d": {
-  "texto": "{\"titulo\":\"Ballena rodando en arena durante cinco minutos\",\"ganchoTexto\":\"BALLENA EN ARENA\\n5 MINUTOS\",\"resumen\":\"Descubre el curioso método que usan las ballenas para mantenerse rápidas y libres de parásitos.\",\"hashtags\":[\"#ballenas\",\"#barnacles\",\"#exfoliación\",\"#mar\",\"#ciencia\"],\"escenas\":[\"¿Sabías que las ballenas pueden pasar hasta cinco minutos rodando en la arena?\",\"Este extraño ritual les permite desprender barnices gigantes que, de crecer, crearían una gran resistencia al nadar y reducirían su velocidad significativamente.\",\"Los científicos grabaron a tres jorobados rodando en el fondo arenoso, mientras la piel muerta flotaba y los peces se la devoraban sin piedad.\",\"Así descubren que la arena es su spa para exfoliarse y evitar infecciones.\",\"¿Crees que la arena es su spa o su trampa? Comparte este video con un amigo, también sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797524008642
- },
  "bc37a1c74e275446cec4": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"Este extraño ritual les permite desprender barnices gigantes que, de crecer, crearían una gran resistencia al nadar y reducirían su velocidad significativamente.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso incorrecto de la palabra \\\"barnices\\\" en lugar de \\\"barnacles\\\" (crustáceos) en la frase \\\"desprender barnices gigantes\\\".\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1732,71 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1797998509413
+ },
+ "7ffc4ec499d90e7bcf8e": {
+  "texto": "{\"titulo\":\"Corredor temblando tras diez minutos en el suelo\",\"ganchoTexto\":\"ESCALOFRIOS\\nDESPUÉS DE 10 MIN\",\"resumen\":\"Descubre por qué tu cuerpo tiembla tras una breve pausa tras correr.\",\"hashtags\":[\"#correr\",\"#frío\",\"#postentrenamiento\",\"#termorregulación\",\"#salud\"],\"escenas\":[\"¿Sabías que descansar diez minutos en el suelo después de correr provoca escalofríos?\",\"Al detenerte, los vasos sanguíneos de la piel siguen abiertos, liberando calor mientras sudas, lo que acelera la pérdida de temperatura corporal.\",\"Tu temperatura central desciende rápidamente y el cuerpo activa el temblor para elevarla, especialmente en corredores con gran superficie corporal y mayor sudor persistente.\",\"Enfría caminando quince minutos y cámbiate a ropa seca para evitar el temblor.\",\"¿Prefieres seguir corriendo o descansar en el suelo? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798005583513
+ },
+ "818b03c33be691ce672b": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798005584371
+ },
+ "353d58ca00db98e2732e": {
+  "texto": "{\r\n  \"titulo\": \"Bananas que combaten la hinchazón con potasio\",\r\n  \"ganchoTexto\": \"BANANAS CONTRA\\nLA HINCHAZÓN\",\r\n  \"resumen\": \"Las bananas pueden ayudar a reducir la hinchazón causada por el exceso de sodio.\",\r\n  \"hashtags\": [\"#Bananas\", \"#Hinchazón\", \"#Potasio\", \"#Digestión\", \"#Salud\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que las bananas pueden combatir la hinchazón causada por el exceso de sal?\",\r\n    \"Contienen potasio, que equilibra los efectos del sodio en el cuerpo.\",\r\n    \"Además, su fibra soluble puede aumentar la producción de gases en algunas personas.\",\r\n    \"Pero también promueven bacterias intestinales saludables y reducen el dolor estomacal.\",\r\n    \"¿Aliado o enemigo de la digestión? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005600262
+ },
+ "b406008744286ac46bda": {
+  "texto": "{\"titulo\":\"Bananas que reducen la hinchazón con 1 kilo de potasio\",\"ganchoTexto\":\"BANANAS\\nPOTASIO 1 KILO\",\"resumen\":\"Descubre cómo un alimento cotidiano puede equilibrar el exceso de sodio y aliviar la hinchazón.\",\"hashtags\":[\"#bananas\",\"#potasio\",\"#salud\",\"#digestión\",\"#nutrición\"],\"escenas\":[\"¿Sabías que una banana contiene suficiente potasio como para equilibrar 1 kilo de sodio en el cuerpo?\",\"El potasio ayuda a contrarrestar la retención de agua provocada por el exceso de sal, reduciendo la hinchazón en minutos.\",\"Sin embargo, la misma banana también aporta sorbitol y fibra soluble, que pueden generar gases y sensación de plenitud en algunas personas.\",\"A pesar de eso, estudios muestran que su consumo regular fomenta bacterias intestinales saludables, aliviando el dolor estomacal y mejorando la digestión.\",\"¿Aliado o enemigo de la digestión? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798005601888
+ },
+ "d34e3536a9410c659ac0": {
+  "texto": "{\"titulo\":\"Banana que combate hinchazón con 1 kg de potasio\",\"ganchoTexto\":\"¿SABÍAS QUE UNA BANANA\\nEQUILIBRA 1 KILO DE SODIO?\",\"resumen\":\"La banana tiene potasio que reduce la hinchazón por exceso de sal, pero también puede causar gases.\",\"hashtags\":[\"#Potasio\",\"#Hinchazón\",\"#Digestión\",\"#Bananas\",\"#Salud\"],\"escenas\":[\"¿Sabías que una banana equilibra 1 kilo de sodio en el cuerpo?\",\"El potasio contrarresta la retención de agua por exceso de sal, reduciendo la hinchazón.\",\"Pero la banana también tiene sorbitol y fibra soluble, que pueden causar gases y malestar.\",\"Estudios muestran que su consumo fomenta bacterias intestinales saludables, aliviando el dolor estomacal.\",\"¿Aliado o enemigo de la digestión? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005607843
+ },
+ "867c802ca2de08a8f9b6": {
+  "texto": "{\"titulo\":\"Banana que combate hinchazón con 1 kg de potasio\",\"ganchoTexto\":\"BANANA VS. HINCHAZÓN\\n1 KILO DE SODIO\",\"resumen\":\"La banana tiene potasio que combate la hinchazón por exceso de sal, pero también puede causar gases.\",\"hashtags\":[\"#Digestión\",\"#Potasio\",\"#Salud\",\"#Nutrición\",\"#Alimentos\"],\"escenas\":[\"¿Sabías que una banana equilibra 1 kilo de sodio en el cuerpo? El potasio que contiene contrarresta la retención de agua causada por el exceso de sal.\",\"Pero la banana también tiene sorbitol y fibra soluble, que pueden causar gases y malestar estomacal en algunas personas.\",\"Estudios muestran que su consumo fomenta bacterias intestinales saludables, aliviando el dolor estomacal y reduciendo la hinchazón.\",\"La clave está en la cantidad: consumir una porción moderada de banana puede ayudar a equilibrar la digestión y evitar problemas.\",\"¿Aliado o enemigo de la digestión? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005612125
+ },
+ "e03702d8f300e7da3529": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"1 kilo de sodio en el cuerpo\",\n    \"1 kg de potasio\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"BANANA VS. HINCHAZÓN / 1 KILO DE SODIO: frase telegráfica sin artículos ni verbo\",\n    \"Banana que combate hinchazón con 1 kg de potasio: frase telegráfica sin artículos ni verbo\"\n  ]\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005614113
+ },
+ "69168268a1947828c0a7": {
+  "texto": "{\"titulo\":\"Luna nacida dentro de la Tierra en 200 años\",\"ganchoTexto\":\"LUNA EN UN DONUT\\n200 AÑOS DE CREACIÓN\",\"resumen\":\"Una teoría revela que nuestro satélite se formó dentro de un anillo de roca vaporizada.\",\"hashtags\":[\"#luna\",\"#astronomia\",\"#planetologia\",\"#ciencia\",\"#universo\"],\"escenas\":[\"¿Sabías que la Luna se formó en menos de 200 años?\",\"Un choque entre dos planetas del tamaño de la Tierra creó un gigantesco donut de roca vaporizada que giraba a gran velocidad.\",\"Dentro de ese anillo, la presión llegó a decenas de atmósferas, fundiendo rocas y metales en un mar incandescente que nunca se había visto.\",\"Así, la Luna nació dentro de la Tierra, no tras un golpe externo.\",\"¿Accidente cósmico o ingenio natural? Por favor comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798005639238
+ },
+ "90fd852ed7a63cafaf2f": {
+  "texto": "{\"titulo\":\"Luna nacida dentro de la Tierra en 100 años y su origen increíble\",\"ganchoTexto\":\"LUNA EN 100 AÑOS\\nORIGEN INCREIBLE\",\"resumen\":\"Explora cómo la Luna surgió dentro de la Tierra en solo 100 años, un proceso que desafía todo lo que creíamos.\",\"hashtags\":[\"#luna\",\"#sinestia\",\"#origen\",\"#planeta\",\"#ciencia\"],\"escenas\":[\"¿Sabías que una sinestia dura solo 100 años y se convierte en planeta?\",\"En ese tiempo, la Luna se formó dentro de la Tierra, rodeada por un anillo de roca vaporizada que giraba a velocidad.\",\"La presión alcanzó decenas de atmósferas, fundiendo rocas y metales en un mar incandescente que nunca antes había existido en el cosmos celestial infinito.\",\"Así, la Luna nació dentro de la Tierra, no tras un choque externo.\",\"¿Accidente cósmico o genio natural? Comparte este video con un amigo que haría lo mismo, de tú sígueme.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798005641170
+ },
+ "1523968db2090562a1c4": {
+  "texto": "{\"titulo\":\"Luna formada en anillo de roca vaporizada dentro de la Tierra\",\"ganchoTexto\":\"LUNA FORMADADENTRO DE LA TIERRA\\nANILLO DE ROCA\",\"resumen\":\"La Luna pudo formarse dentro de la Tierra, en un anillo de roca vaporizada.\",\"hashtags\":[\"#Luna\",\"#Tierra\",\"#Formación\",\"#Roca\",\"#Vapor\"],\"escenas\":[\"¿Sabías que la Luna pudo formarse dentro de la Tierra, en un anillo de roca vaporizada?\",\"Este anillo, llamado sinestia, surgió tras chocar dos cuerpos planetarios, creando un gigante giratorio de roca.\",\"La Luna se formó en este entorno extremo, con temperaturas de miles de grados y presiones altísimas.\",\"La teoría resuelve misterios sobre la composición similar de la Luna y la Tierra, explicando sus diferencias.\",\"¿Formación interna o choque externo? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005645751
+ },
+ "36a8d886ebc764cad98d": {
+  "texto": "{\r\n  \"titulo\": \"Luna formada en anillo de roca vaporizada dentro de la Tierra\",\r\n  \"ganchoTexto\": \"LUNA FORMADADENTRO DE LA TIERRA\\nANILLO DE ROCA\",\r\n  \"resumen\": \"Una nueva teoría sugiere que la Luna se formó dentro de un anillo de roca vaporizada, llamado sinestia, que rodeaba la Tierra primitiva.\",\r\n  \"hashtags\": [\"#Luna\", \"#Tierra\", \"#Sinestia\", \"#Formación\", \"#Ciencia\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que la Luna pudo formarse dentro de la Tierra, en un anillo de roca vaporizada llamado sinestia?. Este fenómeno ocurrió hace miles de millones de años.\",\r\n    \"Este anillo, o sinestia, se formó tras la colisión de dos cuerpos planetarios, creando una estructura gigante y giratoria de roca vaporizada.\",\r\n    \"La Luna se formó en este entorno extremo, con temperaturas de miles de grados y presiones altísimas, acumulando materia a medida que la sinestia se contraía.\",\r\n    \"La teoría explica por qué la Luna y la Tierra tienen composiciones similares, pero también resuelve las diferencias, como la ausencia de ciertos elementos volátiles en la Luna.\",\r\n    \"¿Formación interna o choque externo? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798005654278
  }
 }
