@@ -1,0 +1,229 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9810,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-lapiz-conciente"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-lapiz-conciente"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-lapiz-conciente"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 4,
+     "ficha": "uf-arcangel"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-lapiz-conciente"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 4,
+     "ficha": "uf-arcangel"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-lapiz-conciente"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.903,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.903,
+   "hasta": 5.806,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.806,
+   "hasta": 7.993,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.993,
+   "hasta": 10.181,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.181,
+   "hasta": 12.368,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.368,
+   "hasta": 15.025,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.025,
+   "hasta": 17.682,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 17.682,
+   "hasta": 20.531,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.531,
+   "hasta": 23.38,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona1"
+  },
+  {
+   "desde": 23.38,
+   "hasta": 25.743,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.743,
+   "hasta": 28.105,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.105,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Lápiz",
+   "texto": "LÁPIZ CONCIENTE",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Lápiz",
+   "texto": "LÁPIZ CONCIENTE",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Arcángel",
+   "texto": "ARCÁNGEL",
+   "ancla": "s2.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s3.reloj2.centro",
+   "color": "verde"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "del 10",
+   "texto": "del 10 de junio"
+  },
+  {
+   "frase": 1,
+   "palabra": "101.352",
+   "texto": "101352"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Rivalidad que inspira"
+}
