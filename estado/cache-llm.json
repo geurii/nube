@@ -1,10 +1,4 @@
 {
- "bc37a1c74e275446cec4": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Este extraño ritual les permite desprender barnices gigantes que, de crecer, crearían una gran resistencia al nadar y reducirían su velocidad significativamente.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso incorrecto de la palabra \\\"barnices\\\" en lugar de \\\"barnacles\\\" (crustáceos) en la frase \\\"desprender barnices gigantes\\\".\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797524009128
- },
  "0685c32b6c12d3087f7c": {
   "texto": "{\n  \"titulo\": \"Ballena rodando en arena durante cinco minutos\",\n  \"ganchoTexto\": \"BALLENA RODA ARENA\\n5 MINUTOS\",\n  \"resumen\": \"Descubre cómo las ballenas usan la arena como spa natural para eliminar percebes.\",\n  \"hashtags\": [\"#ballenas\", \"#exfoliación\", \"#mar\", \"#animales\", \"#ciencia\"],\n  \"escenas\": [\n    \"¿Sabías que una ballena puede rodar en arena durante cinco minutos?\",\n    \"Este comportamiento exfolia su piel, desprendiendo percebes y tejido muerto que flota y es devorado por peces curiosos océano en el fondo.\",\n    \"Científicos colocaron sensores con cámaras en tres jorobados entre 2021 y 2022 y capturaron cinco rodadas en el lecho arenoso de la bahía Gold.\",\n    \"Así descubren que la arena funciona como un spa natural para exfoliarse y.\",\n    \"¿Spa de arena o trampa para ellas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1792,11 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798005654278
+ },
+ "8a30bbbb4f1138e7f8ad": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"iA1E7Sqou-k\",\n      \"apto\": true,\n      \"motivo\": \"El video muestra un hecho concreto sobre la construcción de ciertas cucharas de helado.\",\n      \"tema\": \"Algunas cucharas de helado tienen un líquido conductor de calor sellado en el mango que transmite el calor de la mano al metal.\",\n      \"familia\": \"objeto\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"ice cream scoop heat conducting liquid handle\"\n    },\n    {\n      \"id\": \"F68y8mpeHBI\",\n      \"apto\": false,\n      \"motivo\": \"El título es genérico y no indica un hecho concreto verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"animal\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"sUVGykgz8Sg\",\n      \"apto\": true,\n      \"motivo\": \"El video relata una práctica real y comprobable de usar patos en cultivos.\",\n      \"tema\": \"Los patos se utilizan en los arrozales para controlar plagas y fertilizar el cultivo de forma natural.\",\n      \"familia\": \"animal\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"ducks used in rice paddies pest control\"\n    },\n    {\n      \"id\": \"909mrUpIeSE\",\n      \"apto\": false,\n      \"motivo\": \"Es un anuncio publicitario, no un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"historia\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"D1Jn-CS_SOQ\",\n      \"apto\": false,\n      \"motivo\": \"El contenido es una lista de anécdotas sin un hecho concreto y verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"animal\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798085503765
  }
 }

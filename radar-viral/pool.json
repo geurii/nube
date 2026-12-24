@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T04:00:11.164Z",
+ "actualizado": "2026-12-24T04:10:13.644Z",
  "candidatos": [
   {
    "id": "IMxztbEh8dk",
@@ -5050,11 +5050,11 @@
     "busqueda": "why are airplanes painted white reduces fuel consumption",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-24T04:05:25.111Z",
-   "cambiado": "2026-12-23T16:05:25.111Z"
+   "cambiado": "2026-12-24T04:12:49.218Z"
   },
   {
    "id": "RWZjmKGB7yc",
@@ -9849,6 +9849,96 @@
    "motivoEstado": "Contenido de animales domésticos sin dato histórico verificable"
   },
   {
+   "id": "F68y8mpeHBI",
+   "url": "https://www.youtube.com/shorts/F68y8mpeHBI",
+   "titulo": "Animales INEXPLICABLES Captados En El Amazonas 😨 | #animals #facts #curiosidades",
+   "canal": "Curizoo",
+   "canalId": "UCeA7iqicwLz3hdldQGgbYdw",
+   "descripcion": "🐾 Bienvenido a Curiozoo, el canal donde descubrirás los datos más sorprendentes del reino animal y la naturaleza.\n\nCada día encontrarás curiosidades reales, comportamientos increíbles, encuentros inesperados entre animales y secretos que pocos conocen. Aprende algo nuevo en menos de un minuto con nuestros videos cortos, rápidos y entretenidos.\n\n🔔 Suscríbete para no perderte ninguna curiosidad.\n\n📱 Síguenos en nuestras redes:\nTikTok: @curiozoo2026 | https://www.tiktok.com/@curiozoo2026?is_from_webapp=1&sender_device=pc\n\n🌍 Nuevos Shorts constantemente.\n🐾 Datos reales, sorprendentes y fáciles",
+   "etiquetas": [
+    "curizoo",
+    "curiozoo",
+    "mundoanimal",
+    "animales",
+    "naturaleza",
+    "datoscuriosos",
+    "curiosidades",
+    "facts",
+    "animals",
+    "nature"
+   ],
+   "idioma": "es",
+   "categoria": "22",
+   "vistas": 1794131,
+   "likes": 23148,
+   "comentarios": 101,
+   "publicado": "2026-12-03T18:15:26Z",
+   "duracionS": 70,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-24T04:10:13.644Z",
+   "suscriptores": 127000,
+   "vistasPorDia": 87891,
+   "ratio": 14.13,
+   "puntaje": 18.631,
+   "ia": {
+    "apto": false,
+    "motivo": "El título es genérico y no indica un hecho concreto verificable.",
+    "tema": "",
+    "familia": "animal",
+    "gancho": "",
+    "busqueda": "",
+    "por": "Groq"
+   },
+   "estado": "no-apto",
+   "motivoEstado": "El título es genérico y no indica un hecho concreto verificable."
+  },
+  {
+   "id": "iA1E7Sqou-k",
+   "url": "https://www.youtube.com/shorts/iA1E7Sqou-k",
+   "titulo": "The Ice Cream Hack They Don't Want You To Know 🍦🤯 #shorts #lifehacks #animation",
+   "canal": "ToldyaShorts",
+   "canalId": "UCNkS6f1X1q6eZQGNVP5hk5g",
+   "descripcion": "Everyone else in the shop dips their scoop in hot water. He never does. Then the manager asks what's inside the handle.\n\nCertain ice cream scoops have heat-conducting liquid sealed in the handle. The warmth of your hand travels through it and the metal to the bowl, so it glides through hard ice cream and releases more easily. No battery, no heater. Not every scoop works this way.\n\nSources: Zeroll, product and company history pages (zeroll.com); U.S. Patent 11,957,276 B2, heat transfer fluid ice cream scoop.\n\nWould you have dipped it? 🍦\n\n#shorts #icecream #lifehacks #funny #didyouknow",
+   "etiquetas": [
+    "animated history",
+    "history shorts",
+    "true stories",
+    "weird history",
+    "strange but true",
+    "cartoon history",
+    "history facts"
+   ],
+   "idioma": "en",
+   "categoria": "27",
+   "vistas": 642466,
+   "likes": 7714,
+   "comentarios": 13,
+   "publicado": "2026-12-17T13:25:34Z",
+   "duracionS": 54,
+   "consulta": "companies don't want you to know",
+   "ventanaDias": 400,
+   "consultado": "2026-12-24T04:10:13.644Z",
+   "suscriptores": 377,
+   "vistasPorDia": 97132,
+   "ratio": 1704.15,
+   "puntaje": 18.603,
+   "ia": {
+    "apto": true,
+    "motivo": "El video muestra un hecho concreto sobre la construcción de ciertas cucharas de helado.",
+    "tema": "Algunas cucharas de helado tienen un líquido conductor de calor sellado en el mango que transmite el calor de la mano al metal.",
+    "familia": "objeto",
+    "gancho": "transformación",
+    "busqueda": "ice cream scoop heat conducting liquid handle",
+    "por": "Groq"
+   },
+   "estado": "libre",
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-24T16:13:55.795Z",
+   "cambiado": "2026-12-24T04:13:55.795Z"
+  },
+  {
    "id": "swr39JEbNz4",
    "url": "https://www.youtube.com/shorts/swr39JEbNz4",
    "titulo": "Jupiter’s Moons Are Insane",
@@ -10518,6 +10608,53 @@
    "motivoEstado": "Talk show de entretenimiento, sin hecho concreto"
   },
   {
+   "id": "909mrUpIeSE",
+   "url": "https://www.youtube.com/shorts/909mrUpIeSE",
+   "titulo": "La increíble forma en que National probó sus baterías #shorts #curiosidades #publicidad",
+   "canal": "Trozos de historia",
+   "canalId": "UC8alTtin2a6ORpS8xUG2t7Q",
+   "descripcion": "En 1984, la marca japonesa National realizó un peculiar anuncio para promocionar sus baterías Neo Hi-Top. En lugar de recurrir simplemente a cifras sobre duración, la campaña utilizó un pequeño bombero de juguete alimentado por una batería.\n\nEl juguete debía ascender por una larguísima escalera amarilla instalada en la fachada de un edificio. A medida que avanzaba, la cámara revelaba progresivamente la enorme escala del reto. El edificio fue elegido, entre otros motivos, por su cercanía al aeropuerto de Osaka, lo que permitía incorporar aviones al impacto visual del anuncio.\n\nConseguir la loca",
+   "etiquetas": [
+    "publicidad",
+    "videos antiguos",
+    "marketing",
+    "anuncios",
+    "curiosidad",
+    "curiosidades",
+    "datos curiosos",
+    "historia",
+    "historias curiosas",
+    "historias interesantes",
+    "curiosidades del mundo",
+    "historia oculta"
+   ],
+   "idioma": "es",
+   "categoria": "24",
+   "vistas": 1057044,
+   "likes": 14120,
+   "comentarios": 67,
+   "publicado": "2026-11-20T11:45:00Z",
+   "duracionS": 8,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-24T04:10:13.644Z",
+   "suscriptores": 19300,
+   "vistasPorDia": 31381,
+   "ratio": 54.77,
+   "puntaje": 18.291,
+   "ia": {
+    "apto": false,
+    "motivo": "Es un anuncio publicitario, no un hecho real verificable.",
+    "tema": "",
+    "familia": "historia",
+    "gancho": "",
+    "busqueda": "",
+    "por": "Groq"
+   },
+   "estado": "no-apto",
+   "motivoEstado": "Es un anuncio publicitario, no un hecho real verificable."
+  },
+  {
    "id": "vC_9N0BoUD0",
    "url": "https://www.youtube.com/shorts/vC_9N0BoUD0",
    "titulo": "El fotógrafo que capturó algo increíble en las camionetas de México #historiareal",
@@ -11101,11 +11238,11 @@
     "busqueda": "why are airplane windows round pressure difference",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase tiene 16 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la primera frase tiene 16 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-24T04:05:45.611Z",
-   "cambiado": "2026-12-23T16:05:45.611Z"
+   "cambiado": "2026-12-24T04:14:09.187Z"
   },
   {
    "id": "RcP6PjR5BIc",
@@ -11312,6 +11449,40 @@
    "estado": "usado",
    "motivoEstado": "largo-2026-12-21",
    "cambiado": "2026-12-21T08:18:59.001Z"
+  },
+  {
+   "id": "D1Jn-CS_SOQ",
+   "url": "https://www.youtube.com/shorts/D1Jn-CS_SOQ",
+   "titulo": "𝗔𝘀 𝗽𝗲𝘀𝗰𝗮𝗿𝗶𝗮𝘀 𝗺𝗮𝗶𝘀 𝗶𝗺𝗽𝗿𝗲𝘀𝘀𝗶𝗼𝗻𝗮𝗻𝘁𝗲𝘀 𝗴𝗿𝗮𝘃𝗮𝗱𝗮𝘀 𝗽𝗼𝗿 𝗰𝗮̂𝗺𝗲𝗿𝗮𝘀 #pescarias #curiosidades #viral #amazonia",
+   "canal": "Planeta selvagem ",
+   "canalId": "UCz4wFU063yHF_A8pIh8kHvg",
+   "descripcion": "5 pescarias insanas na Amazônia que parecem mentira, mas ficaram gravadas! De barco quase afundando e rede lotada no igarapé até piranha grudada na isca e um tucunaré gigante de respeito. Qual dessas foi a mais inacreditável?\n#shorts #pescaria #amazonia #tucunare",
+   "etiquetas": [],
+   "idioma": "pt-PT",
+   "categoria": "22",
+   "vistas": 597634,
+   "likes": null,
+   "comentarios": 4,
+   "publicado": "2026-12-19T00:43:38Z",
+   "duracionS": 40,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-24T04:10:13.644Z",
+   "suscriptores": 20200,
+   "vistasPorDia": 116192,
+   "ratio": 29.59,
+   "puntaje": 18.104,
+   "ia": {
+    "apto": false,
+    "motivo": "El contenido es una lista de anécdotas sin un hecho concreto y verificable.",
+    "tema": "",
+    "familia": "animal",
+    "gancho": "",
+    "busqueda": "",
+    "por": "Groq"
+   },
+   "estado": "no-apto",
+   "motivoEstado": "El contenido es una lista de anécdotas sin un hecho concreto y verificable."
   },
   {
    "id": "yag1GA2sUKs",
@@ -11577,6 +11748,40 @@
    },
    "estado": "no-apto",
    "motivoEstado": "Solo es un consejo de humor, no contiene un hecho real verificable."
+  },
+  {
+   "id": "sUVGykgz8Sg",
+   "url": "https://www.youtube.com/shorts/sUVGykgz8Sg",
+   "titulo": "¿Los patos ayudan a cultivar? ¡Increíble!#animals #agriculture #didyouknow #curiosidades #shorts",
+   "canal": "HOWNE DCAS",
+   "canalId": "UCOaXewMPi6OntPm2aSeS95g",
+   "descripcion": "",
+   "etiquetas": [],
+   "idioma": "es",
+   "categoria": "22",
+   "vistas": 1035207,
+   "likes": 7920,
+   "comentarios": 74,
+   "publicado": "2026-11-29T01:10:50Z",
+   "duracionS": 58,
+   "consulta": "curiosidades increíbles",
+   "ventanaDias": 45,
+   "consultado": "2026-12-24T04:10:13.644Z",
+   "suscriptores": 43600,
+   "vistasPorDia": 41203,
+   "ratio": 23.74,
+   "puntaje": 18.038,
+   "ia": {
+    "apto": true,
+    "motivo": "El video relata una práctica real y comprobable de usar patos en cultivos.",
+    "tema": "Los patos se utilizan en los arrozales para controlar plagas y fertilizar el cultivo de forma natural.",
+    "familia": "animal",
+    "gancho": "contradicción",
+    "busqueda": "ducks used in rice paddies pest control",
+    "por": "Groq"
+   },
+   "estado": "libre",
+   "motivoEstado": ""
   },
   {
    "id": "5qb7t5NtW-g",
@@ -15577,14 +15782,22 @@
   }
  ],
  "ultimoIntento": {
-  "fecha": "2026-12-23T04:00:11.164Z",
+  "fecha": "2026-12-24T04:10:13.644Z",
   "busquedas": 6,
   "unidades": 606,
-  "nuevos": 14,
-  "aptos": 5,
+  "nuevos": 5,
+  "aptos": 2,
   "errores": []
  },
  "historial": [
+  {
+   "fecha": "2026-12-24T04:10:13.644Z",
+   "busquedas": 6,
+   "unidades": 606,
+   "nuevos": 5,
+   "aptos": 2,
+   "errores": []
+  },
   {
    "fecha": "2026-12-23T04:00:11.164Z",
    "busquedas": 6,
