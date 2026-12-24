@@ -1,43 +1,41 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y miniaturas A/B de colores contrastantes: Equipo de Producción: Generar al menos 15,000 vistas y 200 suscripciones nuevas antes del 13 de d",
-    "Desarrollar y publicar un episodio sobre la explosión nuclear doble en 3 días, optimizado para SEO y con llamada a la acción de suscripción: Equipo de Contenido y SEO: Alcanzar 10,000 vistas y 100 comentarios antes del 13 de diciembre",
-    "Implementar sistema de medición de retención y ajustes de contenido en tiempo real, con reportes semanales al jefe: Analista de Datos y Estrategia: Mejorar la retención media en 20% y aumentar ingresos por anuncios en 25% antes del 13 de di"
+    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y miniaturas A/B de colores contrastantes: Equipo de Producción de Contenido: Generar al menos 5,000 vistas y 200 suscriptores nuevos antes ",
+    "Desarrollar y publicar 2 episodios de la serie “Explosiones y Fenómenos” con ganchos de 70% de revelación y llamadas a la acción claras: Equipo de Investigación y Guionismo: Alcanzar un 60% de retención media y monetizar 3,000 vistas adicio",
+    "Optimizar la programación de publicaciones para los días de mayor actividad (lunes y jueves) y medir la retención en tiempo real: Equipo de Estrategia de Publicación: Incrementar el tiempo de visualización medio en un 15% y asegurar monetiz"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto resaltado",
-    "¿Te imaginas que [TEMA] se descubrió tras la cifra [CIFRA]? | Imagen de una puerta antigua entre sombras",
-    "¿Qué ocurrió cuando [TEMA] chocó con la cifra [CIFRA]? | Imagen de una explosión de luces en un cielo nocturno",
-    "¿Cómo cambió el mundo cuando [TEMA] coincidió con [CIFRA]? | Imagen de un reloj de arena con números flotantes",
-    "¿Qué secreto se esconde tras [TEMA] y la cifra [CIFRA]? | Imagen de un libro antiguo abierto con páginas brillantes"
+    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto resaltado",
+    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua abierta a la luz",
+    "¿Qué [verbo] realmente [sustantivo]? | Imagen de un objeto histórico enigmático en una sala de archivos",
+    "¿Te perdiste el momento en que [TEMA] cambió la historia cuando [CIFRA] sucedió? | Imagen de un reloj de arena con arena cayendo lentamente",
+    "¿Cuál es el secreto detrás de [TEMA] que nadie vio cuando [CIFRA] ocurrió? | Imagen de un libro antiguo abierto con páginas iluminadas"
   ],
   "mejorasGuion": [
-    "Añadir un gancho más impactante al inicio, por ejemplo: \"¿Sabías que un barco cambió de rol 4 veces y aún es único? ⚓️\", para captar la curiosidad y cumplir la regla de títulos breves con emoji y pregunta.",
-    "Reestructurar el ritmo narrativo dividiendo la historia en secciones numeradas (1️⃣, 2️⃣, 3️⃣, 4️⃣) y usar transiciones dinámicas, lo que aumenta la retención y facilita el seguimiento del relato complejo del USS Clemson",
-    "Incluir una llamada a la acción más fuerte y específica al final, como: \"¿Conoces otro barco con historia tan loca? Déjamelo saber en los comentarios y suscríbete para más curiosidades marinas!\" y medir la retención para"
+    "1. Gancho más impactante y específico: reemplazar “¿Has oído el zumbido que solo algunos perciben?” por algo como “⚡ ¿Por qué el zumbido de Taos solo se escucha en 3.000 personas? Descúbrelo.” Esto añade cifra y emoji pa"
   ],
   "temas": [
-    "The Greenhouse Effect",
+    "The Bloop",
     "The Voynich Manuscript",
-    "The Chernobyl Nuclear Power Plant",
-    "The Sinking of the RMS Titanic",
-    "The Mystery of the Nazca Lines"
+    "The Taos Hum",
+    "The Green Lake of Lough Neagh",
+    "The Sinking of the SS Andrea Doria"
   ],
   "titulos": [
-    "¿Cómo es posible que <evento> sucediera en <tiempo>?",
-    "¿Qué ocurrió cuando <evento> <acción>?",
-    "¿Sabías que <objeto> <acción> <número> años?",
-    "¿Por qué <objeto> <acción> <número> veces?"
+    "Una persona vivió dos <evento> en solo <número> días",
+    "El <objeto> que naciste cuando tu <pariente> tenía <número> semanas",
+    "Hay <plural> que se cultivaron hace más de <número> años",
+    "Tu <sustantivo> <verbo> entre <número> y <número> veces por <unidad>"
   ],
-  "fecha": "2026-12-23T23:27:38.967Z",
+  "fecha": "2026-12-24T06:38:01.616Z",
   "iniciativas": [
-    "Valentina (Directora de contenido): Crear un documento de visión creativa con ejemplos visuales y métricas de referencia para guiar al equipo desde el inicio.",
-    "Carolina (Coordinador de producción): Implementar un calendario de hitos con buffers de tiempo y reuniones breves de seguimiento cada 4 horas.",
-    "Fernanda (Jefa de calidad): Diseñar una checklist de control de calidad estructurada por etapas y asignar revisiones cruzadas entre Fernanda y Mariana.",
-    "Camila (Investigador de temas): Compilar una lista de fuentes abiertas y bases de datos gratuitas que puedan usarse inmediatamente para los primeros 5 guiones.",
-    "Daniela (Cazador de fórmulas): Probar tres estructuras de guion‑hook‑cierre en micro‑videos de 30 segundos y medir la reacción del equipo interno.",
-    "Julieta (Vigía de tendencias): Configurar alertas diarias en Google Trends, Reddit y TikTok para los temas más virales y compartir un resumen rápido al equipo.",
-    "Lucía (Guionista): Escribir versiones alternativas de cada guion con diferentes tonos (dramático, humorístico, misterioso) para que el equipo elija la más impactante.",
-    "Mariana (Editor de guion): Crear un proceso de revisión en dos pasadas: primera revisión de coherencia, segunda de estilo, usando comentarios colaborativos en Google Docs."
+    "Valentina (Directora de contenido): Definir una línea editorial clara con ejemplos de guiones y miniaturas para guiar al equipo y medir el impacto en pruebas internas.",
+    "Carolina (Coordinador de producción): Crear un diagrama de Gantt con hitos diarios y buffers de tiempo para los 5 guiones, asignando alertas tempranas.",
+    "Fernanda (Jefa de calidad): Implementar una checklist de calidad de 10 puntos que Fernanda revise antes de cada publicación automática.",
+    "Camila (Investigador de temas): Buscar fuentes secundarias y datos abiertos relacionados con los 5 temas aprobados para generar contenido preliminar.",
+    "Daniela (Cazador de fórmulas): Probar tres estructuras de video (hook‑data‑story, mystery‑reveal, challenge) y medir la reacción interna con el panel.",
+    "Julieta (Vigía de tendencias): Configurar alertas de Google Trends y TikTok Pulse para los temas seleccionados y compartir resúmenes diarios.",
+    "Lucía (Guionista): Escribir versiones de cada guión con tres niveles de tensión y presentar un pitch de 30 seg a Fernanda para validar el gancho.",
+    "Mariana (Editor de guion): Utilizar la herramienta de revisión colaborativa y marcar cada línea con comentarios de corrección antes de la entrega."
   ]
 }
