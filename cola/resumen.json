@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-21T05:25:48.192Z",
+  "fecha": "2026-12-24T18:01:38.944Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 41,
+  "publicado": 42,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "patos-que-aumentan-el-arroz-20-de-rendimiento-7a84",
+      "titulo": "Patos que aumentan el arroz 20 % de rendimiento",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "hay-semillas-de-calabaza-que-se-cultivaron-hace--2617",
       "titulo": "Hay semillas de calabaza que se cultivaron hace más de 10000 años",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "tu-cuerpo-respira-entre-12-y-20-veces-por-minuto-b568",
       "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "nematodos-diminutos-en-minas-de-oro-subterraneas-9334",
-      "titulo": "Nematodos diminutos en minas de oro subterráneas",
       "estado": "publicado",
       "motivo": ""
     }
