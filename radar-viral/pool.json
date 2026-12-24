@@ -11375,11 +11375,11 @@
     "busqueda": "how many rivets in a jumbo jet fuselage",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-24T04:05:48.819Z",
-   "cambiado": "2026-12-23T16:05:48.819Z"
+   "cambiado": "2026-12-24T05:10:24.998Z"
   },
   {
    "id": "T5P9q5y0688",
@@ -11781,7 +11781,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-24T17:10:26.521Z",
+   "cambiado": "2026-12-24T05:10:26.521Z"
   },
   {
    "id": "5qb7t5NtW-g",
