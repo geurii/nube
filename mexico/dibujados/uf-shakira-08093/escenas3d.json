@@ -1,0 +1,194 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 8162,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.119,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.119,
+   "hasta": 4.239,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.239,
+   "hasta": 6.358,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.358,
+   "hasta": 8.681,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.681,
+   "hasta": 11.005,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.005,
+   "hasta": 13.328,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.328,
+   "hasta": 15.853,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.853,
+   "hasta": 18.378,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.378,
+   "hasta": 20.975,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.975,
+   "hasta": 23.572,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.572,
+   "hasta": 26.576,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.576,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Shakira",
+   "texto": "SHAKIRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Shakira",
+   "texto": "SHAKIRA",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "2003 durante",
+   "texto": "2003 durante"
+  },
+  {
+   "frase": 1,
+   "palabra": "5,180,018 reproducciones",
+   "texto": "5180018 reproducciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Navidad viral"
+}
