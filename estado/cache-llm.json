@@ -1,22 +1,4 @@
 {
- "ae21686270d4feb0f7d8": {
-  "texto": "{\"titulo\":\"Tiburón gigante atrapa tabla de surf en Hawái 2015\",\"ganchoTexto\":\"TIBURÓN ATACA\\nTABLA 2015\",\"resumen\":\"Una impactante escena de un tiburón blanco que desafía lo imposible sobre una ola.\",\"hashtags\":[\"#tiburón\",\"#surf\",\"#Hawái\",\"#ataque\",\"#océano\"],\"escenas\":[\"¿Sabías que un tiburón blanco atacó una tabla de surf en 2015?\",\"El ataque ocurrió frente a la costa de Hawái, captado por cámaras de surfistas que nunca imaginaron presenciar tal violencia en agua\",\"La criatura, de más de diez metros, mordió la tabla y arrastró al surfista varios metros antes de ser ahuyentada por otros navegantes valientes\",\"Resultó que la tabla quedó atrapada en la mandíbula del tiburón durante segundos\",\"¿Te atreverías a surfear o prefieres observar? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797524063564
- },
- "4e12efecf753ab8bed4c": {
-  "texto": "{\"titulo\":\"Un tiburón blanco arrastra una tabla de surf en 2015\",\"ganchoTexto\":\"TIBURÓN ATACA\\nTABLE SURF\",\"resumen\":\"Una tabla de surf se convirtió en presa de un tiburón blanco frente a Hawái en 2015.\",\"hashtags\":[\"#tiburón\",\"#surf\",\"#hawái\",\"#atacó\",\"#increíble\"],\"escenas\":[\"¿Sabías que un tiburón blanco atacó una tabla de surf en 2015?\",\"El tiburón, de más de diez metros, mordió la tabla y la arrastró varios metros antes de ser ahuyentado por surfistas cercanos.\",\"La tabla quedó atrapada en la mandíbula del tiburón durante segundos, mientras los surfistas intentaban liberarla.\",\"La escena fue captada por cámaras de surfistas que nunca imaginaron presenciar tal violencia en agua.\",\"¿Te atreverías a surfear o prefieres observar? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797524064344
- },
- "808cdc2aa82299aa136f": {
-  "texto": "{\n  \"titulo\": \"Tiburón blanco arrastra tabla 15 metros en Hawai\",\n  \"ganchoTexto\": \"TIBURON ENLOQUECE\\nARRASTRA TABLA 15M\",\n  \"resumen\": \"Una sorprendente captura muestra la furia del océano como nunca antes se había visto.\",\n  \"hashtags\": [\"#tiburón\", \"#surf\", \"#hawaii\", \"#ataque\", \"#océano\"],\n  \"escenas\": [\n    \"¿Sabías que un tiburón blanco arrastró una tabla de surf 15 metros?\",\n    \"El depredador, de más de diez metros, mordió la tabla y la tiró metros antes de ser ahuyentado por los surfistas cercanos.\",\n    \"Durante segundos la tabla quedó atrapada en la enorme mandíbula del tiburón, mientras los testigos intentaban liberarla sin éxito y la ola sobre ella.\",\n    \"Cámaras de surfistas grabaron todo, mostrando la violencia jamás vista en esas aguas.\",\n    \"¿Arriesgarte a surfear o observar desde la playa? Comparte este video con un amigo que haría mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797524074530
- },
  "16c3ac89fd9c896e2071": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"un tiburón blanco arrastró una tabla de surf 15 metros\",\n    \"el depredador, de más de diez metros, mordió la tabla y la tiró metros antes de ser ahuyentado por los surfistas cercanos\",\n    \"durante segundos la tabla quedó atrapada en la enorme mandíbula del tiburón\",\n    \"cámaras de surfistas grabaron todo, mostrando la violencia jamás vista en esas aguas\",\n    \"título: Tiburón blanco arrastra tabla 15 metros en Hawai\",\n    \"titular en pantalla: TIBURON ENLOQUECE / ARRASTRA TABLA 15M\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1780,23 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798129942505
+ },
+ "1be41f45b9780f3262ec": {
+  "texto": "{\"titulo\":\"Patos cultivando arroz: 3 a.C. y 20 % más rendimiento\",\"ganchoTexto\":\"PATOS EN EL ARROZ\\n+20% DE RENDIMIENTO\",\"resumen\":\"Descubre cómo unos simples patos pueden transformar los campos de arroz.\",\"hashtags\":[\"#patos\",\"#arroz\",\"#agricultura\",\"#sostenible\",\"#ecología\"],\"escenas\":[\"¿Sabías que desde el siglo III a.C. los patos se usan para cultivar arroz?\",\"Estos animales comen insectos, caracoles y malezas, reduciendo plagas sin químicos y remueven la tierra, aireando el suelo para mejorar la fertilidad.\",\"El estiércol de los patos fertiliza naturalmente el arroz, aumentando el rendimiento en hasta un veinte por ciento según la FAO sin usar fertilizantes sintéticos.\",\"Así, los patos hacen la labor de pesticida, fertilizante y arado simultáneamente natural.\",\"¿Cultivar con patos o con máquinas? Comparte este video con un amigo que haría lo mismo, también sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798133476870
+ },
+ "76a6e91a35832b1a1d92": {
+  "texto": "{\n  \"titulo\":\"Patos que aumentan el arroz 20 % de rendimiento\",\n  \"ganchoTexto\":\"PATOS + ARROZ\\n+20 % RENDIMIENTO\",\n  \"resumen\":\"Descubre cómo unos simples patos pueden revolucionar la producción de arroz.\",\n  \"hashtags\":[\"#patos\",\"#arroz\",\"#agricultura\",\"#sostenible\",\"#rendimiento\"],\n  \"escenas\":[\n    \"¿Sabías que los patos pueden aumentar el rendimiento del arroz un 20 %?\",\n    \"Además, se alimentan de insectos, caracoles y malezas, controlando plagas sin necesidad de pesticidas químicos y mejoran la salud del suelo naturalmente.\",\n    \"Al mover sus patas, los patos airean la tierra y su estiércol actúa como fertilizante orgánico, reduciendo costos al agricultor sin usar químicos adicionales.\",\n    \"Así, los patos cumplen funciones: pesticida, fertilizante y arado, todo a la vez.\",\n    \"¿Prefieres cultivar con patos o con máquinas? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798133478604
+ },
+ "77c5f07e41c99778a92a": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Tang Zhengqing\",\"Takao Furuno\",\"Liu Shangwen\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798133479414
  }
 }
