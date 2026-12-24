@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-12-23T23:27:38.855Z",
+  "fecha": "2026-12-24T19:10:15.711Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 5287,
-  "ganadasDesdeElUltimoCiclo": 22,
+  "total": 5353,
+  "ganadasDesdeElUltimoCiclo": 66,
   "videos": [
+    {
+      "id": "-eMFXkFRlJs",
+      "titulo": "Patos que aumentan el arroz 20 % de rendimiento",
+      "publicado": "2026-12-24T18:22:54+00:00",
+      "vistas": 79
+    },
     {
       "id": "WkhB6iAJDrE",
       "titulo": "5 lugares donde lo imposible se volvió realidad",
       "publicado": "2026-12-21T10:57:18+00:00",
-      "vistas": 83
+      "vistas": 88
     },
     {
       "id": "SYCE0xRpQpY",
@@ -87,19 +93,9 @@
       "titulo": "Nematodos diminutos en minas de oro subterráneas",
       "publicado": "2026-12-18T05:40:07+00:00",
       "vistas": 112
-    },
-    {
-      "id": "rjjqcwTGbfA",
-      "titulo": "Inhalador que abre tus vías en solo 5 minutos",
-      "publicado": "2026-12-17T19:40:50+00:00",
-      "vistas": 18
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-04T21:08:27.147Z",
-      "total": 1496
-    },
     {
       "fecha": "2026-12-05T02:08:14.630Z",
       "total": 1659
@@ -335,8 +331,10 @@
     {
       "fecha": "2026-12-23T23:27:38.855Z",
       "total": 5287
+    },
+    {
+      "fecha": "2026-12-24T19:10:15.710Z",
+      "total": 5353
     }
-  ],
-  "error": "feed 503",
-  "fechaError": "2026-12-24T06:38:01.388Z"
+  ]
 }
