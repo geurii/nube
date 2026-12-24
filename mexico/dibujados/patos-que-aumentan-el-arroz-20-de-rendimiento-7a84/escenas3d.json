@@ -1,0 +1,282 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9814,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "gallina",
+     "id": "gallina1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "dinosaurio",
+     "id": "dinosaurio2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "montana",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.903,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.903,
+   "hasta": 5.806,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "mono1"
+  },
+  {
+   "desde": 5.806,
+   "hasta": 8.43,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.43,
+   "hasta": 11.055,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "gallina1"
+  },
+  {
+   "desde": 11.055,
+   "hasta": 13.679,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "dinosaurio2"
+  },
+  {
+   "desde": 13.679,
+   "hasta": 16.304,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.304,
+   "hasta": 18.953,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.953,
+   "hasta": 21.601,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "globo1"
+  },
+  {
+   "desde": 21.601,
+   "hasta": 24.249,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.249,
+   "hasta": 26.898,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 26.898,
+   "hasta": 29.213,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.213,
+   "hasta": 31.529,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 31.529,
+   "hasta": 33.844,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 33.844,
+   "hasta": 36.703,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.703,
+   "hasta": 39.561,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 39.561,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "patos",
+   "texto": "PATOS",
+   "ancla": "s0.mono1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "insectos",
+   "texto": "INSECTOS",
+   "ancla": "s1.gallina1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "malezas",
+   "texto": "MALEZAS",
+   "ancla": "s1.dinosaurio2.cabeza",
+   "color": "verde"
+  },
+  {
+   "frase": 2,
+   "palabra": "tierra",
+   "texto": "TIERRA",
+   "ancla": "s2.globo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "pesticida",
+   "texto": "PESTICIDA",
+   "ancla": "s3.bombilla1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "fertilizante",
+   "texto": "FERTILIZANTE",
+   "ancla": "s3.bombilla2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 4,
+   "palabra": "amigo",
+   "texto": "AMIGO",
+   "ancla": "s4.celular1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "20 %",
+   "texto": "20 %"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "PATOS + ARROZ\n+20 % RENDIMIENTO"
+}
