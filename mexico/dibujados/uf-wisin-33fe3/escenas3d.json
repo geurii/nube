@@ -1,0 +1,266 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9119,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3,
+     "ficha": "uf-wisin"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "caminar",
+     "variante": 5,
+     "ficha": "uf-anuel-aa"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-wisin"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-wisin"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-wisin"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-wisin"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.655,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.655,
+   "hasta": 5.311,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 5.311,
+   "hasta": 7.966,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "monedas2"
+  },
+  {
+   "desde": 7.966,
+   "hasta": 10.38,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.38,
+   "hasta": 12.795,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 12.795,
+   "hasta": 15.209,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.209,
+   "hasta": 17.624,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 17.624,
+   "hasta": 19.84,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.84,
+   "hasta": 22.057,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.057,
+   "hasta": 24.273,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.273,
+   "hasta": 26.49,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.49,
+   "hasta": 28.685,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.685,
+   "hasta": 30.881,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 30.881,
+   "hasta": 33.076,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.076,
+   "hasta": 34.952,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.952,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Wisin",
+   "texto": "WISIN",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "Anuel",
+   "texto": "ANUEL AA",
+   "ancla": "s0.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 0,
+   "palabra": "26 millones",
+   "texto": "26 MILLONES",
+   "ancla": "s0.monedas2.centro",
+   "color": "verde"
+  },
+  {
+   "frase": 1,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s1.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "segundo",
+   "texto": "SEGUNDO",
+   "ancla": "s3.reloj1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "26 millones",
+   "texto": "26 millones de vistas"
+  },
+  {
+   "frase": 1,
+   "palabra": "2023",
+   "texto": "2023"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Video que rompe récords"
+}
