@@ -431,6 +431,15 @@
       "turno": "2026-12-24-9",
       "estado": "listo",
       "fecha": "2026-12-24T17:46:40.234Z"
+    },
+    {
+      "slug": "uf-wisin-33fe3",
+      "titulo": "Anuel AA x Blessd x Wisin: El Visualizer que Arrasa",
+      "texto": "¿Sabías que Anuel AA, Blessd y Wisin están rompiendo internet con \"R.H.L.M 2\"? La canción llegó a más de 26 millones de vistas en su visualizer de Instagram. El video, lanzado en 2023, combina el estilo urbano de los tres artistas con un visual impactante que atrae a millones de fans. Según WIPR, la canción sigue siendo tendencia en redes. La colaboración destaca por su ritmo contagioso y la mezcla de voces únicas, lo que explica por qué los usuarios comparten el clip sin cesar. Según Emisoras Musicales, el éxito es evidente. El visualizer ha sido comentado por su producción de alta calidad y por la energía que transmite, manteniendo a la audiencia enganchada desde el primer segundo. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Wisin",
+      "turno": "2026-12-24-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-24T19:05:13.907Z"
     }
   ],
   "slots": {
@@ -617,6 +626,9 @@
     "2026-12-24-9": {
       "intentos": 2,
       "hecho": true
+    },
+    "2026-12-24-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -802,7 +814,11 @@
     "Revista Señales lanza su edición número 13, dedicada al libro sobre Juan Luis Guerra - El Pregonero",
     "En 2007, Juan Luis Guerra grabó en Miami un álbum que arrasó en los Grammy Latinos; 20 años después, sus grandes éxitos vuelven a la ciudad a la luz de las velas en el antiguo recinto del Parrot Jungle. - Secret Miami",
     "Juan Luis Guerra y el secreto que esconden sus canciones: los problemas de salud que marcaron dos de sus grandes éxitos - Cadena Dial",
-    "Juan Luis Guerra llena dos veces el escenario del Starlite Occident Madrid - Ocio Latino"
+    "Juan Luis Guerra llena dos veces el escenario del Starlite Occident Madrid - Ocio Latino",
+    "Wisin, Jowell & Randy y Elvis Crespo completan la cartelera artística de las celebraciones de despedida de año en Puerto Rico - WIPR",
+    "Wisin llevará su reguetón en solitario a Icónica Sevilla el 3 de julio - Emisoras Musicales",
+    "Wisin, Jowell & Randy y Elvis Crespo se suman a la despedida de año en Puerto Rico - Primera Hora",
+    "Wisin se presentará en la despedida de año en Distrito T-Mobile - Telemundo Puerto Rico"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -838,6 +854,7 @@
     "N6AzI_oU6LE",
     "7sLP0jEULpA",
     "dNPkIUj1NDE",
-    "b3_7OAy0zUc"
+    "b3_7OAy0zUc",
+    "2CwK7xB9tfg"
   ]
 }
