@@ -404,6 +404,15 @@
       "turno": "2026-12-23-15",
       "estado": "listo",
       "fecha": "2026-12-23T19:55:48.868Z"
+    },
+    {
+      "slug": "uf-shakira-08093",
+      "titulo": "Shakira y su canción de Navidad",
+      "texto": "¿Sabías que Shakira reveló su canción navideña favorita en 2003 durante el Today Show, diciendo que era “Las 4 fiestas” de Diomedes Díaz? El clip corto de YouTube Shorts muestra a Shakira cantando fragmento, ya supera 5,180,018 reproducciones y se vuelve tendencia global. La audiencia lo ama por la nostalgia de su infancia, la danza del vientre y la mezcla de salsa y merengue navideño. Google la posicionó como artista más buscada en música, impulsando aún más la curiosidad por su tema navideño. Así que celebra la Navidad al estilo Shakira . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Shakira",
+      "turno": "2026-12-23-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-24T01:11:50.888Z"
     }
   ],
   "slots": {
@@ -582,6 +591,9 @@
     "2026-12-23-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-23-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -755,7 +767,11 @@
     "Fans creen que Rosalía reaccionó a paternidad de Rauw Alejandro - Billboard",
     "¿Disimulando el dolor? Rosalía llama la atención tras compartir video en redes sociales a pocos días de que Rauw Alejandro revelara públicamente que es papá\n\nhttps://mile.io/4AIT8eP - Facebook",
     "Rauw Alejandro estalla contra las críticas tras revelar que es padre: “Dejen de inventar” - Publimetro México",
-    "Rauw Alejandro estrena paternidad: ¿Quién es la mujer con la que formó una familia? - El Telégrafo (por eliminar)"
+    "Rauw Alejandro estrena paternidad: ¿Quién es la mujer con la que formó una familia? - El Telégrafo (por eliminar)",
+    "Shakira comparte foto de cuando era niña y bailaba “belly dance” - Primera Hora",
+    "Shakira desempolva foto inédita de cuando era niña y bailaba belly dance - La Opinión",
+    "Lotería asegura que dispone del dinero para auspiciar el concierto de Shakira - El Nuevo Día",
+    "#LoMásVisto2026 |🎤🎼¡Seguir amándote es inevitable! Shakira llenó el Zócalo con concierto gratuito.\n\nLa cantante colombiana Shakira ofreció un concierto gratuito en el Zócalo de la Ciudad de México, donde miles de personas se congregaron para escuchar sus principales éxitos. La presentación se realizó en el corazón del Centro Histórico ante una plancha completamente ocupada.\n\nhttps://mile.io/4b0A5Sg\n\n📹Redes Sociales - Facebook"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -788,6 +804,7 @@
     "n44VUNH2u4k",
     "tv2qvMSVuB0",
     "SoxZSChB6Xo",
-    "N6AzI_oU6LE"
+    "N6AzI_oU6LE",
+    "7sLP0jEULpA"
   ]
 }
