@@ -458,6 +458,15 @@
       "turno": "2026-12-25-9",
       "estado": "listo",
       "fecha": "2026-12-25T15:56:22.149Z"
+    },
+    {
+      "slug": "uf-rauw-alejandro-a1200",
+      "titulo": "Rauw Alejandro rompe récord",
+      "texto": "¿Sabías que Rauw Alejandro lanzó Red Bull Chapters Full Performance en diciembre, acumulando 6.5 millones de vistas en YouTube? El espectáculo se dividió en Inspiración, Momentum y Legado, con invitados Tainy y Chencho Corleone, grabado en Forest Hills en septiembre 2024. La gente lo ve por la fusión de reggaetón con deportes extremos, acrobacias de Red Bull y una narrativa que celebra su trayectoria. A pesar de la reciente polémica familiar, el concierto sigue liderando tendencias, consolidando a Rauw como icono global del urbano. Descubre más sobre su legado y shows, y no olvides sus colaboraciones. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Rauw Alejandro",
+      "turno": "2026-12-25-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-25T19:57:32.248Z"
     }
   ],
   "slots": {
@@ -656,6 +665,9 @@
     "2026-12-25-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-25-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -853,7 +865,11 @@
     "Daddy Yankee celebra la Navidad bailando con su madre - Diario Libre",
     "Daddy Yankee habla de LA POSTAL con Zane Lowe - Gritaradio.com",
     "VIDEO: Daddy Yankee celebra la Nochebuena bailando salsa junto a su madre - El Vocero de Puerto Rico",
-    "'Rosa' el último video musical de Daddy Yankee en el que salen su mamá y su papá ¿Quiénes son? - LOS40"
+    "'Rosa' el último video musical de Daddy Yankee en el que salen su mamá y su papá ¿Quiénes son? - LOS40",
+    "Rauw Alejandro se enoja y pide que dejen de inventar sobre su paternidad: “Una vida privada es más bonita, yo no soy influencer” - El Universo",
+    "Rauw Alejandro sorprende al anunciar que ya es papá - VIX",
+    "Rauw Alejandro carga contra quienes cuestionan su paternidad: “Viven en una burbuja” - La Vanguardia",
+    "Rauw Alejandro explota por las críticas hacia su pareja y advierte que protegerá su intimidad - Telemundo"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -892,6 +908,7 @@
     "b3_7OAy0zUc",
     "2CwK7xB9tfg",
     "Xv_u3hec2Bg",
-    "_TKB43SBij8"
+    "_TKB43SBij8",
+    "hEyTeh3Y6Es"
   ]
 }
