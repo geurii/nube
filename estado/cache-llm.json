@@ -1,28 +1,4 @@
 {
- "f3b82fd6cf47df3b2d86": {
-  "texto": "{\n  \"titulo\": \"Surfista pierde pierna al ser mordido por tiburón tigre de 11 pies\",\n  \"ganchoTexto\": \"TIBURÓN TIGRE\\nARRANCA PIERNA 11FT\",\n  \"resumen\": \"Una lucha épica contra un depredador gigante que dejó al surfista sin pierna.\",\n  \"hashtags\": [\"#tiburón\", \"#surf\", \"#hawaí\", \"#supervivencia\", \"#tigre\"],\n  \"escenas\": [\n    \"¿Sabías que un tiburón tigre de 11 pies arrancó la pierna de un surfista?\",\n    \"El tiburón quedó atrapado en el leash, arrastrando la tabla y al surfista unos 200 metros antes de soltarla la superficie del agua.\",\n    \"El surfista, con una mano sangrante, golpeó al tiburón en la cara, liberándose mientras una nube de sangre de diez metros cubría el agua.\",\n    \"El ataque dejó la pierna cortada a pulgada por encima de la rodilla.\",\n    \"¿Arriesgarte a surfear o quedarte en la orilla? Comparte este video con amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797524075927
- },
- "9a0a7fcbbca80b36b8ba": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"El tiburón quedó atrapado en el leash, arrastrando la tabla y al surfista unos 200 metros antes de soltarla la superficie del agua.\",\n    \"El surfista, con una mano sangrante, golpeó al tiburón en la cara, liberándose mientras una nube de sangre de diez metros cubría el agua.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"antes de soltarla la superficie del agua (faltante de preposición \\\"en\\\")\",\n    \"nube de sangre de diez metros (mezcla de unidades y expresión poco natural)\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797524076510
- },
- "a4754f47ab4ed53001f0": {
-  "texto": "{\"titulo\":\"Animador cambia ropa 10 veces para crear movimiento\",\"ganchoTexto\":\"CAMBIO DE ROPA\\n10 VECES EN STOP‑MOTION\",\"resumen\":\"Descubre el sorprendente proceso detrás de la animación cuadro por cuadro.\",\"hashtags\":[\"#animación\",\"#stopmotion\",\"#cine\",\"#arte\",\"#técnica\"],\"escenas\":[\"¿Sabías que en 2003 se fundó una comunidad que produce stop‑motion y sigue activa con artistas globales intercambiando ideas y trucos?\",\"El cierre de *The Boxtrolls* muestra un lapso donde el animador cambia de ropa diez veces, indicando cuántas horas dedica al movimiento.\",\"Para crear una figura de stop‑motion se necesita una armadura articulada, que permite mover cada segmento con precisión milimétrica durante cada fotograma y mantener.\",\"La ilusión surge porque el ojo percibe los fotogramas como movimiento continuo real.\",\"¿Paciencia o tecnología, cuál impulsa el stop‑motion? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797527527331
- },
- "18842141a1c9d2ab7b86": {
-  "texto": "{\"titulo\":\"Animador de Boxtrolls cambia ropa 10 veces\",\"ganchoTexto\":\"ANIMADOR CAMBIÓ\\n10 VECES EN ESCENA\",\"resumen\":\"Descubre el sorprendente proceso detrás del stop‑motion en Boxtrolls.\",\"hashtags\":[\"animación\",\"stopmotion\",\"cámara\",\"arte\",\"film\"],\"escenas\":[\"¿Sabías que el animador de Boxtrolls cambió ropa 10 veces en una escena?\",\"El montaje muestra un lapso de tiempo donde el artista se viste y desviste repetidamente, revelando cuántas horas dedica al movimiento meticulosamente.\",\"Para crear cada figura se usa una armadura articulada que permite mover cada segmento con precisión milimétrica en cada fotograma del stop‑motion de animación.\",\"La ilusión surge porque nuestro ojo percibe los fotogramas como movimiento continuo real.\",\"¿Arte o paciencia, cuál impulsa el stop‑motion? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797527530120
- },
  "ac3cf94e95ee578244da": {
   "texto": "{\"error\":\"No hay número concreto disponible en la fuente para usar como gancho de la escena 1. No se puede cumplir la regla de incluir un número específico.\"}",
   "proveedor": "Groq",
@@ -1798,5 +1774,29 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1798171553864
+ },
+ "b85490d07e0d3abcab3e": {
+  "texto": "{\r\n  \"titulo\": \"Cuchara derrite helado con calor de tu mano\",\r\n  \"ganchoTexto\": \"20% MÁS\\nBOLAS POR GALÓN\",\r\n  \"resumen\": \"Una cuchara con líquido conductor en el mango transmite el calor de la mano para facilitar el corte del helado.\",\r\n  \"hashtags\": [\"#Helado\", \"#Cuchara\", \"#Calor\", \"#Física\", \"#Cocina\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que hay cucharas que dan 20% más bolas de helado por galón?.\",\r\n    \"Estas cucharas tienen un líquido conductor de calor en el mango.\",\r\n    \"El líquido transmite el calor de tu mano al metal de la cuchara.\",\r\n    \"Esto derrite ligeramente el helado al contacto, facilitando el corte.\",\r\n    \"¿Genial o innecesario? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798175173249
+ },
+ "bedb0947fcb2fc9c3ac7": {
+  "texto": "{\n  \"titulo\":\"Cuchara que multiplica bolas de helado en 20% más\",\n  \"ganchoTexto\":\"CUCHARA MÁGICA\\n20% MÁS HELADO\",\n  \"resumen\":\"Una cuchara ingeniosa cambia la manera de servir tu postre favorito.\",\n  \"hashtags\":[\"helado\",\"cuchara\",\"cocina\",\"trucos\",\"diseño\"],\n  \"escenas\":[\n    \"¿Sabías que una cuchara de helado puede dar 20% más por galón?\",\n    \"En su mango lleva un fluido sellado que conduce el calor de la mano al aluminio del cabezal, facilitando su movimiento.\",\n    \"Ese calor derrite ligeramente el helado al contacto, creando una capa fina que permite que la cuchara lo atraviese sin comprimirlo de forma suave.\",\n    \"El truco es simple: el mango usa tu mano como fuente de calor.\",\n    \"¿Ingenio o exageración? ¿Lo probarías? ahora mismo Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798175176271
+ },
+ "f1c28fa9acccefa32525": {
+  "texto": "{\"titulo\":\"Cuchara que multiplica bolas de helado en 20 % más\",\"ganchoTexto\":\"20 % MÁS\\nDE HEMOS\",\"resumen\":\"Conoce cómo una cuchara de helado te da un 20 % más por galón\",\"hashtags\":[\"#helado\",\"#cuchara\",\"#scoop\",\"#congelado\",\"#ingenio\"],\"escenas\":[\"¿Sabías que una cuchara de helado puede dar 20 % más por galón?\",\"En su mango lleva un fluido sellado que transfiere el calor de tu mano al metal del cabezal, facilitando el deslizamiento.\",\"Ese calor ligeramente derrite el helado al contacto, creando una capa fina que permite que la cuchara lo atraviese sin comprimirlo, logrando porciones suaves.\",\"El truco es simple: el mango usa tu mano como fuente de calor.\",\"¿Ingenio o exageración hoy, lo probarías? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798175178459
+ },
+ "ae06a84e89cf73a5091f": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Jeni Britton Bauer\",\"Michael Laiskonis\",\"Michael Y. Park\"],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798175178952
  }
 }
