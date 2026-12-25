@@ -440,6 +440,15 @@
       "turno": "2026-12-24-15",
       "estado": "listo",
       "fecha": "2026-12-24T19:05:13.907Z"
+    },
+    {
+      "slug": "uf-feid-01090",
+      "titulo": "Noise Romance: el hit que domina listas",
+      "texto": "¿Sabías que Feid y Alvaro Diaz lanzaron \"Noise Romance\" en diciembre de 2026? El video alcanzó más de 1.8 millones de vistas y llegó al puesto #8 en tendencias de YouTube Ecuador. El lanzamiento debutó el 18 de diciembre y rápidamente posicionó la canción en 6 países: Bolivia, Colombia, Ecuador, España, Perú y Venezuela, según Buenacanción.com. La colaboración combina el flow de Feid con la producción de Tainy, generando una mezcla irresistible que explica su popularidad masiva entre los fans del reggaetón. Los medios destacan el impacto del tema: Caracol Radio menciona el éxito del video, mientras que Noticias Venevisión resalta su relevancia en la música latina. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Feid",
+      "turno": "2026-12-24-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-25T01:06:45.217Z"
     }
   ],
   "slots": {
@@ -630,6 +639,9 @@
     "2026-12-24-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-24-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -819,7 +831,11 @@
     "Wisin, Jowell & Randy y Elvis Crespo completan la cartelera artística de las celebraciones de despedida de año en Puerto Rico - WIPR",
     "Wisin llevará su reguetón en solitario a Icónica Sevilla el 3 de julio - Emisoras Musicales",
     "Wisin, Jowell & Randy y Elvis Crespo se suman a la despedida de año en Puerto Rico - Primera Hora",
-    "Wisin se presentará en la despedida de año en Distrito T-Mobile - Telemundo Puerto Rico"
+    "Wisin se presentará en la despedida de año en Distrito T-Mobile - Telemundo Puerto Rico",
+    "Lo nuevo de Anitta, Natanael Cano y Feid marca la semana en la música latina - Noticias Venevisión",
+    "Feid sorprende a sus seguidores en Navidad y anticipa su esperado ‘The Green Star Tour 2027’ - Caracol Radio",
+    "Feid y Álvaro Díaz lanzan el EP conjunto BABYXXITA MOR - Novedades del Sur",
+    "Fuego desvela el secreto detrás del remix de 'Una Vaina Loca': \"Feid grabó y todo. El verso está por ahí\" - LOS40"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -856,6 +872,7 @@
     "7sLP0jEULpA",
     "dNPkIUj1NDE",
     "b3_7OAy0zUc",
-    "2CwK7xB9tfg"
+    "2CwK7xB9tfg",
+    "Xv_u3hec2Bg"
   ]
 }
