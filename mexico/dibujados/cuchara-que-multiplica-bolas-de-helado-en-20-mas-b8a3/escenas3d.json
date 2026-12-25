@@ -1,0 +1,225 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 3684,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.675,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.675,
+   "hasta": 5.35,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 5.35,
+   "hasta": 7.977,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.977,
+   "hasta": 10.605,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 10.605,
+   "hasta": 13.232,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "cerebro2"
+  },
+  {
+   "desde": 13.232,
+   "hasta": 15.79,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.79,
+   "hasta": 18.349,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.349,
+   "hasta": 20.907,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.907,
+   "hasta": 23.466,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.466,
+   "hasta": 25.967,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.967,
+   "hasta": 28.468,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 28.468,
+   "hasta": 30.726,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.726,
+   "hasta": 32.984,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 32.984,
+   "hasta": 35.242,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.242,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "globo1"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "20 %",
+   "texto": "20 %"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "20 % MÁS\nDE HEMOS"
+}

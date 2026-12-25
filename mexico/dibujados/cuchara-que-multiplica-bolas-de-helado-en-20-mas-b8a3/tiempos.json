@@ -1,0 +1,476 @@
+{
+ "duracion": 37.5,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que una cuchara de helado puede dar 20 % más por galón?",
+   "inicio": 0.3,
+   "fin": 5.22,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.9125000000000001
+    },
+    {
+     "texto": "que",
+     "inicio": 0.925,
+     "fin": 1.0375
+    },
+    {
+     "texto": "una",
+     "inicio": 1.05,
+     "fin": 1.2375
+    },
+    {
+     "texto": "cuchara",
+     "inicio": 1.25,
+     "fin": 1.6500000000000001
+    },
+    {
+     "texto": "de",
+     "inicio": 1.6625,
+     "fin": 1.8
+    },
+    {
+     "texto": "helado",
+     "inicio": 1.8125,
+     "fin": 2.1374999999999997
+    },
+    {
+     "texto": "puede",
+     "inicio": 2.15,
+     "fin": 2.4124999999999996
+    },
+    {
+     "texto": "dar",
+     "inicio": 2.425,
+     "fin": 2.625
+    },
+    {
+     "texto": "20 %",
+     "inicio": 2.6374999999999997,
+     "fin": 3.5
+    },
+    {
+     "texto": "más",
+     "inicio": 3.5124999999999997,
+     "fin": 3.75
+    },
+    {
+     "texto": "por",
+     "inicio": 3.7624999999999997,
+     "fin": 3.925
+    },
+    {
+     "texto": "galón",
+     "inicio": 3.9375,
+     "fin": 4.35
+    }
+   ]
+  },
+  {
+   "texto": "En su mango lleva un fluido sellado que transfiere el calor de tu mano al metal del cabezal, facilitando el deslizamiento.",
+   "inicio": 5.47,
+   "fin": 13.102,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 5.569999999999999,
+     "fin": 5.757499999999999
+    },
+    {
+     "texto": "su",
+     "inicio": 5.77,
+     "fin": 5.895
+    },
+    {
+     "texto": "mango",
+     "inicio": 5.9075,
+     "fin": 6.22
+    },
+    {
+     "texto": "lleva",
+     "inicio": 6.2325,
+     "fin": 6.52
+    },
+    {
+     "texto": "un",
+     "inicio": 6.5325,
+     "fin": 6.67
+    },
+    {
+     "texto": "fluido",
+     "inicio": 6.682499999999999,
+     "fin": 7.07
+    },
+    {
+     "texto": "sellado",
+     "inicio": 7.0825,
+     "fin": 7.5325
+    },
+    {
+     "texto": "que",
+     "inicio": 7.545,
+     "fin": 7.682499999999999
+    },
+    {
+     "texto": "transfiere",
+     "inicio": 7.695,
+     "fin": 8.195
+    },
+    {
+     "texto": "el",
+     "inicio": 8.2075,
+     "fin": 8.3075
+    },
+    {
+     "texto": "calor",
+     "inicio": 8.32,
+     "fin": 8.645
+    },
+    {
+     "texto": "de",
+     "inicio": 8.657499999999999,
+     "fin": 8.77
+    },
+    {
+     "texto": "tu",
+     "inicio": 8.782499999999999,
+     "fin": 8.895
+    },
+    {
+     "texto": "mano",
+     "inicio": 8.907499999999999,
+     "fin": 9.195
+    },
+    {
+     "texto": "al",
+     "inicio": 9.2075,
+     "fin": 9.295
+    },
+    {
+     "texto": "metal",
+     "inicio": 9.3075,
+     "fin": 9.645
+    },
+    {
+     "texto": "del",
+     "inicio": 9.657499999999999,
+     "fin": 9.795
+    },
+    {
+     "texto": "cabezal",
+     "inicio": 9.807500000000001,
+     "fin": 10.3325
+    },
+    {
+     "texto": "facilitando",
+     "inicio": 10.594999999999999,
+     "fin": 11.27
+    },
+    {
+     "texto": "el",
+     "inicio": 11.282499999999999,
+     "fin": 11.344999999999999
+    },
+    {
+     "texto": "deslizamiento",
+     "inicio": 11.3575,
+     "fin": 12.219999999999999
+    }
+   ]
+  },
+  {
+   "texto": "Ese calor ligeramente derrite el helado al contacto, creando una capa fina que permite que la cuchara lo atraviese sin comprimirlo, logrando porciones suaves.",
+   "inicio": 13.352,
+   "fin": 23.336,
+   "palabras": [
+    {
+     "texto": "Ese",
+     "inicio": 13.452,
+     "fin": 13.714500000000001
+    },
+    {
+     "texto": "calor",
+     "inicio": 13.727,
+     "fin": 14.0645
+    },
+    {
+     "texto": "ligeramente",
+     "inicio": 14.077,
+     "fin": 14.727
+    },
+    {
+     "texto": "derrite",
+     "inicio": 14.7395,
+     "fin": 15.177
+    },
+    {
+     "texto": "el",
+     "inicio": 15.1895,
+     "fin": 15.302
+    },
+    {
+     "texto": "helado",
+     "inicio": 15.3145,
+     "fin": 15.602
+    },
+    {
+     "texto": "al",
+     "inicio": 15.6145,
+     "fin": 15.6895
+    },
+    {
+     "texto": "contacto",
+     "inicio": 15.702,
+     "fin": 16.277
+    },
+    {
+     "texto": "creando",
+     "inicio": 16.5645,
+     "fin": 16.952
+    },
+    {
+     "texto": "una",
+     "inicio": 16.9645,
+     "fin": 17.177
+    },
+    {
+     "texto": "capa",
+     "inicio": 17.1895,
+     "fin": 17.4895
+    },
+    {
+     "texto": "fina",
+     "inicio": 17.502000000000002,
+     "fin": 17.7895
+    },
+    {
+     "texto": "que",
+     "inicio": 17.802,
+     "fin": 17.951999999999998
+    },
+    {
+     "texto": "permite",
+     "inicio": 17.9645,
+     "fin": 18.402
+    },
+    {
+     "texto": "que",
+     "inicio": 18.4145,
+     "fin": 18.5395
+    },
+    {
+     "texto": "la",
+     "inicio": 18.552,
+     "fin": 18.652
+    },
+    {
+     "texto": "cuchara",
+     "inicio": 18.6645,
+     "fin": 19.076999999999998
+    },
+    {
+     "texto": "lo",
+     "inicio": 19.0895,
+     "fin": 19.189500000000002
+    },
+    {
+     "texto": "atraviese",
+     "inicio": 19.201999999999998,
+     "fin": 19.7145
+    },
+    {
+     "texto": "sin",
+     "inicio": 19.727,
+     "fin": 19.9145
+    },
+    {
+     "texto": "comprimirlo",
+     "inicio": 19.927,
+     "fin": 20.6145
+    },
+    {
+     "texto": "logrando",
+     "inicio": 20.9645,
+     "fin": 21.389499999999998
+    },
+    {
+     "texto": "porciones",
+     "inicio": 21.402,
+     "fin": 21.9145
+    },
+    {
+     "texto": "suaves",
+     "inicio": 21.927,
+     "fin": 22.451999999999998
+    }
+   ]
+  },
+  {
+   "texto": "El truco es simple: el mango usa tu mano como fuente de calor.",
+   "inicio": 23.586,
+   "fin": 28.337999999999997,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 23.686,
+     "fin": 23.910999999999998
+    },
+    {
+     "texto": "truco",
+     "inicio": 23.923499999999997,
+     "fin": 24.2485
+    },
+    {
+     "texto": "es",
+     "inicio": 24.261,
+     "fin": 24.348499999999998
+    },
+    {
+     "texto": "simple",
+     "inicio": 24.360999999999997,
+     "fin": 24.723499999999998
+    },
+    {
+     "texto": "el",
+     "inicio": 25.0235,
+     "fin": 25.186
+    },
+    {
+     "texto": "mango",
+     "inicio": 25.1985,
+     "fin": 25.535999999999998
+    },
+    {
+     "texto": "usa",
+     "inicio": 25.548499999999997,
+     "fin": 25.811
+    },
+    {
+     "texto": "tu",
+     "inicio": 25.8235,
+     "fin": 25.9485
+    },
+    {
+     "texto": "mano",
+     "inicio": 25.961,
+     "fin": 26.2485
+    },
+    {
+     "texto": "como",
+     "inicio": 26.261,
+     "fin": 26.5235
+    },
+    {
+     "texto": "fuente",
+     "inicio": 26.535999999999998,
+     "fin": 26.8735
+    },
+    {
+     "texto": "de",
+     "inicio": 26.886,
+     "fin": 26.985999999999997
+    },
+    {
+     "texto": "calor",
+     "inicio": 26.9985,
+     "fin": 27.461
+    }
+   ]
+  },
+  {
+   "texto": "¿Ingenio o exageración hoy, lo probarías? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 28.587999999999997,
+   "fin": 36.891999999999996,
+   "palabras": [
+    {
+     "texto": "Ingenio",
+     "inicio": 28.688,
+     "fin": 29.287999999999997
+    },
+    {
+     "texto": "o",
+     "inicio": 29.300499999999996,
+     "fin": 29.425499999999996
+    },
+    {
+     "texto": "exageración",
+     "inicio": 29.438,
+     "fin": 30.200499999999998
+    },
+    {
+     "texto": "hoy",
+     "inicio": 30.212999999999997,
+     "fin": 30.450499999999998
+    },
+    {
+     "texto": "lo",
+     "inicio": 30.7505,
+     "fin": 30.850499999999997
+    },
+    {
+     "texto": "probarías",
+     "inicio": 30.862999999999996,
+     "fin": 31.600499999999997
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 32.4755,
+     "fin": 33.013
+    },
+    {
+     "texto": "este",
+     "inicio": 33.025499999999994,
+     "fin": 33.238
+    },
+    {
+     "texto": "video",
+     "inicio": 33.250499999999995,
+     "fin": 33.625499999999995
+    },
+    {
+     "texto": "con",
+     "inicio": 33.638,
+     "fin": 33.812999999999995
+    },
+    {
+     "texto": "un",
+     "inicio": 33.8255,
+     "fin": 33.937999999999995
+    },
+    {
+     "texto": "amigo",
+     "inicio": 33.9505,
+     "fin": 34.312999999999995
+    },
+    {
+     "texto": "que",
+     "inicio": 34.3255,
+     "fin": 34.4505
+    },
+    {
+     "texto": "haría",
+     "inicio": 34.462999999999994,
+     "fin": 34.7255
+    },
+    {
+     "texto": "lo",
+     "inicio": 34.738,
+     "fin": 34.837999999999994
+    },
+    {
+     "texto": "mismo",
+     "inicio": 34.8505,
+     "fin": 35.250499999999995
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 35.513,
+     "fin": 36.013
+    }
+   ]
+  }
+ ]
+}
