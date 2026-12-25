@@ -1,20 +1,26 @@
 {
-  "fecha": "2026-12-24T19:10:15.711Z",
+  "fecha": "2026-12-25T06:52:15.660Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 5353,
-  "ganadasDesdeElUltimoCiclo": 66,
+  "total": 6214,
+  "ganadasDesdeElUltimoCiclo": 861,
   "videos": [
+    {
+      "id": "uemYBfCtr6E",
+      "titulo": "Cuchara que multiplica bolas de helado en 20 % más",
+      "publicado": "2026-12-25T05:33:22+00:00",
+      "vistas": 220
+    },
     {
       "id": "-eMFXkFRlJs",
       "titulo": "Patos que aumentan el arroz 20 % de rendimiento",
       "publicado": "2026-12-24T18:22:54+00:00",
-      "vistas": 79
+      "vistas": 830
     },
     {
       "id": "WkhB6iAJDrE",
       "titulo": "5 lugares donde lo imposible se volvió realidad",
       "publicado": "2026-12-21T10:57:18+00:00",
-      "vistas": 88
+      "vistas": 89
     },
     {
       "id": "SYCE0xRpQpY",
@@ -32,7 +38,7 @@
       "id": "Fu80ciWTxXA",
       "titulo": "5 científicos que fabrican materiales en el vacío del espacio",
       "publicado": "2026-12-20T10:52:36+00:00",
-      "vistas": 3
+      "vistas": 4
     },
     {
       "id": "7MmRwj8_Qm0",
@@ -87,19 +93,9 @@
       "titulo": "5 personas que se limpian el oído sin algodón",
       "publicado": "2026-12-18T10:24:01+00:00",
       "vistas": 5
-    },
-    {
-      "id": "lqNP7ofx7QM",
-      "titulo": "Nematodos diminutos en minas de oro subterráneas",
-      "publicado": "2026-12-18T05:40:07+00:00",
-      "vistas": 112
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-05T02:08:14.630Z",
-      "total": 1659
-    },
     {
       "fecha": "2026-12-05T08:19:44.674Z",
       "total": 1687
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-24T19:10:15.710Z",
       "total": 5353
+    },
+    {
+      "fecha": "2026-12-25T06:52:15.660Z",
+      "total": 6214
     }
   ]
 }
