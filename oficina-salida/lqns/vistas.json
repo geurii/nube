@@ -1,14 +1,20 @@
 {
-  "fecha": "2026-12-26T13:38:49.165Z",
+  "fecha": "2026-12-26T22:20:07.896Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 7073,
-  "ganadasDesdeElUltimoCiclo": 240,
+  "total": 7087,
+  "ganadasDesdeElUltimoCiclo": 14,
   "videos": [
+    {
+      "id": "bXYUu_Xm9gQ",
+      "titulo": "Gemelos unidos compran plantación con 33 esclavos en 1839",
+      "publicado": "2026-12-26T17:52:21+00:00",
+      "vistas": 13
+    },
     {
       "id": "uemYBfCtr6E",
       "titulo": "Cuchara que multiplica bolas de helado en 20 % más",
       "publicado": "2026-12-25T05:33:22+00:00",
-      "vistas": 892
+      "vistas": 894
     },
     {
       "id": "-eMFXkFRlJs",
@@ -20,7 +26,7 @@
       "id": "WkhB6iAJDrE",
       "titulo": "5 lugares donde lo imposible se volvió realidad",
       "publicado": "2026-12-21T10:57:18+00:00",
-      "vistas": 97
+      "vistas": 101
     },
     {
       "id": "SYCE0xRpQpY",
@@ -87,19 +93,9 @@
       "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
       "publicado": "2026-12-18T12:25:34+00:00",
       "vistas": 471
-    },
-    {
-      "id": "O7yddzKUAa0",
-      "titulo": "5 personas que se limpian el oído sin algodón",
-      "publicado": "2026-12-18T10:24:01+00:00",
-      "vistas": 5
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-05T19:01:08.419Z",
-      "total": 1715
-    },
     {
       "fecha": "2026-12-05T20:49:46.597Z",
       "total": 1802
@@ -335,6 +331,10 @@
     {
       "fecha": "2026-12-26T13:38:49.165Z",
       "total": 7073
+    },
+    {
+      "fecha": "2026-12-26T22:20:07.895Z",
+      "total": 7087
     }
   ]
 }
