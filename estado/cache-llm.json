@@ -1,34 +1,4 @@
 {
- "5db97793f2975363908f": {
-  "texto": "{\n  \"titulo\": \"Jabalí olfatea 800 metros y huele a Maggi\",\n  \"ganchoTexto\": \"OLFA A 800 METROS\\nHUELLA DE MAGGI\",\n  \"resumen\": \"Conoce el sorprendente vínculo entre el olfato del jabalí y la salsa Maggi.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#sabor\", \"#bosque\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\n    \"Además, su sudor libera compuestos que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas en su hábitat natural silvestre.\",\n    \"Curiosamente, el glutamato de la salsa Maggi atrae a los jabalíes, aunque acercarse a ellos en primavera puede desencadenar agresividad y poner en peligro.\",\n    \"El aroma no proviene de lo que comen, sino de su propio sudor.\",\n    \"¿Usarías Maggi o huirías del jabalí salvaje? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797566568312
- },
- "dd6ae1e87abf7cd753f9": {
-  "texto": "{\"titulo\":\"Jabalí olfatea 800 metros y huele a Maggi\",\"ganchoTexto\":\"OLFA A 800M\\nHUELO A MAGGI\",\"resumen\":\"Te sorprenderá el origen del olor a Maggi que desprenden los jabalíes.\",\"hashtags\":[\"#jabalí\",\"#olfato\",\"#maggi\",\"#bosque\",\"#naturaleza\"],\"escenas\":[\"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\"Su sudor produce compuestos que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas en su hábitat natural silvestre real.\",\"El glutamato de la salsa Maggi los atrae, pero en primavera pueden volverse extremadamente agresivos y atacar sin provocación cerca de los senderos forestales.\",\"El aroma proviene de su propio sudor, no de lo que comen realmente.\",\"¿Usarías Maggi para atraerlos o huirías despacio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797566571476
- },
- "a7d0b2c9e28a48b34934": {
-  "texto": "{\"titulo\":\"Jabalí olfatea 800 metros y huele a Maggi\",\"ganchoTexto\":\"800 METROS\\nMAGGI OLFO\",\"resumen\":\"El sudor de un jabalí emite un aroma que recuerda a Maggi y puede atraer a los humanos.\",\"hashtags\":[\"#jabalí\",\"#olfato\",\"#maggi\",\"#naturaleza\",\"#wildlife\"],\"escenas\":[\"¿Sabías que los jabalíes pueden oler a 800 metros de distancia?\",\"El olor que detectan proviene de compuestos de su sudor, que recuerdan al condimento Maggi, aunque su dieta no incluye esas hierbas.\",\"En primavera, el glutamato de la salsa Maggi los atrae, y pueden volverse agresivos, atacando sin provocación a los excursionistas cercanos en senderos forestales.\",\"El aroma no proviene de lo que comen, sino de su propio sudor.\",\"¿Usarías Maggi para atraerlos o preferirías huir despacio? Comparte video con un amigo que haría lo mismo, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797566573244
- },
- "5d98d38624a5ddb101a0": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Los jabalíes pueden atacar sin provocación a los excursionistas cercanos en senderos forestales.\"\n  ],\n  \"nombres_de_personas\": [\n    \"Derk Ehlert\",\n    \"Konstantin Börner\"\n  ],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797566573615
- },
- "3e1944fa12d8acb133b8": {
-  "texto": "{\n  \"titulo\": \"Jabalí detecta 500 metros y huele a Maggi\",\n  \"ganchoTexto\": \"OLFA A 500M\\nMAGGI\",\n  \"resumen\": \"Descubre cómo el jabalí usa su nariz para rastrear a kilómetros y por qué huele a condimento.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#maggi\", \"#bosque\", \"#primavera\"],\n  \"escenas\": [\n    \"¿Sabías que un jabalí puede oler a 500 metros en la noche?\",\n    \"Su olor se parece al del condimento Maggi porque los compuestos de su sudor coinciden, aunque no comen esas hierbas en la.\",\n    \"En primavera, el glutamato de la Maggi los atrae, por lo que los caminantes deben evitar usarla en los bosques cerca de su hábitat.\",\n    \"El aroma proviene de su sudor, no de lo que comen realmente en.\",\n    \"¿Usarías Maggi para atraerlos o mantendrías distancia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797566574456
- },
  "a9904f04646be0509afa": {
   "texto": "{\n  \"items\": [\n    {\n      \"id\": \"ohRPoPo3xSw\",\n      \"apto\": true,\n      \"motivo\": \"El video explica un proceso natural del cuerpo humano.\",\n      \"tema\": \"Los oídos se limpian solos gracias al movimiento del cerumen y al crecimiento de la piel del conducto auditivo.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"how ear cleans itself without cotton swabs\"\n    },\n    {\n      \"id\": \"ivZ4Yg9BUq8\",\n      \"apto\": false,\n      \"motivo\": \"Se centra en la digestión de un huevo, pero no incluye un dato concreto sorprendente ni número impactante.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9Cxl1mYUUK0\",\n      \"apto\": true,\n      \"motivo\": \"Muestra la cantidad de piel que pierde una persona al año, dato verificable y sorprendente.\",\n      \"tema\": \"Un ser humano pierde entre 0,5 y 1,5 kg de piel cada año al desprenderse de células muertas.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"how much skin does a human shed per year\"\n    },\n    {\n      \"id\": \"SxoewgrEfWk\",\n      \"apto\": true,\n      \"motivo\": \"Explica la ubicación de órganos, hecho concreto y educativo.\",\n      \"tema\": \"La ubicación exacta del corazón, pulmones y cerebro dentro del cuerpo humano.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformacion\",\n      \"busqueda\": \"human body organ locations diagram\"\n    },\n    {\n      \"id\": \"vzc6ZFeR284\",\n      \"apto\": true,\n      \"motivo\": \"Describe cómo se forma el ombligo, hecho anatómico verificable.\",\n      \"tema\": \"El ombligo es la cicatriz que queda después de que el cordón umbilical se corta y se seca.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"contradiccion\",\n      \"busqueda\": \"how belly button forms after birth\"\n    },\n    {\n      \"id\": \"_TqnqyqMaQg\",\n      \"apto\": false,\n      \"motivo\": \"El video es de entretenimiento en otro idioma y no presenta un hecho concreto verificable en español.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"RYRIsDcOE0c\",\n      \"apto\": true,\n      \"motivo\": \"Explica por qué ocurre la mordedura interna de la mejilla, hecho real y curioso.\",\n      \"tema\": \"Morderse la mejilla ocurre porque la lengua empuja la comida contra los dientes y la mejilla se retrae justo antes del cierre de la mandíbula.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"why do people bite the inside of their cheek\"\n    },\n    {\n      \"id\": \"_3xyqRUo-0U\",\n      \"apto\": false,\n      \"motivo\": \"Promociona un producto (naipes transparentes) y no cuenta un hecho histórico real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"9AMR5dBrjyI\",\n      \"apto\": false,\n      \"motivo\": \"Personaje ficticio creado por IA, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"ogq9qgSoHQo\",\n      \"apto\": false,\n      \"motivo\": \"Historia de un juicio sin un dato concreto sorprendente ni número verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"zGXPV8AYElA\",\n      \"apto\": true,\n      \"motivo\": \"Hecho histórico real y sorprendente con número concreto.\",\n      \"tema\": \"En 1923, el jinete Frank Hayes murió durante una carrera y su caballo ganó cruzando la meta sin él.\",\n      \"familia\": \"historia\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"Frank Hayes died during horse race 1923\"\n    },\n    {\n      \"id\": \"acdENlAMjAM\",\n      \"apto\": false,\n      \"motivo\": \"Contenido de horror ficticio, no es un hecho real verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"kWfRL4PihUI\",\n      \"apto\": false,\n      \"motivo\": \"Mensaje motivacional sin hecho concreto ni número verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"LtNZC4Z6HA8\",\n      \"apto\": false,\n      \"motivo\": \"Historia de terror ficticia, no cumple con requisitos de hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"mFA5CynRBKM\",\n      \"apto\": false,\n      \"motivo\": \"Tutorial de reparación, no presenta un hecho sorprendente ni número impactante.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
   "proveedor": "Groq",
@@ -1798,5 +1768,35 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798301996600
+ },
+ "a44261530823c0322ca2": {
+  "texto": "{\"titulo\":\"Gemelos siameses compran mil acres en 1839\",\"ganchoTexto\":\"1,000 ACRES\\nCOMPRADOS\",\"resumen\":\"Una curiosa compra que sorprendió a una nación entera.\",\"hashtags\":[\"#gemelos\",\"#siameses\",\"#historia\",\"#tierras\",\"#EEUU\"],\"escenas\":[\"¿Sabías que compraron 1,000 acres de tierra en 1839?\",\"Se casaron con dos hermanas distintas y tuvieron 21 hijos entre ellos, viviendo como gran familia en Carolina del Norte juntos.\",\"Poseían 33 esclavos y una plantación de tabaco, pero también fueron reclutados por la Confederación, aunque su condición los hacía símbolos de la nación dividida.\",\"Sus cuerpos estaban unidos solo por cartílago, con órganos prácticamente independientes y vida.\",\"¿Unidas por amor o por obligación realmente? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798305563389
+ },
+ "23c46eeca36a8a6d7c68": {
+  "texto": "{\"titulo\":\"Gemelos siameses compran mil acres en 1839\",\"ganchoTexto\":\"MIL ACRES DE TERRA\\nEN 1839\",\"resumen\":\"Conoce la sorprendente historia de gemelos siameses que cambiaron el curso de la historia.\",\"hashtags\":[\"#gemelos\",\"#siameses\",\"#carolina\",\"#plantacion\",\"#historia\"],\"escenas\":[\"¿Sabías que compraron 1,000 acres de tierra en 1839?\",\"Tuvieron 21 hijos y 33 esclavos mientras cultivaban tabaco y vendían cigarrillos para sus familias y para la economía local.\",\"Sus cuerpos estaban unidos solo por cartílago, con órganos casi independientes y cada día compartían historias de su vida en la plantación con sus esposas y sus hijos cada.\",\"La plantación se convirtió en símbolo de la Confederación durante la Guerra Civil y sus hijos se unieron al ejército confederado, mientras el público los veía como símbolo de la unión y la división total.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme y comparte tu opinión ahora ¡Vamos!\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798305566190
+ },
+ "dd0d835a80081e661fa8": {
+  "texto": "{\"titulo\":\"Gemelos unidos compran plantación con 33 esclavos\",\"ganchoTexto\":\"COMPRARON 1,000 ACRES\\nY 33 ESCLAVOS\",\"resumen\":\"Dos hermanos unidos por el torso compran una plantación en Carolina del Norte\",\"hashtags\":[\"#Gemelos\",\"#Plantación\",\"#Esclavos\",\"#Tabaco\",\"#Guerra\"],\"escenas\":[\"¿Sabías que dos hermanos unidos compraron 1,000 acres de tierra en 1839?\",\"Allí establecieron una plantación de tabaco con 33 esclavos y dos casas para sus esposas e hijos.\",\"Sus cuerpos estaban unidos por cartílago, con órganos independientes, y cada día compartían su vida en la plantación.\",\"La plantación se convirtió en símbolo de la Confederación durante la Guerra Civil, mientras sus hijos luchaban en el ejército.\",\"¿Símbolo de unión o división? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798305570494
+ },
+ "283ed96fd4c0f1c130a6": {
+  "texto": "{\"titulo\":\"Gemelos unidos compran plantación con 33 esclavos en 1839\",\"ganchoTexto\":\"1,000 ACRES\\nY 33 ESCLAVOS\",\"resumen\":\"Dos hermanos unidos compran una plantación de tabaco en 1839\",\"hashtags\":[\"#gemelos\",\"#unidos\",\"#plantación\",\"#esclavos\",\"#guerra\"],\"escenas\":[\"¿Sabías que dos hermanos unidos compraron 1,000 acres de tierra en 1839? Allí establecieron una plantación de tabaco con 33 esclavos.\",\"Construyeron dos casas para sus esposas e hijos. Sus cuerpos estaban unidos por cartílago, con órganos independientes, y cada día compartían su vida en la plantación.\",\"La plantación se convirtió en símbolo de la Confederación durante la Guerra Civil, mientras sus hijos luchaban en el ejército.\",\"Apoyaron la causa sureña, pero no pudieron servir en el ejército por su condición física.\",\"¿Símbolo de unión o división? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798305574578
+ },
+ "54dd8182996729974c5d": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798305575483
  }
 }
