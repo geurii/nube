@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-26T13:43:45.957Z",
+  "fecha": "2026-12-26T22:24:47.568Z",
   "ultimos28Dias": {
-    "views": 14029,
-    "estimatedMinutesWatched": 3413,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 46.73,
+    "views": 15325,
+    "estimatedMinutesWatched": 3607,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 45.85,
     "subscribersGained": 22,
     "subscribersLost": 5
   },
   "meta": {
     "suscriptores": 64,
     "faltanSuscriptores": 936,
-    "horas12Meses": 82.8,
-    "faltanHoras": 3917.2,
-    "vistasShorts90": 21017,
-    "faltanVistasShorts": 9978983,
+    "horas12Meses": 86,
+    "faltanHoras": 3914,
+    "vistasShorts90": 22308,
+    "faltanVistasShorts": 9977692,
     "requisitos": "1.000 suscriptores y (4.000 horas en 12 meses o 10 millones de vistas de Shorts en 90 días)"
   },
   "porVideo": [
@@ -107,6 +107,14 @@
       "suscriptoresGanados": 0
     },
     {
+      "id": "-eMFXkFRlJs",
+      "vistas": 838,
+      "retencionPct": 34.7,
+      "duracionMediaSeg": 14,
+      "minutos": 134,
+      "suscriptoresGanados": 0
+    },
+    {
       "id": "w4REpZCp7Ss",
       "vistas": 740,
       "retencionPct": 35.6,
@@ -129,14 +137,6 @@
       "duracionMediaSeg": 11,
       "minutos": 49,
       "suscriptoresGanados": 0
-    },
-    {
-      "id": "mo-VIsguhWs",
-      "vistas": 476,
-      "retencionPct": 51,
-      "duracionMediaSeg": 23,
-      "minutos": 86,
-      "suscriptoresGanados": 6
     }
   ]
 }
