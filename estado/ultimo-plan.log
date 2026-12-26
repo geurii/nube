@@ -1,4 +1,32 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 9 min.
+Radar viral: lista de hace 1.0 h, no se gasta cuota.
+Probando tema: Los gemelos siameses Chang y Eng vivieron 62 años unidos y viajaron por el mundo.
+  respaldo viral: 697.880 vistas · Andy y chato · https://www.youtube.com/shorts/nj3nz60y444
+  Mwmbl (Chang and Eng conjoined twins history): 6 resultados, 6 relevantes
+    gwern.net: sirve (directo, 2263 letras)
+    battlefields.org: sirve (directo, 4765 letras)
+    atlasobscura.com: no se pudo leer (directo 403; archivo 429; lector 401)
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector cerrado)
+    library.unc.edu: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    laphamsquarterly.org: sirve (directo, 9905 letras)
+  páginas útiles: 3 (gwern.net, battlefields.org, laphamsquarterly.org)
+  fuentes: gwern.net, battlefields.org, laphamsquarterly.org
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: total de palabras 81 (debe estar entre 85 y 108, para que la voz dure 30-45 s)
+No se pudo sembrar ningún tema esta vez.
 temas=[]
-motivo=descanso de cuotas
+motivo=sin tema

@@ -11008,7 +11008,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 81 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-26T17:15:04.670Z",
+   "cambiado": "2026-12-26T05:15:04.670Z"
   },
   {
    "id": "zGXPV8AYElA",
