@@ -1,0 +1,294 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2852,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "caminar",
+     "variante": 2
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "senalar",
+     "variante": 2
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "cielo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "globo",
+     "id": "globo2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.808,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.808,
+   "hasta": 5.615,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "mono1"
+  },
+  {
+   "desde": 5.615,
+   "hasta": 8.423,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 8.423,
+   "hasta": 11.23,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.23,
+   "hasta": 13.584,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.584,
+   "hasta": 15.938,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 15.938,
+   "hasta": 18.292,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.292,
+   "hasta": 20.646,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 20.646,
+   "hasta": 23,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23,
+   "hasta": 25.619,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.619,
+   "hasta": 28.239,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona1"
+  },
+  {
+   "desde": 28.239,
+   "hasta": 30.858,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "cofre2"
+  },
+  {
+   "desde": 30.858,
+   "hasta": 33.005,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.005,
+   "hasta": 35.153,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 35.153,
+   "hasta": 37.3,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 37.3,
+   "hasta": 39.895,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 39.895,
+   "hasta": 42.489,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "celular1"
+  },
+  {
+   "desde": 42.489,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "globo2"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "hermanos",
+   "texto": "HERMANOS",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Confederación",
+   "texto": "CONFEDERACIÓN",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "condición",
+   "texto": "CONDICIÓN",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Símbolo",
+   "texto": "SÍMBOLO",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "1,000 acres",
+   "texto": "1000 acres de tierra"
+  },
+  {
+   "frase": 0,
+   "palabra": "1839",
+   "texto": "1839"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "1,000 ACRES\nY 33 ESCLAVOS"
+}
