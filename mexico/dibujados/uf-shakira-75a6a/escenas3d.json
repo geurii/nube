@@ -1,0 +1,204 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7866,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-shakira"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.939,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.939,
+   "hasta": 5.878,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.878,
+   "hasta": 8.595,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.595,
+   "hasta": 11.312,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 11.312,
+   "hasta": 14.281,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.281,
+   "hasta": 17.25,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 17.25,
+   "hasta": 19.415,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.415,
+   "hasta": 21.58,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.58,
+   "hasta": 23.871,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.871,
+   "hasta": 26.161,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.161,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Shakira",
+   "texto": "SHAKIRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "11 minutos",
+   "texto": "11 MINUTOS",
+   "ancla": "s1.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "9.9 millones",
+   "texto": "99 MILLONES",
+   "ancla": "s2.monedas1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "2026",
+   "texto": "2026"
+  },
+  {
+   "frase": 2,
+   "palabra": "9.9 millones",
+   "texto": "99 millones de reproducciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "¡Increíble espectáculo!"
+}
