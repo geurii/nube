@@ -476,6 +476,15 @@
       "turno": "2026-12-25-21",
       "estado": "listo",
       "fecha": "2026-12-26T01:16:00.814Z"
+    },
+    {
+      "slug": "uf-prince-royce-40131",
+      "titulo": "Recházame viral",
+      "texto": "¿Sabías que esto es lo nuevo que se cuenta de Prince Royce? El video apareció a finales de 2026, mezcla bachata con una historia de amor imposible, atrayendo a fans de la música urbana. Según ABC, la canción se volvió tendencia en TikTok, generando miles de recreaciones de baile y conectando con historias de amor prohibido. El tema incluye hashtags como #musica #bachata #princeroyce, impulsando su difusión y provocando debates sobre relaciones prohibidas en la audiencia. Si la canción te llegó al corazón hoy . Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Prince Royce",
+      "turno": "2026-12-26-9",
+      "estado": "pendiente",
+      "fecha": "2026-12-26T13:19:03.703Z"
     }
   ],
   "slots": {
@@ -682,6 +691,9 @@
     "2026-12-25-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-26-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -887,7 +899,11 @@
     "Investigación salpicó a exministro de Chávez detrás del negocio de los conciertos de Shakira en Caracas - LaPatilla.com",
     "Shakira comparte recuerdos de su infancia en danza del vientre - Diario Libre",
     "Shakira cierra su año más sexytoso… con broche de $$$ - El Nuevo Herald",
-    "Aitana, Julio Iglesias, Shakira, Penélope Cruz, la princesa Leonor, Lamine Yamal o Ester Expósito: los famosos que han sido noticia en 2026 y seguirán siéndolo en 2027 - Vozpopuli"
+    "Aitana, Julio Iglesias, Shakira, Penélope Cruz, la princesa Leonor, Lamine Yamal o Ester Expósito: los famosos que han sido noticia en 2026 y seguirán siéndolo en 2027 - Vozpopuli",
+    "De moldear anillos en Almería a vestir a los bailarines de Romeo Santos y Prince Royce - ABC",
+    "De moldear anillos en Almería a vestir a los bailarines de Romeo Santos y Prince Royce - Infobae",
+    "Karol G, Luis Miguel, Romeo Santos y Prince Royce lideran conciertos en RD en 2027 - El Seis - Canal 6",
+    "Prince Royce le canta las verdades al Latin Grammy por la bachata - El Siglo Panamá"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -928,6 +944,7 @@
     "Xv_u3hec2Bg",
     "_TKB43SBij8",
     "hEyTeh3Y6Es",
-    "xBMYBKKlWf8"
+    "xBMYBKKlWf8",
+    "nBM36ayr1bM"
   ]
 }
