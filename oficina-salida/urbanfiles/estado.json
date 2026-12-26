@@ -467,6 +467,15 @@
       "turno": "2026-12-25-15",
       "estado": "listo",
       "fecha": "2026-12-25T19:57:32.248Z"
+    },
+    {
+      "slug": "uf-shakira-75a6a",
+      "titulo": "Who Had the Best World Cup Halftime Show?",
+      "texto": "¿Sabías que Shakira lideró el primer halftime show del Mundial 2026, compartiendo escenario con Burna Boy y BTS? El espectáculo duró 11 minutos, mezcló pop y orquesta, y presentó su tema “Dai Dai” con energía contagiosa. Ya supera 9.9 millones de reproducciones, y fans lo comparan con actuaciones de Madonna y BTS por su impacto visual. Según Billboard, la canción recaudó fondos para la FIFA Global Citizen Education Fund. Hype crece, la gente lo vuelve a ver por su ritmo y espectáculo. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Shakira",
+      "turno": "2026-12-25-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-26T01:16:00.814Z"
     }
   ],
   "slots": {
@@ -669,6 +678,9 @@
     "2026-12-25-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-25-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -870,7 +882,11 @@
     "Rauw Alejandro se enoja y pide que dejen de inventar sobre su paternidad: “Una vida privada es más bonita, yo no soy influencer” - El Universo",
     "Rauw Alejandro sorprende al anunciar que ya es papá - VIX",
     "Rauw Alejandro carga contra quienes cuestionan su paternidad: “Viven en una burbuja” - La Vanguardia",
-    "Rauw Alejandro explota por las críticas hacia su pareja y advierte que protegerá su intimidad - Telemundo"
+    "Rauw Alejandro explota por las críticas hacia su pareja y advierte que protegerá su intimidad - Telemundo",
+    "Investigación salpicó a exministro de Chávez detrás del negocio de los conciertos de Shakira en Caracas - LaPatilla.com",
+    "Shakira comparte recuerdos de su infancia en danza del vientre - Diario Libre",
+    "Shakira cierra su año más sexytoso… con broche de $$$ - El Nuevo Herald",
+    "Aitana, Julio Iglesias, Shakira, Penélope Cruz, la princesa Leonor, Lamine Yamal o Ester Expósito: los famosos que han sido noticia en 2026 y seguirán siéndolo en 2027 - Vozpopuli"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -910,6 +926,7 @@
     "2CwK7xB9tfg",
     "Xv_u3hec2Bg",
     "_TKB43SBij8",
-    "hEyTeh3Y6Es"
+    "hEyTeh3Y6Es",
+    "xBMYBKKlWf8"
   ]
 }
