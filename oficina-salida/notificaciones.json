@@ -1,5 +1,14 @@
 [
   {
+    "id": "my4fdzkvxdq5",
+    "fecha": "2026-12-26T12:58:41.119Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Todo en orden."
+  },
+  {
     "id": "my31j3o6xeqg",
     "fecha": "2026-12-25T13:42:58.902Z",
     "canal": "lqns",
@@ -651,13 +660,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en TikTok",
     "texto": "\"5 manzanas con cera que brillan como diamantes\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
-  },
-  {
-    "id": "mxmlqipqs5l8",
-    "fecha": "2026-12-14T01:36:32.318Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"5 manzanas con cera que brillan como diamantes\" quedó PÚBLICO ahora mismo: https://youtu.be/TZlP0_o9omI"
   }
 ]
