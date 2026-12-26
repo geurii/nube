@@ -1,0 +1,187 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9167,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-prince-royce"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3,
+     "ficha": "uf-prince-royce"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 3.142,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 3.142,
+   "hasta": 6.231,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.231,
+   "hasta": 9.32,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.32,
+   "hasta": 11.467,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.467,
+   "hasta": 13.615,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.615,
+   "hasta": 15.762,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.762,
+   "hasta": 18.173,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.173,
+   "hasta": 20.585,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.585,
+   "hasta": 22.996,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.996,
+   "hasta": 25.856,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.856,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "corazon1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Prince",
+   "texto": "PRINCE ROYCE",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "corazón",
+   "texto": "CORAZÓN",
+   "ancla": "s4.corazon1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "2026",
+   "texto": "2026"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Bachata que rompe corazones"
+}
