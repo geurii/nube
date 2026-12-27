@@ -1,20 +1,38 @@
 {
-  "fecha": "2026-12-26T22:20:07.896Z",
+  "fecha": "2026-12-27T13:52:48.585Z",
   "canalId": "UCRP7B4qn9gFoPe60ARIZ3Hg",
-  "total": 7087,
-  "ganadasDesdeElUltimoCiclo": 14,
+  "total": 7239,
+  "ganadasDesdeElUltimoCiclo": 152,
   "videos": [
+    {
+      "id": "sL5j89RcnqI",
+      "titulo": "5 criaturas gigantes bajo el hielo antártico",
+      "publicado": "2026-12-27T11:28:14+00:00",
+      "vistas": 2
+    },
+    {
+      "id": "dQJP4BF6TYs",
+      "titulo": "Una gallina necesita 25 horas completas para fabricar un solo huevo",
+      "publicado": "2026-12-27T10:38:30+00:00",
+      "vistas": 743
+    },
+    {
+      "id": "KcXc2l1OZIo",
+      "titulo": "5 Porsches quemados convertidos en vitrales de luz",
+      "publicado": "2026-12-27T04:35:44+00:00",
+      "vistas": 180
+    },
     {
       "id": "bXYUu_Xm9gQ",
       "titulo": "Gemelos unidos compran plantación con 33 esclavos en 1839",
       "publicado": "2026-12-26T17:52:21+00:00",
-      "vistas": 13
+      "vistas": 18
     },
     {
       "id": "uemYBfCtr6E",
       "titulo": "Cuchara que multiplica bolas de helado en 20 % más",
       "publicado": "2026-12-25T05:33:22+00:00",
-      "vistas": 894
+      "vistas": 933
     },
     {
       "id": "-eMFXkFRlJs",
@@ -26,13 +44,13 @@
       "id": "WkhB6iAJDrE",
       "titulo": "5 lugares donde lo imposible se volvió realidad",
       "publicado": "2026-12-21T10:57:18+00:00",
-      "vistas": 101
+      "vistas": 108
     },
     {
       "id": "SYCE0xRpQpY",
       "titulo": "Hay semillas de calabaza que se cultivaron hace más de 10000 años",
       "publicado": "2026-12-21T05:26:19+00:00",
-      "vistas": 868
+      "vistas": 871
     },
     {
       "id": "1sztQu-WcaU",
@@ -75,31 +93,9 @@
       "titulo": "5 gatos que hacen el wiggle antes de saltar",
       "publicado": "2026-12-19T12:09:53+00:00",
       "vistas": 63
-    },
-    {
-      "id": "M25BnPzla5Q",
-      "titulo": "Denim rígido y sus marcas únicas tras más de dos décadas",
-      "publicado": "2026-12-19T04:47:41+00:00",
-      "vistas": 178
-    },
-    {
-      "id": "LaTikZgcYOg",
-      "titulo": "Planta marina gigante cubre 200 km² bajo el agua",
-      "publicado": "2026-12-18T18:54:44+00:00",
-      "vistas": 178
-    },
-    {
-      "id": "x-LyUbcnyow",
-      "titulo": "Tu cuerpo respira entre 12 y 20 veces por minuto",
-      "publicado": "2026-12-18T12:25:34+00:00",
-      "vistas": 471
     }
   ],
   "historia": [
-    {
-      "fecha": "2026-12-05T20:49:46.597Z",
-      "total": 1802
-    },
     {
       "fecha": "2026-12-06T01:19:04.086Z",
       "total": 1809
@@ -335,8 +331,10 @@
     {
       "fecha": "2026-12-26T22:20:07.895Z",
       "total": 7087
+    },
+    {
+      "fecha": "2026-12-27T13:52:48.585Z",
+      "total": 7239
     }
-  ],
-  "error": "feed 503",
-  "fechaError": "2026-12-27T06:24:04.928Z"
+  ]
 }
