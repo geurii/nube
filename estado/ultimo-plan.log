@@ -1,4 +1,54 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 4 min.
+Radar viral: lista de hace 13.1 h, no se gasta cuota.
+Probando tema: El motor radial tiene cilindros dispuestos alrededor del cigüeñal y funciona con combustión interna.
+  respaldo viral: 519.984 vistas · Technical Classroom · https://www.youtube.com/shorts/MFRuf27WeZQ
+  Mwmbl (how radial engine works): 10 resultados, 9 relevantes
+    interestingengineering.com: sirve (directo, 4197 letras)
+    howacarworks.com: sirve (directo, 8741 letras)
+    motorauthority.com: sirve (directo, 1944 letras)
+    auto.howstuffworks.com: no se pudo leer (directo: poco texto; archivo 429; lector 401)
+    news.softpedia.com: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    botw.org: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    furaffinity.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+  páginas útiles: 3 (interestingengineering.com, howacarworks.com, motorauthority.com)
+  fuentes: interestingengineering.com, howacarworks.com, motorauthority.com
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la revelación empieza al 61 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)
+Probando tema: La razón religiosa por la que los musulmanes afeitan la cabeza del recién nacido
+  respaldo viral: 22.970.924 vistas · QuranTick · https://www.youtube.com/shorts/5Dj2lFhNXq4
+  Mwmbl (why muslims shave newborn baby's head): 1 resultados, 1 relevantes
+  DuckDuckGo (why muslims shave newborn baby's head): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why muslims shave newborn baby's head): 10 resultados, 10 relevantes
+    islamqa.info: sirve (directo, 1485 letras)
+    blog.alhannah.com: no se pudo leer (directo: TypeError; archivo 429; lector cerrado)
+    islamweb.net: no se pudo leer (directo 403; archivo 429; lector cerrado)
+    amalkit.com: sirve (directo, 4421 letras)
+    fiqh.islamonline.net: sirve (directo, 1518 letras)
+    aboutislam.net: sirve (directo, 2956 letras)
+  páginas útiles: 4 (islamqa.info, amalkit.com, fiqh.islamonline.net, aboutislam.net)
+  fuentes: islamqa.info, amalkit.com, fiqh.islamonline.net, aboutislam.net
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)
+  descartado: el título trae un tema violento o sensible
+No se pudo sembrar ningún tema esta vez.
 temas=[]
-motivo=descanso de cuotas
+motivo=sin tema

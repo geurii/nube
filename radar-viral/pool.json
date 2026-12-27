@@ -1288,7 +1288,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-28T05:13:13.653Z",
+   "cambiado": "2026-12-27T17:13:13.653Z"
   },
   {
    "id": "nSLHbsGNtRM",
@@ -9289,8 +9292,9 @@
     "busqueda": "survivor of both atomic bombings Hiroshima Nagasaki",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "descartado",
+   "motivoEstado": "el título trae un tema violento o sensible",
+   "cambiado": "2026-12-27T17:13:13.660Z"
   },
   {
    "id": "N-zxxqKIdOo",
@@ -13283,11 +13287,11 @@
     "busqueda": "how radial engine works",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la revelación empieza al 60 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la revelación empieza al 61 % (debe ser 62-78 %: escenas 1-3 más largas o 4-5 más cortas)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-27T04:19:56.605Z",
-   "cambiado": "2026-12-26T16:19:56.605Z"
+   "cambiado": "2026-12-27T17:12:52.545Z"
   },
   {
    "id": "hmPUzoYHCOM",

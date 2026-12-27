@@ -1,64 +1,4 @@
 {
- "d99cacfc831d80592b9f": {
-  "texto": "{\n  \"titulo\": \"Nematodos diminutos en minas de oro subterráneas\",\n  \"ganchoTexto\": \"MENOS DE 0.5\\nMM EN MINAS\",\n  \"resumen\": \"La naturaleza encuentra su camino incluso en los túneles más profundos de una mina de oro.\",\n  \"hashtags\": [\"#minería\", \"#oro\", \"#nematodos\", \"#subterráneo\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que existen nematodos de menos de medio milímetro en minas de oro?\",\n    \"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\n    \"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\n    \"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\n    \"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797570223585
- },
- "93d6c5dbf80f2645d41e": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797570223954
- },
- "1bb8372e811c390b1052": {
-  "texto": "{\"error\":\"No se encontró un dato numérico verificable en las fuentes proporcionadas que cumpla con los requisitos del guion. No es posible generar el contenido solicitado sin inventar información.\"}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797589075696
- },
- "53599e2399aa409606c6": {
-  "texto": "{\n  \"titulo\":\"Reloj mágico: engranaje que transforma 60 minutos en 1 vuelta\",\n  \"ganchoTexto\":\"ENGRANAJE 12X\\nDE RELOJ\",\n  \"resumen\":\"Un truco mecánico que convierte una hora en una sola rotación del reloj.\",\n  \"hashtags\":[\"#reloj\",\"#engranaje\",\"#animación\",\"#videojuegos\",\"#tiempo\"],\n  \"escenas\":[\n    \"¿Sabías que el tren de engranajes de reloj reduce una hora a 12 horas? Cada giro controla minutos con precisión exacta.\",\n    \"En la película stop‑motion 'Los Boxtrolls', el animador cambia ropa cada diez minutos para seguir el ritmo del set de la producción.\",\n    \"En los motores de videojuegos, el cuerpo transformado actúa como centro de masa y determina cómo se desplaza el personaje en cada fotograma precisamente.\",\n    \"Ese mecanismo reduce 60 minutos a una sola vuelta de la aguja horaria.\",\n    \"¿Ingenio o simple truco realmente para ti? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797589080215
- },
- "05427d338d2e7ec48c83": {
-  "texto": "{\n  \"titulo\": \"Reloj de engranajes que transforma 60 minutos en una vuelta\",\n  \"ganchoTexto\": \"60 MINUTOS\\n1 VUELTA\",\n  \"resumen\": \"Aprende el ingenioso mecanismo que convierte 60 minutos en una única vuelta del reloj.\",\n  \"hashtags\": [\"#reloj\", \"#engranajes\", \"#tiempo\", \"#mecanismo\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que un tren de engranajes reduce una hora a 12 horas?\",\n    \"Ese mismo conjunto de ruedas permite mover las agujas sin tocar el reloj, gracias al mecanismo sin llave que lo sincroniza precisamente.\",\n    \"Además, ese tren de engranajes transporta tanto las horas como los minutos, controlando la velocidad del segundero para mantener el ritmo del tiempo.\",\n    \"Así, 60 minutos hacen una sola vuelta de la aguja horaria del reloj.\",\n    \"¿Ingenio mecánico o truco mágico? Comparte este video con un amigo que haría lo mismo, y suscríbete, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797589081247
- },
- "905a3b637a91bcf29dfc": {
-  "texto": "{\n  \"titulo\": \"Tren de engranajes convierte 1 hora en 12 horas\",\n  \"ganchoTexto\": \"ENGRANAJE\\n1 HORA → 12 HORAS\",\n  \"resumen\": \"Descubre cómo un simple juego de ruedas transforma el tiempo en tu muñeca.\",\n  \"hashtags\": [\"#relojes\", \"#mecanismo\", \"#engranajes\", \"#tiempo\", \"#horología\"],\n  \"escenas\": [\n    \"¿Sabías que un tren de engranajes reduce 1 hora a 12 horas?\",\n    \"Ese conjunto de ruedas transmite el movimiento del segundero al minutero, permitiendo que la aguja de minutos avance sin tocar la horaria.\",\n    \"Al mismo tiempo, el tren lleva la energía a la aguja de horas, que completa una vuelta solo después de doce ciclos de minutos.\",\n    \"Así, 60 minutos hacen una sola vuelta de la aguja horaria del reloj.\",\n    \"¿Es ingenio mecánico o truco mágico? Comparte este video con un amigo que haría lo mismo verdaderamente, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797589081821
- },
- "e589fb428edbefbd932c": {
-  "texto": "{\"titulo\":\"Usuario cambia datos con tres palabras y 30 habilidades\",\"ganchoTexto\":\"CAMBIA DATOS\\nEN 3 PALABRAS\",\"resumen\":\"Una app que transforma comandos de texto en cambios reales al instante\",\"hashtags\":[\"#inteligencia\",\"#automatizacion\",\"#datos\",\"#programacion\",\"#ia\"],\"escenas\":[\"¿Sabías que puedes modificar registros de tu aplicación con solo tres palabras y sin escribir código alguna en tiempo real total?\",\"Avo incluye más de treinta habilidades integradas que permiten a cualquier usuario preguntar en lenguaje natural y obtener respuestas precisas al instante.\",\"Puedes conectar Claude, Cursor o ChatGPT y, aunque la IA sugiere cambios, nada se ejecuta hasta que presionas el botón Confirmar en tu interfaz.\",\"Así, Avo protege tu base de datos evitando modificaciones accidentales no deseadas totalmente.\",\"¿Prefieres tres palabras o código? Entonces elige. Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797592700778
- },
- "312e314ce6dba4238728": {
-  "texto": "{\n  \"titulo\":\"Cambiar datos con 30 palabras mágicas\",\n  \"ganchoTexto\":\"30 PALABRAS\\nCAMBIAN TU BASE\",\n  \"resumen\":\"Descubre cómo una simple frase puede transformar tu aplicación.\",\n  \"hashtags\":[\"#Avo\",\"#IA\",\"#basesdedatos\",\"#automatizacion\",\"#codigo\"],\n  \"escenas\":[\n    \"¿Sabías que puedes cambiar datos con solo 30 palabras mágicas instantáneas?\",\n    \"Avo permite a cualquier usuario preguntar en lenguaje natural y la IA sugiere cambios sin tocar código directamente desde su pantalla actual.\",\n    \"Puedes conectar Claude, Cursor o ChatGPT, y aunque la IA propone acciones, nada se ejecuta hasta pulsar Confirmar en la interfaz de tu aplicación ahora.\",\n    \"Así, Avo protege tu base de datos evitando cambios accidentales totalmente en tiempo.\",\n    \"¿Prefieres usar palabras o código? Comparte este video con un amigo que haría lo mismo también rápidamente, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797592704246
- },
- "3429e1f8a38ccac3afec": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que puedes cambiar datos con solo 30 palabras mágicas instantáneas?\",\n    \"Así, Avo protege tu base de datos evitando cambios accidentales totalmente en tiempo.\",\n    \"¿Prefieres usar palabras o código? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"totalmente en tiempo\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592705468
- },
- "f0a8347a1dcab3f753b1": {
-  "texto": "{\n  \"titulo\": \"Avo y sus 30 habilidades dentro de la gema\",\n  \"ganchoTexto\": \"AVO INCLUIRÁ\\n30 HABILIDADES\",\n  \"resumen\": \"Aprende a transformar tu base usando lenguaje natural y IA.\",\n  \"hashtags\": [\"#IA\", \"#automatizacion\", \"#basesdedatos\", \"#rails\", \"#programacion\"],\n  \"escenas\": [\n    \"¿Sabías que Avo incluye más de 30 habilidades dentro de su gema?\",\n    \"Puedes enlazar IA como Claude, Cursor o ChatGPT directamente con tu aplicación y preguntar en palabras simples como lo haría un colega.\",\n    \"Nada se modifica en la base hasta que pulsas Confirmar, aunque la IA ya haya preparado la acción para todos los usuarios involucrados actualmente.\",\n    \"Avo funciona dentro de app Rails bajo políticas, sin cambiar nada hasta confirmar.\",\n    \"¿Prefieres 30 habilidades o ninguna en proyecto? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592706455
- },
  "5dfa58e9d87c93ec9806": {
   "texto": "{\"no_respaldadas\":[\"¿Prefieres 30 habilidades o ninguna en proyecto? Comparte este video con un amigo que haría lo mismo, sígueme\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
   "proveedor": "Groq",
@@ -1798,5 +1738,65 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1798365983624
+ },
+ "3a1610e318e373ee9b51": {
+  "texto": "{\"titulo\":\"Motor a reacción alcanzando 400 mph con una libra de empuje\",\"ganchoTexto\":\"400 MPH\\nUN LIBRA DE EMPUJE\",\"resumen\":\"Descubre cómo un pequeño empuje impulsa a los aviones a velocidades increíbles.\",\"hashtags\":[\"#jet\",\"#motor\",\"#aerodinámica\",\"#física\",\"#propulsión\"],\"escenas\":[\"¿Sabías que un motor a reacción alcanza 400 mph con una libra de empuje?\",\"El gas caliente y presurizado impulsa el compresor frontal, y al salir por la tobera produce la fuerza que impulsa el avión.\",\"Según la tercera ley de Newton, al expulsar gases a velocidad, el avión recibe una reacción igual y opuesta que lo lanza hacia adelante.\",\"Un libra de empuje supera a una de caballo bajo 400 mph, cambiando eficiencia.\",\"¿Física o ingeniería, cuál crea la magia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798391566131
+ },
+ "ba1a2fdb1082e0c67a9a": {
+  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Física o ingeniería, cuál crea la magia? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798391567559
+ },
+ "e53231ae22c26dd0b33e": {
+  "texto": "{\"titulo\":\"Motor a reacción: 400 mph con una libra de empuje\",\"ganchoTexto\":\"400 MPH\\n1 LIBRA EMPUJE\",\"resumen\":\"Una libra de empuje puede mover un avión a más de 600 km/h, ¡así funciona!\",\"hashtags\":[\"#motor\",\"#reaccion\",\"#empuje\",\"#aviación\",\"#física\"],\"escenas\":[\"¿Sabias que un motor a reacción alcanza 400 mph con una libra de empuje?\",\"El gas caliente y presurizado impulsa el compresor frontal, y al salir por la tobera produce la fuerza que impulsa el avión.\",\"Según la tercera ley de Newton, al expulsar gases a alta velocidad, el avión recibe una reacción igual y opuesta que lo lanza hacia adelante.\",\"A 400 mph, una libra de empuje supera a un caballo, cambiando la eficiencia.\",\"¿Empuje o caballos, cuál prefieres? Comparte este video con un amigo que haría lo mismo, también rápidamente sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798391569390
+ },
+ "410175578ae84d2af926": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"¿Sabías que un motor a reacción alcanza 400 mph con una libra de empuje?\",\n    \"A 400 mph, una libra de empuje supera a un caballo\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de tilde en \\\"Sabias\\\" (debe ser \\\"¿Sabías...?\\\")\",\n    \"Uso de la unidad inglesa \\\"mph\\\" en texto en español\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798391570231
+ },
+ "cd0ab795e89224ab8f78": {
+  "texto": "{\"titulo\":\"Motor a reacción: 400 millas por hora y una libra de empuje\",\"ganchoTexto\":\"400 MPH\\nUna libra de empuje\",\"resumen\":\"Aprende cómo un motor a reacción convierte gases calientes en fuerza de vuelo\",\"hashtags\":[\"#motorjet\",\"#thrust\",\"#Newton\",\"#avion\",\"#energia\"],\"escenas\":[\"¿Sabías que un motor a reacción puede generar una libra de empuje a 400 millas por hora en un avión moderno.\",\"El gas caliente y presurizado empuja el compresor frontal, y al salir por la tobera crea la fuerza que impulsa el avión.\",\"Según la tercera ley de Newton, al expulsar gases a velocidad, el avión recibe una reacción igual y opuesta que lo lanza hacia adelante.\",\"A 400 millas por hora, una libra de empuje equivale a un caballo.\",\"¿Empuje o caballos, cuál prefieres? Comparte este video con un amigo que haría lo mismo, sígueme para ti.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798391572015
+ },
+ "72d0d87163a1d9260858": {
+  "texto": "{\"titulo\":\"Un motor gira y genera una libra de empuje a 400 km/h\",\"ganchoTexto\":\"LIBRA DE EMPUJE\\nA 400 km/h\",\"resumen\":\"Descubre cómo la expulsión de gases de un motor a reacción crea la fuerza que impulsa un avión.\",\"hashtags\":[\"#motor\",\"#empuje\",\"#turbina\",\"#aeronautica\",\"#energia\"],\"escenas\":[\"¿Sabías que una libra de empuje equivale a un caballo a 400 km/h?\",\"El gas caliente empuja el compresor frontal y al salir por la tobera crea la fuerza que impulsa el avión.\",\"Según la tercera ley de Newton, al expulsar gases a velocidad, el avión recibe una reacción igual y opuesta que lo lanza hacia adelante.\",\"Al alcanzar 400 km/h, una libra de empuje produce la misma potencia que un caballo, pero a mayor velocidad la relación mejora.\",\"¿Empuje o caballo? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798391572539
+ },
+ "f0b5b01086cd979bc941": {
+  "texto": "{\r\n  \"titulo\": \"Un bebé con la cabeza afeitada al séptimo día\",\r\n  \"ganchoTexto\": \"¿SABÍAS QUE\\nAFEITAN A LOS BEBÉS?\",\r\n  \"resumen\": \"Descubre por qué en algunas culturas se afeita la cabeza de los recién nacidos\",\r\n  \"hashtags\": [\"#Bebé\", \"#Cabello\", \"#Tradición\", \"#Islam\", \"#Sunnah\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que algunos afeitan a los bebés al séptimo día?. Se cree que esto ayuda a eliminar el cabello débil.\",\r\n    \"Esta práctica se conoce como aqiqah y es una tradición en el Islam. También se sacrifica un animal y se dona su carne a los pobres.\",\r\n    \"El peso del cabello afeitado se dona en plata. Se cree que esto trae buena suerte y salud al bebé.\",\r\n    \"La revelación es que esta práctica no solo es religiosa, sino que también tiene beneficios para la salud del bebé.\",\r\n    \"¿Tradición o ciencia? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798391582095
+ },
+ "c37192dd722868ab49e2": {
+  "texto": "{\"titulo\":\"Un bebé con la cabeza afeitada al séptimo día\",\"ganchoTexto\":\"¿SABÍAS QUE AFEITAN\\nA LOS BEBÉS?\",\"resumen\":\"Descubre por qué en algunas culturas se afeita la cabeza de los recién nacidos al séptimo día.\",\"hashtags\":[\"#Bebé\",\"#Afeitar\",\"#Tradición\",\"#Islam\",\"#Salud\"],\"escenas\":[\"¿Sabías que algunos afeitan a los bebés al séptimo día de nacidos?. Se cree que esto ayuda a eliminar el cabello débil.\",\"Esta práctica se conoce como aqiqah y es una tradición en el Islam. También se sacrifica un animal y se dona su carne a los pobres.\",\"El peso del cabello afeitado se dona en plata. Se cree que esto trae buena suerte y salud al bebé.\",\"La revelación es que esta práctica no solo es religiosa, sino que también tiene beneficios para la salud del bebé.\",\"¿Tradición o ciencia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798391585845
+ },
+ "0847902b4c55bf1128f9": {
+  "texto": "{\"titulo\":\"Un bebé con la cabeza afeitada al séptimo día\",\"ganchoTexto\":\"¿SABÍAS QUE AFEITAN\\nA BEBÉS AL NACER?\",\"resumen\":\"Descubre por qué algunos afeitan a los bebés al séptimo día de nacidos y qué beneficios trae esta práctica.\",\"hashtags\":[\"#Bebé\",\"#Cabello\",\"#Tradición\",\"#Islam\",\"#Salud\"],\"escenas\":[\"¿Sabías que algunos afeitan a los bebés al séptimo día de nacidos? Se cree que esto ayuda a eliminar el cabello débil.\",\"Esta práctica se conoce como aqiqah y es una tradición en el Islam. También se sacrifica un animal y se dona su carne a los pobres.\",\"El peso del cabello afeitado se dona en plata. Se cree que esto trae buena suerte y salud al bebé.\",\"La revelación es que esta práctica no solo es religiosa, sino que también tiene beneficios para la salud del bebé.\",\"¿Tradición o ciencia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798391589828
+ },
+ "78f4ee2423073aeaccc7": {
+  "texto": "{\"titulo\":\"Un bebé con la cabeza afeitada al séptimo día\",\"ganchoTexto\":\"¿SABÍAS QUE AFEITAN\\nA LOS BEBÉS?\",\"resumen\":\"Descubre por qué en algunas culturas afeitan a los bebés al séptimo día de nacidos\",\"hashtags\":[\"#Bebé\",\"#Afeitar\",\"#Tradición\",\"#Islam\",\"#Salud\"],\"escenas\":[\"¿Sabías que algunos afeitan a los bebés al séptimo día de nacidos? Se cree que esto ayuda a eliminar el cabello débil.\",\"Esta práctica se conoce como aqiqah y es una tradición en el Islam. También se sacrifica un animal y se dona su carne a los pobres.\",\"El peso del cabello afeitado se dona en plata. Se cree que esto trae buena suerte y salud al bebé.\",\"La revelación es que esta práctica no solo es religiosa, sino que también tiene beneficios para la salud del bebé.\",\"¿Tradición o ciencia? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798391593648
  }
 }
