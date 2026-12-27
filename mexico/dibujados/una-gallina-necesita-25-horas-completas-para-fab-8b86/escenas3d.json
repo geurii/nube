@@ -1,0 +1,237 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 3600,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "huevo",
+     "id": "huevo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "gallina",
+     "id": "gallina0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.316,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 2.316,
+   "hasta": 4.631,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 4.631,
+   "hasta": 6.947,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 6.947,
+   "hasta": 9.262,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 9.262,
+   "hasta": 11.969,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 11.969,
+   "hasta": 14.677,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "huevo1"
+  },
+  {
+   "desde": 14.677,
+   "hasta": 17.384,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 17.384,
+   "hasta": 19.666,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 19.666,
+   "hasta": 21.949,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 21.949,
+   "hasta": 24.232,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 24.232,
+   "hasta": 26.514,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 26.514,
+   "hasta": 28.613,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 28.613,
+   "hasta": 30.713,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 30.713,
+   "hasta": 32.812,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "gallina0"
+  },
+  {
+   "desde": 32.812,
+   "hasta": 35.172,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 35.172,
+   "hasta": 37.532,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "celular1"
+  },
+  {
+   "desde": 37.532,
+   "hasta": 39.892,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 39.892,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "celular1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "gallina",
+   "texto": "GALLINA",
+   "ancla": "s0.gallina0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "25 horas",
+   "texto": "25 HORAS",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "FÁBRICA INTERNA\nDE 25 HORAS"
+}
