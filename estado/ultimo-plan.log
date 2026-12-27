@@ -1,4 +1,64 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 21 min.
-temas=[]
-motivo=descanso de cuotas
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+Radar viral: 6 búsquedas (~605 unidades), 18 Shorts virales nuevos, 10 aptos.
+Probando tema: El Convair B-58 Hustler tenía una cabina dentro de la cabina para permitir la evacuación a alta velocidad
+  respaldo viral: 1.932.719 vistas · Un Poco De Ingenieria · https://www.youtube.com/shorts/f91xVVU1G34
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule): 8 resultados, 6 relevantes
+    nationalmuseum.af.mil: sirve (lector, 1819 letras)
+    ejectionsite.com: sirve (lector, 5337 letras)
+    archive.org: no habla del tema (0/5 palabras clave)
+    militaryfactory.com: no habla del tema (2/5 palabras clave)
+    migflug.com: no habla del tema (0/5 palabras clave)
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  Bing (Convair B-58 cockpit inside cockpit escape capsule explained): 6 resultados, 0 relevantes
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  Bing (Convair B-58 cockpit inside cockpit escape capsule facts): 9 resultados, 0 relevantes
+  páginas útiles: 2 (nationalmuseum.af.mil, ejectionsite.com)
+  fuentes: nationalmuseum.af.mil, ejectionsite.com
+NVIDIA NIM: sin modelo
+  título cambiado porque contaba el giro antes de tiempo ("B-58 Hustler: cápsula que eyecta a Mach 2 y 70000 m" → "El B-58 Hustler podía eyectar a Mach 2")
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+  aplazado 12 h: el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 5 palabras clave: tenia, cabin, permi, evacu, veloc)
+Probando tema: Un artista corta un Porsche de lujo y lo transforma en una obra de arte
+  respaldo viral: 1.110.536 vistas · TuCineRoom · https://www.youtube.com/shorts/YUDcxcOSzec
+  Mwmbl (artist cuts Porsche into art): 7 resultados, 6 relevantes
+    mymodernmet.com: no habla del tema (1/3 palabras clave)
+    mymodernmet.com: no habla del tema (1/3 palabras clave)
+    mymodernmet.com: no habla del tema (1/3 palabras clave)
+    theguardian.com: no habla del tema (1/3 palabras clave)
+    news.bbc.co.uk: no habla del tema (1/3 palabras clave)
+    mymodernmet.com: no nombra porsche: no habla de este hecho
+  Mwmbl (artist cuts Porsche into art explained): 1 resultados, 0 relevantes
+  DuckDuckGo (artist cuts Porsche into art explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (artist cuts Porsche into art explained): 10 resultados, 7 relevantes
+    porsche.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    latimes.com: sirve (directo, 5732 letras)
+    antoinedufilho.com: sirve (directo, 6251 letras)
+    sketchnotelab.com: sirve (directo, 4811 letras)
+    porsche.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    autopostglobal.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    rennlist.com: sirve (directo, 6668 letras)
+  páginas útiles: 4 (latimes.com, antoinedufilho.com, sketchnotelab.com, rennlist.com)
+  fuentes: latimes.com, antoinedufilho.com, sketchnotelab.com, rennlist.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Tema listo: 5-porsches-quemados-convertidos-en-vitrales-de-l-7e6b
+temas=["5-porsches-quemados-convertidos-en-vitrales-de-l-7e6b"]
+motivo=ok
