@@ -1,0 +1,208 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 9016,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.28,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.28,
+   "hasta": 4.559,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.559,
+   "hasta": 6.839,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.839,
+   "hasta": 9.118,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.118,
+   "hasta": 11.473,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.473,
+   "hasta": 13.829,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.829,
+   "hasta": 16.184,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.184,
+   "hasta": 18.817,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.817,
+   "hasta": 21.45,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 21.45,
+   "hasta": 23.939,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.939,
+   "hasta": 26.428,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.428,
+   "hasta": 28.663,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.663,
+   "hasta": 30.897,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.897,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Bad",
+   "texto": "BAD BUNNY",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s2.monedas1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "2024",
+   "texto": "2024"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Bad Bunny rompe récords"
+}

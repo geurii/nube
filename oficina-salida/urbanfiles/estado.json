@@ -519,7 +519,7 @@
       "texto": "¿Sabías que Bad Bunny lanzó 'HOY SE VIVE' en 2024? El video ya supera 1.9M reproducciones, vibrando con ritmo caribeño y ya rompe récords en streaming. La producción combina imágenes de Puerto Rico y Nueva York, resaltando la cultura urbana que conecta a fans globales y captura la energía de sus conciertos en vivo. Su ritmo contagioso y el mensaje de vivir el momento impulsa a millones a compartirlo, convirtiéndolo en tendencia. Según El Universal, el éxito del video impulsa a México como potencia en música en vivo este año. Así que no te pierdas 'HOY SE VIVE' y únete al movimiento . Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Bad Bunny",
       "turno": "2026-12-27-15",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-27T21:15:05.760Z"
     }
   ],
@@ -745,7 +745,8 @@
       "hecho": true
     },
     "2026-12-27-15": {
-      "intentos": 2
+      "intentos": 2,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
