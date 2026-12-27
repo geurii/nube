@@ -1,16 +1,4 @@
 {
- "848fe09fed6c6dfc01bf": {
-  "texto": "{\"titulo\":\"Nematodos de 0.5 mm sobreviven a cientos de metros bajo tierra\",\"ganchoTexto\":\"NEMATODOS\\n0.5 MM EN MINA\",\"resumen\":\"Mira cómo diminutos seres viven donde nadie pensó que pudiera haber vida.\",\"hashtags\":[\"#minería\",\"#biósfera\",\"#nematodos\",\"#subterráneo\",\"#ciencia\"],\"escenas\":[\"¿Sabías que hay nematodos de menos de 0.5 mm a cientos de metros bajo tierra?\",\"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo, también ahora sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797570220925
- },
- "dc87bd1d9c8ff59d8363": {
-  "texto": "{\"titulo\":\"Nematodos de menos de medio milímetro en minas de oro subterráneas\",\"ganchoTexto\":\"Nematodos\\nDe oro subterráneo\",\"resumen\":\"Descubre cómo diminutos gusanos sobreviven en las profundidades de una mina de oro sudafricana.\",\"hashtags\":[\"#minería\",\"#oro\",\"#nematodos\",\"#vida\",\"#subterráneo\"],\"escenas\":[\"¿Sabías que hay nematodos de menos de medio milímetro?\",\"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo y compartir sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797570222859
- },
  "d99cacfc831d80592b9f": {
   "texto": "{\n  \"titulo\": \"Nematodos diminutos en minas de oro subterráneas\",\n  \"ganchoTexto\": \"MENOS DE 0.5\\nMM EN MINAS\",\n  \"resumen\": \"La naturaleza encuentra su camino incluso en los túneles más profundos de una mina de oro.\",\n  \"hashtags\": [\"#minería\", \"#oro\", \"#nematodos\", \"#subterráneo\", \"#biología\"],\n  \"escenas\": [\n    \"¿Sabías que existen nematodos de menos de medio milímetro en minas de oro?\",\n    \"En las galerías de una mina de oro sudafricana, estos diminutos gusanos se alimentan de bacterias que sobreviven sin luz en profundidad.\",\n    \"Apenas miden medio milímetro, pero su hallazgo demuestra que la vida puede colonizar cualquier rincón, incluso los desechos tóxicos de la minería subterránea extrema.\",\n    \"Estos son los primeros nematodos multicelulares descubiertos en un entorno subterráneo de minería.\",\n    \"¿Vida imposible o adaptación extrema? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1786,17 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1798344535759
+ },
+ "93f9c1eef57477076422": {
+  "texto": "{\n  \"titulo\": \"Una gallina fabrica un cascarón perfecto en 25 horas\",\n  \"ganchoTexto\": \"FÁBRICA INTERNA\\nDE 25 HORAS\",\n  \"resumen\": \"El complejo viaje de un huevo dentro del cuerpo de un ave antes de llegar al nido.\",\n  \"hashtags\": [\n    \"#gallina\",\n    \"#huevo\",\n    \"#naturaleza\",\n    \"#biologia\",\n    \"#animales\"\n  ],\n  \"escenas\": [\n    \"¿Sabías que una gallina necesita 25 horas completas para fabricar un solo huevo? Todo inicia en su único ovario activo.\",\n    \"Al liberarse, la yema desciende por un conducto donde gira tres horas seguidas mientras queda totalmente envuelta por la clara.\",\n    \"Luego de cruzar delgadas membranas, pasa veinte horas enteras en una cámara interna absorbiendo fluidos y endureciendo su cubierta de calcio.\",\n    \"Al final, una solución invisible de proteína sella cada poro del cascarón endurecido.\",\n    \"¿Precisión biológica o simple rutina de 25 horas? Comparte este video con un amigo que haría lo mismo, sígueme.\"\n  ]\n}",
+  "proveedor": "Gemini",
+  "modelo": "gemini-flash-latest",
+  "ts": 1798365960472
+ },
+ "a6e4de7259fad08a89da": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798365983624
  }
 }
