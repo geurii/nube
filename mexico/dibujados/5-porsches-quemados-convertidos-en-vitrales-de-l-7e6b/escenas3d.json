@@ -1,0 +1,230 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5438,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "auto",
+     "id": "auto1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 2
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 2
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 2
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 2
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.687,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.687,
+   "hasta": 5.374,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "auto1"
+  },
+  {
+   "desde": 5.374,
+   "hasta": 7.974,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.974,
+   "hasta": 10.575,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 10.575,
+   "hasta": 13.175,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 13.175,
+   "hasta": 15.776,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 15.776,
+   "hasta": 18.328,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.328,
+   "hasta": 20.881,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 20.881,
+   "hasta": 23.434,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.434,
+   "hasta": 25.986,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 25.986,
+   "hasta": 28.943,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.943,
+   "hasta": 31.9,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 31.9,
+   "hasta": 34.134,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.134,
+   "hasta": 36.368,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 36.368,
+   "hasta": 38.602,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 38.602,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "cohete1"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "artista",
+   "texto": "ARTISTA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "marzo de 2025",
+   "texto": "marzo de 2025"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "PORSCHES VITRALES\n5 AUTOS RENACEN"
+}
