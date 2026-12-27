@@ -1,0 +1,196 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 6533,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-yailin-la-mas-viral"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.175,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.175,
+   "hasta": 4.351,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.351,
+   "hasta": 6.526,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.526,
+   "hasta": 9.543,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.543,
+   "hasta": 12.56,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.56,
+   "hasta": 15.325,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.325,
+   "hasta": 18.09,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.09,
+   "hasta": 21.059,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.059,
+   "hasta": 24.028,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.028,
+   "hasta": 26.279,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.279,
+   "hasta": 28.529,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.529,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Yailin",
+   "texto": "YAILIN LA MÁS VIRAL",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "Yailin",
+   "texto": "YAILIN LA MÁS VIRAL",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Yailin",
+   "texto": "YAILIN LA MÁS VIRAL",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "442 mil",
+   "texto": "442 mil"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Yailin domina TikTok"
+}
