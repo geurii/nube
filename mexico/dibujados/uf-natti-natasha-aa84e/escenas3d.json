@@ -1,0 +1,236 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 4809,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-natti-natasha"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-karol-g"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-natti-natasha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-natti-natasha"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-natti-natasha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-natti-natasha"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-karol-g"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.987,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.987,
+   "hasta": 5.974,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 5.974,
+   "hasta": 8.895,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.895,
+   "hasta": 11.816,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.816,
+   "hasta": 14.857,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.857,
+   "hasta": 17.898,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 17.898,
+   "hasta": 20.061,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.061,
+   "hasta": 22.225,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.225,
+   "hasta": 24.388,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.388,
+   "hasta": 26.615,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.615,
+   "hasta": 28.841,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 28.841,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Natti",
+   "texto": "NATTI NATASHA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "Karol",
+   "texto": "KAROL G",
+   "ancla": "s0.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s2.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "Natti",
+   "texto": "NATTI NATASHA",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "Karol",
+   "texto": "KAROL G",
+   "ancla": "s4.persona1.cabeza",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "20 de abril",
+   "texto": "20 de abril de 2018"
+  },
+  {
+   "frase": 1,
+   "palabra": "2018",
+   "texto": "2018"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Karol G sin pijama"
+}
