@@ -1,36 +1,5 @@
 publicar=1
-Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
-Cerebras: bloqueado 6 horas por HTTP 402.
-Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-Gemini: bloqueado 15 minutos por error del servidor.
-OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-Radar viral: 6 búsquedas (~606 unidades), 3 Shorts virales nuevos, 1 aptos.
-Probando tema: Existen serpientes con dos cabezas, cada una con su propio cerebro y decisiones independientes.
-  respaldo viral: 727.108 vistas · Animalitos del Mundo · https://www.youtube.com/shorts/7v1R76q8PmU
-  Mwmbl (two-headed snakes each brain independent decisions): 0 resultados, 0 relevantes
-  DuckDuckGo (two-headed snakes each brain independent decisions): 0 resultados, 0 relevantes
-  DuckDuckGo lite (two-headed snakes each brain independent decisions): 6 resultados, 4 relevantes
-  Bing (two-headed snakes each brain independent decisions): 9 resultados, 0 relevantes
-    iflscience.com: no habla del tema (0/6 palabras clave)
-    indianexpress.com: no se pudo leer (directo 403; archivo 429; lector 403)
-    a-z-animals.com: sirve (directo, 2369 letras)
-    zoologicaldigest.com: sirve (directo, 19051 letras)
-  Mwmbl (two-headed snakes each brain independent decisions explained): 0 resultados, 0 relevantes
-  DuckDuckGo (two-headed snakes each brain independent decisions explained): 0 resultados, 0 relevantes
-  DuckDuckGo lite (two-headed snakes each brain independent decisions explained): 6 resultados, 5 relevantes
-  Bing (two-headed snakes each brain independent decisions explained): 10 resultados, 0 relevantes
-    educationpost.in: sirve (directo, 2364 letras)
-  páginas útiles: 3 (a-z-animals.com, zoologicaldigest.com, educationpost.in)
-  fuentes: a-z-animals.com, zoologicaldigest.com, educationpost.in
-SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
-SambaNova: bloqueado 6 horas por HTTP 402.
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-Tema listo: serpiente-de-dos-cabezas-que-vive-ocho-anos-en-c-ae1d
-temas=["serpiente-de-dos-cabezas-que-vive-ocho-anos-en-c-ae1d"]
-motivo=ok
+Radar viral: lista de hace 6.0 h, no se gasta cuota.
+No hay ningún Short viral verificado disponible: no se produce (regla: sin respaldo viral, no hay video).
+temas=[]
+motivo=sin tema
