@@ -1,5 +1,14 @@
 [
   {
+    "id": "my7uig8vpdq1",
+    "fecha": "2026-12-28T22:25:22.111Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 1 video(s) en YouTube, 1 en Facebook, 1 en Instagram, 1 en TikTok. Todo en orden."
+  },
+  {
     "id": "my6s62s7tvht",
     "fecha": "2026-12-28T04:31:59.383Z",
     "canal": "lqns",
@@ -653,13 +662,5 @@
     "tipo": "alerta",
     "titulo": "No se pudo publicar en TikTok",
     "texto": "\"5 objetos que esconden trucos que ni imaginaste\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
-  },
-  {
-    "id": "mxolg277i5gs",
-    "fecha": "2026-12-15T11:03:56.707Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"5 objetos que esconden trucos que ni imaginaste\" quedó PÚBLICO ahora mismo: https://youtu.be/lHY0eb1F7mE"
   }
 ]
