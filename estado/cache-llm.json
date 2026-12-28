@@ -1,34 +1,4 @@
 {
- "5dfa58e9d87c93ec9806": {
-  "texto": "{\"no_respaldadas\":[\"¿Prefieres 30 habilidades o ninguna en proyecto? Comparte este video con un amigo que haría lo mismo, sígueme\"],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797592707422
- },
- "69f1f1953d9b67835741": {
-  "texto": "{\"titulo\":\"Avo: 30 habilidades que transforman tu Rails sin riesgo\",\"ganchoTexto\":\"30 HABILIDADES AI\\nEN TU RAILS\",\"resumen\":\"Conoce cómo Avo integra IA directamente en tu aplicación Rails, cambiando la forma de trabajar con datos.\",\"hashtags\":[\"#Avo\",\"#IA\",\"#Rails\",\"#Desarrollo\",\"#Automatizacion\"],\"escenas\":[\"¿Sabías que Avo tiene 30 habilidades integradas en su gema?\",\"Conecta Claude, Cursor o ChatGPT a tu app y pregunta en lenguaje sencillo, como lo haría un colega para gestionar datos rápidamente.\",\"La IA prepara la acción, pero nada cambia en la base hasta que el usuario pulsa Confirmar, garantizando total control para cada decisión clara.\",\"Avo opera dentro de Rails bajo políticas predefinidas, sin alterar nada sin confirmación.\",\"¿Mágico asistente o simple herramienta? Comparte este video con un amigo que haría lo mismo, sígueme en tiempo.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797592708672
- },
- "38c59e87b5ae168ab870": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592708960
- },
- "fc74dbff8429250fd61e": {
-  "texto": "{\n  \"titulo\": \"Controla tu respiración manualmente entre 12 y 20 veces por minuto\",\n  \"ganchoTexto\": \"RESPIRA EN MODO\\nMANUAL 12-20 VEZES\",\n  \"resumen\": \"Aprende el secreto detrás del ritmo automático de tu respiración.\",\n  \"hashtags\": [\"#respiración\", \"#cerebro\", \"#autónomo\", \"#oxígeno\", \"#control\"],\n  \"escenas\": [\n    \"¿Sabías que respiramos entre 12 y 20 veces por minuto sin darnos cuenta?\",\n    \"Nuestro cerebro, en el tronco encefálico, envía señales constantes al diafragma e intercostales para mantener ese ritmo incansable incluso durante el sueño.\",\n    \"Podemos modificar la respiración al hablar, cantar o contenerla, pero si el CO₂ sube demasiado, el cerebro obliga a respirar de nuevo inmediatamente y.\",\n    \"Así, respiramos en modo automático y podemos pasar al modo manual cuando queremos.\",\n    \"¿Control total o solo automático? Comparte este video con un amigo que haría lo mismo, por ahora sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592721370
- },
- "23a8d1d67b3034cffa3f": {
-  "texto": "{\"titulo\":\"Cerebro controla entre 12 y 20 respiraciones por minuto\",\"ganchoTexto\":\"RESPIRAS SIN VERLO\\n12‑20 VEZES POR MINUTO\",\"resumen\":\"Tu cerebro mantiene el ritmo vital sin que lo percibas.\",\"hashtags\":[\"#respiración\",\"#cerebro\",\"#autónomo\",\"#fisiología\",\"#neurociencia\"],\"escenas\":[\"¿Sabías que tu cuerpo hace entre 12 y 20 respiraciones por minuto?\",\"El tronco encefálico envía impulsos incesantes al diafragma y a los músculos intercostales, manteniendo el ritmo incluso mientras duermes sin pausa alguna.\",\"Puedes hablar, cantar o contener la respiración a voluntad, pero cuando el CO₂ supera el umbral, el cerebro fuerza una inhalación inmediata sin esperar.\",\"Así, tu mente alterna entre modo automático y manual según la necesidad total.\",\"¿Controlas tu respiración o la dejas totalmente? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797592724484
- },
  "cbbfc405d3e81f7ec18d": {
   "texto": "{\n  \"titulo\": \"El cuerpo respira 12‑20 veces por minuto sin que lo notes\",\n  \"ganchoTexto\": \"RESPIRAS\\n12 A 20 VECES\",\n  \"resumen\": \"Descubre cómo tu cerebro controla la respiración sin que lo percibas.\",\n  \"hashtags\": [\"#respiración\", \"#cerebro\", \"#autómatico\", \"#voluntario\", \"#fisiología\"],\n  \"escenas\": [\n    \"¿Sabias que tu cuerpo respira entre 12 y 20 veces por minuto? Lo hace sin que lo percibas jamás en reposo.\",\n    \"El tronco encefálico envía impulsos constantes al diafragma y a los músculos intercostales, manteniendo el ritmo respiratorio incluso mientras duermes sin pausa.\",\n    \"Puedes hablar, cantar o contener la respiración a voluntad, pero cuando el CO₂ supera el umbral, el cerebro fuerza una inhalación inmediata sin duda.\",\n    \"Así, tu mente alterna entre modo automático y manual según la necesidad total.\",\n    \"¿Controlas tu respiración o la dejas al piloto automático? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1768,35 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798391593648
+ },
+ "f5587cbf6ec6b4314da0": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"7v1R76q8PmU\",\n      \"apto\": true,\n      \"motivo\": \"El video muestra un hecho real y verificable sobre serpientes con dos cabezas.\",\n      \"tema\": \"Existen serpientes con dos cabezas, cada una con su propio cerebro y decisiones independientes.\",\n      \"familia\": \"animal\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"two-headed snakes each brain independent decisions\"\n    },\n    {\n      \"id\": \"f34XAY5CMfw\",\n      \"apto\": false,\n      \"motivo\": \"Se trata de un personaje de ficción (Red Hulk) y no de un hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"lg8yU13BKuE\",\n      \"apto\": false,\n      \"motivo\": \"El título es vago y no indica un hecho concreto verificable; falta número o detalle específico.\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798430487055
+ },
+ "742d8a38f404f25ea895": {
+  "texto": "{\r\n  \"titulo\":\"Serpiente de dos cabezas: 8 años de supervivencia\",\r\n  \"ganchoTexto\":\"¿SERPIENTE DE DOS\\nCABEZAS? ¡EXISTE!\",\r\n  \"resumen\":\"Una serpiente con dos cabezas ha desafiado las probabilidades al sobrevivir durante años en cautiverio.\",\r\n  \"hashtags\":[\"#Serpiente\",\"#DosCabezas\",\"#Bicefalia\",\"#Supervivencia\",\"#Rareza\"],\r\n  \"escenas\":[\"¿Sabías que una serpiente de dos cabezas ha sobrevivido 8 años en cautiverio?\",\"Cada cabeza tiene su propio cerebro, compitiendo por controlar el cuerpo.\",\"Esto causa movimientos torpes y dificultades para cazar, pero una cabeza se vuelve dominante.\",\"La condición, llamada bicefalia, ocurre cuando un embrión se divide en gemelos pero no se separa del todo.\",\"¿Milagro o ciencia? Comparte este video con un amigo que haría lo mismo, sígueme.\"]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798430502774
+ },
+ "2b9140473a8f0c0d7b9c": {
+  "texto": "{\"titulo\":\"Serpiente de dos cabezas sobreviviendo ocho años en cautiverio\",\"ganchoTexto\":\"SERPIENTE DOBLE\\nOCHO AÑOS VIVA\",\"resumen\":\"Una rara serpiente con dos cerebros desafía la lógica y muestra cómo la naturaleza compite por el control.\",\"hashtags\":[\"#serpientes\",\"#bicefalia\",\"#herpetologia\",\"#animales\",\"#curiosidad\"],\"escenas\":[\"¿Sabías que una serpiente de dos cabezas ha sobrevivido ocho años en cautiverio y aún logra mover su cuerpo sin ayuda?\",\"Cada cabeza posee su propio cerebro, ojos y lengua, y a menudo discuten sobre la dirección que debe tomar el cuerpo común.\",\"Esta lucha interna produce movimientos bruscos, dificulta la caza y a veces una cabeza domina, arrastrando a la otra mientras comparten un solo estómago.\",\"La bicefalia ocurre al separarse el embrión, creando dos cereos en un cuerpo.\",\"¿Dominancia cerebral o simple curiosidad? Comparte este video con un amigo que haría lo mismo, sígueme y aprende\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798430504872
+ },
+ "27748734274c37b196ca": {
+  "texto": "{\"titulo\":\"Serpiente de dos cabezas que vive ocho años en cautiverio\",\"ganchoTexto\":\"DOS CABEZAS EN VIDA\\nOCHO AÑOS DE VIDA\",\"resumen\":\"Una serpiente con dos cabezas lucha por sobrevivir en cautiverio.\",\"hashtags\":[\"#bicefalia\",\"#serpiente\",\"#cautiverio\",\"#duo\",\"#sobrevivencia\"],\"escenas\":[\"¿Sabías que una serpiente de dos cabezas puede vivir ocho años en cautiverio solo?\",\"Cada cabeza posee su propio cerebro, ojos y lengua, y a menudo discuten la dirección que debe tomar el cuerpo común juntos.\",\"Esta lucha interna produce movimientos bruscos, dificulta la caza y a veces una cabeza domina, arrastrando a la otra mientras comparten un solo estómago.\",\"La bicefalia ocurre cuando el embrión comienza a dividirse pero no se separa.\",\"¿Dominancia cerebral o simple curiosidad? Comparte este video con un amigo que haría lo mismo, sígueme hoy.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798430506475
+ },
+ "05115150fd46ca9561a0": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798430507005
  }
 }
