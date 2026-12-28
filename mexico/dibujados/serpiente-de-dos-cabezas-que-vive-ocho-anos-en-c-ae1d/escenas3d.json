@@ -1,0 +1,247 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2024,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "mono",
+     "id": "mono0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "auto",
+     "id": "auto1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "celular",
+     "id": "celular2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.963,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "mono0"
+  },
+  {
+   "desde": 2.963,
+   "hasta": 5.926,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.926,
+   "hasta": 8.761,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.761,
+   "hasta": 11.597,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "cerebro1"
+  },
+  {
+   "desde": 11.597,
+   "hasta": 14.432,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "cerebro2"
+  },
+  {
+   "desde": 14.432,
+   "hasta": 16.966,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.966,
+   "hasta": 19.501,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "auto1"
+  },
+  {
+   "desde": 19.501,
+   "hasta": 22.035,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 22.035,
+   "hasta": 24.57,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.57,
+   "hasta": 27.215,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.215,
+   "hasta": 29.86,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "adn1"
+  },
+  {
+   "desde": 29.86,
+   "hasta": 32.687,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.687,
+   "hasta": 35.513,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 35.513,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "celular2"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s1.cerebro1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "cerebro",
+   "texto": "CEREBRO",
+   "ancla": "s1.cerebro2.centro",
+   "color": "verde"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "DOS CABEZAS EN VIDA\nOCHO AÑOS DE VIDA"
+}
