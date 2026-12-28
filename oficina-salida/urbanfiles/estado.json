@@ -546,7 +546,7 @@
       "texto": "¿Sabías que Myke Towers lanzó “El Padrino” y ya supera los 2.2 millones? El video oficial muestra su regreso al rap. Según N Digital, el sencillo salió el 28 de diciembre de 2026, acompañando su visita a República Dominicana y su concierto en Santiago. Zeta.com.pa destaca que “El Padrino” combina rap y chanteo, recordando sus raíces y consolidando su posición en las listas dominicanas. Fans aprecian la energía cruda y la letra auténtica, compartiendo clips en plataformas y generando conversación en la comunidad urbana. “El Padrino” muestra la fuerza de Myke. Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Myke Towers",
       "turno": "2026-12-28-15",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-28T19:54:46.540Z"
     }
   ],
@@ -784,7 +784,8 @@
       "hecho": true
     },
     "2026-12-28-15": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
