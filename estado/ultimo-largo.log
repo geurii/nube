@@ -1,15 +1,47 @@
 Radar viral: lista de hace 4.1 h, no se gasta cuota.
-Tema del largo: historias que ya fueron virales en Shorts (11 candidatos)
-  Mwmbl (build aircraft powered by metal wire): 0 resultados, 0 relevantes
-  DuckDuckGo (build aircraft powered by metal wire): 0 resultados, 0 relevantes
-  DuckDuckGo lite (build aircraft powered by metal wire): 10 resultados, 7 relevantes
-    eaa.org: sirve (directo, 9629 letras)
-    instructables.com: no habla del tema (2/5 palabras clave)
-    instructables.com: sirve (lector, 13155 letras)
-    aircraftspruce.com: sirve (directo, 3821 letras)
-    aeroelectric.com: sirve (lector, 44690 letras)
-  páginas útiles: 4 (eaa.org, instructables.com, aircraftspruce.com, aeroelectric.com)
-Secreto 1: probando "Cómo construir un avión propulsado por una liga metálica" (viral: 1.817.452 vistas, https://www.youtube.com/shorts/EONlVmdeCKA) · fuentes: eaa.org, instructables.com, aircraftspruce.com, aeroelectric.com
+Tema del largo: historias que ya fueron virales en Shorts (4 candidatos)
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule): 8 resultados, 6 relevantes
+    nationalmuseum.af.mil: no habla del tema (2/5 palabras clave)
+    archive.org: no habla del tema (0/5 palabras clave)
+    ejectionsite.com: sirve (lector, 5337 letras)
+    nationalmuseum.af.mil: no habla del tema (2/5 palabras clave)
+    militaryfactory.com: no habla del tema (2/5 palabras clave)
+    migflug.com: no habla del tema (0/5 palabras clave)
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule explained): 0 resultados, 0 relevantes
+  Bing (Convair B-58 cockpit inside cockpit escape capsule explained): 10 resultados, 0 relevantes
+  Mwmbl (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  DuckDuckGo (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Convair B-58 cockpit inside cockpit escape capsule facts): 0 resultados, 0 relevantes
+  Bing (Convair B-58 cockpit inside cockpit escape capsule facts): 10 resultados, 0 relevantes
+  páginas útiles: 1 (ejectionsite.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
+  Mwmbl (why MRI machines are dangerous): 9 resultados, 0 relevantes
+  DuckDuckGo (why MRI machines are dangerous): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why MRI machines are dangerous): 8 resultados, 2 relevantes
+  Bing (why MRI machines are dangerous): 10 resultados, 0 relevantes
+    scientificamerican.com: sirve (directo, 26821 letras)
+    sciencealert.com: sirve (directo, 5308 letras)
+  Mwmbl (why MRI machines are dangerous explained): 0 resultados, 0 relevantes
+  DuckDuckGo (why MRI machines are dangerous explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why MRI machines are dangerous explained): 9 resultados, 1 relevantes
+  Bing (why MRI machines are dangerous explained): 10 resultados, 0 relevantes
+  Mwmbl (why MRI machines are dangerous facts): 1 resultados, 0 relevantes
+  DuckDuckGo (why MRI machines are dangerous facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why MRI machines are dangerous facts): 8 resultados, 1 relevantes
+  Bing (why MRI machines are dangerous facts): 10 resultados, 0 relevantes
+  páginas útiles: 2 (scientificamerican.com, sciencealert.com)
+Secreto 1: probando "Por qué las máquinas de resonancia magnética pueden ser peligrosas" (viral: 29.994.399 vistas, https://www.youtube.com/shorts/X_rh2S74UJs) · fuentes: scientificamerican.com, sciencealert.com
 Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
 Cerebras: bloqueado 6 horas por HTTP 402.
 Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
@@ -23,85 +55,39 @@ NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-  Mwmbl (why do people sneeze in sunlight): 10 resultados, 8 relevantes
-    popsci.com: sirve (directo, 2740 letras)
-    livescience.com: sirve (directo, 173188 letras)
-    mentalfloss.com: no habla del tema (1/3 palabras clave)
-    mentalfloss.com: no habla del tema (1/3 palabras clave)
-    scienceblogs.com: no habla del tema (0/3 palabras clave)
-    vox.com: sirve (directo, 7789 letras)
-    bbc.com: sirve (directo, 4135 letras)
-  páginas útiles: 4 (popsci.com, livescience.com, vox.com, bbc.com)
-Secreto 2: probando "Estornudar al ver la luz solar es causado por un reflejo nervioso llamado 'reflejo fotico'" (viral: 10.415.971 vistas, https://www.youtube.com/shorts/pd--I3g3O6c) · fuentes: popsci.com, livescience.com, vox.com, bbc.com
+  Mwmbl (how do flares and chaff work against missiles): 2 resultados, 2 relevantes
+  DuckDuckGo (how do flares and chaff work against missiles): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how do flares and chaff work against missiles): 0 resultados, 0 relevantes
+  Bing (how do flares and chaff work against missiles): 0 resultados, 0 relevantes
+    scienceabc.com: sirve (directo, 8619 letras)
+    airbnb.design: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+  Mwmbl (how do flares and chaff work against missiles explained): 2 resultados, 2 relevantes
+  DuckDuckGo (how do flares and chaff work against missiles explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how do flares and chaff work against missiles explained): 0 resultados, 0 relevantes
+  Bing (how do flares and chaff work against missiles explained): 9 resultados, 0 relevantes
+  Mwmbl (how do flares and chaff work against missiles facts): 2 resultados, 2 relevantes
+  DuckDuckGo (how do flares and chaff work against missiles facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how do flares and chaff work against missiles facts): 0 resultados, 0 relevantes
+  Bing (how do flares and chaff work against missiles facts): 9 resultados, 0 relevantes
+  páginas útiles: 1 (scienceabc.com)
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web (puede ser pasajero)
+  Mwmbl (why muslims shave newborn baby's head): 1 resultados, 1 relevantes
+  DuckDuckGo (why muslims shave newborn baby's head): 0 resultados, 0 relevantes
+  DuckDuckGo lite (why muslims shave newborn baby's head): 10 resultados, 10 relevantes
+    islamqa.info: sirve (directo, 1485 letras)
+    blog.alhannah.com: sirve (lector, 8984 letras)
+    islamweb.net: sirve (directo, 1864 letras)
+    fiqh.islamonline.net: sirve (directo, 1518 letras)
+  páginas útiles: 4 (islamqa.info, blog.alhannah.com, islamweb.net, fiqh.islamonline.net)
+Secreto 2: probando "La razón religiosa por la que los musulmanes afeitan la cabeza del recién nacido" (viral: 22.970.924 vistas, https://www.youtube.com/shorts/5Dj2lFhNXq4) · fuentes: islamqa.info, blog.alhannah.com, islamweb.net, fiqh.islamonline.net
 NVIDIA NIM: sin modelo
 NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-  Mwmbl (hernia can cut off blood flow): 9 resultados, 5 relevantes
-  DuckDuckGo (hernia can cut off blood flow): 0 resultados, 0 relevantes
-  DuckDuckGo lite (hernia can cut off blood flow): 10 resultados, 10 relevantes
-    a-z-animals.com: sirve (directo, 14142 letras)
-    nbcnews.com: sirve (directo, 2769 letras)
-    gq.com: sirve (directo, 4243 letras)
-    whale.to: sirve (directo, 4056 letras)
-  páginas útiles: 4 (a-z-animals.com, nbcnews.com, gq.com, whale.to)
-Secreto 3: probando "Una hernia puede comprimir vasos sanguíneos y cortar el flujo de sangre." (viral: 3.653.689 vistas, https://www.youtube.com/shorts/tBKPY0ja5w4) · fuentes: a-z-animals.com, nbcnews.com, gq.com, whale.to
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-  Mwmbl (hot showers skin damage oils): 5 resultados, 5 relevantes
-  DuckDuckGo (hot showers skin damage oils): 0 resultados, 0 relevantes
-  DuckDuckGo lite (hot showers skin damage oils): 10 resultados, 10 relevantes
-    indiatvnews.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
-    goodhousekeeping.com: sirve (directo, 8632 letras)
-    businessinsider.com: sirve (directo, 4617 letras)
-    allure.com: sirve (directo, 5178 letras)
-    nbcnews.com: sirve (directo, 9033 letras)
-  páginas útiles: 4 (goodhousekeeping.com, businessinsider.com, allure.com, nbcnews.com)
-Secreto 4: probando "Duchas calientes prolongadas eliminan aceites protectores de la piel causando resequedad e irritación" (viral: 507.917 vistas, https://www.youtube.com/shorts/4D5rhCgQE5M) · fuentes: goodhousekeeping.com, businessinsider.com, allure.com, nbcnews.com
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-NVIDIA NIM: sin modelo
-  Mwmbl (deep sea creatures giant size): 7 resultados, 7 relevantes
-    pathfinderwiki.com: sirve (directo, 1131 letras)
-    bbc.com: sirve (directo, 1836 letras)
-    bbc.co.uk: sirve (directo, 1836 letras)
-    zenodo.org: sirve (lector, 1822 letras)
-  páginas útiles: 4 (pathfinderwiki.com, bbc.com, bbc.co.uk, zenodo.org)
-Secreto 5: probando "Los organismos de gran profundidad del océano pueden alcanzar tamaños gigantes" (viral: 62.828.820 vistas, https://www.youtube.com/shorts/av-5jRrz6sk) · fuentes: pathfinderwiki.com, bbc.com, bbc.co.uk, zenodo.org
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-NVIDIA NIM: sin modelo
-Guion: 1023 palabras, 26 escenas, revelación en la escena 19
-Estilo 3D: el largo no usa fotos (cada oración tiene su escenario 3D).
-slug=largo-2026-12-27
-titulo=5 criaturas gigantes bajo el hielo antártico
-largo 3D: 59 frases (1023 palabras)
-voz del largo de 442.3 s: se repite a -18% de velocidad
-voz ok 535.63 s, 59 frases
-OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
-OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
-OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-NVIDIA NIM: sin modelo
-Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
-plan 3d (Groq/openai/gpt-oss-120b): selva[reloj] | campo[persona:senalar+avion] | ciudad[persona:sorpresa+cerebro] | laboratorio[persona:hablar+bombilla] | espacio[persona:caminar+adn] | oceano[persona:correr+cohete] | cielo[persona:senalar+volcan] | desierto[persona:sorpresa+reloj] | montana[persona:hablar] | casa[persona:caminar] | ciudad[persona:saltar] | casa[persona:hablar+libro] | selva[persona:correr] | campo[persona:senalar+cerebro] | cielo[persona:sorpresa+globo] | laboratorio[persona:senalar+reloj] | campo[persona:caminar+libro] | ciudad[persona:hablar+bombilla] | montana[persona:correr+cerebro] | desierto[persona:saltar+volcan] | espacio[persona:senalar+cohete] | selva[persona:hablar+corazon] | laboratorio[persona:caminar+celular] | casa[persona:sorpresa] | laboratorio[persona:hablar+cofre] | campo[persona:senalar+gallina] | ciudad[persona:correr] | montana[persona:saltar] | selva[persona:senalar+reloj+cofre] | campo[persona:sorpresa+globo+volcan] | ciudad[persona:hablar+cerebro+bombilla] | laboratorio[persona:caminar+adn+cohete] | espacio[persona:correr+reloj] | oceano[persona:sorpresa+ballena] | cielo[persona:hablar+avion+globo] | desierto[persona:senalar] | montana[persona:sorpresa+oso+reloj] | casa[persona:hablar+bombilla+manzana] | ciudad[persona:correr+tiburon] | casa[persona:caminar+libro+celular] | selva[persona:sorpresa+gallina+volcan] | campo[persona:hablar+corazon] | laboratorio[persona:hablar+reloj] | campo[persona:sorpresa+cerebro] | casa[persona:hablar+globo] | ciudad[persona:caminar] | casa[persona:hablar+bombilla] | montana[persona:sorpresa+cofre] | espacio[persona:hablar+cohete] | oceano[persona:hablar] | laboratorio[persona:caminar] | desierto[persona:correr+volcan] | selva[persona:hablar+cerebro] | cielo[persona:sorpresa+mono] | espacio[persona:hablar] | oceano[persona:hablar+tiburon] | laboratorio[persona:hablar+avion+cerebro] | cielo[persona:sorpresa] | ciudad[persona:hablar+celular]; 215 tomas, 15 rotulos, 1 cifras
-REVISIÓN DEL LARGO OK (535.6 s, 171.4 MB)
-ok=1
+LARGO FALLÓ: solo se lograron 2 de 5 secretos verificados (faltan historias con fuentes suficientes)
+[ntfy] Aviso aceptado por ntfy (intento 1).

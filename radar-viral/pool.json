@@ -1321,11 +1321,11 @@
     "busqueda": "why muslims shave newborn baby's head",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase debe traer un número concreto (cantidad, precio, tiempo o tamaño)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-28",
    "fallos": 1,
    "aplazadoHasta": "2026-12-28T05:13:13.653Z",
-   "cambiado": "2026-12-27T17:13:13.653Z"
+   "cambiado": "2026-12-28T08:05:35.002Z"
   },
   {
    "id": "nSLHbsGNtRM",
@@ -5922,11 +5922,11 @@
     "busqueda": "why MRI machines are dangerous",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-28",
    "fallos": 1,
    "aplazadoHasta": "2026-12-28T04:11:37.588Z",
-   "cambiado": "2026-12-27T16:11:37.588Z"
+   "cambiado": "2026-12-28T08:05:16.765Z"
   },
   {
    "id": "S-wCo-yqlpM",
@@ -6343,11 +6343,11 @@
     "busqueda": "Convair B-58 cockpit inside cockpit escape capsule",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion se fue a otro tema: no cuenta el hecho del Short viral (solo comparte 1 de 5 palabras clave: tenia, cabin, permi, evacu, veloc)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: sin 2 fuentes web",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-28T04:11:32.124Z",
-   "cambiado": "2026-12-27T16:11:32.124Z"
+   "cambiado": "2026-12-28T08:04:43.691Z"
   },
   {
    "id": "LtNZC4Z6HA8",
@@ -10241,10 +10241,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-28T04:11:49.169Z",
-   "cambiado": "2026-12-27T16:11:49.169Z"
+   "motivoEstado": "largo: sin 2 fuentes web",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-28T20:05:27.976Z",
+   "cambiado": "2026-12-28T08:05:27.976Z"
   },
   {
    "id": "Xldv-Aj4e1g",
