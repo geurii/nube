@@ -521,6 +521,15 @@
       "turno": "2026-12-27-15",
       "estado": "listo",
       "fecha": "2026-12-27T21:15:05.760Z"
+    },
+    {
+      "slug": "uf-peso-pluma-48cdb",
+      "titulo": "Peso Pluma hoodie viral",
+      "texto": "¿Sabías que Peso Pluma lanzó un hoodie viral que ya rompe internet, con más de seis millones cuatrocientos veintinueve mil vistas? El clip muestra al artista luciendo la sudadera negra con su logo, mientras fans replican el look en TikTok y reels. La gente lo ve porque combina música urbana con streetwear, creando tendencia que conecta a seguidores de corridos y moda urbana simultáneamente. Según Motor1.com España, la popularidad del artista eleva las ventas de merchandising, convirtiendo el hoodie en pieza codiciada entre coleccionistas. No te pierdas la próxima edición del hoodie y únete al movimiento. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Peso Pluma",
+      "turno": "2026-12-27-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-28T01:17:15.731Z"
     }
   ],
   "slots": {
@@ -747,6 +756,9 @@
     "2026-12-27-15": {
       "intentos": 2,
       "hecho": true
+    },
+    "2026-12-27-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -971,7 +983,11 @@
     "Las canciones y artistas más escuchados de 2026 en España: el año de Quevedo, Bad Bunny y Aitana - Master FM",
     "Bad Bunny, BTS y Chayanne impulsan a México como potencia en la música en vivo - El Universal",
     "De Rada a Bad Bunny y de Homero a \"Gran Hermano\": los 26 hitos de la cultura en Uruguay y el mundo en 2026 - EL PAÍS Uruguay",
-    "La pastelería de Nueva York fundada por emigrantes de Tàrbena que llegó a un videoclip de Bad Bunny - Marina Baixa Digital"
+    "La pastelería de Nueva York fundada por emigrantes de Tàrbena que llegó a un videoclip de Bad Bunny - Marina Baixa Digital",
+    "Motor V6 biturbo, 650 CV y un peso pluma para el primer superdeportivo portugués - Motor1.com España",
+    "Naoya Inoue sube al peso pluma. ¿Qué pasará con los mundiales del supergallo? - Espabox",
+    "Paddy Pimblett lanza una advertencia a Topuria: \"Lo voy a mandar de vuelta al peso pluma con el rabo entre las piernas\" - 20 Minutos",
+    "De Peso Pluma y Kenia Os a Renata Notni y Diego Boneta: Rupturas amorosas más polémicas de famosos en 2026 - La Tribuna (México)"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1017,6 +1033,7 @@
     "Jul4PzVMiKM",
     "FHaARsxrdhs",
     "oDEw5g-7XfY",
-    "sPn1-_3G3s8"
+    "sPn1-_3G3s8",
+    "io4bpvPyCxc"
   ]
 }
