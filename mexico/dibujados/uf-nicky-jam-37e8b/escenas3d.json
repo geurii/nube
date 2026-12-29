@@ -1,0 +1,221 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5829,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-nicky-jam"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 1,
+     "ficha": "uf-nicky-jam"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-nicky-jam"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 1,
+     "ficha": "uf-nicky-jam"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 1,
+     "ficha": "uf-nicky-jam"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.319,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.319,
+   "hasta": 4.639,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 4.639,
+   "hasta": 6.958,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.958,
+   "hasta": 9.689,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 9.689,
+   "hasta": 12.421,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 12.421,
+   "hasta": 15.152,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.152,
+   "hasta": 17.915,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.915,
+   "hasta": 20.679,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 20.679,
+   "hasta": 23.442,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.442,
+   "hasta": 26.111,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.111,
+   "hasta": 28.78,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.78,
+   "hasta": 31.079,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 31.079,
+   "hasta": 33.377,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.377,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Nicky",
+   "texto": "NICKY JAM",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "corazón",
+   "texto": "CORAZÓN",
+   "ancla": "s0.corazon1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "descubrir",
+   "texto": "DESCUBRIR",
+   "ancla": "s1.bombilla1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "Nicky",
+   "texto": "NICKY JAM",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "Engaño que sorprendió"
+}
