@@ -566,6 +566,15 @@
       "turno": "2026-12-29-9",
       "estado": "listo",
       "fecha": "2026-12-29T14:01:03.380Z"
+    },
+    {
+      "slug": "uf-nicky-jam-37e8b",
+      "titulo": "Nicky Jam y su primera novia",
+      "texto": "¿Sabías que Nicky Jam reveló cómo engañó a su primera novia? Él cuenta el detalle en una entrevista y reveló que la engañó con un mensaje de corazón. El clip alcanzó 1.182.801 visualizaciones y generó debate sobre su historia de amor juvenil, la audiencia quedó sorprendida al descubrir su juego de seducción. Según Diario Las Américas, la confesión salió en el programa “Hoy día” y se volvió viral rápidamente, la entrevista incluyó anécdotas de su restaurante y el famoso cartel de 'Dímelo papi'. A pesar de su nuevo proyecto educativo School by Deer, el público sigue obsesionado con la historia amorosa del cantante. Si te gustó este relato de Nicky Jam, no olvides compartirlo. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Nicky Jam",
+      "turno": "2026-12-29-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-29T19:07:54.909Z"
     }
   ],
   "slots": {
@@ -812,6 +821,9 @@
     "2026-12-29-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-29-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1056,7 +1068,11 @@
     "Rauw Alejandro retoma una linda iniciativa a favor de niños - Telemundo",
     "[FOTOS] Rauw Alejandro confirma que se convirtió en papá: “Este amor es por siempre, mi niño” - El Vocero de Puerto Rico",
     "Rauw Alejandro confirmó que es padre y presentó a su pareja, Valeria Alejandra - Agencia de Periodismo Investigativo",
-    "Valeria Alejandra: la mujer detrás del nuevo capítulo familiar de Rauw Alejandro - Periódico Correo"
+    "Valeria Alejandra: la mujer detrás del nuevo capítulo familiar de Rauw Alejandro - Periódico Correo",
+    "Nicky Jam lanza “School by Deer”: una iniciativa educativa para formar artistas - El Nuevo Día",
+    "Nicky Jam lanza iniciativa educativa para formar a nuevos artistas - Diario Primicia",
+    "Pau Vergara, de ‘Medellín Music Lab’ a ser telonera de Nicky Jam en el Pascual Guerrero: “Siempre he sido una chica que hace lo que se le da la gana” - Infobae",
+    "Exnovia de Nicky Jam, pone a la venta Lamborghini que el cantante le regaló - Televicentro"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1107,6 +1123,7 @@
     "avS991FZMbI",
     "2cfIIflIQUw",
     "jaH9yYArVy0",
-    "qBc2JImoCfI"
+    "qBc2JImoCfI",
+    "b79I_MW9PpY"
   ]
 }

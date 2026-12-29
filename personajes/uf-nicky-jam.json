@@ -1,0 +1,73 @@
+{
+ "slug": "uf-nicky-jam",
+ "descripcion": "Nicky Jam en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": "tenis",
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": false,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": true,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#30221b",
+   "#563d2f",
+   "#825c48",
+   "#af7c61",
+   "#c89a7f",
+   "#d6af97"
+  ],
+  "pelo": "rapado",
+  "barba": "llena",
+  "gafas": false,
+  "capucha": false,
+  "gorro": "gorra",
+  "capColor": [
+   "#080808",
+   "#111111",
+   "#1c1c1c",
+   "#5c5c5c"
+  ],
+  "uniforme": [
+   "#373737",
+   "#707070",
+   "#b3b3b3",
+   "#f8f8f8",
+   "#ffffff"
+  ],
+  "peloColor": [
+   "#0d0a09",
+   "#1b1513",
+   "#2c221e",
+   "#67605d"
+  ],
+  "cara": {
+   "ancho": 1.0111372549019608,
+   "alto": 1.023,
+   "mandibula": 0.3763043137254902,
+   "ojo": 0.9717941176470588,
+   "sep": 1.0067058823529411,
+   "nariz": 0.9734117647058823,
+   "ceja": 0.9523529411764705
+  },
+  "ojoColor": [
+   98,
+   75,
+   58
+  ],
+  "cejaColor": [
+   27,
+   21,
+   19
+  ]
+ }
+}
