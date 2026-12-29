@@ -1,10 +1,4 @@
 {
- "cbbfc405d3e81f7ec18d": {
-  "texto": "{\n  \"titulo\": \"El cuerpo respira 12‑20 veces por minuto sin que lo notes\",\n  \"ganchoTexto\": \"RESPIRAS\\n12 A 20 VECES\",\n  \"resumen\": \"Descubre cómo tu cerebro controla la respiración sin que lo percibas.\",\n  \"hashtags\": [\"#respiración\", \"#cerebro\", \"#autómatico\", \"#voluntario\", \"#fisiología\"],\n  \"escenas\": [\n    \"¿Sabias que tu cuerpo respira entre 12 y 20 veces por minuto? Lo hace sin que lo percibas jamás en reposo.\",\n    \"El tronco encefálico envía impulsos constantes al diafragma y a los músculos intercostales, manteniendo el ritmo respiratorio incluso mientras duermes sin pausa.\",\n    \"Puedes hablar, cantar o contener la respiración a voluntad, pero cuando el CO₂ supera el umbral, el cerebro fuerza una inhalación inmediata sin duda.\",\n    \"Así, tu mente alterna entre modo automático y manual según la necesidad total.\",\n    \"¿Controlas tu respiración o la dejas al piloto automático? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592725704
- },
  "325e07e5807f5facd21c": {
   "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"¿Sabias que tu cuerpo respira entre 12 y 20 veces por minuto?\\\" (debe ser \\\"¿Sabías...?\\\")\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1792,11 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1798430507005
+ },
+ "8ee9e8b7bfe2b7f97e30": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"_YwyZd_OBu4\",\n      \"apto\": true,\n      \"motivo\": \"El video describe un hecho anatómico verificable y concreto.\",\n      \"tema\": \"Entre el 15% y el 20% de las personas nacen sin el músculo palmar largo y suele pasar desapercibido.\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"percentage of people born without palmar longus muscle\"\n    },\n    {\n      \"id\": \"nZadu2zy2dY\",\n      \"apto\": false,\n      \"motivo\": \"Se trata de un personaje de ficción, no de un hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"PGDSF2-p8GA\",\n      \"apto\": false,\n      \"motivo\": \"El hecho está ligado a una figura histórica famosa cuyo nombre aparece en el título.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"h27FblKO7Zs\",\n      \"apto\": false,\n      \"motivo\": \"Contenido personal/emocional sin hecho verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"PM3GBukxyWY\",\n      \"apto\": false,\n      \"motivo\": \"No presenta un hecho concreto, es una especulación sin base verificable.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"Beh7AaMBBug\",\n      \"apto\": false,\n      \"motivo\": \"Es una lista de datos, formato no permitido.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"G2mx6kHEjWc\",\n      \"apto\": false,\n      \"motivo\": \"Tema cultural sin dato concreto verificable de tipo imposible o numérico.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"y0534RArAGA\",\n      \"apto\": false,\n      \"motivo\": \"Se refiere a detalles de una película de ficción, no a un hecho real.\",\n      \"tema\": \"\",\n      \"familia\": \"\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798517472961
  }
 }
