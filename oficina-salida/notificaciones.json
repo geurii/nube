@@ -1,5 +1,23 @@
 [
   {
+    "id": "my94m4jr9zu0",
+    "fecha": "2026-12-29T19:55:55.911Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "alerta",
+    "titulo": "Llevan más de 36 horas sin publicar",
+    "texto": "El último video público salió hace 39 horas. La meta exige constancia."
+  },
+  {
+    "id": "my94m4jqgi8a",
+    "fecha": "2026-12-29T19:55:55.910Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 0 video(s) en YouTube, 0 en Facebook, 0 en Instagram, 0 en TikTok. Pendiente: Llevan más de 36 horas sin publicar"
+  },
+  {
     "id": "my7uig8vpdq1",
     "fecha": "2026-12-28T22:25:22.111Z",
     "canal": "lqns",
@@ -646,21 +664,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 4 video(s) en YouTube, 3 en Facebook, 3 en Instagram, 3 en TikTok. Todo en orden."
-  },
-  {
-    "id": "mxor8kyus10e",
-    "fecha": "2026-12-15T13:46:05.478Z",
-    "canal": "lqns",
-    "tipo": "reporte",
-    "titulo": "Video subido a YouTube",
-    "texto": "\"Cerebro consumiendo 20% de energía mientras duermes\" quedó PÚBLICO ahora mismo: https://youtu.be/-xULYyfmNFM"
-  },
-  {
-    "id": "mxolkmmae36o",
-    "fecha": "2026-12-15T11:07:29.794Z",
-    "canal": "lqns",
-    "tipo": "alerta",
-    "titulo": "No se pudo publicar en TikTok",
-    "texto": "\"5 objetos que esconden trucos que ni imaginaste\": Buffer aceptó el video, pero no confirmó que TikTok lo publicara tras 3 minutos (estado: sending). No se marca como publicado."
   }
 ]
