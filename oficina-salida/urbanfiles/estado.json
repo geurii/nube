@@ -548,6 +548,15 @@
       "turno": "2026-12-28-15",
       "estado": "listo",
       "fecha": "2026-12-28T19:54:46.540Z"
+    },
+    {
+      "slug": "uf-anuel-aa-52fe1",
+      "titulo": "Anuel AA – BICHOTE (Video Oficial)",
+      "texto": "¿Sabías que Anuel AA lanzó BICHOTE con un video oficial que ya alcanzó 23.265.831 vistas? El lanzamiento se posicionó como punto de referencia en la conversación R.H.L.M 2, destacando su hook repetitivo y su tono crudo. Las letras reflejan su imagen de figura fuerte, con referencias a su vida y a su entorno, lo que resuena con sus fans. Los medios resaltan su estilo directo y su capacidad para mantener la atención sin adornos. Según Billboard, la canción recuperó el No. 1 en Top Latin Albums. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Anuel AA",
+      "turno": "2026-12-28-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-29T01:11:55.150Z"
     }
   ],
   "slots": {
@@ -786,6 +795,9 @@
     "2026-12-28-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-28-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1022,7 +1034,11 @@
     "Myke Towers estrena “El Padrino” tras visita a RD y vuelve a sus raíces en el rap - N Digital",
     "Myke Towers regresa a sus raíces en el rap con “El Padrino” - zeta.com.pa",
     "MDL Entertainment reconoce a Myke Towers por el éxito de «Te Imagino» en República Dominicana - De Último Minuto",
-    "¡Honduras se impone en RD! Tiktoker Supremo comparte con Lil Naay y Myke Towers - Diario El País Honduras"
+    "¡Honduras se impone en RD! Tiktoker Supremo comparte con Lil Naay y Myke Towers - Diario El País Honduras",
+    "Cómo Anuel AA recuperó el No. 1 de Top Latin Albums tras unos años desafiantes - Billboard",
+    "Anuel AA responde con ironía a comentario sobre sus relaciones y su próxima paternidad - Telemundo",
+    "Anuel AA confirma el sexo de su bebé con Fabiana Buitrago y una nueva etapa comienza en su vida - Voces Criticas - Salta",
+    "Apresan en Chile al doble paraguayo de Anuel AA tras intento de feminicidio - Extra"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1071,6 +1087,7 @@
     "sPn1-_3G3s8",
     "io4bpvPyCxc",
     "avS991FZMbI",
-    "2cfIIflIQUw"
+    "2cfIIflIQUw",
+    "jaH9yYArVy0"
   ]
 }
