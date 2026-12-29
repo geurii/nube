@@ -1,35 +1,33 @@
 {
   "plan": [
-    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos atractivos y emojis, asegurando publicación cada 2 días para maximizar retención y vistas: Equipo de Producción de Contenido: Generar al menos 5,000 vi",
-    "Desarrollar miniaturas A/B con colores contrastantes y textos legibles para los próximos 3 episodios, optimizando CTR en la plataforma: Equipo de Diseño Gráfico: Incrementar el CTR en un 15% y alcanzar 3,000 clics en miniaturas antes del 13",
-    "Implementar llamadas a la acción claras (suscribirse, comentar) al final de cada video y medir la retención diaria, ajustando guiones según datos: Equipo de Edición y Análisis de Datos: Aumentar la retención media a 70% y lograr 500 comenta"
+    "Crear y lanzar la serie de 3 videos sobre el megatsunami de Lituya Bay 1958, con títulos numéricos y misteriosos, cada uno con un hook breve (<10 palabras) y emojis, y publicar los episodios a intervalos de 1‑2 días: Equipo de Producción de",
+    "Diseñar y ejecutar la campaña de promoción cruzada en redes sociales y colaboraciones con canales afines, enfocada en los temas aprobados (TEMA y CIFRA), usando miniaturas A/B con colores contrastantes y textos legibles: Equipo de Marketing",
+    "Optimizar la publicación de videos en días de mayor actividad de la audiencia, manteniendo una frecuencia de 1‑2 videos por semana, y medir la retención para ajustes en tiempo real, con CTA clara al final de cada video: Equipo de Programaci"
   ],
   "ganchos": [
-    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se volvió real? | Imagen de un mapa antiguo con un punto rojo resaltado",
-    "¿Te imaginas que [TEMA] se reveló cuando [CIFRA] se volvió real? | Imagen de una puerta antigua con una luz tenue",
-    "¿Qué [verbo] realmente [sustantivo] cuando [CIFRA] sucedió? | Imagen de un reloj de arena con arena cayendo lentamente",
-    "¿Conoces la historia de [TEMA] y el misterio de [CIFRA]? | Imagen de un libro antiguo abierto con una pluma sobre él",
-    "¿Por qué [TEMA] está ligado a [CIFRA] y nadie lo vio venir? | Imagen de un compás antiguo apuntando a un punto específico"
+    "¿Sabías que [TEMA] ocurrió cuando [CIFRA] se hizo realidad? | Imagen de un mapa antiguo con un punto rojo resaltado",
+    "[TEMA] se reveló cuando [CIFRA] se volvió real, ¿puedes creerlo? | Imagen de una puerta antigua con una luz tenue detrás",
+    "¿Te imaginas que [TEMA] se descubrió cuando [CIFRA] se concretó? | Imagen de un pergamino antiguo con símbolos misteriosos",
+    "[TEMA] se manifestó cuando [CIFRA] se cumplió, ¿qué opinas? | Imagen de una brújula antigua apuntando a un punto desconocido",
+    "¿Qué pasaría si [TEMA] se revelara cuando [CIFRA] se hiciera posible? | Imagen de una lámpara de aceite antigua iluminando un pergamino"
   ],
   "mejorasGuion": [
-    "1️⃣ Gancho más impactante: cambia la apertura a una pregunta directa que genere curiosidad, por ejemplo: \"¿Qué secreto guarda una tela que ha desconcertado a científicos durante 600 años?\" y añade un emoji relevante para",
-    "2️⃣ Ritmo y estructura: divide el guion en bloques claros (introducción, cronología breve, descubrimiento clave, pregunta final). Usa transiciones breves y repite la frase clave \"secreto\" o \"enigma\" para reforzar el tema",
-    "3️⃣ Cierre con CTA potente: termina con una invitación específica, como \"¿Crees que la tela revelará su origen? Déjanos tu teoría en los comentarios y suscríbete para descubrir más misterios sin resolver. ¡Nos vemos en e"
+    "1. Gancho más impactante y breve: cambia el título a algo como \"🚢 ¿Por qué el Titanic tenía solo 1,178 botes salvavidas?\" para cumplir la regla de <10 palabras y usar emoji y pregunta. 2. Ritmo: inserta pausas cortas y "
   ],
   "temas": [
-    "The Mystery of the Oak Island Treasure",
-    "The Greenhouse Effect of the Great Barrier Reef",
-    "The Mystery of the Voynich Manuscript",
-    "The Enigma of the Bloop Sound",
-    "The Mystery of the Tunguska Event"
+    "The Bloop",
+    "The Green Lake of the Andes",
+    "The Great Stink of 1858",
+    "Lake Nyos",
+    "The Moving Rocks of Death Valley"
   ],
   "titulos": [
-    "¿Cuántas veces…?",
-    "¿Qué pasó cuando…?",
-    "¿Sabías que…?",
-    "¿Cómo… y…?"
+    "Una [ser] necesita [número] horas para [acción]",
+    "[Animal] que [verbo] [número]% de [resultado]",
+    "[Objeto] que [verbo] [número]% más",
+    "El [objeto] que [evento] cuando [condición]"
   ],
-  "fecha": "2026-12-29T07:36:50.954Z",
+  "fecha": "2026-12-29T20:23:40.055Z",
   "iniciativas": [
     "Valentina (Directora de contenido): Crear un documento de visión creativa con ejemplos visuales que podamos usar como guía antes de obtener métricas.",
     "Carolina (Coordinador de producción): Diseñar un cronograma modular con hitos de 12 h y buffers de tiempo para cada fase del guion.",
