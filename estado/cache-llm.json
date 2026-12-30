@@ -1,34 +1,4 @@
 {
- "c730a8680724a0f88f93": {
-  "texto": "{\"items\":[{\"id\":\"ODyUFkzCE9M\",\"apto\":true,\"motivo\":\"El video explica un comportamiento real y verificable de los gatos\",\"tema\":\"Los gatos hacen un movimiento ondulatorio antes de saltar para calibrar su salto y equilibrar su cuerpo\",\"familia\":\"animal\",\"gancho\":\"pregunta imposible\",\"busqueda\":\"why do cats wiggle before jumping\"}]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797653426528
- },
- "b0daa7d76ffcedb94186": {
-  "texto": "{\"titulo\":\"Jeans que son dos veces más rígidos que el algodón\",\"ganchoTexto\":\"DOS VECES MÁS RÍGIDO\\nEL SECRETO DEL DENIM\",\"resumen\":\"Descubre por qué tus jeans nuevos se sienten como una armadura.\",\"hashtags\":[\"#denim\",\"#jeans\",\"#rigidez\",\"#moda\",\"#textil\"],\"escenas\":[\"¿Sabías que los jeans pueden ser hasta dos veces más rígidos que los usados?\",\"Este rigor proviene del almidón llamado 'sizing' que se aplica antes del tejido, protegiendo las fibras bajo alta tensión durante el proceso.\",\"Además, el hilo de trama se tiñe de índigo, creando el azul exterior, mientras la rigidez intencional permite que el desgaste produzca marcas únicas.\",\"Esa dureza no es defecto, es la base para crear tus desgastes personalizados.\",\"¿Prefieres jeans veces rígidos para estilo o comodidad? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797653444268
- },
- "e9c33de297ceed765771": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Los jeans pueden ser hasta dos veces más rígidos que los usados\",\n    \"Dos veces más rígido que el algodón\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Uso del término en inglés \\\"sizing\\\"\",\n    \"Frase incompleta o poco clara: \\\"jeans veces rígidos\\\"\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797653444821
- },
- "96f54ea4703fbc73e8f9": {
-  "texto": "{\n  \"titulo\": \"Denim rígido y sus marcas únicas tras más de dos décadas\",\n  \"ganchoTexto\": \"DENIM RÍGIDO\\nMAS DE 2 DÉCADAS\",\n  \"resumen\": \"Aprende el secreto detrás de la dureza de tus jeans y su impacto en tu look.\",\n  \"hashtags\": [\"#denim\", \"#jeans\", \"#algodón\", \"#textil\", \"#moda\"],\n  \"escenas\": [\n    \"¿Sabías que el almidón 'sizing' se usa en denim durante más de dos décadas?\",\n    \"Este recubrimiento protege las fibras bajo alta tensión en el telar, evitando roturas y creando una tela rígida para futuros diseños únicos.\",\n    \"El hilo de trama se tiñe de índigo, mientras el tejido rígido permite que el desgaste produzca marcas de desvanecimiento únicas en cada par.\",\n    \"Esa dureza es la base para crear tus propios desgastes personalizados únicos auténticos.\",\n    \"¿Prefieres jeans rígidos para estilo o comodidad? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797653445726
- },
- "c45c94020e3eb992ba7d": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797653446622
- },
  "b906f8343263027bf8bb": {
   "texto": "{\n  \"titulo\": \"Jabalí detecta comida bajo tierra durante 3 horas\",\n  \"ganchoTexto\": \"OLOR DE MAGGI\\n3 HORAS\",\n  \"resumen\": \"El sorprendente perfume de los jabalíes revela su asombroso sentido del olfato.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#naturaleza\", \"#animales\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que el olor de los jabalíes puede persistir varias horas?\",\n    \"Ese aroma recuerda al condimento Maggi, aunque los animales no lo comen, proviene de compuestos de su sudor naturalmente en el.\",\n    \"Curiosamente, durante la temporada de apareamiento, los jabalíes pueden atraer a otros con ese mismo olor, y el Maggi los fascina por su glutamato.\",\n    \"Así, su increíble sentido olfativo les permite detectar alimentos enterrados a gran profundidad.\",\n    \"¿Olerían mejor que un perro o que un humano? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1768,35 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798647080713
+ },
+ "11a71d606daf59cb6d6b": {
+  "texto": "{\"titulo\":\"Útero que crece 500 veces y llega al tamaño de una sandía\",\"ganchoTexto\":\"EXPANSIÓN 500X\\nTAMAÑO SANDÍA\",\"resumen\":\"Observa la increíble transformación del útero a lo largo del embarazo.\",\"hashtags\":[\"#embarazo\",\"#útero\",\"#gestación\",\"#cuerpo\",\"#salud\"],\"escenas\":[\"¿Sabías que el útero se expande 500 veces su volumen original durante el embarazo?\",\"Al tercer trimestre, el órgano alcanza el tamaño de una sandía, ocupando el espacio desde el pubis hasta la zona de costillas.\",\"A medida que se expande, empuja órganos internos, provoca que el ombligo sobresalga y genera tensiones musculares que se sienten como dolores leves habituales.\",\"Tras el parto, el útero vuelve a su tamaño inicial en seis semanas.\",\"¿Crees que milagro es natural o ilusión? Comparte video con un amigo que haría lo mismo, también sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798654290214
+ },
+ "238432722a71511f0300": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[\"¿Crees que milagro es natural o ilusión? (falta artículo y concordancia)\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798654290979
+ },
+ "0d0c990ab1d8328d385e": {
+  "texto": "{\"titulo\":\"El útero que crece 500 veces y llega al tamaño de una sandía\",\"ganchoTexto\":\"ÚTERO 500 VECES\\nCRECIMIENTO ENORME\",\"resumen\":\"El útero se expande 500 veces su volumen original y llega al tamaño de una sandía durante el embarazo.\",\"hashtags\":[\"#embarazo\",\"#uterino\",\"#crecimiento\",\"#sanidad\",\"#biología\"],\"escenas\":[\"¿Sabías que el útero crece 500 veces su volumen original durante el embarazo exactamente?\",\"Al 12 semanas, el útero pasa de tamaño de naranja a una papaya, saliendo del pelvis y se expande en el abdomen\",\"En el tercer trimestre, el órgano alcanza el tamaño de una sandía, extendiéndose del pubis hasta la zona de las costillas y presionando los\"],\"escenas\":[\"Esta expansión empuja órganos, provoca ombligo saliente y tensiones musculares y dolores leve.\",\"¿Es este milagro o simple fisiología? Comparte este video con un amigo que haría lo mismo, sígueme ahora.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798654292961
+ },
+ "d3acefa683e2891000b1": {
+  "texto": "{\"titulo\":\"El útero que crece hasta 5 litros como una sandía\",\"ganchoTexto\":\"5 LITROS DE CRECIMIENTO\\nSANDÍA EN TRIMESTRE\",\"resumen\":\"Conoce la increíble transformación del útero durante el embarazo y sorpréndete con su tamaño.\",\"hashtags\":[\"#uterio\",\"#embarazo\",\"#transformacion\",\"#salud\",\"#biologia\"],\"escenas\":[\"¿Sabías que el útero crece hasta 5 litros durante el embarazo en el tercer trimestre, expandiéndose como una sandía gigantesca de\",\"A los 12 semanas, su tamaño alcanza el de una toronja, y empieza a sobresalir del pelvis, empujando órganos internos y dolor.\",\"En el segundo trimestre, se convierte en una papaya, desplazando el ombligo y generando tensiones que provocan dolores en espalda y abdomen musculares.\",\"Punto culminante es cuando el útero alcanza el tamaño de una sandía enorme.\",\"¿Estás listo para ver abdomen crecer como una sandía? Comparte video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798654294941
+ },
+ "74010b2197a840d8d35c": {
+  "texto": "{\r\n  \"titulo\": \"Útero crece 500 veces hasta ser sandía\",\r\n  \"ganchoTexto\": \"ÚTERO CRECIDO\\n500 VECES\",\r\n  \"resumen\": \"El útero se expande de forma extraordinaria durante el embarazo, aumentando su volumen 500 veces.\",\r\n  \"hashtags\": [\"#Útero\", \"#Embarazo\", \"#Crecimiento\", \"#Sandía\", \"#Cuerpo\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que el útero crece 500 veces durante el embarazo?.\",\r\n    \"Pasa del tamaño de una pera a una sandía, empujando órganos internos.\",\r\n    \"En el segundo trimestre, ya no cabe en la pelvis y causa dolores.\",\r\n    \"Al final, el útero llega a los 5 litros, listo para el parto.\",\r\n    \"¿Maravilla o pesadilla? Comparte este video con un amigo que haría lo mismo, sígueme\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798654298788
  }
 }

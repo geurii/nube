@@ -7266,9 +7266,9 @@
    },
    "estado": "libre",
    "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-30T18:06:14.978Z",
-   "cambiado": "2026-12-30T06:06:14.978Z"
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-31T06:10:22.495Z",
+   "cambiado": "2026-12-30T18:10:22.495Z"
   },
   {
    "id": "j11rtyWZO1s",
@@ -7928,10 +7928,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 113 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-30T18:09:04.157Z",
-   "cambiado": "2026-12-30T06:09:04.157Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 62 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-31T06:11:38.796Z",
+   "cambiado": "2026-12-30T18:11:38.796Z"
   },
   {
    "id": "GAxt43Sdwu0",
