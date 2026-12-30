@@ -582,7 +582,7 @@
       "texto": "¿Sabías que Karol G sorprendió a su público con un baile inesperado en su concierto? El momento, grabado por un fan, se volvió viral, acumulando 2.154.198 vistas en menos de 24 horas, y generó miles de comentarios curiosos. Según infobae.com, el baile ocurrió durante la presentación de Young Miko, cuando ambas cantantes compartieron la pista y mostraron una química inesperada increíble. El clip, difundido por fans, muestra a Karol G abrazando a Young Miko, con miradas intensas y gestos que provocaron debate entre seguidores. El número de vistas superó los dos millones, lo que indica el gran interés de la audiencia en la interacción entre ambas artistas. El público sigue analizando detalle, y la conversación se extiende del concierto. Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Karol G",
       "turno": "2026-12-29-21",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2026-12-30T01:07:21.430Z"
     }
   ],
@@ -836,7 +836,8 @@
       "hecho": true
     },
     "2026-12-29-21": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [

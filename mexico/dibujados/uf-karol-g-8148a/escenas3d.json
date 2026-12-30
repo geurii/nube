@@ -1,0 +1,258 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7268,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0,
+     "ficha": "uf-karol-g"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0,
+     "ficha": "uf-karol-g"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "sorpresa",
+     "variante": 2,
+     "ficha": "uf-young-miko"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-karol-g"
+    },
+    {
+     "tipo": "persona",
+     "id": "persona1",
+     "lugar": "derecha",
+     "accion": "senalar",
+     "variante": 2,
+     "ficha": "uf-young-miko"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-karol-g"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-karol-g"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.5,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 5.001,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.001,
+   "hasta": 7.501,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.501,
+   "hasta": 10.002,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 10.002,
+   "hasta": 12.502,
+   "set": "s0",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.502,
+   "hasta": 14.969,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.969,
+   "hasta": 17.437,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona1"
+  },
+  {
+   "desde": 17.437,
+   "hasta": 19.904,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.904,
+   "hasta": 22.131,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 22.131,
+   "hasta": 24.359,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona1"
+  },
+  {
+   "desde": 24.359,
+   "hasta": 26.586,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.586,
+   "hasta": 29.315,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 29.315,
+   "hasta": 32.044,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 32.044,
+   "hasta": 34.527,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.527,
+   "hasta": 37.009,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 37.009,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Karol",
+   "texto": "KAROL G",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "24 horas",
+   "texto": "24 HORAS",
+   "ancla": "s0.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 1,
+   "palabra": "Young",
+   "texto": "YOUNG MIKO",
+   "ancla": "s1.persona1.cabeza",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Karol",
+   "texto": "KAROL G",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s3.monedas1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "Baile viral, ¡no te lo pierdas!"
+}
