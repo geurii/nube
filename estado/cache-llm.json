@@ -1,28 +1,4 @@
 {
- "f1cad49d570bdf894bdf": {
-  "texto": "{\n  \"titulo\": \"Lector en frío extrae 3 palabras de un desconocido\",\n  \"ganchoTexto\": \"LECTOR EN FRÍO\\nEXTRAE 3 PALABRAS\",\n  \"resumen\": \"Conoce la técnica que permite leer a extraños en cuestión de segundos.\",\n  \"hashtags\": [\"#lectura\", \"#frío\", \"#psicología\", \"#técnica\", \"#ilusión\"],\n  \"escenas\": [\n    \"¿Sabías que un lector en frío extrae exactamente tres palabras clave de un desconocido?\",\n    \"Observa su ropa, postura y tono; de ahí deduce edad, ocupación y estado emocional sin preguntar nada y posibles preocupaciones internas ocultas.\",\n    \"Logra acertar una de cada siete afirmaciones, mientras que los fallos son descartados rápidamente por la mente que busca patrones en el subconsciente humano.\",\n    \"Todo proviene de las respuestas del propio sujeto, no de verdadera lectura mental.\",\n    \"¿Manipulación deliberada o talento natural? Comparte este video con un amigo que haría lo mismo, sígueme ahora\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797614500400
- },
- "3ab91273b5a58450eb15": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"un lector en frío extrae exactamente tres palabras clave de un desconocido\",\n    \"Logra acertar una de cada siete afirmaciones\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797614501266
- },
- "bf945aa87344fef3e2da": {
-  "texto": "{\"titulo\":\"Jabalí olfatea comida enterrada a 2 metros bajo tierra\",\"ganchoTexto\":\"OLFA A 2 METROS\\nSABER INCREÍBLE\",\"resumen\":\"Descubre el asombroso sentido del olfato del jabalí salvaje.\",\"hashtags\":[\"#jabalí\",\"#olfato\",\"#naturaleza\",\"#curiosidad\",\"#animales\"],\"escenas\":[\"¿Sabías que el jabalí puede oler comida enterrada a 2 metros de profundidad? Ese olfato supera al de muchos depredadores del bosque.\",\"Los jabalíes detectan la presencia humana a casi un kilómetro, antes de ser vistos. El viento lleva su olor rápidamente sobre todo.\",\"Durante la época de celo, su cuerpo emite un aroma parecido al condimento Maggi, sorprendente para los caminantes. Puede atraerlos si lo hueles también.\",\"El fuerte olor no proviene de su dieta, sino de compuestos corporales naturales.\",\"¿Prefieres evitar el olor o usarlo como cebo? Comparte este video con amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797614544045
- },
- "503fe83d581c5d2e1de1": {
-  "texto": "{\n  \"titulo\": \"Jabalí huele comida enterrada a dos metros bajo tierra\",\n  \"ganchoTexto\": \"OLFA ALIMENTOS\\nA 2 METROS\",\n  \"resumen\": \"Aprende el sorprendente truco del jabalí para encontrar comida bajo tierra.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#bosque\", \"#caza\", \"#naturaleza\"],\n  \"escenas\": [\n    \"¿Sabías que el jabalí puede oler alimentos enterrados a dos metros de profundidad?\",\n    \"Los jabalíes detectan el olor humano desde entre 500 metros y un kilómetro, mucho antes de ser vistos en cualquier condición forestal.\",\n    \"Durante la temporada de celo, su cuerpo libera compuestos que huelen a Maggi, atrayendo incluso a humanos curiosos con gran intensidad en los bosques.\",\n    \"Ese aroma proviene de sustancias corporales, no de su alimentación de hierbas salvaje.\",\n    \"¿Hueles Maggi o evitas el jabalí? Comparte este video con un amigo que haría lo mismo, sígueme ahora\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797614544828
- },
  "23679dc2a2da8b79607c": {
   "texto": "{\n  \"no_respaldadas\": [\n    \"El jabalí puede oler alimentos enterrados a dos metros de profundidad\",\n    \"Durante la temporada de celo, su cuerpo libera compuestos que huelen a Maggi, atrayendo incluso a humanos curiosos con gran intensidad en los bosques\",\n    \"Jabalí huele comida enterrada a dos metros bajo tierra (título)\",\n    \"OLFA ALIMENTOS / A 2 METROS (titular en pantalla)\"\n  ],\n  \"nombres_de_personas\": [\n    \"Derk Ehlert\",\n    \"Konstantin Börner\"\n  ],\n  \"errores_de_idioma\": []\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1774,29 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798610944152
+ },
+ "3781fd1b3518ef00a3eb": {
+  "texto": "{\n  \"titulo\":\"Un mago responde 43 preguntas en 60 segundos\",\n  \"ganchoTexto\":\"MAGIA\\n43 PREGUNTAS\",\n  \"resumen\":\"Descubre cómo un solo mago logra lo imposible en menos de un minuto.\",\n  \"hashtags\":[\"#magia\",\"#preguntas\",\"#tiempo\",\"#imposible\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que un mago podría contestar 43 preguntas en solo 60 segundos?\",\n    \"Imagina que cada interrogante exige una respuesta distinta y compleja.\",\n    \"Ahora piensa que el mago lo hace sin equivocarse ni perder el aliento.\",\n    \"En realidad, la comunidad de Metafilter registró 43 comentarios en un solo hilo, pero nunca se probó tal hazaña.\",\n    \"¿Crees que es posible o solo un mito? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798614439317
+ },
+ "39f282e695d0a837de74": {
+  "texto": "{\"titulo\":\"Metafilter: 43 comentarios en un hilo, un contenedor secreto bajo Nevada\",\"ganchoTexto\":\"43 COMENTARIOS\\nEN UN HILO\",\"resumen\":\"Un hilo en Metafilter generó 43 comentarios en segundos, guardados en un contenedor de nitrógeno bajo el desierto de Nevada.\",\"hashtags\":[\"#metafilter\",\"#nitrógeno\",\"#desierto\",\"#datos\",\"#seguridad\"],\"escenas\":[\"¿Sabías que un hilo en Metafilter generó 43 comentarios en un solo tema?\",\"Imagina que cada comentario fue escrito sin usar la palabra 'comentario' y todos llegaron en menos de dos minutos tras la publicación.\",\"Ahora piensa que la comunidad también guardó los accesos y contraseñas en un contenedor de nitrógeno bajo el desierto de Nevada para futuros eventos.\",\"Si ese contenedor se rompe, los datos podrían volar como polvo al viento.\",\"¿Quieres ver cómo se desmorona la información? Comparte con un amigo que haría lo mismo de verdad, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798614440965
+ },
+ "b081343ee21ab2cf5b06": {
+  "texto": "{\r\n  \"titulo\": \"Contenedor bajo Nevada: 43 comentarios en un hilo, accesos guardados en nitrógeno\",\r\n  \"ganchoTexto\": \"43 COMENTARIOS\\nEN UN HILO\",\r\n  \"resumen\": \"Un hilo en Metafilter generó 43 comentarios en un solo tema, y la comunidad guardó los accesos en un contenedor de nitrógeno bajo el desierto de Nevada.\",\r\n  \"hashtags\": [\"#Comentarios\", \"#Hilo\", \"#Contenedor\", \"#Nitrógeno\", \"#Nevada\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que un hilo en Metafilter generó 43 comentarios en un solo tema?. Imagina que cada comentario fue escrito sin usar la palabra 'comentario' y todos llegaron en menos de dos minutos tras la publicación.\",\r\n    \"La comunidad también guardó los accesos y contraseñas en un contenedor de nitrógeno bajo el desierto de Nevada para futuros eventos.\",\r\n    \"Si ese contenedor se rompe, los datos podrían volar como polvo al viento.\",\r\n    \"Este método asegura que la información se conserve durante décadas, incluso siglos.\",\r\n    \"¿Crees que este método es seguro o arriesgado? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798614445513
+ },
+ "2cde475673e6399a11eb": {
+  "texto": "{\"titulo\":\"Hilo de 43 comentarios: accesos guardados en nitrógeno bajo Nevada\",\"ganchoTexto\":\"43 COMENTARIOS EN UN HILO\\nACCESOS BAJO NEVADA\",\"resumen\":\"Un hilo de Metafilter generó 43 comentarios, y sus accesos se guardaron en un contenedor de nitrógeno bajo el desierto de Nevada.\",\"hashtags\":[\"#Comentarios\",\"#Nevada\",\"#Nitrógeno\",\"#Contenedor\",\"#Seguridad\"],\"escenas\":[\"¿Sabías que un hilo en Metafilter generó 43 comentarios en un solo tema?. Imagina que cada uno llegó en menos de dos minutos sin usar la palabra 'comentario'.\",\"Los accesos y contraseñas se guardaron en un contenedor de nitrógeno bajo el desierto de Nevada, a varios kilómetros de profundidad.\",\"Si ese contenedor se rompe, los datos podrían volar como polvo al viento, perdiéndose para siempre.\",\"Este método asegura que la información se conserve durante décadas, incluso siglos, en caso de emergencia.\",\"¿Crees que este método es seguro o arriesgado? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798614449891
  }
 }

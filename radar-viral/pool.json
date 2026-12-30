@@ -15327,7 +15327,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": ""
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase es una PREGUNTA completa: debe cerrar con \"?\" (si no cabe en 14 palabras, simplifícala; nunca la cortes)",
+   "fallos": 1,
+   "aplazadoHasta": "2026-12-30T19:07:29.896Z",
+   "cambiado": "2026-12-30T07:07:29.896Z"
   },
   {
    "id": "lg8yU13BKuE",
