@@ -1,0 +1,76 @@
+{
+ "slug": "uf-young-miko",
+ "descripcion": "Young Miko en pixel art (rasgos tomados de su foto publica; solo los accesorios que lleva)",
+ "base": "OTRO",
+ "epoca": "artista",
+ "fotos": [],
+ "notas": "persona real y publica: caricatura en pixel art; sin acusaciones ni hechos no verificados",
+ "aprobado": true,
+ "busto": {
+  "cadena": true,
+  "plata": false,
+  "colgante": false,
+  "aretes": true,
+  "aretesPlata": true,
+  "aros": true,
+  "tatuajes": true,
+  "tatuCuello": true,
+  "tatuCara": false,
+  "liso": true,
+  "serio": false,
+  "piel": [
+   "#3c3029",
+   "#6b5549",
+   "#a2816f",
+   "#daad95",
+   "#edc3ab",
+   "#f1ceb8"
+  ],
+  "pelo": "corto",
+  "barba": "nada",
+  "gafas": false,
+  "capucha": false,
+  "uniforme": [
+   "#06090e",
+   "#0b121d",
+   "#121d2f",
+   "#192841",
+   "#203353"
+  ],
+  "peloColor": [
+   "#0d0905",
+   "#1b120b",
+   "#2c1d11",
+   "#675c54"
+  ],
+  "cara": {
+   "ancho": 1.0014117647058822,
+   "alto": 1.0446,
+   "mandibula": 0.5159905882352941,
+   "ojo": 0.9103235294117645,
+   "sep": 0.998235294117647,
+   "nariz": 0.8514494117647058,
+   "ceja": 0.7330882352941176
+  },
+  "ojoColor": [
+   98,
+   125,
+   146
+  ],
+  "cejaColor": [
+   27,
+   18,
+   11
+  ],
+  "mujer": true,
+  "peinado": "corto",
+  "peloMujer": [
+   "#0d0905",
+   "#1b120b",
+   "#2c1d11",
+   "#675c54"
+  ],
+  "labios": true,
+  "pestanas": true
+ }
+}

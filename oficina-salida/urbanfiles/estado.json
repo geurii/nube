@@ -575,6 +575,15 @@
       "turno": "2026-12-29-15",
       "estado": "listo",
       "fecha": "2026-12-29T19:07:54.909Z"
+    },
+    {
+      "slug": "uf-karol-g-8148a",
+      "titulo": "El baile viral de Karol G en el concierto de Young Miko",
+      "texto": "¿Sabías que Karol G sorprendió a su público con un baile inesperado en su concierto? El momento, grabado por un fan, se volvió viral, acumulando 2.154.198 vistas en menos de 24 horas, y generó miles de comentarios curiosos. Según infobae.com, el baile ocurrió durante la presentación de Young Miko, cuando ambas cantantes compartieron la pista y mostraron una química inesperada increíble. El clip, difundido por fans, muestra a Karol G abrazando a Young Miko, con miradas intensas y gestos que provocaron debate entre seguidores. El número de vistas superó los dos millones, lo que indica el gran interés de la audiencia en la interacción entre ambas artistas. El público sigue analizando detalle, y la conversación se extiende del concierto. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Karol G",
+      "turno": "2026-12-29-21",
+      "estado": "pendiente",
+      "fecha": "2026-12-30T01:07:21.430Z"
     }
   ],
   "slots": {
@@ -825,6 +834,9 @@
     "2026-12-29-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-29-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1073,7 +1085,11 @@
     "Nicky Jam lanza “School by Deer”: una iniciativa educativa para formar artistas - El Nuevo Día",
     "Nicky Jam lanza iniciativa educativa para formar a nuevos artistas - Diario Primicia",
     "Pau Vergara, de ‘Medellín Music Lab’ a ser telonera de Nicky Jam en el Pascual Guerrero: “Siempre he sido una chica que hace lo que se le da la gana” - Infobae",
-    "Exnovia de Nicky Jam, pone a la venta Lamborghini que el cantante le regaló - Televicentro"
+    "Exnovia de Nicky Jam, pone a la venta Lamborghini que el cantante le regaló - Televicentro",
+    "Quito se prepara para recibir a Karol G con un montaje de gran magnitud. - Machala Móvil",
+    "Karol G, la única mujer en el Top 10 de Giras de 2026 - Contramuro",
+    "Karol G se consagra como la única mujer en el top 10 de giras más exitosas de 2026 - En blanco y Negro | Noticias de Chihuahua",
+    "Karol G sigue haciendo historia en la música latina - Q'hubo Pereira"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1125,6 +1141,7 @@
     "2cfIIflIQUw",
     "jaH9yYArVy0",
     "qBc2JImoCfI",
-    "b79I_MW9PpY"
+    "b79I_MW9PpY",
+    "PCdhz9QtKms"
   ]
 }
