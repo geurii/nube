@@ -1,0 +1,213 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5351,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 3,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-bad-bunny"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-bad-bunny"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-bad-bunny"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 3.55,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 3.55,
+   "hasta": 5.713,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 5.713,
+   "hasta": 7.877,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 7.877,
+   "hasta": 10.04,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 10.04,
+   "hasta": 12.667,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.667,
+   "hasta": 15.295,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 15.295,
+   "hasta": 17.922,
+   "set": "s2",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.922,
+   "hasta": 21.011,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.011,
+   "hasta": 24.1,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.1,
+   "hasta": 26.503,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.503,
+   "hasta": 28.905,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.905,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Bad",
+   "texto": "BAD BUNNY",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "años",
+   "texto": "AÑOS",
+   "ancla": "s1.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "minutos",
+   "texto": "MINUTOS",
+   "ancla": "s2.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "Bad",
+   "texto": "BAD BUNNY",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 2,
+   "palabra": "788808 visualizaciones",
+   "texto": "788808 visualizaciones"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Número imposible de Bad Bunny"
+}
