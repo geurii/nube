@@ -15327,10 +15327,10 @@
     "por": "Groq"
    },
    "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: la primera frase es una PREGUNTA completa: debe cerrar con \"?\" (si no cabe en 14 palabras, simplifícala; nunca la cortes)",
-   "fallos": 1,
-   "aplazadoHasta": "2026-12-30T19:07:29.896Z",
-   "cambiado": "2026-12-30T07:07:29.896Z"
+   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 65 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "fallos": 2,
+   "aplazadoHasta": "2026-12-31T07:11:47.614Z",
+   "cambiado": "2026-12-30T19:11:47.614Z"
   },
   {
    "id": "lg8yU13BKuE",

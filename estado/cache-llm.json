@@ -1,22 +1,4 @@
 {
- "b906f8343263027bf8bb": {
-  "texto": "{\n  \"titulo\": \"Jabalí detecta comida bajo tierra durante 3 horas\",\n  \"ganchoTexto\": \"OLOR DE MAGGI\\n3 HORAS\",\n  \"resumen\": \"El sorprendente perfume de los jabalíes revela su asombroso sentido del olfato.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#naturaleza\", \"#animales\", \"#curiosidad\"],\n  \"escenas\": [\n    \"¿Sabías que el olor de los jabalíes puede persistir varias horas?\",\n    \"Ese aroma recuerda al condimento Maggi, aunque los animales no lo comen, proviene de compuestos de su sudor naturalmente en el.\",\n    \"Curiosamente, durante la temporada de apareamiento, los jabalíes pueden atraer a otros con ese mismo olor, y el Maggi los fascina por su glutamato.\",\n    \"Así, su increíble sentido olfativo les permite detectar alimentos enterrados a gran profundidad.\",\n    \"¿Olerían mejor que un perro o que un humano? Comparte este video con amigo que haría mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797674910267
- },
- "8e93e3506ffc4a8a3022": {
-  "texto": "{\n  \"titulo\":\"Jabalí detecta alimento a 2 metros bajo tierra\",\n  \"ganchoTexto\":\"OLOR INCREÍBLE\\nA 2 METROS\",\n  \"resumen\":\"Descubre el sorprendente poder olfativo del jabalí salvaje.\",\n  \"hashtags\":[\"#jabalí\",\"#olfato\",\"#naturaleza\",\"#animales\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que un jabalí puede oler alimentos enterrados a 2 metros de profundidad?\",\n    \"Ese fuerte aroma, similar al condimento Maggi, puede permanecer en el aire durante varias horas después de que el animal pasa cerca.\",\n    \"Su agudo sentido olfativo les permite localizar raíces y frutas bajo tierra, detectando olores a profundidades que superan los dos metros con precisión asombrosa.\",\n    \"Curiosamente, el mismo olor los atrae al condimento Maggi por su glutamato natural.\",\n    \"¿Preferirías seguir su rastro o evitarlo? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797674912361
- },
- "76ae873efac033532403": {
-  "texto": "{\"titulo\":\"Jabalí detecta alimento a 2 metros bajo tierra\",\"ganchoTexto\":\"Jabalí\\ndetecta a 2m\",\"resumen\":\"El olfato del jabalí salvaje lo hace capaz de localizar comida enterrada a dos metros de profundidad.\",\"hashtags\":[\"jabalí\",\"olfato\",\"naturaleza\",\"bosque\",\"sabiduría\"],\"escenas\":[\"¿Sabías que un jabalí puede oler alimentos enterrados a 2 metros de profundidad?\",\"Ese aroma, parecido al condimento Maggi, permanece en el aire varias horas después de su paso.\",\"El jabalí usa su sentido olfativo para localizar raíces y frutas a profundidades superiores a los dos metros con precisión asombrosa.\",\"El mismo olor atrae al jabalí al condimento Maggi por su glutamato natural, pero debe evitarlo para no provocar agresión.\",\"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797674913376
- },
  "78a1560cbaaed1340e9f": {
   "texto": "{\n  \"titulo\": \"Jabalí detecta alimento a 2 metros bajo tierra\",\n  \"ganchoTexto\": \"OLFATO INCREÍBLE\\n2 METROS PROFUNDOS\",\n  \"resumen\": \"Una nariz que huele a dos metros bajo tierra te sorprenderá.\",\n  \"hashtags\": [\"#jabalí\", \"#olfato\", \"#naturaleza\", \"#bosque\", \"#animales\"],\n  \"escenas\": [\n    \"¿Sabías que un jabalí puede oler alimentos enterrados a 2 metros exactamente de profundidad?\",\n    \"Ese aroma, parecido al condimento Maggi, permanece en el aire varias horas después de su paso.\",\n    \"El jabalí usa su sentido olfativo para localizar raíces y frutas a profundidades superiores a los dos metros con precisión asombrosa.\",\n    \"El mismo olor atrae al jabalí al condimento Maggi por su glutamato natural, pero debe evitarlo para no provocar agresión.\",\n    \"¿Atraer o ahuyentar? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1780,23 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798654298788
+ },
+ "fa8cadacacb3a9fbba62": {
+  "texto": "{\"error\":\"No se puede generar el guion solicitado porque el texto fuente no contiene datos verificables y concretos sobre un hecho que permita formular una pregunta imposible con un número real. Se requiere información factual específica para cumplir las reglas del formato.\"}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798657906252
+ },
+ "b3075229365ee8f311b6": {
+  "texto": "{\n  \"titulo\":\"¿Qué pasaría si una partícula cruzara 5 km de sangre?\",\n  \"ganchoTexto\":\"PARTICULA\\n5 KM DE SANGRE\",\n  \"resumen\":\"Explora el extraño viaje de una partícula dentro del torrente sanguíneo humano.\",\n  \"hashtags\":[\"#sangre\",\"#particula\",\"#cuerpo\",\"#biologia\",\"#curiosidad\"],\n  \"escenas\":[\n    \"¿Sabías que una partícula podría recorrer 5 km dentro del torrente sanguíneo humano?\",\n    \"Al moverse, la partícula chocaría contra glóbulos rojos que circulan a 5 km/h.\",\n    \"Ese choque provocaría micro‑turbulencias que alterarían la presión en arterias menores.\",\n    \"En realidad, el cuerpo regula el flujo y la partícula sería arrastrada sin daño.\",\n    \"¿Impresionante o imposible? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798657907072
+ },
+ "13a4593ce5f2dc66594e": {
+  "texto": "{\n  \"error\": \"No se pueden crear las escenas solicitadas porque el texto fuente proporcionado no contiene ningún dato sobre partículas en el torrente sanguíneo humano. Sin información verificable no es posible cumplir con las reglas establecidas.\"\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798657907605
  }
 }
