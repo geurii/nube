@@ -1,70 +1,4 @@
 {
- "325e07e5807f5facd21c": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Falta de acento en \\\"¿Sabias que tu cuerpo respira entre 12 y 20 veces por minuto?\\\" (debe ser \\\"¿Sabías...?\\\")\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797592726108
- },
- "0404f1d011f0ea0c1d2c": {
-  "texto": "{\"titulo\":\"Cuerpo respirando 12‑20 veces por minuto en modo automático\",\"ganchoTexto\":\"RESPIRAS SIN VER\\n12‑20 VEZES POR MIN\",\"resumen\":\"Tu cerebro regula cada inhalación sin que te des cuenta, incluso mientras duermes.\",\"hashtags\":[\"#respiración\",\"#cerebro\",\"#autónomo\",\"#diafragma\",\"#ritmo\"],\"escenas\":[\"¿Sabías que tu cuerpo respira entre 12 y 20 veces por minuto? Lo hace sin que lo percibas jamás en reposo.\",\"El tronco encefálico envía impulsos constantes al diafragma y a los músculos intercostales, manteniendo el ritmo respiratorio incluso mientras duermes sin pausa.\",\"Puedes hablar, cantar o contener la respiración a voluntad, pero cuando el CO₂ supera el umbral, el cerebro fuerza una inhalación inmediata sin duda.\",\"Así, tu mente alterna entre modo automático y manual según la necesidad total.\",\"¿Controlas tu respiración o la dejas al piloto automático? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797592787814
- },
- "ebe8cb7eec744188bc01": {
-  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797592788664
- },
- "4ffa12220cad5561aff4": {
-  "texto": "{\n  \"titulo\": \"Lata de 17 oz con compartimento secreto de 500 ml\",\n  \"ganchoTexto\": \"LATA DE 17 OZ\\n500 ML SECRETO\",\n  \"resumen\": \"Una lata que parece normal pero guarda medio litro en su interior.\",\n  \"hashtags\": [\"#latas\", \"#ocultos\", \"#diversion\", \"#seguridad\", \"#sorpresa\"],\n  \"escenas\": [\n    \"¿Sabías que una lata de 17 oz puede esconder un compartimento secreto de 500 ml? Esa característica sorprende a muchos en cualquier lugar.\",\n    \"En la Cámara de Representantes, los republicanos usaron boletas de madera para una encuesta sobre la propuesta de impuesto a la gasolina.\",\n    \"Estas latas disfrazadas pueden colocarse en neveras, cajones o incluso bajo el lavabo, pasando desapercibidas como cualquier bebida en la oficina o el coche.\",\n    \"El interior sirve para guardar objetos valiosos sin que nadie lo note realmente.\",\n    \"¿Ingenio o truco para descubrir? Ahora rápidamente Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797610878657
- },
- "6a7afef85d74c59f9626": {
-  "texto": "{\"titulo\":\"Persona guarda dinero en lata de refresco de 17 oz\",\"ganchoTexto\":\"LATA CON 500ML\\nOCULTA\",\"resumen\":\"Una lata de refresco puede ser tu mejor aliado para guardar objetos sin que nadie lo note\",\"hashtags\":[\"#latas\",\"#escondite\",\"#trucos\",\"#viajes\",\"#seguridad\"],\"escenas\":[\"¿Sabías que una lata de 17 oz oculta un compartimento de 500 ml?\",\"Estas latas disfrazadas se venden como refrescos y pueden colocarse en neveras, cajones o bajo el lavabo sin ser detectadas por nadie\",\"Además, su interior resistente permite guardar objetos valiosos como llaves, dinero o medicinas, manteniéndolos a salvo durante viajes largos en cualquier entorno sin sospechas\",\"El compartimento está bajo la tapa y se abre al desenroscar la lata\",\"¿Prefieres la lata o la caja segura? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797610882020
- },
- "31fca92f01d60bf42a57": {
-  "texto": "{\"titulo\":\"Lata de 17 oz que guarda 500 ml de tesoro\",\"ganchoTexto\":\"LATA DE 17 OZ\\nOCULTA 500 ML\",\"resumen\":\"Una lata de refresco común se convierte en un escondite secreto para tus objetos más valiosos.\",\"hashtags\":[\"#lata\",\"#tesoro\",\"#seguridad\",\"#oculto\",\"#sorpresa\"],\"escenas\":[\"¿Sabías que una lata de 17 oz oculta 500 ml de espacio?\",\"Estas latas disfrazadas se venden como refrescos y pueden colocarse en neveras, cajones o bajo el lavabo sin ser detectadas por nadie.\",\"Además, su interior resistente permite guardar objetos valiosos como llaves, dinero o medicinas, manteniéndolos a salvo durante viajes largos en cualquier entorno sin sospechas.\",\"El compartimento está bajo la tapa y se abre al desenroscar la lata.\",\"¿Prefieres la lata o la caja segura? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797610882878
- },
- "134c72eadd21a399eb47": {
-  "texto": "{\n  \"no_respaldadas\": [\n    \"Una lata de 17 oz oculta 500 ml de espacio\",\n    \"Estas latas disfrazadas se venden como refrescos y pueden colocarse en neveras, cajones o bajo el lavabo sin ser detectadas por nadie\",\n    \"Su interior resistente permite guardar objetos valiosos como llaves, dinero o medicinas, manteniéndolos a salvo durante viajes largos en cualquier entorno sin sospechas\",\n    \"El compartimento está bajo la tapa y se abre al desenroscar la lata\",\n    \"¿Prefieres la lata o la caja segura?\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": []\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797610883252
- },
- "9b0a9d6e8800fdfdabe2": {
-  "texto": "{\n  \"titulo\": \"Lata de 17 oz que esconde 500 ml\",\n  \"ganchoTexto\": \"LATA CON ESPACIO\\n500 ML\",\n  \"resumen\": \"Una lata común oculta más de lo que imaginas, conoce su truco.\",\n  \"hashtags\": [\"#latas\", \"#ocultos\", \"#truco\", \"#viaje\", \"#seguridad\"],\n  \"escenas\": [\n    \"¿Sabías que una lata de 17 oz puede esconder 500 ml de objetos?\",\n    \"Estas latas aparentan ser refrescos comunes y se pueden colocar en el refrigerador, la despensa o bajo el lavabo sin levantar sospecha.\",\n    \"Su interior resistente permite ocultar llaves, dinero o medicinas, manteniéndolos seguros durante viajes largos o en cualquier entorno sin que nadie lo note realmente.\",\n    \"El compartimento está bajo la tapa y se abre al desenroscar la lata.\",\n    \"¿Lata disimulada o simple contenedor realmente seguro? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797610884077
- },
- "0092e7cd3fe033e3c98f": {
-  "texto": "{\n  \"titulo\":\"Pista inclinada de portaaviones y su número mágico 1951\",\n  \"ganchoTexto\":\"PISTA INCLINADA\\n1951 INGENIO\",\n  \"resumen\":\"Descubre por qué los portaaviones usan una pista en ángulo y cómo cambió la aviación naval.\",\n  \"hashtags\":[\"#portaaviones\",\"#aviación\",\"#ingenio\",\"#historia\",\"#tecnología\"],\n  \"escenas\":[\n    \"¿Sabías que en 1951 se diseñó una pista inclinada para portaaviones?\",\n    \"El ángulo permite que avión que falla el gancho tenga espacio para acelerar y despegar sin chocar con los que están estacionados.\",\n    \"Así, el diseño angular conserva todo el espacio de estacionamiento en cubierta, evitando sacrificar aviones que esperan su turno durante las operaciones diarias completas.\",\n    \"Dennis Cambell, almirante británico, diseñó la pista y mostró a EE.UU. en 1951.\",\n    \"¿Ingenio o necesidad, cuál elegirías? Comparte este video con un amigo que haría lo mismo, en redes sígueme\"\n  ]\n}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797610901006
- },
- "9775d40b3b0d3d93774d": {
-  "texto": "{\"titulo\":\"Pista inclinada de portaaviones: 8 grados de ingenio\",\"ganchoTexto\":\"PISTA DE 8 GRADOS\\nINGENIO NAVAL\",\"resumen\":\"La inclinación de 8 grados evita colisiones y maximiza la cubierta\",\"hashtags\":[\"#portaviones\",\"#ángulo\",\"#seguridad\",\"#innovación\",\"#aviación\"],\"escenas\":[\"¿Sabías que una pista de portaaviones está inclinada 8 grados en 1951?\",\"Esto permite que un avión que no atrape el gancho tenga espacio para acelerar y despegar sin chocar, reduciendo riesgos.\",\"El ángulo evita que los aviones estacionados pierdan su lugar, maximizando la capacidad de la cubierta y manteniendo la eficiencia en cada operación.\",\"Inventado por un almirante británico, el diseño se presentó a EE. UU. en 1951 y sigue vigente, salvando cientos de vidas.\",\"¿Ingenio o necesidad? Comparte este video con un amigo que haría lo mismo, sin duda sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797610903159
- },
- "0767c61532d7917d8249": {
-  "texto": "{\n  \"titulo\": \"Almirante británico diseña pista inclinada para portaaviones en 1951\",\n  \"ganchoTexto\": \"PISTA INCLINADA\\nEN 1951\",\n  \"resumen\": \"Una simple inclinación cambió la forma de operar los portaaviones para siempre.\",\n  \"hashtags\": [\"#portaaviones\", \"#aviación\", \"#ingeniería\", \"#historia\", \"#naval\"],\n  \"escenas\": [\n    \"¿Sabías que en 1951 se diseñó una pista de portaaviones inclinada?\",\n    \"Ese ángulo permite que un avión que no enganche el cable tenga espacio para acelerar y despegar sin chocar con los estacionados.\",\n    \"Así se evita que los aviones en cubierta pierdan su lugar, maximizando la capacidad del deck y manteniendo la eficiencia en cada operación.\",\n    \"Un almirante británico propuso el diseño y EE. UU. lo adoptó en 1951.\",\n    \"¿Ingenio o necesidad en la aviación? Comparte este video con un amigo que haría lo mismo, por sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797610904110
- },
  "eea25ddb711dd521a819": {
   "texto": "{\n  \"titulo\": \"Pista inclinada del portaaviones en 1951\",\n  \"ganchoTexto\": \"PISTA INCLINADA\\nEN 1951\",\n  \"resumen\": \"Descubre cómo una simple inclinación revolucionó la aviación naval.\",\n  \"hashtags\": [\"#portaaviones\", \"#aviación\", \"#ángulo\", \"#historia\", \"#tecnología\"],\n  \"escenas\": [\n    \"¿Sabías que la pista de los portaaviones se inclinó en 1951?\",\n    \"Ese ángulo brinda a los aviones que fallan el enganche espacio para acelerar y despegar sin chocar con los que están estacionados.\",\n    \"Así, la cubierta no pierde espacio de estacionamiento y se maximiza la capacidad de carga, manteniendo la eficiencia en cada operación aérea sobre mar.\",\n    \"Un almirante británico ideó el diseño y EE. UU. lo adoptó ese año.\",\n    \"¿Ingenio o necesidad en la aviación? Comparte este video con un amigo que haría lo mismo, y sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1732,71 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-120b",
   "ts": 1798517472961
+ },
+ "a136e39d6812afb89a42": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"zCFZ7-oi-Us\",\n      \"apto\": true,\n      \"motivo\": \"Explica un proceso biológico real y verificable\",\n      \"tema\": \"Cómo el cuerpo humano detiene el sangrado tras un corte mediante la coagulación\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"how does blood clotting stop bleeding after a cut\"\n    },\n    {\n      \"id\": \"jbRFhlsBAzw\",\n      \"apto\": true,\n      \"motivo\": \"Describe una cirugía real y su funcionamiento\",\n      \"tema\": \"Funcionamiento de la cirugía de la mano de Krukenberg\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"Krukenberg hand surgery how it works\"\n    },\n    {\n      \"id\": \"jPm4ES1i3Hw\",\n      \"apto\": true,\n      \"motivo\": \"Presenta un experimento hipotético basado en datos anatómicos reales\",\n      \"tema\": \"Altura que alcanzaría una torre formada apilando todos los huesos y órganos humanos\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"número enorme\",\n      \"busqueda\": \"height of tower made from all human bones and organs\"\n    },\n    {\n      \"id\": \"pRXYNowoTlg\",\n      \"apto\": true,\n      \"motivo\": \"Investiga una diferencia metabólica real entre personas\",\n      \"tema\": \"Por qué algunas personas pueden comer mucho y no ganar peso según estudios de metabolismo\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"why some people stay skinny despite eating a lot metabolism study\"\n    },\n    {\n      \"id\": \"LNyirYIHWKY\",\n      \"apto\": true,\n      \"motivo\": \"Explica paso a paso un proceso fisiológico real\",\n      \"tema\": \"Qué ocurre en el cuerpo al beber un vaso de agua, desde la boca hasta la absorción\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"what happens in the body when you drink a glass of water\"\n    },\n    {\n      \"id\": \"lu3PNXbyEz0\",\n      \"apto\": true,\n      \"motivo\": \"Describe un escenario hipotético basado en la biología real\",\n      \"tema\": \"Qué sucedería si una partícula entrara en el torrente sanguíneo humano\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"what would happen if something entered the human bloodstream\"\n    },\n    {\n      \"id\": \"SYOAto2EtL4\",\n      \"apto\": true,\n      \"motivo\": \"Desmiente un mito con datos reales de gasto calórico\",\n      \"tema\": \"Cuántas calorías quema realmente un minuto de plank diario\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"contradicción\",\n      \"busqueda\": \"calories burned by one minute plank per day\"\n    },\n    {\n      \"id\": \"QIsNBfrFPEI\",\n      \"apto\": true,\n      \"motivo\": \"Muestra cambios corporales reales durante el embarazo\",\n      \"tema\": \"Cómo el embarazo expande el útero al tamaño de una sandía y comprime órganos internos\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"pregnancy uterus size watermelon organ compression\"\n    },\n    {\n      \"id\": \"0jWlk7NGzVE\",\n      \"apto\": false,\n      \"motivo\": \"Contenido centrado en una entrevista de ficción, no hay hecho verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"wdcoZdS9eJ4\",\n      \"apto\": false,\n      \"motivo\": \"Video promocional de una historia ficticia sin dato real\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"f6zcGKEGEmo\",\n      \"apto\": false,\n      \"motivo\": \"Historia de terror sin base real ni verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"K_i6n5TS7PM\",\n      \"apto\": true,\n      \"motivo\": \"Explica un proceso biológico real de los brackets\",\n      \"tema\": \"Cómo los brackets provocan que el hueso dental se reabsorba y se regenere para mover los dientes\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"transformación\",\n      \"busqueda\": \"how braces cause bone remodeling around teeth\"\n    },\n    {\n      \"id\": \"JeemQS7E0UU\",\n      \"apto\": false,\n      \"motivo\": \"Video promocional de software, no contiene hecho real verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"PZ5LuP-WkLw\",\n      \"apto\": false,\n      \"motivo\": \"Contenido publicitario de un gadget, sin hecho real concreto\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"bVryLa6MDBk\",\n      \"apto\": false,\n      \"motivo\": \"Promoción de herramienta, no presenta hecho verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798603554447
+ },
+ "c34a32584120740ec047": {
+  "texto": "{\r\n  \"titulo\":\"Parche con agujas que detiene el sangrado en 1.3 minutos\",\r\n  \"ganchoTexto\":\"¿SABÍAS QUE EXISTE\\nUN PARCHE QUE DETIENE\\nEL SANGRADO EN 1.3 MINUTOS?\",\r\n  \"resumen\":\"Un parche con agujas microscópicas detiene el sangrado en tiempo récord.\",\r\n  \"hashtags\":[\"#Sangrado\",\"#Parche\",\"#Agujas\",\"#Coagulación\",\"#Heridas\"],\r\n  \"escenas\":[\"¿Sabías que existe un parche que detiene el sangrado en 1.3 minutos?\",\r\n  \"Sus agujas microscópicas de gelatina y nanopartículas aceleran la coagulación.\",\r\n  \"En pruebas, redujo el tiempo de coagulación de 11.5 minutos a solo 1.3 minutos.\",\r\n  \"Las agujas promueven la formación de coágulos y cierran la herida.\",\r\n  \"¿Revolución en la medicina o solo una curiosidad científica? Comparte este video con un amigo que haría lo mismo, sígueme.\"]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798603577234
+ },
+ "0d0305812d8918b598b7": {
+  "texto": "{\"titulo\":\"Parche de microagujas que detiene el sangrado en 1.3 minutos\",\"ganchoTexto\":\"MICROAGUJA\\nDETENCIÓN 1.3 MIN\",\"resumen\":\"Un nuevo parche promete parar el flujo sanguíneo en tiempo récord.\",\"hashtags\":[\"#sangrado\",\"#microagujas\",\"#coagulación\",\"#biotecnología\",\"#curación\"],\"escenas\":[\"¿Sabías que un parche de microagujas detiene el sangrado en solo 1.3 minutos?\",\"Sus agujas de gelatina con nanoplatas de silicato aumentan la superficie de contacto y provocan la constricción de los vasos sanguíneos rápida.\",\"En pruebas de laboratorio, el tiempo de coagulación bajó de 11.5 minutos a apenas 1.3 minutos, una mejora de casi noventa por ciento total.\",\"Las microagujas se entrelazan con piel, cerrando la herida y acelerando la curación.\",\"¿Innovación médica o simple truco? Comparte este video con un amigo que haría lo mismo, sígueme real ya\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798603579381
+ },
+ "8434780a89446a86d4de": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[\"Amir Sheikhi\"],\"errores_de_idioma\":[\"Las microagujas se entrelazan con piel, cerrando la herida y acelerando la curación. (falta el artículo 'la' antes de 'piel')\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798603580150
+ },
+ "c06cebfaa93d46dd712f": {
+  "texto": "{\"titulo\":\"Parche de microagujas que detiene el sangrado en 1.3 minutos\",\"ganchoTexto\":\"¡Microagujas!\\n1.3 minutos\",\"resumen\":\"Conoce cómo un parche de microagujas puede detener el sangrado en segundos y revolucionar la medicina\",\"hashtags\":[\"#microagujas\",\"#coagulación\",\"#innovación\",\"#salud\",\"#tecnología\"],\"escenas\":[\"¿Sabías que un parche de microagujas detiene el sangrado en 1.3 minutos rápidamente?\",\"Sus agujas de gelatina con nanoplatas de silicato amplían la superficie de contacto, provocando una constricción instantánea de los vasos sanguíneos rápida.\",\"En estudios en laboratorio, el tiempo de coagulación cayó de 11.5 a 1.3 minutos, reduciendo la pérdida de sangre más del noventa por ciento.\",\"Las microagujas se entrelazan con la piel, y aceleran la curación y profunda.\",\"¿Innovación médica o simple truco? Comparte este video con un amigo que haría lo mismo, para descubrir, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798603582052
+ },
+ "458daad566c4ffbf84f0": {
+  "texto": "{\n  \"no_respaldadas\": [\n    \"Sus agujas de gelatina con nanoplatas de silicato amplían la superficie de contacto, provocando una constricción instantánea de los vasos sanguíneos rápida.\",\n    \"Las microagujas se entrelazan con la piel, y aceleran la curación y profunda.\"\n  ],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"Innovación médica o simple truco? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798603583960
+ },
+ "80076d1caf49b133cd80": {
+  "texto": "{\r\n  \"titulo\":\"Parche de microagujas que detiene el sangrado en 1.3 minutos\",\r\n  \"ganchoTexto\":\"PARCHE DETIENE\\nSANGRE EN 1.3 MIN\",\r\n  \"resumen\":\"Un parche de microagujas detiene el sangrado en 1.3 minutos.\",\r\n  \"hashtags\":[\"#Sangre\",\"#Parche\",\"#Microagujas\",\"#Gelatina\",\"#Cicatrización\"],\r\n  \"escenas\":[\r\n    \"¿Sabías que un parche de microagujas detiene el sangrado en 1.3 minutos?\",\r\n    \"Sus agujas de gelatina con nanoplatas de silicato ayudan a coagular la sangre.\",\r\n    \"En estudios, el tiempo de coagulación cayó de 11.5 a 1.3 minutos.\",\r\n    \"Las microagujas se entrelazan con la piel, promoviendo la cicatrización.\",\r\n    \"¿Innovación médica o simple truco? Comparte este video con un amigo que haría lo mismo, sígueme\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798603587882
+ },
+ "e1df74e0439bbd5a0e1f": {
+  "texto": "{\n  \"titulo\":\"Brackets moviendo dientes 0.5 mm cada mes\",\n  \"ganchoTexto\":\"BRACKETS MUEVEN\\n0.5 MM POR MES\",\n  \"resumen\":\"Descubre cómo una suave presión transforma tu sonrisa día a día.\",\n  \"hashtags\":[\"#ortodoncia\",\"#dientes\",\"#hueso\",\"#biología\",\"#salud\"],\n  \"escenas\":[\n    \"¿Sabías que los brackets pueden mover un diente 0.5 milímetros cada mes constante?\",\n    \"Con una presión ligera, el periodontal envía señales que hacen que el hueso se descomponga en un lado para permitir el movimiento.\",\n    \"Al mismo tiempo, en el otro lado del diente, nuevas células óseas se forman, asegurando que el diente quede firme en su nueva posición.\",\n    \"Este proceso de remodelación ósea es lo que permite que los brackets funcionen.\",\n    \"¿Presión ligera o fuerza fuerte? Comparte este video con un amigo que haría lo mismo, también ahora sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798603603420
+ },
+ "0ddf9b20ac6815d385b8": {
+  "texto": "{\"titulo\":\"Brackets: cómo mueven los dientes sin dolor\",\"ganchoTexto\":\"BRACKETS: DIENTES\\nEN MOVIMIENTO\",\"resumen\":\"Descubre el proceso biológico detrás del movimiento de los dientes con brackets.\",\"hashtags\":[\"#Brackets\",\"#Dientes\",\"#Hueso\",\"#Remodelación\",\"#Ortodoncia\"],\"escenas\":[\"¿Sabías que los brackets mueven los dientes con una presión ligera y constante?\",\"Con esta presión, el hueso se descompone en un lado para permitir el movimiento.\",\"Al mismo tiempo, en el otro lado, nuevas células óseas se forman, asegurando que el diente quede firme en su nueva posición.\",\"Este proceso de remodelación ósea es lo que permite que los brackets funcionen.\",\"¿Presión ligera o fuerza fuerte? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798603606873
+ },
+ "f0aaa7f1e90e913e3add": {
+  "texto": "{\"titulo\": \"Brackets: la transformación invisible del hueso\", \"ganchoTexto\": \"¿SABIAS QUE\\nTUS DIENTES\\nVIAJAN POR\\nDENTRO\\nHUESO\", \"resumen\": \"El hueso se regenera mientras tus dientes se mueven lentamente a su nueva posición.\", \"hashtags\": \"#ortodoncia #saludbucal #biologia #hueso #transformacion\", \"escenas\": [\"¿Sabías que los brackets aplican presión ligera y constante sobre tus dientes durante un año?\", \"Con esta fuerza, el hueso se reabsorbe en un lado para crear espacio y permitir el movimiento.\", \"Al mismo tiempo, en el otro lado, nuevo hueso se forma para fijar el diente en su nueva posición.\", \"Este proceso de remodelación ósea es biológico: el hueso se rompe y reconstruye sin que los dientes se caigan.\", \"¿Estafador o genio? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Pollinations",
+  "modelo": "openai-fast",
+  "ts": 1798603643671
+ },
+ "3e0eb1724dabd9ea1584": {
+  "texto": "{\n  \"titulo\":\"Brackets y la presión de 4 a 8 semanas\",\n  \"ganchoTexto\":\"BRACKETS\\n4-8 SEMANAS\",\n  \"resumen\":\"Una fuerza sutil dentro de tu boca cambia la forma de tus dientes.\",\n  \"hashtags\":[\"#ortodoncia\",\"#brackets\",\"#hueso\",\"#remodelación\",\"#biología\"],\n  \"escenas\":[\n    \"¿Sabías que los brackets aplican presión ligera durante 4 a 8 semanas?\",\n    \"Esa fuerza constante hace que el hueso se reabsorba en un lado, creando espacio para que el diente se desplace lentamente y.\",\n    \"Al mismo tiempo, en el lado opuesto, el hueso nuevo se forma rápidamente, asegurando que el diente quede firme en su nueva posición final.\",\n    \"Este de resorción y formación es la remodelación ósea que mueve tus dientes.\",\n    \"¿Crees que presión es ayuda o daño? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798603645468
  }
 }

@@ -1,6 +1,78 @@
 publicar=1
-Radar viral: lista de hace 19.6 h, no se gasta cuota.
-No hay ningún Short viral verificado disponible: no se produce (regla: sin respaldo viral, no hay video).
-[ntfy] Aviso aceptado por ntfy (intento 1).
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+Gemini/gemini-flash-latest: 503 · [{ "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+Gemini: bloqueado 15 minutos por error del servidor.
+OpenRouter/prime-intellect/intellect-4:free: 429 · {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited ups
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+Radar viral: 6 búsquedas (~606 unidades), 15 Shorts virales nuevos, 9 aptos.
+Probando tema: Cómo el cuerpo humano detiene el sangrado tras un corte mediante la coagulación
+  respaldo viral: 21.367.822 vistas · Body, Explained · https://www.youtube.com/shorts/zCFZ7-oi-Us
+  Mwmbl (how does blood clotting stop bleeding after a cut): 5 resultados, 5 relevantes
+  DuckDuckGo (how does blood clotting stop bleeding after a cut): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how does blood clotting stop bleeding after a cut): 0 resultados, 0 relevantes
+  Bing (how does blood clotting stop bleeding after a cut): 10 resultados, 0 relevantes
+    wikihow.com: sirve (directo, 21226 letras)
+    examine.com: sirve (lector, 559 letras)
+    newatlas.com: sirve (directo, 2345 letras)
+    gq.com: sirve (directo, 4349 letras)
+  páginas útiles: 4 (wikihow.com, examine.com, newatlas.com, gq.com)
+  fuentes: wikihow.com, examine.com, newatlas.com, gq.com
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-20b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_dem
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: total de palabras 63 (debe estar entre 85 y 108, para que la voz dure 30-45 s)
+Probando tema: Altura que alcanzaría una torre formada apilando todos los huesos y órganos humanos
+  respaldo viral: 6.110.336 vistas · iGhrit · https://www.youtube.com/shorts/jPm4ES1i3Hw
+  Mwmbl (height of tower made from all human bones and organs): 1 resultados, 1 relevantes
+  DuckDuckGo (height of tower made from all human bones and organs): 0 resultados, 0 relevantes
+  DuckDuckGo lite (height of tower made from all human bones and organs): 0 resultados, 0 relevantes
+  Bing (height of tower made from all human bones and organs): 9 resultados, 0 relevantes
+    pubmed.ncbi.nlm.nih.gov: no se pudo leer (directo: poco texto; archivo 429; lector: poco texto)
+  Mwmbl (height of tower made from all human bones and organs explained): 1 resultados, 1 relevantes
+  DuckDuckGo (height of tower made from all human bones and organs explained): 0 resultados, 0 relevantes
+  DuckDuckGo lite (height of tower made from all human bones and organs explained): 0 resultados, 0 relevantes
+  Bing (height of tower made from all human bones and organs explained): 0 resultados, 0 relevantes
+  Mwmbl (height of tower made from all human bones and organs facts): 1 resultados, 1 relevantes
+  DuckDuckGo (height of tower made from all human bones and organs facts): 0 resultados, 0 relevantes
+  DuckDuckGo lite (height of tower made from all human bones and organs facts): 0 resultados, 0 relevantes
+  Bing (height of tower made from all human bones and organs facts): 10 resultados, 0 relevantes
+  páginas útiles: 0
+  Gemini con Google (gemini-3.8-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.7-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.6-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-3.5-flash): 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+  Gemini con Google (gemini-2.5-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use
+  Gemini con Google (gemini-2.0-flash): 404 { "error": { "code": 404, "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemin
+  Groq con búsqueda (groq/compound): 404 {"error":{"message":"The model `groq/compound` does not exist or you do not have access to it.","type":"invalid_request_
+  aplazado 12 h: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)
+Probando tema: Cómo los brackets provocan que el hueso dental se reabsorba y se regenere para mover los dientes
+  respaldo viral: 4.367.055 vistas · Sapere Aude TV · https://www.youtube.com/shorts/K_i6n5TS7PM
+  Mwmbl (how braces cause bone remodeling around teeth): 0 resultados, 0 relevantes
+  DuckDuckGo (how braces cause bone remodeling around teeth): 0 resultados, 0 relevantes
+  DuckDuckGo lite (how braces cause bone remodeling around teeth): 8 resultados, 8 relevantes
+    risingerortho.com: sirve (directo, 6833 letras)
+    pmc.ncbi.nlm.nih.gov: sirve (directo, 50788 letras)
+    idcdanang.com: sirve (directo, 15329 letras)
+    easttnorthodontics.com: sirve (directo, 8029 letras)
+  páginas útiles: 4 (risingerortho.com, pmc.ncbi.nlm.nih.gov, idcdanang.com, easttnorthodontics.com)
+  fuentes: risingerortho.com, pmc.ncbi.nlm.nih.gov, idcdanang.com, easttnorthodontics.com
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+NVIDIA NIM: sin modelo
+Cohere/command-a-03-2025: The operation was aborted due to timeout
+Cohere: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+NVIDIA NIM: sin modelo
+  aplazado 12 h: el guion no pasó las reglas ni la verificación: hay una frase cortada que termina en "y": complétala
+No se pudo sembrar ningún tema esta vez.
 temas=[]
 motivo=sin tema
