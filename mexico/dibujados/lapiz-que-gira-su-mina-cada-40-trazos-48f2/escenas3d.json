@@ -1,0 +1,270 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2644,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "sorpresa",
+     "variante": 0
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "correr",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.46,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.46,
+   "hasta": 4.919,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 4.919,
+   "hasta": 7.379,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.379,
+   "hasta": 9.838,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 9.838,
+   "hasta": 12.114,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 12.114,
+   "hasta": 14.391,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "globo1"
+  },
+  {
+   "desde": 14.391,
+   "hasta": 16.668,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.668,
+   "hasta": 18.944,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "globo1"
+  },
+  {
+   "desde": 18.944,
+   "hasta": 21.742,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.742,
+   "hasta": 24.541,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 24.541,
+   "hasta": 27.34,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.34,
+   "hasta": 30.138,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "cohete1"
+  },
+  {
+   "desde": 30.138,
+   "hasta": 32.341,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 32.341,
+   "hasta": 34.545,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "bombilla1"
+  },
+  {
+   "desde": 34.545,
+   "hasta": 36.748,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.748,
+   "hasta": 39.615,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 39.615,
+   "hasta": 42.481,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "celular1"
+  },
+  {
+   "desde": 42.481,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 1,
+   "palabra": "mundo",
+   "texto": "MUNDO",
+   "ancla": "s1.globo1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "9 grados",
+   "texto": "9 GRADOS",
+   "ancla": "s2.cohete1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "giro",
+   "texto": "GIRO",
+   "ancla": "s3.bombilla1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 4,
+   "palabra": "video",
+   "texto": "VIDEO",
+   "ancla": "s4.celular1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 1,
+   "palabra": "2008",
+   "texto": "2008"
+  },
+  {
+   "frase": 1,
+   "palabra": "100 millones",
+   "texto": "100 millones de estos"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "GIRA LA MINA\nCADA 40 TRAZOS"
+}
