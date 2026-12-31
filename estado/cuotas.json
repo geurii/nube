@@ -1,13 +1,12 @@
 {
+ "fecha": "2026-12-31",
  "usadas": {
-  "Groq": 22,
-  "Cohere": 14,
-  "Pollinations": 1
+  "Groq": 3,
+  "Cohere": 3
  },
  "limites": {
-  "OpenRouter": 5,
-  "Groq": 14
+  "OpenRouter": 1,
+  "Groq": 3
  },
- "agotados": {},
- "fecha": "2026-12-30"
+ "agotados": {}
 }
