@@ -1,16 +1,4 @@
 {
- "faa11a67bf26fb1ec285": {
-  "texto": "{\"titulo\":\"Anestesia local bloquea señales desde 1860\",\"ganchoTexto\":\"ANESTESIA LOCAL\\nBLOQUEA CANALES\",\"resumen\":\"Aprende el secreto detrás del adormecimiento durante una cirugía.\",\"hashtags\":[\"#anestesia\",\"#dolor\",\"#medicina\",\"#quimica\",\"#cirugia\"],\"escenas\":[\"¿Sabías que desde 1860 la anestesia local bloquea la señal eléctrica de los nervios?\",\"Al unirse a los canales de sodio, el anestésico los inmoviliza, impidiendo que el impulso eléctrico continúe a lo largo del nervio.\",\"Sin esa chispa, el cerebro no percibe dolor y el paciente permanece inconsciente, aunque su cuerpo sigue funcionando normalmente durante toda la intervención quirúrgica.\",\"Así, la anestesia local silencia los nervios al bloquear los canales de sodio.\",\"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo, sígueme y aprendas\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797682381297
- },
- "00ed8c7ce073008df522": {
-  "texto": "{\n  \"titulo\": \"Anestesia local: cómo bloquea los nervios desde 1860\",\n  \"ganchoTexto\": \"ANESTESIA\\n1860: BLOQUEO SODIO\",\n  \"resumen\": \"Conoce el sorprendente mecanismo que permite a la anestesia local detener el dolor al instante.\",\n  \"hashtags\": [\"#anestesia\", \"#sodio\", \"#dolor\", \"#cirugia\", \"#medicina\"],\n  \"escenas\": [\n    \"¿Sabías que en 1860 se aisló la primera sustancia anestésica?\",\n    \"Al unirse a los canales de sodio, el anestésico los inmoviliza, impidiendo que el impulso eléctrico continúe a lo largo del nervio.\",\n    \"Sin esa chispa, el cerebro no percibe dolor y el paciente permanece sin sensación, aunque su cuerpo sigue funcionando normalmente durante la cirugía completa.\",\n    \"Así, la anestesia local silencia los nervios al bloquear los canales de sodio.\",\n    \"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo, sígueme ahora porfavor\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797682386086
- },
  "5c7d29082fa3013f0676": {
   "texto": "{\"titulo\":\"Cocaína 1860: la primera anestesia que bloquea los nervios\",\"ganchoTexto\":\"COSA INCREÍBLE\\n1860 ANESTESIA\",\"resumen\":\"Descubre cómo una sustancia del siglo XIX cambió para siempre la forma de operar\",\"hashtags\":[\"#anestesia\",\"#sodio\",\"#cirugía\",\"#medicina\",\"#química\"],\"escenas\":[\"¿Sabías que en 1860 se aisló la primera sustancia anestésica, la cocaína, y revolucionó la analgesia quirúrgica, permitiendo operaciones sin dolor?\",\"Los anestésicos locales se unen a sitios específicos de los canales de sodio, bloqueando su apertura y deteniendo la señal eléctrica nerviosa.\",\"Al impedir la transmisión, el cerebro no percibe dolor y el paciente queda insensible, aunque su corazón y respiración siguen funcionando normalmente durante la\",\"Así, la anestesia local silencia los nervios bloqueando los canales de sodio por\",\"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo, y aprendas sígueme\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1786,17 @@
   "proveedor": "Cohere",
   "modelo": "command-a-03-2025",
   "ts": 1798697775193
+ },
+ "17a7f186d5bd8ebd25d5": {
+  "texto": "{\"titulo\":\"Lápiz que gira su mina cada 40 trazos\",\"ganchoTexto\":\"GIRA LA MINA\\nCADA 40 TRAZOS\",\"resumen\":\"Un lápiz que nunca pierde su filo, gracias a su ingenioso mecanismo interno.\",\"hashtags\":[\"#pencil\",\"#grafito\",\"#ingenio\",\"#mecanismo\",\"#escritura\"],\"escenas\":[\"¿Sabías que el lápiz Kuru Toga gira su mina cada 40 trazos? Así evita desgaste unilateral del grafito al escribir diariamente.\",\"Desde su lanzamiento en 2008, más de 100 millones de estos lápices se han vendido en el mundo, convirtiéndose en un éxito global.\",\"Cada vez que levantas el lápiz, los engranajes internos giran aproximadamente 9 grados, completando una vuelta completa tras cuarenta levantamientos sucesivos sobre la hoja.\",\"El giro constante distribuye el desgaste, manteniendo la punta siempre afilada sin aflojarla.\",\"¿Ingenio o simple truco de marketing real? Comparte este video con un amigo que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798733998600
+ },
+ "2505aa5188ea39192886": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798733999446
  }
 }

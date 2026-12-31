@@ -1,4 +1,29 @@
 publicar=1
-Descanso de cuotas de IA: se reintenta en unos 4 min.
-temas=[]
-motivo=descanso de cuotas
+Radar viral: lista de hace 12.1 h, no se gasta cuota.
+Probando tema: El lápiz mecánico Uni Kuru Toga tiene engranajes internos que giran la mina al escribir
+  respaldo viral: 18.421.527 vistas · kuro clips · https://www.youtube.com/shorts/0pXxZ9yfKdM
+  Mwmbl: fetch failed
+  DuckDuckGo (Uni Kuru Toga gears mechanism): 0 resultados, 0 relevantes
+  DuckDuckGo lite (Uni Kuru Toga gears mechanism): 10 resultados, 8 relevantes
+    ttpen.com: sirve (lector, 6867 letras)
+    jetpens.com: no se pudo leer (directo 403; archivo 429; lector: poco texto)
+    kuru-toga.com: sirve (directo, 19348 letras)
+    fujinote.com: sirve (directo, 6870 letras)
+    core77.com: sirve (directo, 2824 letras)
+  páginas útiles: 4 (ttpen.com, kuru-toga.com, fujinote.com, core77.com)
+  fuentes: ttpen.com, kuru-toga.com, fujinote.com, core77.com
+Cerebras/gpt-oss-120b: 402 · {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payme
+Cerebras: bloqueado 6 horas por HTTP 402.
+Gemini/gemini-flash-latest: The operation was aborted due to timeout
+Gemini: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+OpenRouter/prime-intellect/intellect-4:free: JSON roto (vacío)
+OpenRouter/~recursive/flint-latest:free: The operation was aborted due to timeout
+OpenRouter: bloqueado 4 minutos tras timeout para evitar solicitudes repetidas que no responden.
+SambaNova/gpt-oss-120b: 402 · {"error":{"balance_units":0,"billing_portal_url":"https://cloud.sambanova.ai/plans/billing","code":"PAYMENT_METHOD_REQUIRED","message":"A pa
+SambaNova: bloqueado 6 horas por HTTP 402.
+NVIDIA NIM: sin modelo
+NVIDIA NIM: sin modelo
+Groq/openai/gpt-oss-120b: 429 · {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7wfcteme16r5n0qkjem583r` service tier `on_de
+Tema listo: lapiz-que-gira-su-mina-cada-40-trazos-48f2
+temas=["lapiz-que-gira-su-mina-cada-40-trazos-48f2"]
+motivo=ok
