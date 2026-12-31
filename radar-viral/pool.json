@@ -4039,8 +4039,9 @@
     "busqueda": "shrike uses thorns to decorate nest",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-31",
+   "cambiado": "2026-12-31T08:03:27.873Z"
   },
   {
    "id": "DUKY5Ir1HxI",
@@ -9699,8 +9700,9 @@
     "busqueda": "origin of the British King's Guard",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-31",
+   "cambiado": "2026-12-31T08:04:04.972Z"
   },
   {
    "id": "TqHYBAEpenY",
@@ -12560,8 +12562,9 @@
     "busqueda": "Anatoli Bugorski head particle accelerator incident",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": ""
+   "estado": "usado",
+   "motivoEstado": "largo-2026-12-31",
+   "cambiado": "2026-12-31T08:03:42.946Z"
   },
   {
    "id": "ogq9qgSoHQo",
@@ -15725,11 +15728,11 @@
     "busqueda": "what would happen if something entered the human bloodstream",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 65 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: largo: no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas:",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T07:11:47.614Z",
-   "cambiado": "2026-12-30T19:11:47.614Z"
+   "cambiado": "2026-12-31T08:03:11.060Z"
   },
   {
    "id": "lg8yU13BKuE",
