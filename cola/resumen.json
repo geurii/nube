@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-31T06:51:46.558Z",
+  "fecha": "2026-12-31T16:55:19.055Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 48,
+  "publicado": 49,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "lapiz-que-gira-su-mina-cada-40-trazos-48f2",
+      "titulo": "Lápiz que gira su mina cada 40 trazos",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "el-utero-crece-500-veces-su-volumen-preembarazo-daca",
       "titulo": "El útero crece 500 veces su volumen preembarazo",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c",
       "titulo": "El óvulo que naciste cuando tu abuela tenía siete semanas",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "hawaianos-construyen-laguna-de-88-acres-con-puer-eae2",
-      "titulo": "Hawaianos construyen laguna de 88 acres con puertas de piedra",
       "estado": "publicado",
       "motivo": ""
     }
