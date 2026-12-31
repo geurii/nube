@@ -1,0 +1,556 @@
+{
+ "duracion": 46.5,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que el útero crece 500 veces su volumen preembarazo? Este órgano, inicialmente del tamaño de una pera, se expande para alojar al feto, la placenta y el líquido amniótico.",
+   "inicio": 0.3,
+   "fin": 13.044,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.925
+    },
+    {
+     "texto": "que",
+     "inicio": 0.9375,
+     "fin": 1.0625
+    },
+    {
+     "texto": "el",
+     "inicio": 1.075,
+     "fin": 1.1875
+    },
+    {
+     "texto": "útero",
+     "inicio": 1.2,
+     "fin": 1.5
+    },
+    {
+     "texto": "crece",
+     "inicio": 1.5125,
+     "fin": 1.825
+    },
+    {
+     "texto": "500 veces",
+     "inicio": 1.8375000000000001,
+     "fin": 2.75
+    },
+    {
+     "texto": "su",
+     "inicio": 2.7624999999999997,
+     "fin": 2.875
+    },
+    {
+     "texto": "volumen",
+     "inicio": 2.8874999999999997,
+     "fin": 3.3125
+    },
+    {
+     "texto": "preembarazo",
+     "inicio": 3.3249999999999997,
+     "fin": 4
+    },
+    {
+     "texto": "Este",
+     "inicio": 4.8625,
+     "fin": 5.175
+    },
+    {
+     "texto": "órgano",
+     "inicio": 5.1875,
+     "fin": 5.6625
+    },
+    {
+     "texto": "inicialmente",
+     "inicio": 5.9375,
+     "fin": 6.675
+    },
+    {
+     "texto": "del",
+     "inicio": 6.6875,
+     "fin": 6.875
+    },
+    {
+     "texto": "tamaño",
+     "inicio": 6.8875,
+     "fin": 7.3
+    },
+    {
+     "texto": "de",
+     "inicio": 7.3125,
+     "fin": 7.425
+    },
+    {
+     "texto": "una",
+     "inicio": 7.4375,
+     "fin": 7.6625
+    },
+    {
+     "texto": "pera",
+     "inicio": 7.675,
+     "fin": 8
+    },
+    {
+     "texto": "se",
+     "inicio": 8.275,
+     "fin": 8.387500000000001
+    },
+    {
+     "texto": "expande",
+     "inicio": 8.4,
+     "fin": 8.875
+    },
+    {
+     "texto": "para",
+     "inicio": 8.887500000000001,
+     "fin": 9.0875
+    },
+    {
+     "texto": "alojar",
+     "inicio": 9.100000000000001,
+     "fin": 9.4625
+    },
+    {
+     "texto": "al",
+     "inicio": 9.475000000000001,
+     "fin": 9.575000000000001
+    },
+    {
+     "texto": "feto",
+     "inicio": 9.5875,
+     "fin": 9.9625
+    },
+    {
+     "texto": "la",
+     "inicio": 10.275,
+     "fin": 10.375
+    },
+    {
+     "texto": "placenta",
+     "inicio": 10.387500000000001,
+     "fin": 10.887500000000001
+    },
+    {
+     "texto": "y",
+     "inicio": 10.9,
+     "fin": 11.012500000000001
+    },
+    {
+     "texto": "el",
+     "inicio": 11.025,
+     "fin": 11.1125
+    },
+    {
+     "texto": "líquido",
+     "inicio": 11.125,
+     "fin": 11.512500000000001
+    },
+    {
+     "texto": "amniótico",
+     "inicio": 11.525,
+     "fin": 12.162500000000001
+    }
+   ]
+  },
+  {
+   "texto": "A las 12 semanas, el útero ya ha duplicado su tamaño y sale de la pelvis, alcanzando el tamaño de un pomelo.",
+   "inicio": 13.294,
+   "fin": 21.07,
+   "palabras": [
+    {
+     "texto": "A",
+     "inicio": 13.394,
+     "fin": 13.519
+    },
+    {
+     "texto": "las 12 semanas",
+     "inicio": 13.531500000000001,
+     "fin": 14.569
+    },
+    {
+     "texto": "el",
+     "inicio": 14.869,
+     "fin": 15.044
+    },
+    {
+     "texto": "útero",
+     "inicio": 15.0565,
+     "fin": 15.369
+    },
+    {
+     "texto": "ya",
+     "inicio": 15.3815,
+     "fin": 15.569
+    },
+    {
+     "texto": "ha",
+     "inicio": 15.5815,
+     "fin": 15.6065
+    },
+    {
+     "texto": "duplicado",
+     "inicio": 15.619,
+     "fin": 16.169
+    },
+    {
+     "texto": "su",
+     "inicio": 16.1815,
+     "fin": 16.344
+    },
+    {
+     "texto": "tamaño",
+     "inicio": 16.3565,
+     "fin": 16.819
+    },
+    {
+     "texto": "y",
+     "inicio": 16.831500000000002,
+     "fin": 16.894000000000002
+    },
+    {
+     "texto": "sale",
+     "inicio": 16.9065,
+     "fin": 17.219
+    },
+    {
+     "texto": "de",
+     "inicio": 17.2315,
+     "fin": 17.344
+    },
+    {
+     "texto": "la",
+     "inicio": 17.3565,
+     "fin": 17.4565
+    },
+    {
+     "texto": "pelvis",
+     "inicio": 17.469,
+     "fin": 17.9815
+    },
+    {
+     "texto": "alcanzando",
+     "inicio": 18.244,
+     "fin": 18.881500000000003
+    },
+    {
+     "texto": "el",
+     "inicio": 18.894,
+     "fin": 18.9815
+    },
+    {
+     "texto": "tamaño",
+     "inicio": 18.994,
+     "fin": 19.4065
+    },
+    {
+     "texto": "de",
+     "inicio": 19.419,
+     "fin": 19.5315
+    },
+    {
+     "texto": "un",
+     "inicio": 19.544,
+     "fin": 19.7065
+    },
+    {
+     "texto": "pomelo",
+     "inicio": 19.719,
+     "fin": 20.2065
+    }
+   ]
+  },
+  {
+   "texto": "En el segundo trimestre, el útero, ahora del tamaño de una papaya, comienza a empujar otros órganos, causando molestias y dolores.",
+   "inicio": 21.32,
+   "fin": 30.560000000000002,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 21.42,
+     "fin": 21.595
+    },
+    {
+     "texto": "el",
+     "inicio": 21.6075,
+     "fin": 21.72
+    },
+    {
+     "texto": "segundo",
+     "inicio": 21.7325,
+     "fin": 22.145
+    },
+    {
+     "texto": "trimestre",
+     "inicio": 22.1575,
+     "fin": 22.695
+    },
+    {
+     "texto": "el",
+     "inicio": 22.97,
+     "fin": 23.145
+    },
+    {
+     "texto": "útero",
+     "inicio": 23.1575,
+     "fin": 23.5325
+    },
+    {
+     "texto": "ahora",
+     "inicio": 23.8075,
+     "fin": 24.1325
+    },
+    {
+     "texto": "del",
+     "inicio": 24.145,
+     "fin": 24.3325
+    },
+    {
+     "texto": "tamaño",
+     "inicio": 24.345,
+     "fin": 24.7575
+    },
+    {
+     "texto": "de",
+     "inicio": 24.77,
+     "fin": 24.87
+    },
+    {
+     "texto": "una",
+     "inicio": 24.8825,
+     "fin": 25.1075
+    },
+    {
+     "texto": "papaya",
+     "inicio": 25.12,
+     "fin": 25.62
+    },
+    {
+     "texto": "comienza",
+     "inicio": 25.87,
+     "fin": 26.37
+    },
+    {
+     "texto": "a",
+     "inicio": 26.3825,
+     "fin": 26.42
+    },
+    {
+     "texto": "empujar",
+     "inicio": 26.4325,
+     "fin": 26.87
+    },
+    {
+     "texto": "otros",
+     "inicio": 26.8825,
+     "fin": 27.17
+    },
+    {
+     "texto": "órganos",
+     "inicio": 27.1825,
+     "fin": 27.695
+    },
+    {
+     "texto": "causando",
+     "inicio": 27.92,
+     "fin": 28.42
+    },
+    {
+     "texto": "molestias",
+     "inicio": 28.4325,
+     "fin": 29.0075
+    },
+    {
+     "texto": "y",
+     "inicio": 29.02,
+     "fin": 29.07
+    },
+    {
+     "texto": "dolores",
+     "inicio": 29.0825,
+     "fin": 29.6825
+    }
+   ]
+  },
+  {
+   "texto": "Al final del embarazo, el útero, del tamaño de una sandía, ha alcanzado una capacidad de más de 5 litros.",
+   "inicio": 30.810000000000002,
+   "fin": 38.898,
+   "palabras": [
+    {
+     "texto": "Al",
+     "inicio": 30.910000000000004,
+     "fin": 31.097500000000004
+    },
+    {
+     "texto": "final",
+     "inicio": 31.110000000000003,
+     "fin": 31.435000000000002
+    },
+    {
+     "texto": "del",
+     "inicio": 31.4475,
+     "fin": 31.5725
+    },
+    {
+     "texto": "embarazo",
+     "inicio": 31.585,
+     "fin": 32.135000000000005
+    },
+    {
+     "texto": "el",
+     "inicio": 32.410000000000004,
+     "fin": 32.585
+    },
+    {
+     "texto": "útero",
+     "inicio": 32.597500000000004,
+     "fin": 32.96
+    },
+    {
+     "texto": "del",
+     "inicio": 33.235,
+     "fin": 33.385000000000005
+    },
+    {
+     "texto": "tamaño",
+     "inicio": 33.3975,
+     "fin": 33.81
+    },
+    {
+     "texto": "de",
+     "inicio": 33.822500000000005,
+     "fin": 33.9225
+    },
+    {
+     "texto": "una",
+     "inicio": 33.935,
+     "fin": 34.135000000000005
+    },
+    {
+     "texto": "sandía",
+     "inicio": 34.1475,
+     "fin": 34.685
+    },
+    {
+     "texto": "ha",
+     "inicio": 34.985,
+     "fin": 35.1225
+    },
+    {
+     "texto": "alcanzado",
+     "inicio": 35.135000000000005,
+     "fin": 35.722500000000004
+    },
+    {
+     "texto": "una",
+     "inicio": 35.735,
+     "fin": 35.96
+    },
+    {
+     "texto": "capacidad",
+     "inicio": 35.972500000000004,
+     "fin": 36.572500000000005
+    },
+    {
+     "texto": "de",
+     "inicio": 36.585,
+     "fin": 36.685
+    },
+    {
+     "texto": "más",
+     "inicio": 36.697500000000005,
+     "fin": 36.972500000000004
+    },
+    {
+     "texto": "de",
+     "inicio": 36.985,
+     "fin": 37.072500000000005
+    },
+    {
+     "texto": "5 litros",
+     "inicio": 37.085,
+     "fin": 38.035000000000004
+    }
+   ]
+  },
+  {
+   "texto": "¿Maravilla o sacrificio? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 39.148,
+   "fin": 45.892,
+   "palabras": [
+    {
+     "texto": "Maravilla",
+     "inicio": 39.248000000000005,
+     "fin": 39.798
+    },
+    {
+     "texto": "o",
+     "inicio": 39.810500000000005,
+     "fin": 39.873000000000005
+    },
+    {
+     "texto": "sacrificio",
+     "inicio": 39.8855,
+     "fin": 40.6105
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 41.473000000000006,
+     "fin": 42.0105
+    },
+    {
+     "texto": "este",
+     "inicio": 42.023,
+     "fin": 42.2355
+    },
+    {
+     "texto": "video",
+     "inicio": 42.248000000000005,
+     "fin": 42.623000000000005
+    },
+    {
+     "texto": "con",
+     "inicio": 42.6355,
+     "fin": 42.810500000000005
+    },
+    {
+     "texto": "un",
+     "inicio": 42.823,
+     "fin": 42.935500000000005
+    },
+    {
+     "texto": "amigo",
+     "inicio": 42.948,
+     "fin": 43.310500000000005
+    },
+    {
+     "texto": "que",
+     "inicio": 43.323,
+     "fin": 43.448
+    },
+    {
+     "texto": "haría",
+     "inicio": 43.4605,
+     "fin": 43.723000000000006
+    },
+    {
+     "texto": "lo",
+     "inicio": 43.7355,
+     "fin": 43.8355
+    },
+    {
+     "texto": "mismo",
+     "inicio": 43.848000000000006,
+     "fin": 44.248000000000005
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 44.5105,
+     "fin": 45.0105
+    }
+   ]
+  }
+ ]
+}

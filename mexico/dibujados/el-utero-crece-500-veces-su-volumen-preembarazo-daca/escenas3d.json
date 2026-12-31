@@ -1,0 +1,251 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7719,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "globo",
+     "id": "globo0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "adn",
+     "id": "adn2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 3
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "globo",
+     "id": "globo0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cohete",
+     "id": "cohete2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.635,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "globo0"
+  },
+  {
+   "desde": 2.635,
+   "hasta": 5.27,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 5.27,
+   "hasta": 7.904,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "adn2"
+  },
+  {
+   "desde": 7.904,
+   "hasta": 10.539,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "globo0"
+  },
+  {
+   "desde": 10.539,
+   "hasta": 13.174,
+   "set": "s0",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 13.174,
+   "hasta": 15.849,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.849,
+   "hasta": 18.525,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "globo1"
+  },
+  {
+   "desde": 18.525,
+   "hasta": 21.2,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "reloj2"
+  },
+  {
+   "desde": 21.2,
+   "hasta": 23.572,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 23.572,
+   "hasta": 25.945,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "volcan1"
+  },
+  {
+   "desde": 25.945,
+   "hasta": 28.318,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 28.318,
+   "hasta": 30.69,
+   "set": "s2",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.69,
+   "hasta": 33.469,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "globo0"
+  },
+  {
+   "desde": 33.469,
+   "hasta": 36.249,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 36.249,
+   "hasta": 39.028,
+   "set": "s3",
+   "camara": "contra",
+   "foco": "cofre2"
+  },
+  {
+   "desde": 39.028,
+   "hasta": 41.519,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 41.519,
+   "hasta": 44.009,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "celular1"
+  },
+  {
+   "desde": 44.009,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "cerca",
+   "foco": "cohete2"
+  }
+ ],
+ "rotulos": [],
+ "cifras": [],
+ "pie": "Ilustración simplificada",
+ "titulo": "EL ÚTERO CRECE\n500 VECES"
+}
