@@ -3651,11 +3651,11 @@
     "busqueda": "how braces cause bone remodeling around teeth",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: Estas afirmaciones NO estan respaldadas por el texto, quitalas o cambialas (y manten el total de palabras):",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T04:11:20.719Z",
-   "cambiado": "2026-12-30T16:11:20.719Z"
+   "cambiado": "2026-12-31T05:15:40.848Z"
   },
   {
    "id": "ca9LEGDN3M4",
@@ -3782,11 +3782,11 @@
     "busqueda": "why some people stay skinny despite eating a lot metabolism study",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T05:10:28.667Z",
-   "cambiado": "2026-12-30T17:10:28.667Z"
+   "cambiado": "2026-12-31T05:15:43.252Z"
   },
   {
    "id": "ICi7nJWupf0",
@@ -4141,11 +4141,11 @@
     "busqueda": "what happens in the body when you drink a glass of water",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: Corrige estos errores de español (frases completas y naturales, como las diria un narrador latino; manten el total de palabras):",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T05:10:33.664Z",
-   "cambiado": "2026-12-30T17:10:33.664Z"
+   "cambiado": "2026-12-31T05:16:09.364Z"
   },
   {
    "id": "zBA_xVPfbQI",
