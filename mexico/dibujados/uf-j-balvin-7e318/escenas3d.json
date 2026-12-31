@@ -1,0 +1,246 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 5651,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-j-balvin"
+    },
+    {
+     "tipo": "monedas",
+     "id": "monedas1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-j-balvin"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-j-balvin"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 3,
+     "ficha": "uf-j-balvin"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 3,
+     "ficha": "uf-j-balvin"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.376,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.376,
+   "hasta": 4.751,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 4.751,
+   "hasta": 7.127,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.127,
+   "hasta": 9.502,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "monedas1"
+  },
+  {
+   "desde": 9.502,
+   "hasta": 11.878,
+   "set": "s0",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.878,
+   "hasta": 14.281,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.281,
+   "hasta": 16.685,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 16.685,
+   "hasta": 19.088,
+   "set": "s1",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 19.088,
+   "hasta": 21.459,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.459,
+   "hasta": 23.831,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 23.831,
+   "hasta": 26.202,
+   "set": "s2",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 26.202,
+   "hasta": 28.581,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 28.581,
+   "hasta": 30.961,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.961,
+   "hasta": 33.34,
+   "set": "s3",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 33.34,
+   "hasta": 36.2,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 36.2,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Balvin",
+   "texto": "J BALVIN",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 0,
+   "palabra": "millones",
+   "texto": "MILLONES",
+   "ancla": "s0.monedas1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "minutos",
+   "texto": "MINUTOS",
+   "ancla": "s2.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 3,
+   "palabra": "Balvin",
+   "texto": "J BALVIN",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "noviembre 2026",
+   "texto": "noviembre 2026"
+  },
+  {
+   "frase": 1,
+   "palabra": "de2026",
+   "texto": "de2026"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Dúo inesperado arrasa"
+}
