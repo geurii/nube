@@ -620,6 +620,15 @@
       "turno": "2026-12-31-9",
       "estado": "listo",
       "fecha": "2026-12-31T13:18:39.706Z"
+    },
+    {
+      "slug": "uf-rauw-alejandro-28d6a",
+      "titulo": "Rauw Alejandro: Papá y tendencia",
+      "texto": "¿Sabías que Rauw Alejandro es papá? El cantante confirmó su paternidad el 22 de diciembre con una emotiva publicación navideña. El video titulado “RAUW ALEJANDRO ES PAPÁ! Tini se CASÓ 💍” acumuló 595,847 vistas, generando gran curiosidad entre fans y la noticia se volvió tendencia mundial. Según El Vocero de Puerto Rico, Rauw respondió a rumores y recibió apoyo de Vinícius Jr., Tainy y Álvaro Díaz y otros artistas celebraron su nueva familia. Rauw también está nominado al Grammy 2027 por su álbum Cosa Nuestra: Capítulo 0. Descubre más sobre esta noticia y sigue mi canal. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Rauw Alejandro",
+      "turno": "2026-12-31-15",
+      "estado": "pendiente",
+      "fecha": "2026-12-31T19:05:51.163Z"
     }
   ],
   "slots": {
@@ -890,6 +899,9 @@
     "2026-12-31-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-31-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1155,7 +1167,11 @@
     "Jay Wheeler & Myke Towers, Jhay Cortez, Rauw Alejandro, Lunay, Kendo Kaponi: La Curiosidad (Blue Grand Prix Remix) - IMDb",
     "¡Los suyos van primero! Myke Towers presenta “El Padrino”, su nuevo sencillo - Oye 89.7 FM",
     "Myke Towers se inspira en ‘El Padrino’: ¿qué significa su nueva canción? - LOS40 USA",
-    "Myke Towers pone la lealtad y la familia primero en \"El Padrino\" - LA COOPE 102.7"
+    "Myke Towers pone la lealtad y la familia primero en \"El Padrino\" - LA COOPE 102.7",
+    "Rosalía (34 años), sobre su exnovio, el cantante Rauw Alejandro: 'Sentí que tú no tenías miedo de querer y ser querido' - El Periódico",
+    "Rauw Alejandro comparte la primera foto de su bebé - El Vigía",
+    "Puerto Rico les dio cuernos a los vejigantes. Rauw Alejandro les dio una gira mundial - LatinAmerican Post",
+    "Rauw Alejandro y Rosalía aparecen en una foto de una joyería en Nueva York - Flooxer Now"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1212,6 +1228,7 @@
     "eB5IBvGXjAs",
     "fbCiyeP5AS4",
     "UU_ZL4k2QYM",
-    "HB-36xm1n4c"
+    "HB-36xm1n4c",
+    "TAIjeF8ZGZw"
   ]
 }
