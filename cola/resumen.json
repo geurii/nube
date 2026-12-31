@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-28T04:30:49.133Z",
+  "fecha": "2026-12-31T06:51:46.558Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 47,
+  "publicado": 48,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "el-utero-crece-500-veces-su-volumen-preembarazo-daca",
+      "titulo": "El útero crece 500 veces su volumen preembarazo",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "serpiente-de-dos-cabezas-que-vive-ocho-anos-en-c-ae1d",
       "titulo": "Serpiente de dos cabezas que vive ocho años en cautiverio",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "hawaianos-construyen-laguna-de-88-acres-con-puer-eae2",
       "titulo": "Hawaianos construyen laguna de 88 acres con puertas de piedra",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "los-ingenieros-dedican-cientos-de-miles-de-horas-1750",
-      "titulo": "Los ingenieros dedican cientos de miles de horas a diseñar un ala",
       "estado": "publicado",
       "motivo": ""
     }
