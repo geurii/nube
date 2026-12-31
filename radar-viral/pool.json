@@ -6284,11 +6284,11 @@
     "busqueda": "Krukenberg hand surgery how it works",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: el guion no pasó las reglas ni la verificación: la primera frase tiene 15 palabras (máximo 14): reescríbela más simple y COMPLETA, terminando en \"?\" (no la cortes)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T05:10:40.773Z",
-   "cambiado": "2026-12-30T17:10:40.773Z"
+   "cambiado": "2026-12-31T06:15:49.677Z"
   },
   {
    "id": "fJ_sqosUyhM",
@@ -7447,11 +7447,11 @@
     "busqueda": "calories burned by one minute plank per day",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
-   "fallos": 2,
+   "estado": "descartado",
+   "motivoEstado": "3 intentos fallidos: no hay al menos 2 fuentes web que comprueben el hecho (puede ser pasajero)",
+   "fallos": 3,
    "aplazadoHasta": "2026-12-31T06:10:22.495Z",
-   "cambiado": "2026-12-30T18:10:22.495Z"
+   "cambiado": "2026-12-31T06:15:52.117Z"
   },
   {
    "id": "j11rtyWZO1s",
@@ -8110,11 +8110,11 @@
     "busqueda": "pregnancy uterus size watermelon organ compression",
     "por": "Groq"
    },
-   "estado": "libre",
-   "motivoEstado": "el guion no pasó las reglas ni la verificación: total de palabras 62 (debe estar entre 85 y 108, para que la voz dure 30-45 s)",
+   "estado": "usado",
+   "motivoEstado": "el-utero-crece-500-veces-su-volumen-preembarazo-daca",
    "fallos": 2,
    "aplazadoHasta": "2026-12-31T06:11:38.796Z",
-   "cambiado": "2026-12-30T18:11:38.796Z"
+   "cambiado": "2026-12-31T06:16:15.200Z"
   },
   {
    "id": "GAxt43Sdwu0",
