@@ -1,0 +1,237 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 2184,
+ "origen": "reglas",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "escenario",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-juan-luis-guerra"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj1",
+     "lugar": "derecha"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "estudio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0,
+     "ficha": "uf-juan-luis-guerra"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "casa",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "senalar",
+     "variante": 0,
+     "ficha": "uf-juan-luis-guerra"
+    },
+    {
+     "tipo": "corazon",
+     "id": "corazon1",
+     "lugar": "derecha"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.232,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 2.232,
+   "hasta": 4.463,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 4.463,
+   "hasta": 6.695,
+   "set": "s0",
+   "camara": "lado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 6.695,
+   "hasta": 8.926,
+   "set": "s0",
+   "camara": "orbita",
+   "foco": "persona0"
+  },
+  {
+   "desde": 8.926,
+   "hasta": 11.145,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 11.145,
+   "hasta": 13.365,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "reloj1"
+  },
+  {
+   "desde": 13.365,
+   "hasta": 15.584,
+   "set": "s1",
+   "camara": "contra",
+   "foco": "persona0"
+  },
+  {
+   "desde": 15.584,
+   "hasta": 18.505,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 18.505,
+   "hasta": 21.426,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 21.426,
+   "hasta": 24.503,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 24.503,
+   "hasta": 27.58,
+   "set": "s3",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.58,
+   "hasta": 30.079,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 30.079,
+   "hasta": 32.577,
+   "set": "s4",
+   "camara": "lado",
+   "foco": "corazon1"
+  },
+  {
+   "desde": 32.577,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "orbita",
+   "foco": "persona0"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "Juan",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s0.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "segundos",
+   "texto": "SEGUNDOS",
+   "ancla": "s1.reloj1.centro",
+   "color": "naranja"
+  },
+  {
+   "frase": 2,
+   "palabra": "Guerra",
+   "texto": "JUAN LUIS GUERRA",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "corazones",
+   "texto": "CORAZONES",
+   "ancla": "s4.corazon1.centro",
+   "color": "naranja"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "2027",
+   "texto": "2027"
+  },
+  {
+   "frase": 0,
+   "palabra": "487,510",
+   "texto": "487510"
+  },
+  {
+   "frase": 4,
+   "palabra": "2027",
+   "texto": "2027"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "Éxito retroactivo"
+}
