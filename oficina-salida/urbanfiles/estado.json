@@ -647,6 +647,15 @@
       "turno": "2027-01-01-9",
       "estado": "listo",
       "fecha": "2027-01-01T13:12:05.469Z"
+    },
+    {
+      "slug": "uf-daddy-yankee-45608",
+      "titulo": "Rosa Live: el homenaje viral",
+      "texto": "¿Sabías que Daddy Yankee lanzó el video oficial “Rosa Live” y ya supera 2.5 millones de vistas en YouTube? El tema rinde homenaje a su madre Rosa Rodríguez, con su padre Ramón Ayala y su hermana Koral bailando, dirigido por Marlon Peña. Forma parte del álbum La Postal, lanzado el 30 de octubre, y atrae por su salsa festiva y la unión familiar mostrada. Según Rolling Stone, el video invita a familias a celebrar juntos y crear recuerdos inolvidables en cualquier época del año. El público lo celebra como regalo navideño, reforzando la identidad puertorriqueña. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Daddy Yankee",
+      "turno": "2027-01-01-15",
+      "estado": "pendiente",
+      "fecha": "2027-01-01T19:16:09.040Z"
     }
   ],
   "slots": {
@@ -929,6 +938,9 @@
     "2027-01-01-9": {
       "intentos": 1,
       "hecho": true
+    },
+    "2027-01-01-15": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1204,7 +1216,9 @@
     "Ozuna regresa a Puerto Rico con un concierto en el Choliseo y destroza un Porsche - Foro3D",
     "Brea Frank y Manolo Ozuna se unen para conducir La Mañana Bakana - RCC Media",
     "Confirmado: Ozuna y Hamilton estarán en la Coronación del Carnaval de Barranquilla 2027; estos son los otros artistas - Revista Semana",
-    "La patinadora esteña Laila Ozuna cierra una temporada inolvidable - Diario Popular"
+    "La patinadora esteña Laila Ozuna cierra una temporada inolvidable - Diario Popular",
+    "Daddy Yankee, Dayanara Torres y Edwin Díaz se unen a campaña contra las balas al aire - Metro Puerto Rico",
+    "Daddy Yankee recibe el 2027 con fe y gratitud: “La verdadera riqueza está en lo que compartimos” - El Nuevo Diario"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1264,6 +1278,7 @@
     "HB-36xm1n4c",
     "TAIjeF8ZGZw",
     "B-H3daf4aXE",
-    "toJG6djcm4w"
+    "toJG6djcm4w",
+    "nuDu9BxCoQA"
   ]
 }
