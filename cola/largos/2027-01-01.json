@@ -1,8 +1,8 @@
 {
-  "estado": "produciendo",
+  "estado": "fallido",
   "intentos": 5,
-  "motivo": "",
+  "motivo": "solo se lograron 0 de 5 secretos verificados (faltan historias con fuentes suficientes)",
   "motivoAnterior": "solo se lograron 0 de 5 secretos verificados (faltan historias con fuentes suficientes)",
   "fecha": "2027-01-01",
-  "actualizado": "2027-01-01T10:09:23.958Z"
+  "actualizado": "2027-01-01T10:11:44.999Z"
 }
