@@ -654,7 +654,7 @@
       "texto": "¿Sabías que Daddy Yankee lanzó el video oficial “Rosa Live” y ya supera 2.5 millones de vistas en YouTube? El tema rinde homenaje a su madre Rosa Rodríguez, con su padre Ramón Ayala y su hermana Koral bailando, dirigido por Marlon Peña. Forma parte del álbum La Postal, lanzado el 30 de octubre, y atrae por su salsa festiva y la unión familiar mostrada. Según Rolling Stone, el video invita a familias a celebrar juntos y crear recuerdos inolvidables en cualquier época del año. El público lo celebra como regalo navideño, reforzando la identidad puertorriqueña. Comparte este video con un amigo que haría lo mismo, sígueme",
       "artista": "Daddy Yankee",
       "turno": "2027-01-01-15",
-      "estado": "pendiente",
+      "estado": "listo",
       "fecha": "2027-01-01T19:16:09.040Z"
     }
   ],
@@ -940,7 +940,8 @@
       "hecho": true
     },
     "2027-01-01-15": {
-      "intentos": 1
+      "intentos": 1,
+      "hecho": true
     }
   },
   "noticiasUsadas": [
