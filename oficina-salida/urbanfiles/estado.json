@@ -629,6 +629,15 @@
       "turno": "2026-12-31-15",
       "estado": "listo",
       "fecha": "2026-12-31T19:05:51.163Z"
+    },
+    {
+      "slug": "uf-juan-luis-guerra-9333f",
+      "titulo": "Burbujas de Amor Remaster",
+      "texto": "¿Sabías que Juan Luis Guerra y su banda 4.40 lanzaron la versión remasterizada de 'Burbujas de Amor' en 2027, acumulando 487,510 vistas? El tema, de 4 minutos y diez segundos, combina bachata romántica con una melodía ligera, describiendo un amor que flota como burbujas. La audiencia lo ve por su imaginería acuática, la voz cálida de Guerra y la nostalgia de 'Bachata Rosa', que sigue resonando. Según Canal del Sol, Guerra sigue influenciando medio ambiente y política, manteniendo viva la canción en debates culturales actuales. Descubre cómo 'Burbujas de Amor' sigue conquistando corazones en 2027, y comparte este video con un amigo que haría lo mismo, sígueme.",
+      "artista": "Juan Luis Guerra",
+      "turno": "2026-12-31-21",
+      "estado": "pendiente",
+      "fecha": "2027-01-01T01:07:27.051Z"
     }
   ],
   "slots": {
@@ -903,6 +912,9 @@
     "2026-12-31-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2026-12-31-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1172,7 +1184,9 @@
     "Rosalía (34 años), sobre su exnovio, el cantante Rauw Alejandro: 'Sentí que tú no tenías miedo de querer y ser querido' - El Periódico",
     "Rauw Alejandro comparte la primera foto de su bebé - El Vigía",
     "Puerto Rico les dio cuernos a los vejigantes. Rauw Alejandro les dio una gira mundial - LatinAmerican Post",
-    "Rauw Alejandro y Rosalía aparecen en una foto de una joyería en Nueva York - Flooxer Now"
+    "Rauw Alejandro y Rosalía aparecen en una foto de una joyería en Nueva York - Flooxer Now",
+    "Obras sobre medioambiente, Juan Luis Guerra y política marcan el 2026 editorial - Canal del Sol",
+    "Juan Luis Guerra, Ramón Orlando y David Guetta marcaron los conciertos de RD en 2026 - El Seis - Canal 6"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1230,6 +1244,7 @@
     "fbCiyeP5AS4",
     "UU_ZL4k2QYM",
     "HB-36xm1n4c",
-    "TAIjeF8ZGZw"
+    "TAIjeF8ZGZw",
+    "B-H3daf4aXE"
   ]
 }
