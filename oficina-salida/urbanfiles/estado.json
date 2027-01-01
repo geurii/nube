@@ -638,6 +638,15 @@
       "turno": "2026-12-31-21",
       "estado": "listo",
       "fecha": "2027-01-01T01:07:27.051Z"
+    },
+    {
+      "slug": "uf-ozuna-8abf0",
+      "titulo": "Ozuna y De La Rose rompen internet con su nuevo video",
+      "texto": "¿Sabías que Ozuna y De La Rose lanzaron 'Soy Fanática De Lo Sensual' y ya supera dos millones de vistas? El video, filmado en Puerto Rico y dirigido por Ricky, cuenta con producción de ElCreadorHenry y mezcla de Kronixmagical, resaltando el ritmo sensual. Según LatiNation, el tema ocupa los primeros lugares globales, alcanzando el número uno en varios países y manteniéndose en los tops internacionales este año. La audiencia elogia la fusión de generaciones, destacando la química vocal que revive el clásico de Plan B con frescura. El ritmo vibra en cada escena, impulsando el baile. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Ozuna",
+      "turno": "2027-01-01-9",
+      "estado": "pendiente",
+      "fecha": "2027-01-01T13:12:05.469Z"
     }
   ],
   "slots": {
@@ -916,6 +925,9 @@
     "2026-12-31-21": {
       "intentos": 1,
       "hecho": true
+    },
+    "2027-01-01-9": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1187,7 +1199,11 @@
     "Puerto Rico les dio cuernos a los vejigantes. Rauw Alejandro les dio una gira mundial - LatinAmerican Post",
     "Rauw Alejandro y Rosalía aparecen en una foto de una joyería en Nueva York - Flooxer Now",
     "Obras sobre medioambiente, Juan Luis Guerra y política marcan el 2026 editorial - Canal del Sol",
-    "Juan Luis Guerra, Ramón Orlando y David Guetta marcaron los conciertos de RD en 2026 - El Seis - Canal 6"
+    "Juan Luis Guerra, Ramón Orlando y David Guetta marcaron los conciertos de RD en 2026 - El Seis - Canal 6",
+    "Ozuna regresa a Puerto Rico con un concierto en el Choliseo y destroza un Porsche - Foro3D",
+    "Brea Frank y Manolo Ozuna se unen para conducir La Mañana Bakana - RCC Media",
+    "Confirmado: Ozuna y Hamilton estarán en la Coronación del Carnaval de Barranquilla 2027; estos son los otros artistas - Revista Semana",
+    "La patinadora esteña Laila Ozuna cierra una temporada inolvidable - Diario Popular"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1246,6 +1262,7 @@
     "UU_ZL4k2QYM",
     "HB-36xm1n4c",
     "TAIjeF8ZGZw",
-    "B-H3daf4aXE"
+    "B-H3daf4aXE",
+    "toJG6djcm4w"
   ]
 }
