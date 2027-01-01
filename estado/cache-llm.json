@@ -1,10 +1,4 @@
 {
- "5c7d29082fa3013f0676": {
-  "texto": "{\"titulo\":\"Cocaína 1860: la primera anestesia que bloquea los nervios\",\"ganchoTexto\":\"COSA INCREÍBLE\\n1860 ANESTESIA\",\"resumen\":\"Descubre cómo una sustancia del siglo XIX cambió para siempre la forma de operar\",\"hashtags\":[\"#anestesia\",\"#sodio\",\"#cirugía\",\"#medicina\",\"#química\"],\"escenas\":[\"¿Sabías que en 1860 se aisló la primera sustancia anestésica, la cocaína, y revolucionó la analgesia quirúrgica, permitiendo operaciones sin dolor?\",\"Los anestésicos locales se unen a sitios específicos de los canales de sodio, bloqueando su apertura y deteniendo la señal eléctrica nerviosa.\",\"Al impedir la transmisión, el cerebro no percibe dolor y el paciente queda insensible, aunque su corazón y respiración siguen funcionando normalmente durante la\",\"Así, la anestesia local silencia los nervios bloqueando los canales de sodio por\",\"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo, y aprendas sígueme\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-120b",
-  "ts": 1797682388893
- },
  "81bc3c4d51f345c7687b": {
   "texto": "{\"titulo\":\"Cocaína 1860: la primera anestesia que bloquea los nervios\",\"ganchoTexto\":\"COKE 1860\\nANESTESIA\",\"resumen\":\"Conoce cómo la cocaína cambió la cirugía al bloquear los nervios.\",\"hashtags\":[\"#anestesia\",\"#cocaina\",\"#cirugia\",\"#medicina\",\"#historia\"],\"escenas\":[\"¿Sabías que en 1860 se aisló la primera sustancia anestésica, la cocaína?\",\"Los anestésicos locales se unen a sitios específicos de los canales de sodio, bloqueando su apertura y deteniendo la señal eléctrica nerviosa.\",\"Al impedir la transmisión, el cerebro no percibe dolor y el paciente queda insensible, aunque su corazón y respiración siguen funcionando durante la cirugía.\",\"Así anestesia local silencia los nervios bloqueando los canales de sodio por unión.\",\"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo y ahora, sígueme.\"]}",
   "proveedor": "Groq",
@@ -1798,5 +1792,11 @@
   "proveedor": "Groq",
   "modelo": "openai/gpt-oss-20b",
   "ts": 1798733999446
+ },
+ "145baa71332b6524481a": {
+  "texto": "{\"items\":[{\"id\":\"M-tyJJmgzGo\",\"apto\":false,\"motivo\":\"Es un video de consejos prácticos y trucos de granja casera sin un hecho científico o histórico concreto\",\"tema\":\"Ideas y métodos prácticos para alimentar gallinas en el hogar\",\"familia\":\"animal\",\"gancho\":\"transformacion\",\"busqueda\":\"backyard chicken feeding tips\"},{\"id\":\"ALx6FRuzGcY\",\"apto\":false,\"motivo\":\"Recopilación de clips virales de animales sin un hecho histórico o científico concreto comprobable\",\"tema\":\"Momentos curiosos e inesperados de animales grabados en cámara\",\"familia\":\"animal\",\"gancho\":\"contradiccion\",\"busqueda\":\"incredible animal moments caught on camera\"},{\"id\":\"B6YJxg8Fzks\",\"apto\":false,\"motivo\":\"Trata sobre la utilería y producción de una película o franquicia de videojuegos de ficción (FNAF)\",\"tema\":\"Cómo se diseñaron y construyeron los muñecos animatrónicos de Five Nights at Freddy's\",\"familia\":\"objeto\",\"gancho\":\"transformacion\",\"busqueda\":\"making of Five Nights at Freddys animatronics\"},{\"id\":\"6kL_SHjZ6YI\",\"apto\":false,\"motivo\":\"Trata sobre datos y curiosidades de un videojuego (GTA 6)\",\"tema\":\"Detalles ocultos y curiosidades sobre el videojuego Grand Theft Auto VI\",\"familia\":\"otro\",\"gancho\":\"pregunta imposible\",\"busqueda\":\"GTA 6 hidden facts gameplay details\"}]}",
+  "proveedor": "Gemini",
+  "modelo": "gemini-flash-latest",
+  "ts": 1798776488820
  }
 }
