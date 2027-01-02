@@ -1,5 +1,14 @@
 [
   {
+    "id": "myegxrtrhyzw",
+    "fecha": "2027-01-02T13:39:45.567Z",
+    "canal": "lqns",
+    "canalNombre": "Vigilante",
+    "tipo": "reporte",
+    "titulo": "Resumen del día",
+    "texto": "Últimas 24 h: 1 video(s) en YouTube, 1 en Facebook, 1 en Instagram, 1 en TikTok. Pendiente: Llevan más de 36 horas sin publicar"
+  },
+  {
     "id": "mye0qz1zlins",
     "fecha": "2027-01-02T06:06:34.487Z",
     "canal": "lqns",
@@ -660,13 +669,5 @@
     "tipo": "reporte",
     "titulo": "Resumen del día",
     "texto": "Últimas 24 h: 4 video(s) en YouTube, 3 en Facebook, 3 en Instagram, 1 en TikTok. Pendiente: Buffer no responde bien"
-  },
-  {
-    "id": "mxqcknuhbpwv",
-    "fecha": "2026-12-16T16:31:07.193Z",
-    "canal": "lqns",
-    "tipo": "alerta",
-    "titulo": "No se pudo publicar en TikTok",
-    "texto": "\"Folículo curvo produce rizo en dos planos\": Buffer pidió esperar (límite de uso): reintenta en 527913 s"
   }
 ]
