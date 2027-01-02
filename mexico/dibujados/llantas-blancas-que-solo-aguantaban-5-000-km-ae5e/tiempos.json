@@ -1,0 +1,461 @@
+{
+ "duracion": 39.419999999999995,
+ "velocidad": 0,
+ "frases": [
+  {
+   "texto": "¿Sabías que una llanta blanca duraba solo 5,000 kilómetros?",
+   "inicio": 0.3,
+   "fin": 4.859999999999999,
+   "palabras": [
+    {
+     "texto": "Sabías",
+     "inicio": 0.4,
+     "fin": 0.9125000000000001
+    },
+    {
+     "texto": "que",
+     "inicio": 0.925,
+     "fin": 1.0375
+    },
+    {
+     "texto": "una",
+     "inicio": 1.05,
+     "fin": 1.2375
+    },
+    {
+     "texto": "llanta",
+     "inicio": 1.25,
+     "fin": 1.575
+    },
+    {
+     "texto": "blanca",
+     "inicio": 1.5875000000000001,
+     "fin": 1.9375
+    },
+    {
+     "texto": "duraba",
+     "inicio": 1.95,
+     "fin": 2.3249999999999997
+    },
+    {
+     "texto": "solo",
+     "inicio": 2.3375,
+     "fin": 2.625
+    },
+    {
+     "texto": "5,000 kilómetros",
+     "inicio": 2.6374999999999997,
+     "fin": 4
+    }
+   ]
+  },
+  {
+   "texto": "Añadieron negro de carbón al caucho, aumentando la resistencia diez veces y prolongando la vida útil de las llantas de manera sostenible duradera.",
+   "inicio": 5.109999999999999,
+   "fin": 14.254,
+   "palabras": [
+    {
+     "texto": "Añadieron",
+     "inicio": 5.209999999999999,
+     "fin": 5.834999999999999
+    },
+    {
+     "texto": "negro",
+     "inicio": 5.847499999999999,
+     "fin": 6.147499999999999
+    },
+    {
+     "texto": "de",
+     "inicio": 6.159999999999999,
+     "fin": 6.26
+    },
+    {
+     "texto": "carbón",
+     "inicio": 6.272499999999999,
+     "fin": 6.659999999999999
+    },
+    {
+     "texto": "al",
+     "inicio": 6.672499999999999,
+     "fin": 6.784999999999999
+    },
+    {
+     "texto": "caucho",
+     "inicio": 6.797499999999999,
+     "fin": 7.2475
+    },
+    {
+     "texto": "aumentando",
+     "inicio": 7.522499999999999,
+     "fin": 8.1725
+    },
+    {
+     "texto": "la",
+     "inicio": 8.184999999999999,
+     "fin": 8.285
+    },
+    {
+     "texto": "resistencia",
+     "inicio": 8.2975,
+     "fin": 8.9725
+    },
+    {
+     "texto": "diez",
+     "inicio": 8.985,
+     "fin": 9.26
+    },
+    {
+     "texto": "veces",
+     "inicio": 9.272499999999999,
+     "fin": 9.635
+    },
+    {
+     "texto": "y",
+     "inicio": 9.647499999999999,
+     "fin": 9.6975
+    },
+    {
+     "texto": "prolongando",
+     "inicio": 9.709999999999999,
+     "fin": 10.3475
+    },
+    {
+     "texto": "la",
+     "inicio": 10.36,
+     "fin": 10.4475
+    },
+    {
+     "texto": "vida",
+     "inicio": 10.459999999999999,
+     "fin": 10.747499999999999
+    },
+    {
+     "texto": "útil",
+     "inicio": 10.76,
+     "fin": 11.0475
+    },
+    {
+     "texto": "de",
+     "inicio": 11.059999999999999,
+     "fin": 11.16
+    },
+    {
+     "texto": "las",
+     "inicio": 11.1725,
+     "fin": 11.3475
+    },
+    {
+     "texto": "llantas",
+     "inicio": 11.36,
+     "fin": 11.76
+    },
+    {
+     "texto": "de",
+     "inicio": 11.772499999999999,
+     "fin": 11.8475
+    },
+    {
+     "texto": "manera",
+     "inicio": 11.86,
+     "fin": 12.2225
+    },
+    {
+     "texto": "sostenible",
+     "inicio": 12.235,
+     "fin": 12.8225
+    },
+    {
+     "texto": "duradera",
+     "inicio": 12.834999999999999,
+     "fin": 13.385
+    }
+   ]
+  },
+  {
+   "texto": "El negro de carbón también protege contra rayos UV, evitando que el caucho se vuelva frágil y se desintegre rápidamente bajo condiciones extremas ambientales.",
+   "inicio": 14.504,
+   "fin": 24.872,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 14.604,
+     "fin": 14.804
+    },
+    {
+     "texto": "negro",
+     "inicio": 14.8165,
+     "fin": 15.0915
+    },
+    {
+     "texto": "de",
+     "inicio": 15.104,
+     "fin": 15.203999999999999
+    },
+    {
+     "texto": "carbón",
+     "inicio": 15.2165,
+     "fin": 15.641499999999999
+    },
+    {
+     "texto": "también",
+     "inicio": 15.654,
+     "fin": 16.029
+    },
+    {
+     "texto": "protege",
+     "inicio": 16.0415,
+     "fin": 16.4915
+    },
+    {
+     "texto": "contra",
+     "inicio": 16.503999999999998,
+     "fin": 16.854
+    },
+    {
+     "texto": "rayos",
+     "inicio": 16.8665,
+     "fin": 17.253999999999998
+    },
+    {
+     "texto": "UV",
+     "inicio": 17.2665,
+     "fin": 17.6415
+    },
+    {
+     "texto": "evitando",
+     "inicio": 17.941499999999998,
+     "fin": 18.4915
+    },
+    {
+     "texto": "que",
+     "inicio": 18.503999999999998,
+     "fin": 18.628999999999998
+    },
+    {
+     "texto": "el",
+     "inicio": 18.6415,
+     "fin": 18.753999999999998
+    },
+    {
+     "texto": "caucho",
+     "inicio": 18.7665,
+     "fin": 19.104
+    },
+    {
+     "texto": "se",
+     "inicio": 19.1165,
+     "fin": 19.2415
+    },
+    {
+     "texto": "vuelva",
+     "inicio": 19.253999999999998,
+     "fin": 19.566499999999998
+    },
+    {
+     "texto": "frágil",
+     "inicio": 19.579,
+     "fin": 19.9915
+    },
+    {
+     "texto": "y",
+     "inicio": 20.003999999999998,
+     "fin": 20.054
+    },
+    {
+     "texto": "se",
+     "inicio": 20.066499999999998,
+     "fin": 20.2165
+    },
+    {
+     "texto": "desintegre",
+     "inicio": 20.229,
+     "fin": 20.904
+    },
+    {
+     "texto": "rápidamente",
+     "inicio": 20.9165,
+     "fin": 21.6415
+    },
+    {
+     "texto": "bajo",
+     "inicio": 21.654,
+     "fin": 21.9165
+    },
+    {
+     "texto": "condiciones",
+     "inicio": 21.929,
+     "fin": 22.579
+    },
+    {
+     "texto": "extremas",
+     "inicio": 22.5915,
+     "fin": 23.1415
+    },
+    {
+     "texto": "ambientales",
+     "inicio": 23.154,
+     "fin": 23.991500000000002
+    }
+   ]
+  },
+  {
+   "texto": "Por eso, todas las llantas modernas son negras para garantizar durabilidad y resistencia.",
+   "inicio": 25.122,
+   "fin": 31.242,
+   "palabras": [
+    {
+     "texto": "Por",
+     "inicio": 25.222,
+     "fin": 25.4095
+    },
+    {
+     "texto": "eso",
+     "inicio": 25.422,
+     "fin": 25.7345
+    },
+    {
+     "texto": "todas",
+     "inicio": 26.0345,
+     "fin": 26.347
+    },
+    {
+     "texto": "las",
+     "inicio": 26.3595,
+     "fin": 26.5095
+    },
+    {
+     "texto": "llantas",
+     "inicio": 26.522,
+     "fin": 26.9095
+    },
+    {
+     "texto": "modernas",
+     "inicio": 26.922,
+     "fin": 27.3845
+    },
+    {
+     "texto": "son",
+     "inicio": 27.397,
+     "fin": 27.572
+    },
+    {
+     "texto": "negras",
+     "inicio": 27.5845,
+     "fin": 27.9845
+    },
+    {
+     "texto": "para",
+     "inicio": 27.997,
+     "fin": 28.197
+    },
+    {
+     "texto": "garantizar",
+     "inicio": 28.2095,
+     "fin": 28.822
+    },
+    {
+     "texto": "durabilidad",
+     "inicio": 28.8345,
+     "fin": 29.4845
+    },
+    {
+     "texto": "y",
+     "inicio": 29.497,
+     "fin": 29.572
+    },
+    {
+     "texto": "resistencia",
+     "inicio": 29.5845,
+     "fin": 30.3595
+    }
+   ]
+  },
+  {
+   "texto": "¿Prefieres llantas blancas o negras? Comparte este video con un amigo que haría lo mismo, sígueme",
+   "inicio": 31.492,
+   "fin": 38.812,
+   "palabras": [
+    {
+     "texto": "Prefieres",
+     "inicio": 31.592000000000002,
+     "fin": 32.092
+    },
+    {
+     "texto": "llantas",
+     "inicio": 32.1045,
+     "fin": 32.492000000000004
+    },
+    {
+     "texto": "blancas",
+     "inicio": 32.5045,
+     "fin": 32.917
+    },
+    {
+     "texto": "o",
+     "inicio": 32.929500000000004,
+     "fin": 32.9795
+    },
+    {
+     "texto": "negras",
+     "inicio": 32.992000000000004,
+     "fin": 33.542
+    },
+    {
+     "texto": "Comparte",
+     "inicio": 34.4045,
+     "fin": 34.942
+    },
+    {
+     "texto": "este",
+     "inicio": 34.9545,
+     "fin": 35.167
+    },
+    {
+     "texto": "video",
+     "inicio": 35.179500000000004,
+     "fin": 35.554500000000004
+    },
+    {
+     "texto": "con",
+     "inicio": 35.567,
+     "fin": 35.742000000000004
+    },
+    {
+     "texto": "un",
+     "inicio": 35.7545,
+     "fin": 35.867000000000004
+    },
+    {
+     "texto": "amigo",
+     "inicio": 35.8795,
+     "fin": 36.242000000000004
+    },
+    {
+     "texto": "que",
+     "inicio": 36.2545,
+     "fin": 36.3795
+    },
+    {
+     "texto": "haría",
+     "inicio": 36.392,
+     "fin": 36.6545
+    },
+    {
+     "texto": "lo",
+     "inicio": 36.667,
+     "fin": 36.767
+    },
+    {
+     "texto": "mismo",
+     "inicio": 36.7795,
+     "fin": 37.179500000000004
+    },
+    {
+     "texto": "sígueme",
+     "inicio": 37.442,
+     "fin": 37.942
+    }
+   ]
+  }
+ ]
+}

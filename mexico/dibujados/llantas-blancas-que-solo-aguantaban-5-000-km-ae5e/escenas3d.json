@@ -1,0 +1,281 @@
+{
+ "fps": 24,
+ "muestras": 8,
+ "semilla": 7552,
+ "origen": "Groq/openai/gpt-oss-120b",
+ "sets": [
+  {
+   "id": "s0",
+   "mundo": "selva",
+   "piezas": [
+    {
+     "tipo": "auto",
+     "id": "auto0",
+     "lugar": "centro"
+    },
+    {
+     "tipo": "mono",
+     "id": "mono1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "reloj",
+     "id": "reloj2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "mundo": "campo",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "cofre",
+     "id": "cofre1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "bombilla",
+     "id": "bombilla2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "mundo": "ciudad",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "hablar",
+     "variante": 0
+    },
+    {
+     "tipo": "globo",
+     "id": "globo1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "cerebro",
+     "id": "cerebro2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "mundo": "laboratorio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "caminar",
+     "variante": 0
+    },
+    {
+     "tipo": "adn",
+     "id": "adn1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "volcan",
+     "id": "volcan2",
+     "lugar": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "mundo": "espacio",
+   "piezas": [
+    {
+     "tipo": "persona",
+     "id": "persona0",
+     "lugar": "centro",
+     "accion": "saltar",
+     "variante": 0
+    },
+    {
+     "tipo": "celular",
+     "id": "celular1",
+     "lugar": "derecha"
+    },
+    {
+     "tipo": "avion",
+     "id": "avion2",
+     "lugar": "izquierda"
+    }
+   ]
+  }
+ ],
+ "tomas": [
+  {
+   "desde": 0,
+   "hasta": 2.495,
+   "set": "s0",
+   "camara": "abierto",
+   "foco": "auto0"
+  },
+  {
+   "desde": 2.495,
+   "hasta": 4.99,
+   "set": "s0",
+   "camara": "cerca",
+   "foco": "mono1"
+  },
+  {
+   "desde": 4.99,
+   "hasta": 7.338,
+   "set": "s1",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 7.338,
+   "hasta": 9.687,
+   "set": "s1",
+   "camara": "lado",
+   "foco": "cofre1"
+  },
+  {
+   "desde": 9.687,
+   "hasta": 12.036,
+   "set": "s1",
+   "camara": "orbita",
+   "foco": "bombilla2"
+  },
+  {
+   "desde": 12.036,
+   "hasta": 14.384,
+   "set": "s1",
+   "camara": "picado",
+   "foco": "persona0"
+  },
+  {
+   "desde": 14.384,
+   "hasta": 17.038,
+   "set": "s2",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 17.038,
+   "hasta": 19.693,
+   "set": "s2",
+   "camara": "contra",
+   "foco": "globo1"
+  },
+  {
+   "desde": 19.693,
+   "hasta": 22.348,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "cerebro2"
+  },
+  {
+   "desde": 22.348,
+   "hasta": 25.002,
+   "set": "s2",
+   "camara": "cerca",
+   "foco": "persona0"
+  },
+  {
+   "desde": 25.002,
+   "hasta": 27.125,
+   "set": "s3",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 27.125,
+   "hasta": 29.249,
+   "set": "s3",
+   "camara": "lado",
+   "foco": "adn1"
+  },
+  {
+   "desde": 29.249,
+   "hasta": 31.372,
+   "set": "s3",
+   "camara": "orbita",
+   "foco": "volcan2"
+  },
+  {
+   "desde": 31.372,
+   "hasta": 34.055,
+   "set": "s4",
+   "camara": "abierto",
+   "foco": "persona0"
+  },
+  {
+   "desde": 34.055,
+   "hasta": 36.737,
+   "set": "s4",
+   "camara": "picado",
+   "foco": "celular1"
+  },
+  {
+   "desde": 36.737,
+   "hasta": 999,
+   "set": "s4",
+   "camara": "contra",
+   "foco": "avion2"
+  }
+ ],
+ "rotulos": [
+  {
+   "frase": 0,
+   "palabra": "llanta",
+   "texto": "LLANTA",
+   "ancla": "s0.auto0.centro",
+   "color": "azul"
+  },
+  {
+   "frase": 1,
+   "palabra": "negro",
+   "texto": "NEGRO",
+   "ancla": "s1.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 2,
+   "palabra": "UV",
+   "texto": "UV",
+   "ancla": "s2.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 3,
+   "palabra": "negras",
+   "texto": "NEGRAS",
+   "ancla": "s3.persona0.cabeza",
+   "color": "azul"
+  },
+  {
+   "frase": 4,
+   "palabra": "blancas",
+   "texto": "BLANCAS",
+   "ancla": "s4.persona0.cabeza",
+   "color": "azul"
+  }
+ ],
+ "cifras": [
+  {
+   "frase": 0,
+   "palabra": "5,000 kilómetros",
+   "texto": "5000 kilómetros"
+  }
+ ],
+ "pie": "Ilustración simplificada",
+ "titulo": "LLANTAS BLANCAS\n5,000 KM DE VIDA"
+}
