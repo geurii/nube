@@ -1,34 +1,4 @@
 {
- "81bc3c4d51f345c7687b": {
-  "texto": "{\"titulo\":\"Cocaína 1860: la primera anestesia que bloquea los nervios\",\"ganchoTexto\":\"COKE 1860\\nANESTESIA\",\"resumen\":\"Conoce cómo la cocaína cambió la cirugía al bloquear los nervios.\",\"hashtags\":[\"#anestesia\",\"#cocaina\",\"#cirugia\",\"#medicina\",\"#historia\"],\"escenas\":[\"¿Sabías que en 1860 se aisló la primera sustancia anestésica, la cocaína?\",\"Los anestésicos locales se unen a sitios específicos de los canales de sodio, bloqueando su apertura y deteniendo la señal eléctrica nerviosa.\",\"Al impedir la transmisión, el cerebro no percibe dolor y el paciente queda insensible, aunque su corazón y respiración siguen funcionando durante la cirugía.\",\"Así anestesia local silencia los nervios bloqueando los canales de sodio por unión.\",\"¿Bloqueo total o sensación parcial? Comparte este video con un amigo que haría lo mismo y ahora, sígueme.\"]}",
-  "proveedor": "Groq",
-  "modelo": "openai/gpt-oss-20b",
-  "ts": 1797682390438
- },
- "e96fc6b91ec23b179e08": {
-  "texto": "{\n  \"titulo\": \"Muro de 1.3 millas y 88 acres: la granja acuícola hawaiana\",\n  \"ganchoTexto\": \"MURALLA 1.3 MILAS\\n88 ACRES\",\n  \"resumen\": \"Conoce la sorprendente técnica que permitió criar cientos de peces en un lago costero.\",\n  \"hashtags\": [\"#hawaii\", \"#acuicultura\", \"#lagos\", \"#pesca\", \"#cultura\"],\n  \"escenas\": [\n    \"¿Sabías que construyeron un muro de 1.3 millas en el mar?\",\n    \"Los antiguos hawaianos levantaron piedras gigantes, creando una pared de 12 a 15 pies de ancho que rodea 88 acres de agua.\",\n    \"Este lago mixto de agua dulce y salada alimenta a crías de mullet y lechefish, que crecen gracias al plancton abundante en este ecosistema.\",\n    \"Así nació la granja acuícola del mundo, siglos antes de la tecnología moderna.\",\n    \"¿Ingenio ancestral o simple suerte? Todos ahora Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797682395473
- },
- "4bfabc26b3918b63b10a": {
-  "texto": "{\n  \"titulo\": \"Muro de 2 km rodea 36 hectáreas de lago acuático hawaiano\",\n  \"ganchoTexto\": \"MUR0 DE 2KM\\nLAGO DE 36HA\",\n  \"resumen\": \"Conoce la sorprendente técnica ancestral que alimentó a una civilización durante siglos.\",\n  \"hashtags\": [\"#hawaí\", \"#acuicultura\", \"#lagos\", \"#cultura\", \"#arqueología\"],\n  \"escenas\": [\n    \"¿Sabías que construyeron un muro de 2 km en el mar?\",\n    \"Los antiguos hawaianos apilaron piedras gigantes, formando una pared de 4 metros de ancho que rodea 36 hectáreas de agua salobre y.\",\n    \"Este lago mixto de agua dulce y salada atrae a crías de mullet y milkfish, que se alimentan de plancton abundante y crecen rápidamente.\",\n    \"Así nació la granja acuícola del mundo, siglos antes de la tecnología moderna.\",\n    \"¿Ingenio ancestral o simple suerte del pasado? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797682396379
- },
- "8d5e66b3a1d6c58755f3": {
-  "texto": "{\n  \"titulo\": \"Muro de 2 km rodea 88 acres de laguna hawaiana\",\n  \"ganchoTexto\": \"MURALLA DE 2 KM\\n88 ACRES DE LAGUNA\",\n  \"resumen\": \"Conoce la sorprendente técnica de los fishponds hawaianos que alimentaba a toda una comunidad.\",\n  \"hashtags\": [\"#hawaí\", \"#acuicultura\", \"#laguna\", \"#piscicultura\", \"#cultura\"],\n  \"escenas\": [\n    \"¿Sabías que construyeron un muro de 2 km en la costa hawaiana?\",\n    \"Los antiguos hawaianos levantaron una pared de piedra de 12 a 15 pies de ancho que rodea 88 acres de laguna costera.\",\n    \"Esta laguna mezcla agua dulce de los canales con agua salada mar, creando caldo en plancton que alimenta a crías de mullet y milkfish.\",\n    \"Así nació la granja acuícola más antigua, siglos antes de la tecnología moderna.\",\n    \"¿Ingenio ancestral o simple suerte del pasado? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797682397448
- },
- "c235cc52931a59e68d93": {
-  "texto": "{\n  \"no_respaldadas\": [],\n  \"nombres_de_personas\": [],\n  \"errores_de_idioma\": [\n    \"agua salada mar (falta la preposición \\\"del\\\")\",\n    \"caldo en plancton (expresión poco natural, debería ser \\\"caldo de plancton\\\")\",\n    \"uso de palabras en inglés \\\"mullet\\\" y \\\"milkfish\\\"\"\n  ]\n}",
-  "proveedor": "Cerebras",
-  "modelo": "gpt-oss-120b",
-  "ts": 1797682397987
- },
  "ae9a827314357f8585ad": {
   "texto": "{\n  \"titulo\": \"Muro de 1.3 millas rodea 88 acres de laguna hawaiana\",\n  \"ganchoTexto\": \"MURALLA 1.3 MIL\\n88 ACRES LAGUNA\",\n  \"resumen\": \"Conoce la sorprendente técnica hawaiana que transformó la costa en una enorme granja de peces.\",\n  \"hashtags\": [\"#hawaí\", \"#laguna\", \"#acuicultura\", \"#historia\", \"#ingenio\"],\n  \"escenas\": [\n    \"¿Sabias que construyeron un muro de 1.3 millas en la costa hawaiana?\",\n    \"Los antiguos hawaianos levantaron una pared de piedra de 12 a 15 pies de ancho que rodea 88 acres de laguna costera.\",\n    \"Esta laguna mezcla agua dulce de los canales con agua salada mar, creando caldo de plancton que alimenta a crías de ʻamaʻama y awa.\",\n    \"Así nació la granja acuícola más antigua, siglos antes de la tecnología moderna.\",\n    \"¿Ingenio ancestral o simple suerte del pasado? Comparte este video con un amigo que haría lo mismo, sígueme\"\n  ]\n}",
   "proveedor": "Cerebras",
@@ -1798,5 +1768,35 @@
   "proveedor": "Gemini",
   "modelo": "gemini-flash-latest",
   "ts": 1798776488820
+ },
+ "4256dae3362f31b4e177": {
+  "texto": "{\n  \"items\": [\n    {\n      \"id\": \"KPCQ0c4sP9Y\",\n      \"apto\": false,\n      \"motivo\": \"El video trata de un juego de palabras, no es un hecho real verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"SS6MX2-GZyw\",\n      \"apto\": true,\n      \"motivo\": \"Presenta un hecho real sobre la existencia de razas mixtas de perros\",\n      \"tema\": \"Existen razas mixtas de perros que combinan características de diferentes especies caninas\",\n      \"familia\": \"animal\",\n      \"gancho\": \"dato sorprendente\",\n      \"busqueda\": \"mixed dog breeds existence\"\n    },\n    {\n      \"id\": \"vmiteYBkI8M\",\n      \"apto\": true,\n      \"motivo\": \"Cita un estudio científico con datos concretos sobre la testosterona en padres recientes\",\n      \"tema\": \"Los hombres que se convierten en papá pueden reducir su testosterona hasta un 25% durante los primeros años\",\n      \"familia\": \"cuerpo\",\n      \"gancho\": \"numero enorme\",\n      \"busqueda\": \"testosterone decrease new fathers study\"\n    },\n    {\n      \"id\": \"A9gMHlY92rY\",\n      \"apto\": true,\n      \"motivo\": \"Explica una capacidad biológica comprobada de los tiburones\",\n      \"tema\": \"Los tiburones pueden detectar sangre en el agua a distancias de varios kilómetros\",\n      \"familia\": \"animal\",\n      \"gancho\": \"contradiccion\",\n      \"busqueda\": \"sharks sense blood distance\"\n    },\n    {\n      \"id\": \"VtDcpXc3ISk\",\n      \"apto\": false,\n      \"motivo\": \"Se basa en una hipótesis evolutiva ficticia, no es un hecho comprobado\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"1tNZGIOlFwc\",\n      \"apto\": false,\n      \"motivo\": \"Contenido de entretenimiento sin hecho real verificable\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"UQAwXektKQc\",\n      \"apto\": false,\n      \"motivo\": \"Lista de curiosidades sin hecho concreto único\",\n      \"tema\": \"\",\n      \"familia\": \"otro\",\n      \"gancho\": \"\",\n      \"busqueda\": \"\"\n    },\n    {\n      \"id\": \"8kpraXeFW_0\",\n      \"apto\": true,\n      \"motivo\": \"Explica la razón química real por la que las llantas son negras\",\n      \"tema\": \"Las llantas son negras porque se les añade negro de carbón, que mejora la resistencia y durabilidad del caucho\",\n      \"familia\": \"objeto\",\n      \"gancho\": \"pregunta imposible\",\n      \"busqueda\": \"why tires are black carbon black\"\n    }\n  ]\n}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798862592519
+ },
+ "8a0bdc0587d038ccd8cf": {
+  "texto": "{\r\n  \"titulo\": \"Llantas blancas que duran 5000 km\",\r\n  \"ganchoTexto\": \"¿SABÍAS QUE\\nLAS LLANTAS ERAN BLANCAS?\",\r\n  \"resumen\": \"Las llantas eran blancas, pero un descubrimiento las volvió negras para siempre.\",\r\n  \"hashtags\": [\"#Llantas\", \"#Negras\", \"#Caucho\", \"#Durabilidad\", \"#Carbón\"],\r\n  \"escenas\": [\r\n    \"¿Sabías que las llantas blancas solo duraban 5000 km?. En 1904, un equipo en Inglaterra descubrió que añadir hollín al caucho las volvía negras.\",\r\n    \"Este hollín, llamado negro de carbón, aumenta la resistencia del caucho. Las llantas negras duran diez veces más que las blancas.\",\r\n    \"El negro de carbón también protege a las llantas de los rayos UV. Sin él, el caucho se vuelve frágil y se desintegra.\",\r\n    \"Por eso, las llantas modernas son negras: para ser más duraderas y resistentes.\",\r\n    \"¿Moda o necesidad? Comparte este video con un amigo que haría lo mismo, sígueme.\"\r\n  ]\r\n}",
+  "proveedor": "Cohere",
+  "modelo": "command-a-03-2025",
+  "ts": 1798862608557
+ },
+ "a542ecd0eee8b784bb5f": {
+  "texto": "{\"titulo\":\"Llantas blancas que solo aguantan 5 000 km\",\"ganchoTexto\":\"LLANTAS BLANCAS\\n5 000 KM\",\"resumen\":\"Descubre por qué el color negro es vital para la vida de tus neumáticos.\",\"hashtags\":[\"#neumáticos\",\"#caucho\",\"#carbon\",\"#resistencia\",\"#automóvil\"],\"escenas\":[\"¿Sabías que una llanta blanca solo duraba 5 000 km?\",\"Ese hollín, llamado negro de carbón, se añadió al caucho y multiplicó la resistencia diez veces, alargando su vida en las llantas.\",\"Además, el negro de carbón protege contra los rayos UV, evitando que el caucho se vuelva frágil y se desintegre rápidamente en condiciones extremas.\",\"Por eso, todas las llantas modernas son negras para garantizar durabilidad y resistencia.\",\"¿Prefieres llantas blancas o negras? Comparte este video con por un amigo también que haría lo mismo, sígueme\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-120b",
+  "ts": 1798862610563
+ },
+ "37f9f78253dd7b1bd1ea": {
+  "texto": "{\"titulo\":\"Llantas Blancas que Solo Aguantaban 5,000 km\",\"ganchoTexto\":\"LLANTAS BLANCAS\\n5,000 KM DE VIDA\",\"resumen\":\"El negro de carbón multiplica la vida de las llantas.\",\"hashtags\":[\"#tire\",\"#carbón\",\"#durabilidad\",\"#uv\",\"#reforma\"],\"escenas\":[\"¿Sabías que una llanta blanca duraba solo 5,000 kilómetros?\",\"Añadieron negro de carbón al caucho, aumentando la resistencia diez veces y prolongando la vida útil de las llantas de manera sostenible duradera.\",\"El negro de carbón también protege contra rayos UV, evitando que el caucho se vuelva frágil y se desintegre rápidamente bajo condiciones extremas ambientales.\",\"Por eso, todas las llantas modernas son negras para garantizar durabilidad y resistencia.\",\"¿Prefieres llantas blancas o negras? Comparte este video con un amigo que haría lo mismo, sígueme aquí ahora.\"]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798862611997
+ },
+ "9b6cd4cb27400128be13": {
+  "texto": "{\"no_respaldadas\":[],\"nombres_de_personas\":[],\"errores_de_idioma\":[]}",
+  "proveedor": "Groq",
+  "modelo": "openai/gpt-oss-20b",
+  "ts": 1798862612374
  }
 }
