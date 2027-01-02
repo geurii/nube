@@ -1,15 +1,21 @@
 {
-  "fecha": "2026-12-31T16:55:19.055Z",
+  "fecha": "2027-01-02T04:40:47.792Z",
   "pendiente": 0,
   "dibujando": 0,
   "revisado": 1,
-  "publicado": 49,
+  "publicado": 50,
   "fallido": 0,
   "ultimos": [
     {
+      "slug": "llantas-blancas-que-solo-aguantaban-5-000-km-ae5e",
+      "titulo": "Llantas Blancas que Solo Aguantaban 5,000 km",
+      "estado": "revisado",
+      "motivo": ""
+    },
+    {
       "slug": "lapiz-que-gira-su-mina-cada-40-trazos-48f2",
       "titulo": "Lápiz que gira su mina cada 40 trazos",
-      "estado": "revisado",
+      "estado": "publicado",
       "motivo": ""
     },
     {
@@ -57,12 +63,6 @@
     {
       "slug": "hay-semillas-de-calabaza-que-se-cultivaron-hace--2617",
       "titulo": "Hay semillas de calabaza que se cultivaron hace más de 10000 años",
-      "estado": "publicado",
-      "motivo": ""
-    },
-    {
-      "slug": "el-ovulo-que-naciste-cuando-tu-abuela-tenia-siet-fa3c",
-      "titulo": "El óvulo que naciste cuando tu abuela tenía siete semanas",
       "estado": "publicado",
       "motivo": ""
     }
