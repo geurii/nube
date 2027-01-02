@@ -656,6 +656,15 @@
       "turno": "2027-01-01-15",
       "estado": "listo",
       "fecha": "2027-01-01T19:16:09.040Z"
+    },
+    {
+      "slug": "uf-natti-natasha-402a5",
+      "titulo": "Pina frena a Natti",
+      "texto": "¿Sabías que Natti Natasha fue frenada por Raphy Pina? El video donde él dice haberla comprado con dinero dominicano se volvió viral, acumulando más de ciento doce mil vistas rápidamente en cuestión. Según Listín Diario, la frase provocó debate porque mezcla elogio y posesión, generando reacciones críticas y humorísticas en redes y polémicas. Raphy Pina, productor de Romeo Santos, explicó que era una broma, pero la audiencia lo percibió como falta de respeto ante el público. La polémica sigue encendiendo curiosidad entre fans y curiosos y mucho más. Comparte este video con un amigo que haría lo mismo, sígueme",
+      "artista": "Natti Natasha",
+      "turno": "2027-01-01-21",
+      "estado": "pendiente",
+      "fecha": "2027-01-02T01:02:02.727Z"
     }
   ],
   "slots": {
@@ -942,6 +951,9 @@
     "2027-01-01-15": {
       "intentos": 1,
       "hecho": true
+    },
+    "2027-01-01-21": {
+      "intentos": 1
     }
   },
   "noticiasUsadas": [
@@ -1219,7 +1231,11 @@
     "Confirmado: Ozuna y Hamilton estarán en la Coronación del Carnaval de Barranquilla 2027; estos son los otros artistas - Revista Semana",
     "La patinadora esteña Laila Ozuna cierra una temporada inolvidable - Diario Popular",
     "Daddy Yankee, Dayanara Torres y Edwin Díaz se unen a campaña contra las balas al aire - Metro Puerto Rico",
-    "Daddy Yankee recibe el 2027 con fe y gratitud: “La verdadera riqueza está en lo que compartimos” - El Nuevo Diario"
+    "Daddy Yankee recibe el 2027 con fe y gratitud: “La verdadera riqueza está en lo que compartimos” - El Nuevo Diario",
+    "Natti Natasha le da la bienvenida al 2027 junto a su familia - Univision",
+    "Raphy Pina bromea sobre Natti Natasha: “¿Las domis hacen brujería?” y adelanta proyectos musicales para 2027 - RC Noticias",
+    "Raphy Pina asegura estar hechizado por el amor de Natti Natasha - Yahoo en Español Vida y Estilo",
+    "Pina dedica mensaje a Natti Natasha, anuncia nueva música y pregunta: \"¿Las domis hacen brujería?\" - Listín Diario"
   ],
   "viralesUsados": [
     "iV0aqSyInqo",
@@ -1280,6 +1296,7 @@
     "TAIjeF8ZGZw",
     "B-H3daf4aXE",
     "toJG6djcm4w",
-    "nuDu9BxCoQA"
+    "nuDu9BxCoQA",
+    "ew2PhzRyFd0"
   ]
 }
