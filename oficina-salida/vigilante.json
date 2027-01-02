@@ -1,6 +1,8 @@
 {
-  "alertas": {},
-  "fecha": "2027-01-01T19:49:55.015Z",
+  "alertas": {
+    "sin-publicar": "2027-01-02T06:06:34.486Z"
+  },
+  "fecha": "2027-01-02T06:06:34.602Z",
   "ok": [
     "YouTube conectado",
     "analítica autorizada",
@@ -8,9 +10,10 @@
     "Gemini responde",
     "Windsor responde",
     "Buffer responde",
-    "sin corridas fallidas en 24 h",
-    "hay publicaciones recientes"
+    "sin corridas fallidas en 24 h"
   ],
-  "problemas": [],
+  "problemas": [
+    "Llevan más de 36 horas sin publicar"
+  ],
   "resumenDia": "2027-01-01"
 }
